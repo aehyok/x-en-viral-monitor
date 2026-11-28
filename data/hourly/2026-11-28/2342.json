@@ -1,0 +1,331 @@
+{
+  "run_at": "2026-11-28T23:43:53+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2342",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2126701240675443159",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2126701240675443159",
+      "created_at": "2026-11-28T15:34:22.000Z",
+      "created_at_bj": "2026-11-28 23:34",
+      "views": 5002,
+      "rate_per_hour": 31536,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5002,
+        "like_count": 36,
+        "reply_count": 16,
+        "quote_count": 2,
+        "retweet_count": 2,
+        "bookmark_count": 54
+      },
+      "already_pushed": false,
+      "text": "i keep seeing startups win by taking a product people love and removing the subscription, so here are 47 more you could build with AI agents:\n\n1. a language app sold per language, like a textbook (duolingo)\n\n2. book summaries sold by the shelf. 50 books for $20 (blinkist)\n\n3. a baby sound machine with every sound on the device (hatch)\n\n4. a chess trainer with every lesson unlocked for $25 (chess dotcom)\n\n5. a doorbell camera that saves to a card and texts you the clip (ring)\n\n6. a photo backup box for the house that every phone backs up to (icloud)\n\n7. a baby monitor that detects crying on the device, so nothing goes to a server (nanit)\n\n8. guitar lessons sold by the song (yousician)\n\n9. a read aloud app that uses the voices already on your phone (speechify)\n\n10. brain games you buy as a pack (lumosity)\napps on your phone\n\n11. a budgeting app that reads your bank exports on your laptop, so there are no connection fees to pass on (ynab)\n\n12. a meditation app sold like an album. 30 recordings, $15, yours (calm)\n\n13. a calorie tracker where you plug in your own AI key (myfitnesspal)\n\n14. a cycle tracker that never leaves your phone (flo)\n\n15. a trail map app sold by region, like paper maps were (alltrails)\n\n16. a workout app sold by program. $29 for 12 weeks, and then it ends (peloton)\n\n17. a piano app that's free forever if you buy the keyboard (simply piano)\n\n18. a kids learning app you buy once per grade (abcmouse)\n\n19. a family location app that earns on the purchase and nothing else (life360)\n\n20. a plant care app that's free and earns on the plants it tells you to buy (planta)\n\nnote: more ideas like this at https://t.co/a5ARFnvky2 (it's literally free to sign up)\n\n21. a dating app where you pay per date that happens (hinge)\n\ntools for work\n\n22. e signatures at $1 per signed document (docusign)\n\n23. scheduling links for $20, once. it's a calendar and a page (calendly)\n\n24. a screen recorder that saves to your own drive (loom)\n\n25. an email app for $30, once, that runs on your own machine (superhuman)\n\n26. a social scheduler that runs on your laptop with your own keys (buffer)\n\n27. meeting transcription that runs on your machine (otter)\n\n28. a pdf editor for $20. people have wanted this for 15 years (acrobat)\n\n29. a form builder that writes to your own spreadsheet (typeform)\n\n30. a newsletter tool that charges per send. 1,000 emails cost about a dime to send (mailchimp)\n\n31. a password manager that's one file in your own cloud folder (1password)\n\nsoftware for small businesses\n\n32. a website you buy once, with an agent that edits it when you text it (squarespace)\n\n33. a course site you own. one payment, your domain, your students (kajabi)\n\n34. a community you host yourself (circle)\n\n35. booking software for salons that's free and earns on card payments (vagaro)\n\n36. invoicing that's free and earns when you choose to get paid faster (freshbooks)\n\n37. gym and studio software sold once, with payments as the business (mindbody)\n\n38. league software for youth sports, sold per season (teamsnap)\n\n39. security cameras for shops with the AI in the box (verkada)\n\n40. bookkeeping sold per tax year, with an agent doing the entries (quickbooks)\n\nfor creators\n\n41. a clip maker that runs on your own machine, so there are no minutes to buy (opus clip)\n\n42. captions that render on your phone for $15, once (captions)\n\n43. a music library you buy once and can use in every video forever (epidemic sound)\n\n44. youtube keyword research sold as a skill for your agent (vidiq)\n\n45. podcast hosting where the files sit in your own storage (buzzsprout)\n\n46. a photo editor for $30, once (lightroom)\n\n47. stock footage sold by the pack, like sample packs for music (storyblocks)\n\nevery one of these companies spent years proving people want the product (which is great) so your job is to offer the same thing without the monthly bill (if it's feasible).\n\ni think lots of people sick of monthly subscriptions and my take is when they find the version without one, they tell their friends.",
+      "text_zh": "我不断看到创业公司靠「拿一个大家喜欢的产品，然后去掉订阅」取胜，所以这里再列出 47 个你可以用 AI agents 做出来的点子：\n\n1. 按语种售卖的语言学习应用，像买教材一样（duolingo）\n\n2. 按「书架」卖的书籍摘要。50 本书 20 美元（blinkist）\n\n3. 把所有声音都预装在设备上的婴儿助眠机（hatch）\n\n4. 25 美元解锁全部课程的象棋训练器（chess dotcom）\n\n5. 把录像存到存储卡，再把片段发短信给你的门铃摄像头（ring）\n\n6. 家里放一个照片备份盒，所有手机都往里面备份（icloud）\n\n7. 在设备本地检测哭声的婴儿监视器，数据不上服务器（nanit）\n\n8. 按曲目售卖的吉他课（yousician）\n\n9. 用手机里已有语音的朗读应用（speechify）\n\n10. 打包买断的大脑训练游戏（lumosity）\n手机上的应用\n\n11. 在笔记本电脑上读取银行导出文件的记账应用，这样就不用把接口费转嫁给用户（ynab）\n\n12. 像专辑一样卖的冥想应用。30 段录音，15 美元，买断归你（calm）\n\n13. 让你自己填入 AI key 的卡路里追踪应用（myfitnesspal）\n\n14. 数据从不离开手机的经期追踪应用（flo）\n\n15. 按地区售卖的步道地图应用，就像以前的纸质地图（alltrails）\n\n16. 按训练计划售卖的健身应用。12 周 29 美元，结束就结束（peloton）\n\n17. 买了配套键盘就永久免费的钢琴应用（simply piano）\n\n18. 按年级一次买断的儿童学习应用（abcmouse）\n\n19. 只在买断时赚钱、之后不再收费的家庭定位应用（life360）\n\n20. 免费的植物养护应用，靠它推荐你去买的植物赚钱（planta）\n\n备注：更多类似点子见 https://t.co/a5ARFnvky2（注册是完全免费的）\n\n21. 按实际发生的约会收费的交友应用（hinge）\n\n工作工具\n\n22. 每份已签署文件收 1 美元的电子签名（docusign）\n\n23. 一次 20 美元的日程预约链接。就是一个日历加一个页面（calendly）\n\n24. 把录像存到你自己硬盘的屏幕录制工具（loom）\n\n25. 一次 30 美元、跑在你自己电脑上的邮件应用（superhuman）\n\n26. 跑在你笔记本电脑上、用你自己的 key 的社媒排期工具（buffer）\n\n27. 跑在你自己电脑上的会议转写工具（otter）\n\n28. 20 美元的 PDF 编辑器。人们想要这个已经 15 年了（acrobat）\n\n29. 把结果写进你自己表格的表单构建器（typeform）\n\n30. 按发送量收费的 newsletter 工具。发送 1,000 封邮件成本大约一毛钱（mailchimp）\n\n31. 就是你自己云盘里一个文件的密码管理器（1password）\n\n小企业软件\n\n32. 一次买断的网站，配一个 agent，你发条短信它就能改站点（squarespace）\n\n33. 你自己拥有的课程站点。一次付费，你的域名，你的学员（kajabi）\n\n34. 你自己托管的社区（circle）\n\n35. 免费的美发沙龙预约软件，靠银行卡支付抽成赚钱（vagaro）\n\n36. 免费的发票工具，在你选择更快回款时赚钱（freshbooks）\n\n37. 一次买断的健身房和工作室软件，把支付当作生意（mindbody）\n\n38. 按赛季售卖的青少年体育联赛软件（teamsnap）\n\n39. 店铺安防摄像头，AI 就跑在盒子里（verkada）\n\n40. 按纳税年度售卖的记账服务，由 agent 来做分录（quickbooks）\n\n给创作者\n\n41. 跑在你自己电脑上的切片工具，这样就不用再买分钟数（opus clip）\n\n42. 一次 15 美元、在手机上渲染的字幕工具（captions）\n\n43. 一次买断、可永久用在所有视频里的音乐曲库（epidemic sound）\n\n44. 作为你 agent 的一项 skill 来卖的 YouTube 关键词研究（vidiq）\n\n45. 文件存放在你自己存储里的播客托管（buzzsprout）\n\n46. 一次 30 美元的照片编辑器（lightroom）\n\n47. 按包售卖的素材视频，就像音乐的 sample pack（storyblocks）\n\n这些公司每家都花了好多年证明人们想要这个产品（这很好），所以你的工作就是在可行的情况下，提供同样的东西，但不要按月收费。\n\n我觉得很多人都受够了包月订阅，我的看法是：一旦他们找到了没有订阅的那个版本，就会告诉朋友。",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2126472762252476452",
+          "user": "sergiosilesky",
+          "text": "Orion is all over my feed and & on track to do $100M. I’ve seen this playbook before.\n\nTake a successful product (8-sleep) and remove the subscription.\n\nPolar loop did this to whoop and took a bunch of market share.\n\nDo you pivot if you’re the OG company or do you stay the course and hope that your brand can fend off the “no subscription” competitors??",
+          "text_zh": "Orion 刷屏了我的时间线，而且正朝着 1 亿美元营收前进。这套打法我见过。\n\n拿一个成功的产品（8-sleep）去掉订阅制。\n\nPolar loop 对 whoop 就是这么干的，还抢了不少市场份额。\n\n如果你是那个原来的公司，你会转身调整，还是坚持原路，指望品牌能挡住这些「no subscription」竞品？"
+        }
+      ]
+    },
+    {
+      "id": "2126661384800706993",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2126661384800706993",
+      "created_at": "2026-11-28T12:56:00.000Z",
+      "created_at_bj": "2026-11-28 20:56",
+      "views": 13994,
+      "rate_per_hour": 2734,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12583,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13994,
+        "like_count": 126,
+        "reply_count": 29,
+        "quote_count": 3,
+        "retweet_count": 7,
+        "bookmark_count": 16
+      },
+      "already_pushed": true,
+      "text": "BTS running a $̶1̶0̶0̶,̶0̶0̶0̶ $150,000 hackathon with @jackfriks: https://t.co/M4tKSpxAek",
+      "text_zh": "幕后花絮：和 @jackfriks 一起举办一场 $̶1̶0̶0̶,̶0̶0̶0̶ $150,000 黑客松：https://t.co/M4tKSpxAek",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126655793852187014",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126655793852187014",
+      "created_at": "2026-11-28T12:33:47.000Z",
+      "created_at_bj": "2026-11-28 20:33",
+      "views": 17977,
+      "rate_per_hour": 2352,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16763,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 17977,
+        "like_count": 197,
+        "reply_count": 42,
+        "quote_count": 2,
+        "retweet_count": 3,
+        "bookmark_count": 22
+      },
+      "already_pushed": true,
+      "text": "We pressed the fix everything button! https://t.co/mCDUnXtqZp https://t.co/ZQ8ImsuFTj",
+      "text_zh": "我们按下了「修复一切」按钮！ https://t.co/mCDUnXtqZp https://t.co/ZQ8ImsuFTj",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126650161510408546",
+          "user": "potaufan",
+          "text": "My feed feels much more organic, and more people with similar interests and subscriber counts have been reading my posts ever since @levelsio started his crusade against AI replies. I don't know if it's just a coincidence or if his brute-force method has actually contributed, but it's not all bad, brother.",
+          "text_zh": "自从 @levelsio 开始讨伐 AI 回复以来，我的时间线感觉自然多了，也有更多兴趣相近、订阅数差不多的人在看我的帖子。我不知道这只是巧合，还是他这种硬刚的方法确实起了作用，但情况并不全是坏事，兄弟。"
+        }
+      ]
+    },
+    {
+      "id": "2126639443293384829",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2126639443293384829",
+      "created_at": "2026-11-28T11:28:48.000Z",
+      "created_at_bj": "2026-11-28 19:28",
+      "views": 2048,
+      "rate_per_hour": 209,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1940,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2048,
+        "like_count": 19,
+        "reply_count": 2,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "He's heard your excuse before https://t.co/3mBuhHbqpI",
+      "text_zh": "他早就听过你的借口了 https://t.co/3mBuhHbqpI",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126562531678322893",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126562531678322893",
+      "created_at": "2026-11-28T06:23:11.000Z",
+      "created_at_bj": "2026-11-28 14:23",
+      "views": 117282,
+      "rate_per_hour": 12722,
+      "basis": "snapshot",
+      "prev": {
+        "views": 110716,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 117282,
+        "like_count": 702,
+        "reply_count": 41,
+        "quote_count": 6,
+        "retweet_count": 10,
+        "bookmark_count": 253
+      },
+      "already_pushed": true,
+      "text": "I liked this so much I had to make the whole foods version of this https://t.co/7pM1YQrHvq https://t.co/qX34xYLp4V",
+      "text_zh": "我实在太喜欢这个了，于是自己做了这个的 Whole Foods 版本 https://t.co/7pM1YQrHvq https://t.co/qX34xYLp4V",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126011616881946962",
+          "user": "pnwguerrilla",
+          "text": "I suppose we shouldn’t be surprised but i have never seen percentages of the ingredients and wow does this really change the perspective on these products. https://t.co/39ra87napF",
+          "text_zh": "我猜我们不该感到惊讶，但我从来没见过这些配料的百分比，哇，这真的彻底改变了对这些产品的看法。 https://t.co/39ra87napF"
+        }
+      ]
+    },
+    {
+      "id": "2126554051345076689",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126554051345076689",
+      "created_at": "2026-11-28T05:49:29.000Z",
+      "created_at_bj": "2026-11-28 13:49",
+      "views": 22092,
+      "rate_per_hour": 752,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21704,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 22092,
+        "like_count": 72,
+        "reply_count": 43,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 12
+      },
+      "already_pushed": true,
+      "text": "If anyone knows a venue where to host this that'd be nice!\n\nIt'll be about 100 people I think https://t.co/zf6JQVtHIl",
+      "text_zh": "如果有人知道能办这个活动的场地，那就太好了！\n\n我估计大概会有 100 人 https://t.co/zf6JQVtHIl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2125944241042186601",
+          "user": "levelsio",
+          "text": "🌏 My coworking day in 🇸🇬 Singapore is on!\n\nNext Monday on 30 November we'll meet to cowork, laptop, drink ☕️ coffee and talk!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/TP3ILWCFaO\n\nAlso we have a special guest! My friend @dannypostma will be attending!\n\n👋 See you all there!",
+          "text_zh": "🌏 我在 🇸🇬 Singapore 的联合办公日定下来了！\n\n下周一 11 月 30 日我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡、聊天！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/TP3ILWCFaO\n\n还有一位特别嘉宾！我的朋友 @dannypostma 会来参加！\n\n👋 到时见！"
+        }
+      ]
+    },
+    {
+      "id": "2126543261309555159",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126543261309555159",
+      "created_at": "2026-11-28T05:06:37.000Z",
+      "created_at_bj": "2026-11-28 13:06",
+      "views": 33765,
+      "rate_per_hour": 1591,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32944,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 33765,
+        "like_count": 403,
+        "reply_count": 66,
+        "quote_count": 2,
+        "retweet_count": 3,
+        "bookmark_count": 43
+      },
+      "already_pushed": true,
+      "text": "We've now had 24/7 DDOS'ing, fake reports to Cloudflare and now the spammers have fake reported it to Xfinity/Comcast to try take the site down\n\nBut it's still up! \n\nThanks @dotmanish for helping unblock it! https://t.co/mLEv0LdHgM https://t.co/FRqEKqz13T",
+      "text_zh": "我们现在已经遭遇了全天候 DDOS 攻击、有人向 Cloudflare 虚假举报，现在这些垃圾信息发送者又向 Xfinity/Comcast 虚假举报，试图把网站搞下线。\n\n但网站还在！\n\n感谢 @dotmanish 帮忙解封！ https://t.co/mLEv0LdHgM https://t.co/FRqEKqz13T",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126316431444959453",
+          "user": "levelsio",
+          "text": "Added this section from @X's own rules\n\nMost people don't know that AI reply bots are explicitly not permitted to run on here\n\nAnd duplicate pasting the same reply with automation is the same thing\n\nX has an entire page dedicated to it\n\nThe reason for the \"Let's connect 🤝\" reply spam is simple, people run automated bots (or do it manually) so that when they get a reply with connect in it, they follow the person and that person automatically follows them too\n\nThat way they both get 1 new follower, and that brings them closer to the minimum of 500 verified followers to get accepted into X's Monetization program\n\nBefore reply spamming paid you good money: about $10 per million views, so they scripted that and auto replied and they made money. But @X killed that in January this year. Now only timeline views pay you money\n\nAlso you need 500,000 impressions in the last 3 months (~166,000 per month) to get into X's Monetization Program, so the idea is to pump replies/posts too such a high level that you force these amounts of views\n\nNow the scheme is to grow an account to a few thousand followers, then sell it, or use it for paid product placements, crypto pump and dumps or AI apps/tools\n\nA large part of spam comes from poor countries where just making $100/mo more from X makes a big difference, so I get it, but I think we should also actively fight it because reply spam is destroying this platform and then people will just leave and I don't like that\n\nI made so many friends on here over the last decade and want to continue doing so, if most of my interactions on here are with spam bots, I won't be able to do that anymore!\n\nhttps://t.co/jDDqmG0c8h",
+          "text_zh": "我从 @X 自己的规则里加了这一段\n\n大多数人不知道，AI 回复机器人在这里是明确不被允许运行的\n\n用自动化重复粘贴同一条回复，本质也是一回事\n\nX 专门有一整页讲这个\n\n那些「Let's connect 🤝」回复垃圾信息出现的原因很简单：有人跑自动机器人（或者手动操作），一旦收到带 connect 的回复，他们就关注对方，对方也会自动回关\n\n这样双方各多一个粉丝，从而更接近进入 X Monetization 计划所需的 500 个认证粉丝门槛\n\n以前靠回复刷垃圾还能赚不少：大约每百万浏览 $10，所以他们写了脚本自动回复来赚钱。但 @X 在今年 1 月把这条路掐掉了。现在只有时间线浏览才给你付钱\n\n另外，要进入 X Monetization Program，你还需要过去 3 个月有 500,000 次曝光（约合每月 166,000），所以他们的做法就是把回复/帖子刷到很高的量，好硬凑出这些浏览\n\n现在这套手法是：把账号养到几千粉丝，然后卖掉，或者用来接付费植入、加密货币拉盘砸盘，或推销 AI 应用/工具\n\n很大一部分垃圾信息来自较贫穷的国家，在那些地方每月多赚 $100 就很可观，所以我能理解，但我觉得我们还是应该积极打击，因为回复垃圾正在毁掉这个平台，然后人们就会离开，我不希望看到这样\n\n过去十年我在这里交了很多朋友，也想继续交下去；如果我在这里的互动大多是在跟垃圾机器人打交道，我就没法再这么做了！\n\nhttps://t.co/jDDqmG0c8h"
+        }
+      ]
+    },
+    {
+      "id": "2126529485227126943",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126529485227126943",
+      "created_at": "2026-11-28T04:11:52.000Z",
+      "created_at_bj": "2026-11-28 12:11",
+      "views": 95613,
+      "rate_per_hour": 5483,
+      "basis": "snapshot",
+      "prev": {
+        "views": 92783,
+        "checked_at": "2026-11-28T23:12:55+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 95613,
+        "like_count": 394,
+        "reply_count": 46,
+        "quote_count": 3,
+        "retweet_count": 3,
+        "bookmark_count": 119
+      },
+      "already_pushed": true,
+      "text": "Great reply bait because indeed we all did! https://t.co/W2Av0zZveC",
+      "text_zh": "超棒的回复诱饵，因为我们确实都这么做过！ https://t.co/W2Av0zZveC",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126366189521920471",
+          "user": "weswinder",
+          "text": "everyone keeps saying claude killed saas\n\nok. so name one tool you canceled because you vibe coded it yourself\n\nand you still use your version a month later\n\njust one\n\ni'll wait",
+          "text_zh": "大家都在说 Claude 把 SaaS 给杀了\n\n行。那就举出一个你因为自己 vibe coded 出来而取消订阅的工具\n\n而且一个月后你还在用自己那个版本\n\n就一个\n\n我等着"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2126701240675443159",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2126701240675443159",
+      "created_at": "2026-11-28T15:34:22.000Z",
+      "created_at_bj": "2026-11-28 23:34",
+      "views": 5002,
+      "rate_per_hour": 31536,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5002,
+        "like_count": 36,
+        "reply_count": 16,
+        "quote_count": 2,
+        "retweet_count": 2,
+        "bookmark_count": 54
+      },
+      "already_pushed": false,
+      "text": "i keep seeing startups win by taking a product people love and removing the subscription, so here are 47 more you could build with AI agents:\n\n1. a language app sold per language, like a textbook (duolingo)\n\n2. book summaries sold by the shelf. 50 books for $20 (blinkist)\n\n3. a baby sound machine with every sound on the device (hatch)\n\n4. a chess trainer with every lesson unlocked for $25 (chess dotcom)\n\n5. a doorbell camera that saves to a card and texts you the clip (ring)\n\n6. a photo backup box for the house that every phone backs up to (icloud)\n\n7. a baby monitor that detects crying on the device, so nothing goes to a server (nanit)\n\n8. guitar lessons sold by the song (yousician)\n\n9. a read aloud app that uses the voices already on your phone (speechify)\n\n10. brain games you buy as a pack (lumosity)\napps on your phone\n\n11. a budgeting app that reads your bank exports on your laptop, so there are no connection fees to pass on (ynab)\n\n12. a meditation app sold like an album. 30 recordings, $15, yours (calm)\n\n13. a calorie tracker where you plug in your own AI key (myfitnesspal)\n\n14. a cycle tracker that never leaves your phone (flo)\n\n15. a trail map app sold by region, like paper maps were (alltrails)\n\n16. a workout app sold by program. $29 for 12 weeks, and then it ends (peloton)\n\n17. a piano app that's free forever if you buy the keyboard (simply piano)\n\n18. a kids learning app you buy once per grade (abcmouse)\n\n19. a family location app that earns on the purchase and nothing else (life360)\n\n20. a plant care app that's free and earns on the plants it tells you to buy (planta)\n\nnote: more ideas like this at https://t.co/a5ARFnvky2 (it's literally free to sign up)\n\n21. a dating app where you pay per date that happens (hinge)\n\ntools for work\n\n22. e signatures at $1 per signed document (docusign)\n\n23. scheduling links for $20, once. it's a calendar and a page (calendly)\n\n24. a screen recorder that saves to your own drive (loom)\n\n25. an email app for $30, once, that runs on your own machine (superhuman)\n\n26. a social scheduler that runs on your laptop with your own keys (buffer)\n\n27. meeting transcription that runs on your machine (otter)\n\n28. a pdf editor for $20. people have wanted this for 15 years (acrobat)\n\n29. a form builder that writes to your own spreadsheet (typeform)\n\n30. a newsletter tool that charges per send. 1,000 emails cost about a dime to send (mailchimp)\n\n31. a password manager that's one file in your own cloud folder (1password)\n\nsoftware for small businesses\n\n32. a website you buy once, with an agent that edits it when you text it (squarespace)\n\n33. a course site you own. one payment, your domain, your students (kajabi)\n\n34. a community you host yourself (circle)\n\n35. booking software for salons that's free and earns on card payments (vagaro)\n\n36. invoicing that's free and earns when you choose to get paid faster (freshbooks)\n\n37. gym and studio software sold once, with payments as the business (mindbody)\n\n38. league software for youth sports, sold per season (teamsnap)\n\n39. security cameras for shops with the AI in the box (verkada)\n\n40. bookkeeping sold per tax year, with an agent doing the entries (quickbooks)\n\nfor creators\n\n41. a clip maker that runs on your own machine, so there are no minutes to buy (opus clip)\n\n42. captions that render on your phone for $15, once (captions)\n\n43. a music library you buy once and can use in every video forever (epidemic sound)\n\n44. youtube keyword research sold as a skill for your agent (vidiq)\n\n45. podcast hosting where the files sit in your own storage (buzzsprout)\n\n46. a photo editor for $30, once (lightroom)\n\n47. stock footage sold by the pack, like sample packs for music (storyblocks)\n\nevery one of these companies spent years proving people want the product (which is great) so your job is to offer the same thing without the monthly bill (if it's feasible).\n\ni think lots of people sick of monthly subscriptions and my take is when they find the version without one, they tell their friends.",
+      "text_zh": "我不断看到创业公司靠「拿一个大家喜欢的产品，然后去掉订阅」取胜，所以这里再列出 47 个你可以用 AI agents 做出来的点子：\n\n1. 按语种售卖的语言学习应用，像买教材一样（duolingo）\n\n2. 按「书架」卖的书籍摘要。50 本书 20 美元（blinkist）\n\n3. 把所有声音都预装在设备上的婴儿助眠机（hatch）\n\n4. 25 美元解锁全部课程的象棋训练器（chess dotcom）\n\n5. 把录像存到存储卡，再把片段发短信给你的门铃摄像头（ring）\n\n6. 家里放一个照片备份盒，所有手机都往里面备份（icloud）\n\n7. 在设备本地检测哭声的婴儿监视器，数据不上服务器（nanit）\n\n8. 按曲目售卖的吉他课（yousician）\n\n9. 用手机里已有语音的朗读应用（speechify）\n\n10. 打包买断的大脑训练游戏（lumosity）\n手机上的应用\n\n11. 在笔记本电脑上读取银行导出文件的记账应用，这样就不用把接口费转嫁给用户（ynab）\n\n12. 像专辑一样卖的冥想应用。30 段录音，15 美元，买断归你（calm）\n\n13. 让你自己填入 AI key 的卡路里追踪应用（myfitnesspal）\n\n14. 数据从不离开手机的经期追踪应用（flo）\n\n15. 按地区售卖的步道地图应用，就像以前的纸质地图（alltrails）\n\n16. 按训练计划售卖的健身应用。12 周 29 美元，结束就结束（peloton）\n\n17. 买了配套键盘就永久免费的钢琴应用（simply piano）\n\n18. 按年级一次买断的儿童学习应用（abcmouse）\n\n19. 只在买断时赚钱、之后不再收费的家庭定位应用（life360）\n\n20. 免费的植物养护应用，靠它推荐你去买的植物赚钱（planta）\n\n备注：更多类似点子见 https://t.co/a5ARFnvky2（注册是完全免费的）\n\n21. 按实际发生的约会收费的交友应用（hinge）\n\n工作工具\n\n22. 每份已签署文件收 1 美元的电子签名（docusign）\n\n23. 一次 20 美元的日程预约链接。就是一个日历加一个页面（calendly）\n\n24. 把录像存到你自己硬盘的屏幕录制工具（loom）\n\n25. 一次 30 美元、跑在你自己电脑上的邮件应用（superhuman）\n\n26. 跑在你笔记本电脑上、用你自己的 key 的社媒排期工具（buffer）\n\n27. 跑在你自己电脑上的会议转写工具（otter）\n\n28. 20 美元的 PDF 编辑器。人们想要这个已经 15 年了（acrobat）\n\n29. 把结果写进你自己表格的表单构建器（typeform）\n\n30. 按发送量收费的 newsletter 工具。发送 1,000 封邮件成本大约一毛钱（mailchimp）\n\n31. 就是你自己云盘里一个文件的密码管理器（1password）\n\n小企业软件\n\n32. 一次买断的网站，配一个 agent，你发条短信它就能改站点（squarespace）\n\n33. 你自己拥有的课程站点。一次付费，你的域名，你的学员（kajabi）\n\n34. 你自己托管的社区（circle）\n\n35. 免费的美发沙龙预约软件，靠银行卡支付抽成赚钱（vagaro）\n\n36. 免费的发票工具，在你选择更快回款时赚钱（freshbooks）\n\n37. 一次买断的健身房和工作室软件，把支付当作生意（mindbody）\n\n38. 按赛季售卖的青少年体育联赛软件（teamsnap）\n\n39. 店铺安防摄像头，AI 就跑在盒子里（verkada）\n\n40. 按纳税年度售卖的记账服务，由 agent 来做分录（quickbooks）\n\n给创作者\n\n41. 跑在你自己电脑上的切片工具，这样就不用再买分钟数（opus clip）\n\n42. 一次 15 美元、在手机上渲染的字幕工具（captions）\n\n43. 一次买断、可永久用在所有视频里的音乐曲库（epidemic sound）\n\n44. 作为你 agent 的一项 skill 来卖的 YouTube 关键词研究（vidiq）\n\n45. 文件存放在你自己存储里的播客托管（buzzsprout）\n\n46. 一次 30 美元的照片编辑器（lightroom）\n\n47. 按包售卖的素材视频，就像音乐的 sample pack（storyblocks）\n\n这些公司每家都花了好多年证明人们想要这个产品（这很好），所以你的工作就是在可行的情况下，提供同样的东西，但不要按月收费。\n\n我觉得很多人都受够了包月订阅，我的看法是：一旦他们找到了没有订阅的那个版本，就会告诉朋友。",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2126472762252476452",
+          "user": "sergiosilesky",
+          "text": "Orion is all over my feed and & on track to do $100M. I’ve seen this playbook before.\n\nTake a successful product (8-sleep) and remove the subscription.\n\nPolar loop did this to whoop and took a bunch of market share.\n\nDo you pivot if you’re the OG company or do you stay the course and hope that your brand can fend off the “no subscription” competitors??",
+          "text_zh": "Orion 刷屏了我的时间线，而且正朝着 1 亿美元营收前进。这套打法我见过。\n\n拿一个成功的产品（8-sleep）去掉订阅制。\n\nPolar loop 对 whoop 就是这么干的，还抢了不少市场份额。\n\n如果你是那个原来的公司，你会转身调整，还是坚持原路，指望品牌能挡住这些「no subscription」竞品？"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "aged_out": [],
+    "checked": 8,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 258,
+    "pushed_before": 257,
+    "snapshots_after": 8,
+    "snapshots_before": 7
+  }
+}
