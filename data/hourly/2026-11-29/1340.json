@@ -1,0 +1,98 @@
+{
+  "run_at": "2026-11-29T13:42:07+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1340",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2126786191441756177",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2126786191441756177",
+      "created_at": "2026-11-28T21:11:56.000Z",
+      "created_at_bj": "2026-11-29 05:11",
+      "views": 2324,
+      "rate_per_hour": 170,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2243,
+        "checked_at": "2026-11-29T13:13:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2324,
+        "like_count": 41,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "Milly https://t.co/fHCVOuFsTp",
+      "text_zh": "Milly https://t.co/fHCVOuFsTp",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126740332264198353",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126740332264198353",
+      "created_at": "2026-11-28T18:09:42.000Z",
+      "created_at_bj": "2026-11-29 02:09",
+      "views": 40506,
+      "rate_per_hour": 1745,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39674,
+        "checked_at": "2026-11-29T13:13:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 40506,
+        "like_count": 249,
+        "reply_count": 81,
+        "quote_count": 5,
+        "retweet_count": 5,
+        "bookmark_count": 79
+      },
+      "already_pushed": false,
+      "text": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels\n\nhttps://t.co/KbykpoDp6q\n\nProbably because it's newly built, everything is fresh, the technology is modern and it's the first owner who wants to put the work in to make it a great success\n\nOnce a hotel hits 40 years, it reaches its absolute bottom. An outdated old property with no new investment and probably many owners have bought and sold it and the current one has no interest to improve it as it's just part of an investment portfolio with average expected returns\n\nWhat's interesting though is after a hotel 40 years old the rating starts crawling back up again, reaching a peak after its 110 years old (but never as high as a newly built hotel). This can probably be explained that most hotels perish and the hotels that do survive become historical luxury properties\n\nIt can also have something to do with what time they're built in though, it's hard for me to figure that out from the data. Maybe hotels built before 1930 are just better? And hotels built from the 1960s to 1990s are just really bad?\n\nI'm not sure, but I do now, it's almost always a good idea to book a newly built hotel and because I think that's so important my site Hotelist has a filter for that on the frontpage with [ 🏗️ Year built ]",
+      "text_zh": "🏨 我想搞清楚，为什么我预订新建成的酒店时，几乎总能获得特别棒的体验\n\n是我运气好，还是这真的是一种规律？\n\n结果发现这是真的：最近建成的酒店（比如过去 5 年里建的）也是评分最高的酒店\n\nhttps://t.co/KbykpoDp6q\n\n很可能是因为刚建成，一切都是新的，技术也更现代，而且是第一任业主，愿意投入精力把它做成一件成功的事\n\n酒店一到 40 年，就会跌到谷底。一座过时的老物业，没有新的投入，可能已经被转手多次，现在的业主也没有兴趣去改善它，因为它只是投资组合里的一部分，预期回报也就一般\n\n有意思的是，过了 40 年之后，评分又开始慢慢回升，到 110 年左右会再迎来一个高峰（但永远赶不上新建成的酒店）。这大概可以解释为：大多数酒店会消失，能活下来的则变成了历史悠久的奢华物业\n\n这可能也跟它们建于什么年代有关，只是我很难从数据里把这一点拆清楚。也许 1930 年之前建的酒店就是更好？而 1960 年代到 1990 年代建的酒店就是比较差？\n\n我不敢肯定，但我现在知道了：预订新建成的酒店几乎总是个好主意。正因为我觉得这一点很重要，我的网站 Hotelist 在首页就放了这个筛选：[ 🏗️ Year built ]",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2119516562147426782",
+          "user": "levelsio",
+          "text": "🌎 I always hated internationalization (i18n) of my websites, it always involved some hacky solutions and making my codebase unreadable\n\nWrapping every single word in some translation function like \n\n> t('cinnamon rolls','pt-br')\n\nSo I never ever did it!\n\nWith AI however, I never read my code base anymore, nor do code review, so it doesn't matter anymore\n\nSo I've added i8n to Hotelist, it may possibly have some benefits for SEO to as it's localized\n\nThis took 10 minutes btw to do! 😍\n\nRight now I have:\n- 🇬🇧 English: https://t.co/jbe10CFiE8\n- 🇪🇸 Spanish: https://t.co/8k0yk6g3kA\n- 🇩🇪 German: https://t.co/An9kIdPAKC\n- 🇫🇷 French: https://t.co/GHbHCqdcqQ\n- 🇮🇹 Italian: https://t.co/srZjCWeRJd\n- 🇵🇹 Portuguese (Portugal): https://t.co/VJidvhM0ix\n- 🇧🇷 Portuguese (Brazil): https://t.co/kcAgBjaNS3\n- 🇨🇳 Chinese (Simplified) https://t.co/Z9qeYG1Ciu\n- 🇹🇼 Chinese (Traditional) https://t.co/qE2nSBSs7v",
+          "text_zh": "🌎 我一直很讨厌给自己的网站做国际化（i18n），总是要搞些 hacky 的方案，还会把代码库弄得难以阅读\n\n给每个词都包一层翻译函数，比如\n\n> t('cinnamon rolls','pt-br')\n\n所以我从来没做过！\n\n不过有了 AI，我再也不读自己的代码库了，也不做 code review，所以这已经无所谓了\n\n于是我给 Hotelist 加上了 i8n，本地化可能对 SEO 也有些好处\n\n顺便说一下，这只花了 10 分钟！😍\n\n目前已有：\n- 🇬🇧 English: https://t.co/jbe10CFiE8\n- 🇪🇸 Spanish: https://t.co/8k0yk6g3kA\n- 🇩🇪 German: https://t.co/An9kIdPAKC\n- 🇫🇷 French: https://t.co/GHbHCqdcqQ\n- 🇮🇹 Italian: https://t.co/srZjCWeRJd\n- 🇵🇹 Portuguese (Portugal): https://t.co/VJidvhM0ix\n- 🇧🇷 Portuguese (Brazil): https://t.co/kcAgBjaNS3\n- 🇨🇳 Chinese (Simplified) https://t.co/Z9qeYG1Ciu\n- 🇹🇼 Chinese (Traditional) https://t.co/qE2nSBSs7v"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 2,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 258,
+    "pushed_before": 258,
+    "snapshots_after": 2,
+    "snapshots_before": 2
+  }
+}
