@@ -1,0 +1,126 @@
+{
+  "run_at": "2026-11-29T19:07:03+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1905",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2126987422244507927",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126987422244507927",
+      "created_at": "2026-11-29T10:31:33.000Z",
+      "created_at_bj": "2026-11-29 18:31",
+      "views": 13880,
+      "rate_per_hour": 22864,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3896,
+        "checked_at": "2026-11-29T18:40:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13880,
+        "like_count": 185,
+        "reply_count": 34,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 27
+      },
+      "already_pushed": true,
+      "text": "So good to be in countries again where you can laptop in cafes (with power outlets) like UAE and Singapore\n\nAbsolutely banned now in many parts of Western and Southern Europe\n\nBeing able to laptop in a cafe is good sign if you're in a growing economy of abundance\n\nOr a shrinking economy of scarcity\n\n🙏 😊",
+      "text_zh": "再次来到可以在咖啡馆里用笔记本办公（还有电源插座）的国家，真好，比如 UAE 和 Singapore\n\n在西欧和南欧的很多地方，这现在基本上已经被禁了\n\n能在咖啡馆里用笔记本办公，是个好信号，说明你处在一个不断增长的丰裕经济体\n\n或者，一个不断萎缩的匮乏经济体\n\n🙏 😊",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126968889397661999",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126968889397661999",
+      "created_at": "2026-11-29T09:17:55.000Z",
+      "created_at_bj": "2026-11-29 17:17",
+      "views": 15171,
+      "rate_per_hour": 4285,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13300,
+        "checked_at": "2026-11-29T18:40:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 15171,
+        "like_count": 108,
+        "reply_count": 34,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 33
+      },
+      "already_pushed": true,
+      "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+      "text_zh": "🌏 第二场全球联合办公日将在 🇹🇭 Bangkok 举办！\n\n12 月 9 日（周三）我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡，聊聊生活和 AGI！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/pa59ScwGdm\n\n👋 到时见！\n\nP.S. 我在为场地寻找赞助，如果你们公司想赞助，请告诉我！",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126957699581751419",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126957699581751419",
+      "created_at": "2026-11-29T08:33:27.000Z",
+      "created_at_bj": "2026-11-29 16:33",
+      "views": 18001,
+      "rate_per_hour": 3623,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16419,
+        "checked_at": "2026-11-29T18:40:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 18001,
+        "like_count": 94,
+        "reply_count": 36,
+        "quote_count": 2,
+        "retweet_count": 0,
+        "bookmark_count": 10
+      },
+      "already_pushed": true,
+      "text": "🌏 Singapore meetup is moved to this Thursday 3 December\n\n160+ people RSVP'd and it was hard to find a venue in Singapore that could fit that! \n\nI was expecting like 20 people, Singapore is more lively than I thought!!! 😂\n\nSorry for the inconvenience! https://t.co/0GSl4JQzcC https://t.co/zf6JQVufxT",
+      "text_zh": "🌏 新加坡见面会改到本周四 12 月 3 日\n\n已有 160+ 人 RSVP，在新加坡很难找到能容纳这么多人的场地！\n\n我原本以为大概就 20 人，没想到新加坡比我想的热闹多了！！！😂\n\n给大家带来不便，抱歉！ https://t.co/0GSl4JQzcC https://t.co/zf6JQVufxT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2125944241042186601",
+          "user": "levelsio",
+          "text": "🌏 My coworking day in 🇸🇬 Singapore is on!\n\nNext Monday on 30 November we'll meet to cowork, laptop, drink ☕️ coffee and talk!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/TP3ILWCFaO\n\nAlso we have a special guest! My friend @dannypostma will be attending!\n\n👋 See you all there!",
+          "text_zh": "🌏 我在 🇸🇬 Singapore 的联合办公日定下来了！\n\n下周一 11 月 30 日我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡、聊天！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/TP3ILWCFaO\n\n还有一位特别嘉宾！我的朋友 @dannypostma 会来参加！\n\n👋 到时见！"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 3,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "pushed_after": 261,
+    "pushed_before": 261,
+    "snapshots_after": 3,
+    "snapshots_before": 3
+  }
+}
