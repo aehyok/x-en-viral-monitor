@@ -1,0 +1,191 @@
+{
+  "run_at": "2026-11-29T19:36:48+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1935",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2126997950044004816",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126997950044004816",
+      "created_at": "2026-11-29T11:13:23.000Z",
+      "created_at_bj": "2026-11-29 19:13",
+      "views": 7625,
+      "rate_per_hour": 19537,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 7625,
+        "like_count": 42,
+        "reply_count": 8,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 6
+      },
+      "already_pushed": false,
+      "text": "Singapore's average wage is $5,000/mo and it has one of the most expensive rents in the world, UAE's real estate isn't cheap either, nor is Seoul where there's 24/7 cafes you can laptop too\n\nSo I do not think it's economics at all, but it's culture\n\nA culture that's pro-work vs. one that's anti-work",
+      "text_zh": "新加坡的平均工资是每月 $5,000，而且它的租金还是全球最贵的之一；UAE 的房地产也不便宜，首尔也一样，那里还有可以通宵用笔记本办公的 24/7 咖啡馆\n\n所以我完全不觉得这是经济问题，而是文化问题\n\n一种崇尚工作的文化，对比一种抵触工作的文化",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2126995086148043168",
+          "user": "skept_opt",
+          "text": "@levelsio Its just economics, cafes in these countries still make money (maybe due to lower labour costs), even if you stay for 3hrs and order same as someone there for 30mins",
+          "text_zh": "@levelsio 这只是经济问题，这些国家的咖啡馆即便有人坐 3 小时、点的东西和只坐 30 分钟的人一样，仍然能赚钱（或许是因为劳动力成本更低）"
+        }
+      ]
+    },
+    {
+      "id": "2126987422244507927",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126987422244507927",
+      "created_at": "2026-11-29T10:31:33.000Z",
+      "created_at_bj": "2026-11-29 18:31",
+      "views": 33943,
+      "rate_per_hour": 40463,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13880,
+        "checked_at": "2026-11-29T19:07:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 33943,
+        "like_count": 495,
+        "reply_count": 64,
+        "quote_count": 6,
+        "retweet_count": 8,
+        "bookmark_count": 51
+      },
+      "already_pushed": true,
+      "text": "So good to be in countries again where you can laptop in cafes (with power outlets) like UAE and Singapore\n\nAbsolutely banned now in many parts of Western and Southern Europe\n\nBeing able to laptop in a cafe is good sign if you're in a growing economy of abundance\n\nOr a shrinking economy of scarcity\n\n🙏 😊",
+      "text_zh": "再次来到可以在咖啡馆里用笔记本办公（还有电源插座）的国家，真好，比如 UAE 和 Singapore\n\n在西欧和南欧的很多地方，这现在基本上已经被禁了\n\n能在咖啡馆里用笔记本办公，是个好信号，说明你处在一个不断增长的丰裕经济体\n\n或者，一个不断萎缩的匮乏经济体\n\n🙏 😊",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126968889397661999",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126968889397661999",
+      "created_at": "2026-11-29T09:17:55.000Z",
+      "created_at_bj": "2026-11-29 17:17",
+      "views": 16920,
+      "rate_per_hour": 3527,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15171,
+        "checked_at": "2026-11-29T19:07:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 16920,
+        "like_count": 128,
+        "reply_count": 38,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 37
+      },
+      "already_pushed": true,
+      "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+      "text_zh": "🌏 第二场全球联合办公日将在 🇹🇭 Bangkok 举办！\n\n12 月 9 日（周三）我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡，聊聊生活和 AGI！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/pa59ScwGdm\n\n👋 到时见！\n\nP.S. 我在为场地寻找赞助，如果你们公司想赞助，请告诉我！",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126957699581751419",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126957699581751419",
+      "created_at": "2026-11-29T08:33:27.000Z",
+      "created_at_bj": "2026-11-29 16:33",
+      "views": 19662,
+      "rate_per_hour": 3350,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18001,
+        "checked_at": "2026-11-29T19:07:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 19662,
+        "like_count": 97,
+        "reply_count": 36,
+        "quote_count": 2,
+        "retweet_count": 0,
+        "bookmark_count": 13
+      },
+      "already_pushed": true,
+      "text": "🌏 Singapore meetup is moved to this Thursday 3 December\n\n160+ people RSVP'd and it was hard to find a venue in Singapore that could fit that! \n\nI was expecting like 20 people, Singapore is more lively than I thought!!! 😂\n\nSorry for the inconvenience! https://t.co/0GSl4JQzcC https://t.co/zf6JQVufxT",
+      "text_zh": "🌏 新加坡见面会改到本周四 12 月 3 日\n\n已有 160+ 人 RSVP，在新加坡很难找到能容纳这么多人的场地！\n\n我原本以为大概就 20 人，没想到新加坡比我想的热闹多了！！！😂\n\n给大家带来不便，抱歉！ https://t.co/0GSl4JQzcC https://t.co/zf6JQVufxT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2125944241042186601",
+          "user": "levelsio",
+          "text": "🌏 My coworking day in 🇸🇬 Singapore is on!\n\nNext Monday on 30 November we'll meet to cowork, laptop, drink ☕️ coffee and talk!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/TP3ILWCFaO\n\nAlso we have a special guest! My friend @dannypostma will be attending!\n\n👋 See you all there!",
+          "text_zh": "🌏 我在 🇸🇬 Singapore 的联合办公日定下来了！\n\n下周一 11 月 30 日我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡、聊天！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/TP3ILWCFaO\n\n还有一位特别嘉宾！我的朋友 @dannypostma 会来参加！\n\n👋 到时见！"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2126997950044004816",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126997950044004816",
+      "created_at": "2026-11-29T11:13:23.000Z",
+      "created_at_bj": "2026-11-29 19:13",
+      "views": 7625,
+      "rate_per_hour": 19537,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 7625,
+        "like_count": 42,
+        "reply_count": 8,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 6
+      },
+      "already_pushed": false,
+      "text": "Singapore's average wage is $5,000/mo and it has one of the most expensive rents in the world, UAE's real estate isn't cheap either, nor is Seoul where there's 24/7 cafes you can laptop too\n\nSo I do not think it's economics at all, but it's culture\n\nA culture that's pro-work vs. one that's anti-work",
+      "text_zh": "新加坡的平均工资是每月 $5,000，而且它的租金还是全球最贵的之一；UAE 的房地产也不便宜，首尔也一样，那里还有可以通宵用笔记本办公的 24/7 咖啡馆\n\n所以我完全不觉得这是经济问题，而是文化问题\n\n一种崇尚工作的文化，对比一种抵触工作的文化",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2126995086148043168",
+          "user": "skept_opt",
+          "text": "@levelsio Its just economics, cafes in these countries still make money (maybe due to lower labour costs), even if you stay for 3hrs and order same as someone there for 30mins",
+          "text_zh": "@levelsio 这只是经济问题，这些国家的咖啡馆即便有人坐 3 小时、点的东西和只坐 30 分钟的人一样，仍然能赚钱（或许是因为劳动力成本更低）"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "aged_out": [],
+    "checked": 4,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "pushed_after": 262,
+    "pushed_before": 261,
+    "snapshots_after": 4,
+    "snapshots_before": 3
+  }
+}
