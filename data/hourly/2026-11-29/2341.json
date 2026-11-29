@@ -1,0 +1,294 @@
+{
+  "run_at": "2026-11-29T23:44:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2341",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127062145653448977",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127062145653448977",
+      "created_at": "2026-11-29T15:28:29.000Z",
+      "created_at_bj": "2026-11-29 23:28",
+      "views": 6156,
+      "rate_per_hour": 23804,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 6156,
+        "like_count": 27,
+        "reply_count": 8,
+        "quote_count": 2,
+        "retweet_count": 1,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "\"there are no good tables left\"\n\nThat's a capacity problem, not a problem with people on laptops\n\nWhich is typical with scarcity cultures now, they don't build houses, nor start businesses, so there's never any capacity of anything for anyone https://t.co/gqp1FzZsaP",
+      "text_zh": "「已经没有好位子了」\n\n这是容量不足的问题，不是有人在用笔记本办公的问题\n\n这正是当下匮乏文化的典型表现：他们既不盖房子，也不创业，所以对任何人来说，永远都不会有任何东西的充足容量 https://t.co/gqp1FzZsaP",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127061177532637498",
+          "user": "iAmDon_eth",
+          "text": "I’m kinda torn between this to be honest 😅\n\nOn the one side I think it’s weird that you can’t just work at a coffee shop.. Like, what else do we do?!\n\nAnd then.. Sometimes I find it annoying going to places and there are no good tables left.\n\nOr some random idiot thinks it’s okay to treat it like their own furniture and put their dirty ass feet on it 🤦🏻",
+          "text_zh": "说实话我其实有点纠结 😅\n\n一方面，我觉得不能在咖啡馆工作挺奇怪的……不然我们还能干什么？！\n\n但另一方面……有时候去到一些地方，发现已经没有好位子了，我会觉得挺烦的。\n\n或者某个白痴觉得可以把这儿当成自己家的家具，把脏脚搁上去 🤦🏻"
+        }
+      ]
+    },
+    {
+      "id": "2127056228530438458",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127056228530438458",
+      "created_at": "2026-11-29T15:04:58.000Z",
+      "created_at_bj": "2026-11-29 23:04",
+      "views": 1242,
+      "rate_per_hour": 1645,
+      "basis": "delta",
+      "prev": {
+        "views": 283,
+        "checked_at": "2026-11-29T23:09:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1242,
+        "like_count": 45,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 6,
+        "bookmark_count": 10
+      },
+      "already_pushed": false,
+      "text": "How far Nigeria? https://t.co/QPCcj49R3e https://t.co/MhFHkSOHS6",
+      "text_zh": "How far，Nigeria？ https://t.co/QPCcj49R3e https://t.co/MhFHkSOHS6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126415966548455725",
+          "user": "egeberkina",
+          "text": "Postcards from Indonesia https://t.co/62ynSI0DW3 https://t.co/3ZfOhbnksl",
+          "text_zh": "来自 Indonesia 的明信片 https://t.co/62ynSI0DW3 https://t.co/3ZfOhbnksl"
+        }
+      ]
+    },
+    {
+      "id": "2127006772091339034",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127006772091339034",
+      "created_at": "2026-11-29T11:48:26.000Z",
+      "created_at_bj": "2026-11-29 19:48",
+      "views": 92073,
+      "rate_per_hour": 14868,
+      "basis": "delta",
+      "prev": {
+        "views": 83404,
+        "checked_at": "2026-11-29T23:09:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 92073,
+        "like_count": 990,
+        "reply_count": 125,
+        "quote_count": 4,
+        "retweet_count": 29,
+        "bookmark_count": 511
+      },
+      "already_pushed": true,
+      "text": "Guy is stuck with 9 to 5, expensive rent and no product market fit for his side project\n\nGuy quits his job, leaves the UK and moves to South East Asia\n\nJust 3 days later, guy hits the jackpot and makes $20K for his new project\n\nThere's something there, maybe it's about finally having hunger and urgency vs comfort and complacency",
+      "text_zh": "这哥们被朝九晚五、昂贵房租，以及副业没有 product market fit 困住了\n\n于是他辞掉工作，离开英国，搬到东南亚\n\n仅仅 3 天后，他就中了头奖，新项目赚到了 $20K\n\n这里面是有些东西的，也许关键在于终于有了饥饿感和紧迫感，而不是舒适与自满",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126686564478796160",
+          "user": "frederickjames",
+          "text": "A few weeks ago I had:\n- Full time job.\n- Apartment in London.\n- Comfortable life.\n\nNow I have:\n- $20k in 3 days.\n- A few businesses.\n- Discomfort.\n\nMy new life is different than I expected.\n\nI spent so long dreaming about being a full time indie hacker, that I never thought about the reality. I'm anxious, my sleep score has never gone above 80; each day feels like a lifetime.\n\nBut the places and faces I've seen are worth the weight.\n\nIf I have any advice, any words of wisdom, it's to try: as much as you can, as often as you can. I almost didn't release slideshow.",
+          "text_zh": "几周前我还有：\n- 全职工作。\n- 伦敦的公寓。\n- 舒适的生活。\n\n现在我有：\n- 3 天进账 $20k。\n- 几家业务。\n- 不适感。\n\n我的新生活和预想的不一样。\n\n我花了太长时间幻想成为全职 indie hacker，却从没想过现实会是什么样。我很焦虑，睡眠分数从未超过 80；每一天都漫长得像一辈子。\n\n但沿途见过的地方和面孔，让这些重量都值得。\n\n如果非要我说一句建议、一句所谓的智慧，那就是去试：尽量多试，尽量常试。我差点没把 slideshow 发布出来。"
+        }
+      ]
+    },
+    {
+      "id": "2126997950044004816",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126997950044004816",
+      "created_at": "2026-11-29T11:13:23.000Z",
+      "created_at_bj": "2026-11-29 19:13",
+      "views": 44186,
+      "rate_per_hour": 5821,
+      "basis": "delta",
+      "prev": {
+        "views": 40792,
+        "checked_at": "2026-11-29T23:09:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 44186,
+        "like_count": 311,
+        "reply_count": 46,
+        "quote_count": 3,
+        "retweet_count": 8,
+        "bookmark_count": 62
+      },
+      "already_pushed": true,
+      "text": "Singapore's average wage is $5,000/mo and it has one of the most expensive rents in the world, UAE's real estate isn't cheap either, nor is Seoul where there's 24/7 cafes you can laptop too\n\nSo I do not think it's economics at all, but it's culture\n\nA culture that's pro-work vs. one that's anti-work",
+      "text_zh": "新加坡的平均工资是每月 $5,000，而且它的租金还是全球最贵的之一；UAE 的房地产也不便宜，首尔也一样，那里还有可以通宵用笔记本办公的 24/7 咖啡馆\n\n所以我完全不觉得这是经济问题，而是文化问题\n\n一种崇尚工作的文化，对比一种抵触工作的文化",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126995086148043168",
+          "user": "skept_opt",
+          "text": "@levelsio Its just economics, cafes in these countries still make money (maybe due to lower labour costs), even if you stay for 3hrs and order same as someone there for 30mins",
+          "text_zh": "@levelsio 这只是经济问题，这些国家的咖啡馆即便有人坐 3 小时、点的东西和只坐 30 分钟的人一样，仍然能赚钱（或许是因为劳动力成本更低）"
+        }
+      ]
+    },
+    {
+      "id": "2126987422244507927",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126987422244507927",
+      "created_at": "2026-11-29T10:31:33.000Z",
+      "created_at_bj": "2026-11-29 18:31",
+      "views": 147539,
+      "rate_per_hour": 21934,
+      "basis": "delta",
+      "prev": {
+        "views": 134750,
+        "checked_at": "2026-11-29T23:09:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 147539,
+        "like_count": 1615,
+        "reply_count": 220,
+        "quote_count": 27,
+        "retweet_count": 32,
+        "bookmark_count": 186
+      },
+      "already_pushed": true,
+      "text": "So good to be in countries again where you can laptop in cafes (with power outlets) like UAE and Singapore\n\nAbsolutely banned now in many parts of Western and Southern Europe\n\nBeing able to laptop in a cafe is good sign if you're in a growing economy of abundance\n\nOr a shrinking economy of scarcity\n\n🙏 😊",
+      "text_zh": "再次来到可以在咖啡馆里用笔记本办公（还有电源插座）的国家，真好，比如 UAE 和 Singapore\n\n在西欧和南欧的很多地方，这现在基本上已经被禁了\n\n能在咖啡馆里用笔记本办公，是个好信号，说明你处在一个不断增长的丰裕经济体\n\n或者，一个不断萎缩的匮乏经济体\n\n🙏 😊",
+      "hit": false
+    },
+    {
+      "id": "2126968889397661999",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126968889397661999",
+      "created_at": "2026-11-29T09:17:55.000Z",
+      "created_at_bj": "2026-11-29 17:17",
+      "views": 26325,
+      "rate_per_hour": 1715,
+      "basis": "delta",
+      "prev": {
+        "views": 25325,
+        "checked_at": "2026-11-29T23:09:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 26325,
+        "like_count": 196,
+        "reply_count": 54,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 65
+      },
+      "already_pushed": true,
+      "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+      "text_zh": "🌏 第二场全球联合办公日将在 🇹🇭 Bangkok 举办！\n\n12 月 9 日（周三）我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡，聊聊生活和 AGI！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/pa59ScwGdm\n\n👋 到时见！\n\nP.S. 我在为场地寻找赞助，如果你们公司想赞助，请告诉我！",
+      "hit": false
+    },
+    {
+      "id": "2126957699581751419",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126957699581751419",
+      "created_at": "2026-11-29T08:33:27.000Z",
+      "created_at_bj": "2026-11-29 16:33",
+      "views": 28473,
+      "rate_per_hour": 1297,
+      "basis": "delta",
+      "prev": {
+        "views": 27717,
+        "checked_at": "2026-11-29T23:09:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 28473,
+        "like_count": 131,
+        "reply_count": 44,
+        "quote_count": 2,
+        "retweet_count": 1,
+        "bookmark_count": 17
+      },
+      "already_pushed": true,
+      "text": "🌏 Singapore meetup is moved to this Thursday 3 December\n\n160+ people RSVP'd and it was hard to find a venue in Singapore that could fit that! \n\nI was expecting like 20 people, Singapore is more lively than I thought!!! 😂\n\nSorry for the inconvenience! https://t.co/0GSl4JQzcC https://t.co/zf6JQVufxT",
+      "text_zh": "🌏 新加坡见面会改到本周四 12 月 3 日\n\n已有 160+ 人 RSVP，在新加坡很难找到能容纳这么多人的场地！\n\n我原本以为大概就 20 人，没想到新加坡比我想的热闹多了！！！😂\n\n给大家带来不便，抱歉！ https://t.co/0GSl4JQzcC https://t.co/zf6JQVufxT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2125944241042186601",
+          "user": "levelsio",
+          "text": "🌏 My coworking day in 🇸🇬 Singapore is on!\n\nNext Monday on 30 November we'll meet to cowork, laptop, drink ☕️ coffee and talk!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/TP3ILWCFaO\n\nAlso we have a special guest! My friend @dannypostma will be attending!\n\n👋 See you all there!",
+          "text_zh": "🌏 我在 🇸🇬 Singapore 的联合办公日定下来了！\n\n下周一 11 月 30 日我们会见面一起 cowork、带上笔记本、喝 ☕️ 咖啡、聊天！\n\n想参加的话请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/TP3ILWCFaO\n\n还有一位特别嘉宾！我的朋友 @dannypostma 会来参加！\n\n👋 到时见！"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2127062145653448977",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127062145653448977",
+      "created_at": "2026-11-29T15:28:29.000Z",
+      "created_at_bj": "2026-11-29 23:28",
+      "views": 6156,
+      "rate_per_hour": 23804,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 6156,
+        "like_count": 27,
+        "reply_count": 8,
+        "quote_count": 2,
+        "retweet_count": 1,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "\"there are no good tables left\"\n\nThat's a capacity problem, not a problem with people on laptops\n\nWhich is typical with scarcity cultures now, they don't build houses, nor start businesses, so there's never any capacity of anything for anyone https://t.co/gqp1FzZsaP",
+      "text_zh": "「已经没有好位子了」\n\n这是容量不足的问题，不是有人在用笔记本办公的问题\n\n这正是当下匮乏文化的典型表现：他们既不盖房子，也不创业，所以对任何人来说，永远都不会有任何东西的充足容量 https://t.co/gqp1FzZsaP",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127061177532637498",
+          "user": "iAmDon_eth",
+          "text": "I’m kinda torn between this to be honest 😅\n\nOn the one side I think it’s weird that you can’t just work at a coffee shop.. Like, what else do we do?!\n\nAnd then.. Sometimes I find it annoying going to places and there are no good tables left.\n\nOr some random idiot thinks it’s okay to treat it like their own furniture and put their dirty ass feet on it 🤦🏻",
+          "text_zh": "说实话我其实有点纠结 😅\n\n一方面，我觉得不能在咖啡馆工作挺奇怪的……不然我们还能干什么？！\n\n但另一方面……有时候去到一些地方，发现已经没有好位子了，我会觉得挺烦的。\n\n或者某个白痴觉得可以把这儿当成自己家的家具，把脏脚搁上去 🤦🏻"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "aged_out": [],
+    "checked": 7,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 6,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 264,
+    "pushed_before": 263,
+    "snapshots_after": 7,
+    "snapshots_before": 6
+  }
+}
