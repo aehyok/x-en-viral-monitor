@@ -1,0 +1,168 @@
+{
+  "run_at": "2026-11-29T10:07:15+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1004",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2126786191441756177",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2126786191441756177",
+      "created_at": "2026-11-28T21:11:56.000Z",
+      "created_at_bj": "2026-11-29 05:11",
+      "views": 1785,
+      "rate_per_hour": 203,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1712,
+        "checked_at": "2026-11-29T09:45:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1785,
+        "like_count": 31,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "Milly https://t.co/fHCVOuFsTp",
+      "text_zh": "Milly https://t.co/fHCVOuFsTp",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2126740332264198353",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2126740332264198353",
+      "created_at": "2026-11-28T18:09:42.000Z",
+      "created_at_bj": "2026-11-29 02:09",
+      "views": 35474,
+      "rate_per_hour": 1478,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34943,
+        "checked_at": "2026-11-29T09:45:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 35474,
+        "like_count": 207,
+        "reply_count": 74,
+        "quote_count": 5,
+        "retweet_count": 5,
+        "bookmark_count": 63
+      },
+      "already_pushed": false,
+      "text": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels\n\nhttps://t.co/KbykpoDp6q\n\nProbably because it's newly built, everything is fresh, the technology is modern and it's the first owner who wants to put the work in to make it a great success\n\nOnce a hotel hits 40 years, it reaches its absolute bottom. An outdated old property with no new investment and probably many owners have bought and sold it and the current one has no interest to improve it as it's just part of an investment portfolio with average expected returns\n\nWhat's interesting though is after a hotel 40 years old the rating starts crawling back up again, reaching a peak after its 110 years old (but never as high as a newly built hotel). This can probably be explained that most hotels perish and the hotels that do survive become historical luxury properties\n\nIt can also have something to do with what time they're built in though, it's hard for me to figure that out from the data. Maybe hotels built before 1930 are just better? And hotels built from the 1960s to 1990s are just really bad?\n\nI'm not sure, but I do now, it's almost always a good idea to book a newly built hotel and because I think that's so important my site Hotelist has a filter for that on the frontpage with [ 🏗️ Year built ]",
+      "text_zh": "🏨 我想搞清楚，为什么我预订新建成的酒店时，几乎总能获得特别棒的体验\n\n是我运气好，还是这真的是一种规律？\n\n结果发现这是真的：最近建成的酒店（比如过去 5 年里建的）也是评分最高的酒店\n\nhttps://t.co/KbykpoDp6q\n\n很可能是因为刚建成，一切都是新的，技术也更现代，而且是第一任业主，愿意投入精力把它做成一件成功的事\n\n酒店一到 40 年，就会跌到谷底。一座过时的老物业，没有新的投入，可能已经被转手多次，现在的业主也没有兴趣去改善它，因为它只是投资组合里的一部分，预期回报也就一般\n\n有意思的是，过了 40 年之后，评分又开始慢慢回升，到 110 年左右会再迎来一个高峰（但永远赶不上新建成的酒店）。这大概可以解释为：大多数酒店会消失，能活下来的则变成了历史悠久的奢华物业\n\n这可能也跟它们建于什么年代有关，只是我很难从数据里把这一点拆清楚。也许 1930 年之前建的酒店就是更好？而 1960 年代到 1990 年代建的酒店就是比较差？\n\n我不敢肯定，但我现在知道了：预订新建成的酒店几乎总是个好主意。正因为我觉得这一点很重要，我的网站 Hotelist 在首页就放了这个筛选：[ 🏗️ Year built ]",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2119516562147426782",
+          "user": "levelsio",
+          "text": "🌎 I always hated internationalization (i18n) of my websites, it always involved some hacky solutions and making my codebase unreadable\n\nWrapping every single word in some translation function like \n\n> t('cinnamon rolls','pt-br')\n\nSo I never ever did it!\n\nWith AI however, I never read my code base anymore, nor do code review, so it doesn't matter anymore\n\nSo I've added i8n to Hotelist, it may possibly have some benefits for SEO to as it's localized\n\nThis took 10 minutes btw to do! 😍\n\nRight now I have:\n- 🇬🇧 English: https://t.co/jbe10CFiE8\n- 🇪🇸 Spanish: https://t.co/8k0yk6g3kA\n- 🇩🇪 German: https://t.co/An9kIdPAKC\n- 🇫🇷 French: https://t.co/GHbHCqdcqQ\n- 🇮🇹 Italian: https://t.co/srZjCWeRJd\n- 🇵🇹 Portuguese (Portugal): https://t.co/VJidvhM0ix\n- 🇧🇷 Portuguese (Brazil): https://t.co/kcAgBjaNS3\n- 🇨🇳 Chinese (Simplified) https://t.co/Z9qeYG1Ciu\n- 🇹🇼 Chinese (Traditional) https://t.co/qE2nSBSs7v",
+          "text_zh": "🌎 我一直很讨厌给自己的网站做国际化（i18n），总是要搞些 hacky 的方案，还会把代码库弄得难以阅读\n\n给每个词都包一层翻译函数，比如\n\n> t('cinnamon rolls','pt-br')\n\n所以我从来没做过！\n\n不过有了 AI，我再也不读自己的代码库了，也不做 code review，所以这已经无所谓了\n\n于是我给 Hotelist 加上了 i8n，本地化可能对 SEO 也有些好处\n\n顺便说一下，这只花了 10 分钟！😍\n\n目前已有：\n- 🇬🇧 English: https://t.co/jbe10CFiE8\n- 🇪🇸 Spanish: https://t.co/8k0yk6g3kA\n- 🇩🇪 German: https://t.co/An9kIdPAKC\n- 🇫🇷 French: https://t.co/GHbHCqdcqQ\n- 🇮🇹 Italian: https://t.co/srZjCWeRJd\n- 🇵🇹 Portuguese (Portugal): https://t.co/VJidvhM0ix\n- 🇧🇷 Portuguese (Brazil): https://t.co/kcAgBjaNS3\n- 🇨🇳 Chinese (Simplified) https://t.co/Z9qeYG1Ciu\n- 🇹🇼 Chinese (Traditional) https://t.co/qE2nSBSs7v"
+        }
+      ]
+    },
+    {
+      "id": "2126708687838322810",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2126708687838322810",
+      "created_at": "2026-11-28T16:03:58.000Z",
+      "created_at_bj": "2026-11-29 00:03",
+      "views": 3771,
+      "rate_per_hour": 265,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3676,
+        "checked_at": "2026-11-29T09:45:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 3771,
+        "like_count": 36,
+        "reply_count": 2,
+        "quote_count": 2,
+        "retweet_count": 0,
+        "bookmark_count": 7
+      },
+      "already_pushed": false,
+      "text": "Japan's up next\n\nI've been building this country series for a while and this round I made all of it with Kling Image 4.0\n\nPicked a font from the presets, added some text and they turned into posters. Didn't have to fix a single letter\n\n#KlingImage #KlingImage4 #KlingAI #Kling4 https://t.co/7Q9pR7X78a https://t.co/MSEF3tLQmn",
+      "text_zh": "接下来是 Japan\n\n这个国家系列我已经做了一段时间，这一轮全部是用 Kling Image 4.0 做的\n\n从预设里选了字体，加上一些文字，它们就变成了海报。一个字母都不用修\n\n#KlingImage #KlingImage4 #KlingAI #Kling4 https://t.co/7Q9pR7X78a https://t.co/MSEF3tLQmn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126348650217447749",
+          "user": "egeberkina",
+          "text": "ok I didn't expect this to work this well\n\ngave Kling Image 4.0 one pic of my character and just kept throwing them into totally different movies. noir, desert... and it's the same woman every single time\n\nusually by image 3 the face starts melting into someone else lol. not here\n\nif you do any kind of film pitch or storyboard stuff this is kind of a cheat code",
+          "text_zh": "好吧，我没想到效果会这么好\n\n只给了 Kling Image 4.0 一张我的角色图，然后不断把她扔进完全不同的电影里。noir、desert……每次都还是同一个女人\n\n通常到第 3 张图，脸就开始融化成别人了 lol。但这里没有\n\n如果你做任何电影提案或 storyboard 之类的东西，这几乎算是开挂"
+        }
+      ]
+    },
+    {
+      "id": "2126701240675443159",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2126701240675443159",
+      "created_at": "2026-11-28T15:34:22.000Z",
+      "created_at_bj": "2026-11-28 23:34",
+      "views": 112958,
+      "rate_per_hour": 5374,
+      "basis": "snapshot",
+      "prev": {
+        "views": 111028,
+        "checked_at": "2026-11-29T09:45:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 112958,
+        "like_count": 1259,
+        "reply_count": 165,
+        "quote_count": 14,
+        "retweet_count": 68,
+        "bookmark_count": 2945
+      },
+      "already_pushed": true,
+      "text": "i keep seeing startups win by taking a product people love and removing the subscription, so here are 47 more you could build with AI agents:\n\n1. a language app sold per language, like a textbook (duolingo)\n\n2. book summaries sold by the shelf. 50 books for $20 (blinkist)\n\n3. a baby sound machine with every sound on the device (hatch)\n\n4. a chess trainer with every lesson unlocked for $25 (chess dotcom)\n\n5. a doorbell camera that saves to a card and texts you the clip (ring)\n\n6. a photo backup box for the house that every phone backs up to (icloud)\n\n7. a baby monitor that detects crying on the device, so nothing goes to a server (nanit)\n\n8. guitar lessons sold by the song (yousician)\n\n9. a read aloud app that uses the voices already on your phone (speechify)\n\n10. brain games you buy as a pack (lumosity)\napps on your phone\n\n11. a budgeting app that reads your bank exports on your laptop, so there are no connection fees to pass on (ynab)\n\n12. a meditation app sold like an album. 30 recordings, $15, yours (calm)\n\n13. a calorie tracker where you plug in your own AI key (myfitnesspal)\n\n14. a cycle tracker that never leaves your phone (flo)\n\n15. a trail map app sold by region, like paper maps were (alltrails)\n\n16. a workout app sold by program. $29 for 12 weeks, and then it ends (peloton)\n\n17. a piano app that's free forever if you buy the keyboard (simply piano)\n\n18. a kids learning app you buy once per grade (abcmouse)\n\n19. a family location app that earns on the purchase and nothing else (life360)\n\n20. a plant care app that's free and earns on the plants it tells you to buy (planta)\n\nnote: more ideas like this at https://t.co/a5ARFnvky2 (it's literally free to sign up)\n\n21. a dating app where you pay per date that happens (hinge)\n\ntools for work\n\n22. e signatures at $1 per signed document (docusign)\n\n23. scheduling links for $20, once. it's a calendar and a page (calendly)\n\n24. a screen recorder that saves to your own drive (loom)\n\n25. an email app for $30, once, that runs on your own machine (superhuman)\n\n26. a social scheduler that runs on your laptop with your own keys (buffer)\n\n27. meeting transcription that runs on your machine (otter)\n\n28. a pdf editor for $20. people have wanted this for 15 years (acrobat)\n\n29. a form builder that writes to your own spreadsheet (typeform)\n\n30. a newsletter tool that charges per send. 1,000 emails cost about a dime to send (mailchimp)\n\n31. a password manager that's one file in your own cloud folder (1password)\n\nsoftware for small businesses\n\n32. a website you buy once, with an agent that edits it when you text it (squarespace)\n\n33. a course site you own. one payment, your domain, your students (kajabi)\n\n34. a community you host yourself (circle)\n\n35. booking software for salons that's free and earns on card payments (vagaro)\n\n36. invoicing that's free and earns when you choose to get paid faster (freshbooks)\n\n37. gym and studio software sold once, with payments as the business (mindbody)\n\n38. league software for youth sports, sold per season (teamsnap)\n\n39. security cameras for shops with the AI in the box (verkada)\n\n40. bookkeeping sold per tax year, with an agent doing the entries (quickbooks)\n\nfor creators\n\n41. a clip maker that runs on your own machine, so there are no minutes to buy (opus clip)\n\n42. captions that render on your phone for $15, once (captions)\n\n43. a music library you buy once and can use in every video forever (epidemic sound)\n\n44. youtube keyword research sold as a skill for your agent (vidiq)\n\n45. podcast hosting where the files sit in your own storage (buzzsprout)\n\n46. a photo editor for $30, once (lightroom)\n\n47. stock footage sold by the pack, like sample packs for music (storyblocks)\n\nevery one of these companies spent years proving people want the product (which is great) so your job is to offer the same thing without the monthly bill (if it's feasible).\n\ni think lots of people sick of monthly subscriptions and my take is when they find the version without one, they tell their friends.",
+      "text_zh": "我不断看到创业公司靠「拿一个大家喜欢的产品，然后去掉订阅」取胜，所以这里再列出 47 个你可以用 AI agents 做出来的点子：\n\n1. 按语种售卖的语言学习应用，像买教材一样（duolingo）\n\n2. 按「书架」卖的书籍摘要。50 本书 20 美元（blinkist）\n\n3. 把所有声音都预装在设备上的婴儿助眠机（hatch）\n\n4. 25 美元解锁全部课程的象棋训练器（chess dotcom）\n\n5. 把录像存到存储卡，再把片段发短信给你的门铃摄像头（ring）\n\n6. 家里放一个照片备份盒，所有手机都往里面备份（icloud）\n\n7. 在设备本地检测哭声的婴儿监视器，数据不上服务器（nanit）\n\n8. 按曲目售卖的吉他课（yousician）\n\n9. 用手机里已有语音的朗读应用（speechify）\n\n10. 打包买断的大脑训练游戏（lumosity）\n手机上的应用\n\n11. 在笔记本电脑上读取银行导出文件的记账应用，这样就不用把接口费转嫁给用户（ynab）\n\n12. 像专辑一样卖的冥想应用。30 段录音，15 美元，买断归你（calm）\n\n13. 让你自己填入 AI key 的卡路里追踪应用（myfitnesspal）\n\n14. 数据从不离开手机的经期追踪应用（flo）\n\n15. 按地区售卖的步道地图应用，就像以前的纸质地图（alltrails）\n\n16. 按训练计划售卖的健身应用。12 周 29 美元，结束就结束（peloton）\n\n17. 买了配套键盘就永久免费的钢琴应用（simply piano）\n\n18. 按年级一次买断的儿童学习应用（abcmouse）\n\n19. 只在买断时赚钱、之后不再收费的家庭定位应用（life360）\n\n20. 免费的植物养护应用，靠它推荐你去买的植物赚钱（planta）\n\n备注：更多类似点子见 https://t.co/a5ARFnvky2（注册是完全免费的）\n\n21. 按实际发生的约会收费的交友应用（hinge）\n\n工作工具\n\n22. 每份已签署文件收 1 美元的电子签名（docusign）\n\n23. 一次 20 美元的日程预约链接。就是一个日历加一个页面（calendly）\n\n24. 把录像存到你自己硬盘的屏幕录制工具（loom）\n\n25. 一次 30 美元、跑在你自己电脑上的邮件应用（superhuman）\n\n26. 跑在你笔记本电脑上、用你自己的 key 的社媒排期工具（buffer）\n\n27. 跑在你自己电脑上的会议转写工具（otter）\n\n28. 20 美元的 PDF 编辑器。人们想要这个已经 15 年了（acrobat）\n\n29. 把结果写进你自己表格的表单构建器（typeform）\n\n30. 按发送量收费的 newsletter 工具。发送 1,000 封邮件成本大约一毛钱（mailchimp）\n\n31. 就是你自己云盘里一个文件的密码管理器（1password）\n\n小企业软件\n\n32. 一次买断的网站，配一个 agent，你发条短信它就能改站点（squarespace）\n\n33. 你自己拥有的课程站点。一次付费，你的域名，你的学员（kajabi）\n\n34. 你自己托管的社区（circle）\n\n35. 免费的美发沙龙预约软件，靠银行卡支付抽成赚钱（vagaro）\n\n36. 免费的发票工具，在你选择更快回款时赚钱（freshbooks）\n\n37. 一次买断的健身房和工作室软件，把支付当作生意（mindbody）\n\n38. 按赛季售卖的青少年体育联赛软件（teamsnap）\n\n39. 店铺安防摄像头，AI 就跑在盒子里（verkada）\n\n40. 按纳税年度售卖的记账服务，由 agent 来做分录（quickbooks）\n\n给创作者\n\n41. 跑在你自己电脑上的切片工具，这样就不用再买分钟数（opus clip）\n\n42. 一次 15 美元、在手机上渲染的字幕工具（captions）\n\n43. 一次买断、可永久用在所有视频里的音乐曲库（epidemic sound）\n\n44. 作为你 agent 的一项 skill 来卖的 YouTube 关键词研究（vidiq）\n\n45. 文件存放在你自己存储里的播客托管（buzzsprout）\n\n46. 一次 30 美元的照片编辑器（lightroom）\n\n47. 按包售卖的素材视频，就像音乐的 sample pack（storyblocks）\n\n这些公司每家都花了好多年证明人们想要这个产品（这很好），所以你的工作就是在可行的情况下，提供同样的东西，但不要按月收费。\n\n我觉得很多人都受够了包月订阅，我的看法是：一旦他们找到了没有订阅的那个版本，就会告诉朋友。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126472762252476452",
+          "user": "sergiosilesky",
+          "text": "Orion is all over my feed and & on track to do $100M. I’ve seen this playbook before.\n\nTake a successful product (8-sleep) and remove the subscription.\n\nPolar loop did this to whoop and took a bunch of market share.\n\nDo you pivot if you’re the OG company or do you stay the course and hope that your brand can fend off the “no subscription” competitors??",
+          "text_zh": "Orion 刷屏了我的时间线，而且正朝着 1 亿美元营收前进。这套打法我见过。\n\n拿一个成功的产品（8-sleep）去掉订阅制。\n\nPolar loop 对 whoop 就是这么干的，还抢了不少市场份额。\n\n如果你是那个原来的公司，你会转身调整，还是坚持原路，指望品牌能挡住这些「no subscription」竞品？"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 4,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "pushed_after": 258,
+    "pushed_before": 258,
+    "snapshots_after": 4,
+    "snapshots_before": 4
+  }
+}
