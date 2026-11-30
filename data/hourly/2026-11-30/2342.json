@@ -1,0 +1,280 @@
+{
+  "run_at": "2026-11-30T23:42:11+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2342",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127418508115906943",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127418508115906943",
+      "created_at": "2026-11-30T15:04:32.000Z",
+      "created_at_bj": "2026-11-30 23:04",
+      "views": 1703,
+      "rate_per_hour": 2549,
+      "basis": "delta",
+      "prev": {
+        "views": 601,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1703,
+        "like_count": 59,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 6,
+        "bookmark_count": 15
+      },
+      "already_pushed": false,
+      "text": "A little piece of Ethiopia https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA",
+      "text_zh": "一小片埃塞俄比亚",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127056228530438458",
+          "user": "egeberkina",
+          "text": "How far Nigeria? https://t.co/QPCcj49R3e https://t.co/MhFHkSOHS6",
+          "text_zh": "尼日利亚还有多远？"
+        }
+      ]
+    },
+    {
+      "id": "2127418010818457695",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127418010818457695",
+      "created_at": "2026-11-30T15:02:33.000Z",
+      "created_at_bj": "2026-11-30 23:02",
+      "views": 4251,
+      "rate_per_hour": 3513,
+      "basis": "delta",
+      "prev": {
+        "views": 2732,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4251,
+        "like_count": 16,
+        "reply_count": 10,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 6
+      },
+      "already_pushed": true,
+      "text": "This movie is underrated https://t.co/L1jFHcqYUB",
+      "text_zh": "这部电影被低估了",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127395726628139200",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127395726628139200",
+      "created_at": "2026-11-30T13:34:00.000Z",
+      "created_at_bj": "2026-11-30 21:34",
+      "views": 41256,
+      "rate_per_hour": 10308,
+      "basis": "delta",
+      "prev": {
+        "views": 36799,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 41256,
+        "like_count": 291,
+        "reply_count": 46,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 33
+      },
+      "already_pushed": true,
+      "text": "I did my walking vlog with @dannypostma today\n\nWe walked so much today in 🇸🇬 Singapore I got blisters!! https://t.co/vN5OW1XLPF https://t.co/4t701M6uVR",
+      "text_zh": "我今天和 @dannypostma 一起拍了步行 vlog\n\n今天在 🇸🇬 Singapore 走了太多路，我都起水泡了！！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127393386189451554",
+          "user": "dannypostma",
+          "text": "Six hours and 30,000 steps later. \n\nShould be good enough material  😮‍💨 https://t.co/qIitReQXwT https://t.co/S5amJlfIkY",
+          "text_zh": "六个小时、走了 30,000 步之后。\n\n这素材应该够用了 😮‍💨"
+        }
+      ]
+    },
+    {
+      "id": "2127370661693972757",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127370661693972757",
+      "created_at": "2026-11-30T11:54:25.000Z",
+      "created_at_bj": "2026-11-30 19:54",
+      "views": 1767,
+      "rate_per_hour": 192,
+      "basis": "delta",
+      "prev": {
+        "views": 1684,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1767,
+        "like_count": 35,
+        "reply_count": 2,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "Out of office https://t.co/a6CqvG25Br",
+      "text_zh": "不在办公室",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127368133367443862",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127368133367443862",
+      "created_at": "2026-11-30T11:44:22.000Z",
+      "created_at_bj": "2026-11-30 19:44",
+      "views": 126255,
+      "rate_per_hour": 31097,
+      "basis": "delta",
+      "prev": {
+        "views": 112809,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 126255,
+        "like_count": 906,
+        "reply_count": 155,
+        "quote_count": 81,
+        "retweet_count": 15,
+        "bookmark_count": 311
+      },
+      "already_pushed": true,
+      "text": "I made $105,143 in November 2026.\n\n⭐️ TrustMRR — $40,023\n📈 DataFast — $25,850\n🏴‍☠️ Ship or Die — $25,423\n🐥 X — $5,827\n📧 MailCheap — $3,902\n🧑‍💻 CodeFast — $2,639\n⚡ ShipFast — $548\n🍜 Indie Page — $300\n🧾 Zenvoice — $256\n🕵️‍♂️ Stalkr — $145\n🎞️ YouTube — $84\n🛡️ ByeDispute — $48\n🌱 HabitsGarden — $45\n🦐 SuperShrimp — $34\n💩 PoopUp — $19\n\nR.I.P. ShipFast and CodeFast.\n\nDataFast is down, but MailCheap is up!\n\nI spent 10 days in France with my family. We did a 16 km trail in the Alps with a 1,000 m elevation gain. My dad finished it in 2 hours and 58 minutes at 63. I'm super proud of him! 🤗",
+      "text_zh": "我在 2026 年 11 月赚了 $105,143。\n\n⭐️ TrustMRR — $40,023\n📈 DataFast — $25,850\n🏴‍☠️ Ship or Die — $25,423\n🐥 X — $5,827\n📧 MailCheap — $3,902\n🧑‍💻 CodeFast — $2,639\n⚡ ShipFast — $548\n🍜 Indie Page — $300\n🧾 Zenvoice — $256\n🕵️‍♂️ Stalkr — $145\n🎞️ YouTube — $84\n🛡️ ByeDispute — $48\n🌱 HabitsGarden — $45\n🦐 SuperShrimp — $34\n💩 PoopUp — $19\n\nR.I.P. ShipFast 和 CodeFast。\n\nDataFast 在下滑，但 MailCheap 在涨！\n\n我和家人在法国待了 10 天。我们在阿尔卑斯山走了一条 16 公里、爬升 1,000 米的徒步路线。我爸 63 岁，用时 2 小时 58 分钟走完，我为他感到超骄傲！🤗",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127273803801903298",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127273803801903298",
+      "created_at": "2026-11-30T05:29:32.000Z",
+      "created_at_bj": "2026-11-30 13:29",
+      "views": 37086,
+      "rate_per_hour": 1663,
+      "basis": "delta",
+      "prev": {
+        "views": 36367,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 37086,
+        "like_count": 113,
+        "reply_count": 45,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 27
+      },
+      "already_pushed": true,
+      "text": "Emails from @LumaHQ keep ending up in spam from Amazon SES, I'm not sure they know https://t.co/hdE6YHFwRp",
+      "text_zh": "@LumaHQ 发来的邮件老是进垃圾箱，走的是 Amazon SES，我不确定他们知不知道这件事",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127272765682339849",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127272765682339849",
+      "created_at": "2026-11-30T05:25:24.000Z",
+      "created_at_bj": "2026-11-30 13:25",
+      "views": 47548,
+      "rate_per_hour": 4727,
+      "basis": "delta",
+      "prev": {
+        "views": 45504,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 47548,
+        "like_count": 238,
+        "reply_count": 136,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 13
+      },
+      "already_pushed": true,
+      "text": "I will be interviewing @dannypostma today, any questions you want me to ask him???",
+      "text_zh": "我今天要采访 @dannypostma，大家有什么问题想让我问他的吗？？？",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127268265181532398",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127268265181532398",
+      "created_at": "2026-11-30T05:07:31.000Z",
+      "created_at_bj": "2026-11-30 13:07",
+      "views": 108186,
+      "rate_per_hour": 5470,
+      "basis": "delta",
+      "prev": {
+        "views": 105821,
+        "checked_at": "2026-11-30T23:16:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 108186,
+        "like_count": 702,
+        "reply_count": 81,
+        "quote_count": 1,
+        "retweet_count": 9,
+        "bookmark_count": 187
+      },
+      "already_pushed": true,
+      "text": "I feel the \"man cave\" is essentially a \"cuck cave\"\n\nWomen intrinsically want to take over the living room and kitchen and general house interior and exile you to the cuck cave\n\nIt's like biologically wired, I don't know why, they all do it\n\nBut you as a man have to fight that, your house should be a space and interior you both like, very easy to slip with that and let her choos everything\n\nYe went the other extreme here with the super minimalist concrete interior which is essentially the guy equivalent of what women do\n\nIt's your house together!",
+      "text_zh": "我觉得所谓的 \"man cave\"（男人洞穴）本质上就是 \"cuck cave\"\n\n女人骨子里就想把客厅、厨房和屋里的公共空间全占了，然后把你流放到这个 cuck cave 里\n\n感觉像是写进生物本能里的，我也不知道为什么，她们全都这样\n\n但作为男人你必须顶住这一点，房子应该是你们俩都喜欢的空间和内装，一不小心就会滑进去，所有东西都让她选\n\nYe 这边走了另一个极端，超极简的混凝土内装，本质上就是男性版本的同一套做法\n\n这是你们共同的家！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127154888807489692",
+          "user": "lkr",
+          "text": "@levelsio @theannalux just let her choose bro",
+          "text_zh": "@levelsio @theannalux just let her choose bro（兄弟，就让她选就好了）"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 8,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "pushed_after": 271,
+    "pushed_before": 271,
+    "snapshots_after": 8,
+    "snapshots_before": 8
+  }
+}
