@@ -1,0 +1,231 @@
+{
+  "run_at": "2026-11-30T10:07:48+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1006",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127110009100378151",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127110009100378151",
+      "created_at": "2026-11-29T18:38:40.000Z",
+      "created_at_bj": "2026-11-30 02:38",
+      "views": 4312,
+      "rate_per_hour": 167,
+      "basis": "delta",
+      "prev": {
+        "views": 4239,
+        "checked_at": "2026-11-30T09:41:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4312,
+        "like_count": 11,
+        "reply_count": 1,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 7
+      },
+      "already_pushed": false,
+      "text": "Made this whole scene as one continuous take with Kling 4 inside Artlist\n\nStoryboard → pulled the frames → 8 keyframes (start, 6 middles, end) → a short prompt for each transition\n\nNo cuts. Kling just stitches it all together into one shot. \n\nThe more time you put into your keyframes up front, the less you end up fighting the model later",
+      "text_zh": "用 Artlist 里的 Kling 4，把这场戏做成了一个连续长镜头\n\nStoryboard → 抽出画面 → 8 个关键帧（开头、6 个中间、结尾）→ 每个转场写一句简短 prompt\n\n没有剪辑。Kling 直接把它们拼成一个镜头。\n\n你在前期关键帧上花的时间越多，后面跟模型较劲的时间就越少",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127099729783951839",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127099729783951839",
+      "created_at": "2026-11-29T17:57:49.000Z",
+      "created_at_bj": "2026-11-30 01:57",
+      "views": 58079,
+      "rate_per_hour": 3027,
+      "basis": "delta",
+      "prev": {
+        "views": 56753,
+        "checked_at": "2026-11-30T09:41:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 58079,
+        "like_count": 1727,
+        "reply_count": 129,
+        "quote_count": 14,
+        "retweet_count": 60,
+        "bookmark_count": 83
+      },
+      "already_pushed": false,
+      "text": "Here's how Google suspensions should work I think\n\nYou do something bad on one product, you get suspended on that product only, and you can appeal\n\nNot a domino effect where your entire account gets wiped https://t.co/wjFlLu8lRS",
+      "text_zh": "我觉得 Google 的封禁应该这样来：\n\n你在某一个产品上做错了事，就只封禁那个产品，而且可以申诉\n\n而不是多米诺骨牌效应，把整个账号一锅端 https://t.co/wjFlLu8lRS",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127075055427563708",
+          "user": "TimSweeneyEpic",
+          "text": "Google needs to fix this ASAP. Like, engineers do not leave desk until fixed ASAP. It’s cancer for developer trust. https://t.co/BnuM6ZRqv6",
+          "text_zh": "Google 得马上修这个。工程师不修好就别离开工位那种马上。这对开发者信任来说就是癌症。https://t.co/BnuM6ZRqv6"
+        }
+      ]
+    },
+    {
+      "id": "2127080376837476599",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127080376837476599",
+      "created_at": "2026-11-29T16:40:55.000Z",
+      "created_at_bj": "2026-11-30 00:40",
+      "views": 26992,
+      "rate_per_hour": 678,
+      "basis": "delta",
+      "prev": {
+        "views": 26695,
+        "checked_at": "2026-11-30T09:41:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 26992,
+        "like_count": 60,
+        "reply_count": 23,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 21
+      },
+      "already_pushed": false,
+      "text": "Any tips on the best settings for DJI Osmo Action 6 for vlogging? \n\nIt sometimes does this weird sharpening filter, even outside in good light etc. I'd prefer it doesn't mess with the raw video too much?",
+      "text_zh": "有没有人能给点建议，DJI Osmo Action 6 拍 vlog 的最佳设置是什么？\n\n它有时候会加一种很奇怪的锐化滤镜，就算在户外光线很好的时候也是。我更希望它不要对 raw video 动手太多？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127077578100125985",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127077578100125985",
+      "created_at": "2026-11-29T16:29:48.000Z",
+      "created_at_bj": "2026-11-30 00:29",
+      "views": 31549,
+      "rate_per_hour": 1208,
+      "basis": "delta",
+      "prev": {
+        "views": 31020,
+        "checked_at": "2026-11-30T09:41:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 31549,
+        "like_count": 178,
+        "reply_count": 45,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 55
+      },
+      "already_pushed": false,
+      "text": "After getting so annoyed by always getting questions about furniture from my gf \"do you like this? Or this? Why not this?\" while interior designing our house\n\n@theannalux built me 🪑 Furniture Tinder so she can find out what we both like without having to bug me\n\nShe just adds new stuff into it and I swipe!",
+      "text_zh": "在给房子做室内设计时，女朋友总是问我家具的问题「你喜欢这个？还是这个？为什么不喜欢这个？」，问得我很烦\n\n于是 @theannalux 给我做了个 🪑 Furniture Tinder，这样她就能知道我们俩都喜欢什么，而不用老来烦我\n\n她只要往里面加新东西，然后我来滑就行了！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2123119704193802643",
+          "user": "levelsio",
+          "text": "💯\n\nIn so many of my purchasing decisions these days I get frustrated that there is nothing that I want and I am getting scalped by crazy high prices for the most ordinary basic stuff\n\nThe basic end conclusion then is: I have to rip out the middle men\n\nIn case of furniture, the answer is design it myself and go to a carpenter to build it\n\nThere's going to be a big revival of artisanal jobs I think",
+          "text_zh": "💯\n\n最近很多购买决定都让我很沮丧：根本没有我想要的东西，而且最普通的基本款也被天价收割\n\n所以最基本的结论是：我得把中间商去掉\n\n就家具来说，办法就是自己设计，然后找木匠来做\n\n我觉得手工匠人的工作会迎来一次大复兴"
+        }
+      ]
+    },
+    {
+      "id": "2127062145653448977",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127062145653448977",
+      "created_at": "2026-11-29T15:28:29.000Z",
+      "created_at_bj": "2026-11-29 23:28",
+      "views": 24925,
+      "rate_per_hour": 436,
+      "basis": "delta",
+      "prev": {
+        "views": 24734,
+        "checked_at": "2026-11-30T09:41:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 24925,
+        "like_count": 146,
+        "reply_count": 54,
+        "quote_count": 22,
+        "retweet_count": 7,
+        "bookmark_count": 19
+      },
+      "already_pushed": true,
+      "text": "\"there are no good tables left\"\n\nThat's a capacity problem, not a problem with people on laptops\n\nWhich is typical with scarcity cultures now, they don't build houses, nor start businesses, so there's never any capacity of anything for anyone https://t.co/gqp1FzZsaP",
+      "text_zh": "「已经没有好位子了」\n\n这是容量不足的问题，不是有人在用笔记本办公的问题\n\n这正是当下匮乏文化的典型表现：他们既不盖房子，也不创业，所以对任何人来说，永远都不会有任何东西的充足容量 https://t.co/gqp1FzZsaP",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127061177532637498",
+          "user": "iAmDon_eth",
+          "text": "I’m kinda torn between this to be honest 😅\n\nOn the one side I think it’s weird that you can’t just work at a coffee shop.. Like, what else do we do?!\n\nAnd then.. Sometimes I find it annoying going to places and there are no good tables left.\n\nOr some random idiot thinks it’s okay to treat it like their own furniture and put their dirty ass feet on it 🤦🏻",
+          "text_zh": "说实话我其实有点纠结 😅\n\n一方面，我觉得不能在咖啡馆工作挺奇怪的……不然我们还能干什么？！\n\n但另一方面……有时候去到一些地方，发现已经没有好位子了，我会觉得挺烦的。\n\n或者某个白痴觉得可以把这儿当成自己家的家具，把脏脚搁上去 🤦🏻"
+        }
+      ]
+    },
+    {
+      "id": "2127056228530438458",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127056228530438458",
+      "created_at": "2026-11-29T15:04:58.000Z",
+      "created_at_bj": "2026-11-29 23:04",
+      "views": 111330,
+      "rate_per_hour": 3016,
+      "basis": "delta",
+      "prev": {
+        "views": 110009,
+        "checked_at": "2026-11-30T09:41:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 111330,
+        "like_count": 4958,
+        "reply_count": 85,
+        "quote_count": 51,
+        "retweet_count": 933,
+        "bookmark_count": 1209
+      },
+      "already_pushed": true,
+      "text": "How far Nigeria? https://t.co/QPCcj49R3e https://t.co/MhFHkSOHS6",
+      "text_zh": "How far，Nigeria？ https://t.co/QPCcj49R3e https://t.co/MhFHkSOHS6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126415966548455725",
+          "user": "egeberkina",
+          "text": "Postcards from Indonesia https://t.co/62ynSI0DW3 https://t.co/3ZfOhbnksl",
+          "text_zh": "来自 Indonesia 的明信片 https://t.co/62ynSI0DW3 https://t.co/3ZfOhbnksl"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 6,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "pushed_after": 265,
+    "pushed_before": 265,
+    "snapshots_after": 6,
+    "snapshots_before": 6
+  }
+}
