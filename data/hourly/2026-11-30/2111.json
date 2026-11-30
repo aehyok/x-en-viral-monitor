@@ -1,0 +1,182 @@
+{
+  "run_at": "2026-11-30T21:11:15+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2111",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127370661693972757",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127370661693972757",
+      "created_at": "2026-11-30T11:54:25.000Z",
+      "created_at_bj": "2026-11-30 19:54",
+      "views": 1122,
+      "rate_per_hour": 520,
+      "basis": "delta",
+      "prev": {
+        "views": 823,
+        "checked_at": "2026-11-30T20:36:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1122,
+        "like_count": 21,
+        "reply_count": 2,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "Out of office https://t.co/a6CqvG25Br",
+      "text_zh": "不在办公室",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127368133367443862",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127368133367443862",
+      "created_at": "2026-11-30T11:44:22.000Z",
+      "created_at_bj": "2026-11-30 19:44",
+      "views": 38955,
+      "rate_per_hour": 34011,
+      "basis": "delta",
+      "prev": {
+        "views": 19405,
+        "checked_at": "2026-11-30T20:36:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 38955,
+        "like_count": 390,
+        "reply_count": 96,
+        "quote_count": 22,
+        "retweet_count": 5,
+        "bookmark_count": 103
+      },
+      "already_pushed": true,
+      "text": "I made $105,143 in November 2026.\n\n⭐️ TrustMRR — $40,023\n📈 DataFast — $25,850\n🏴‍☠️ Ship or Die — $25,423\n🐥 X — $5,827\n📧 MailCheap — $3,902\n🧑‍💻 CodeFast — $2,639\n⚡️ ShipFast — $548\n🍜 Indie Page — $300\n🧾 Zenvoice — $256\n🕵️‍♂️ Stalkr — $145\n🎞️ YouTube — $84\n🛡️ ByeDispute — $48\n🌱 HabitsGarden — $45\n🦐 SuperShrimp — $34\n💩 PoopUp — $19\n\nR.I.P. ShipFast and CodeFast.\n\nDataFast is down, but MailCheap is up!\n\nI spent 10 days in France with my family. We did a 16 km trail in the Alps with a 1,000 m elevation gain. My dad finished it in 2 hours and 58 minutes at 63. I'm super proud of him! 🤗",
+      "text_zh": "我在 2026 年 11 月赚了 $105,143。\n\n⭐️ TrustMRR — $40,023\n📈 DataFast — $25,850\n🏴‍☠️ Ship or Die — $25,423\n🐥 X — $5,827\n📧 MailCheap — $3,902\n🧑‍💻 CodeFast — $2,639\n⚡️ ShipFast — $548\n🍜 Indie Page — $300\n🧾 Zenvoice — $256\n🕵️‍♂️ Stalkr — $145\n🎞️ YouTube — $84\n🛡️ ByeDispute — $48\n🌱 HabitsGarden — $45\n🦐 SuperShrimp — $34\n💩 PoopUp — $19\n\nR.I.P. ShipFast 和 CodeFast。\n\nDataFast 在下滑，但 MailCheap 在涨！\n\n我和家人在法国待了 10 天。我们在阿尔卑斯山走了一条 16 公里、爬升 1,000 米的徒步路线。我爸 63 岁，用时 2 小时 58 分钟走完，我为他感到超骄傲！🤗",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127273803801903298",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127273803801903298",
+      "created_at": "2026-11-30T05:29:32.000Z",
+      "created_at_bj": "2026-11-30 13:29",
+      "views": 33062,
+      "rate_per_hour": 1776,
+      "basis": "delta",
+      "prev": {
+        "views": 32041,
+        "checked_at": "2026-11-30T20:36:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 33062,
+        "like_count": 106,
+        "reply_count": 41,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 23
+      },
+      "already_pushed": true,
+      "text": "Emails from @LumaHQ keep ending up in spam from Amazon SES, I'm not sure they know https://t.co/hdE6YHFwRp",
+      "text_zh": "@LumaHQ 发来的邮件老是进垃圾箱，走的是 Amazon SES，我不确定他们知不知道这件事",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127272765682339849",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127272765682339849",
+      "created_at": "2026-11-30T05:25:24.000Z",
+      "created_at_bj": "2026-11-30 13:25",
+      "views": 30686,
+      "rate_per_hour": 2216,
+      "basis": "delta",
+      "prev": {
+        "views": 29412,
+        "checked_at": "2026-11-30T20:36:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 30686,
+        "like_count": 195,
+        "reply_count": 119,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 11
+      },
+      "already_pushed": true,
+      "text": "I will be interviewing @dannypostma today, any questions you want me to ask him???",
+      "text_zh": "我今天要采访 @dannypostma，大家有什么问题想让我问他的吗？？？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127268265181532398",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127268265181532398",
+      "created_at": "2026-11-30T05:07:31.000Z",
+      "created_at_bj": "2026-11-30 13:07",
+      "views": 91088,
+      "rate_per_hour": 8533,
+      "basis": "delta",
+      "prev": {
+        "views": 86183,
+        "checked_at": "2026-11-30T20:36:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 91088,
+        "like_count": 616,
+        "reply_count": 72,
+        "quote_count": 1,
+        "retweet_count": 7,
+        "bookmark_count": 160
+      },
+      "already_pushed": true,
+      "text": "I feel the \"man cave\" is essentially a \"cuck cave\"\n\nWomen intrinsically want to take over the living room and kitchen and general house interior and exile you to the cuck cave\n\nIt's like biologically wired, I don't know why, they all do it\n\nBut you as a man have to fight that, your house should be a space and interior you both like, very easy to slip with that and let her choos everything\n\nYe went the other extreme here with the super minimalist concrete interior which is essentially the guy equivalent of what women do\n\nIt's your house together!",
+      "text_zh": "我觉得所谓的 \"man cave\"（男人洞穴）本质上就是 \"cuck cave\"\n\n女人骨子里就想把客厅、厨房和屋里的公共空间全占了，然后把你流放到这个 cuck cave 里\n\n感觉像是写进生物本能里的，我也不知道为什么，她们全都这样\n\n但作为男人你必须顶住这一点，房子应该是你们俩都喜欢的空间和内装，一不小心就会滑进去，所有东西都让她选\n\nYe 这边走了另一个极端，超极简的混凝土内装，本质上就是男性版本的同一套做法\n\n这是你们共同的家！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127154888807489692",
+          "user": "lkr",
+          "text": "@levelsio @theannalux just let her choose bro",
+          "text_zh": "@levelsio @theannalux just let her choose bro（兄弟，就让她选就好了）"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 5,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 269,
+    "pushed_before": 269,
+    "snapshots_after": 5,
+    "snapshots_before": 5
+  }
+}
