@@ -1,0 +1,163 @@
+{
+  "run_at": "2026-11-30T11:45:59+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1144",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127110009100378151",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127110009100378151",
+      "created_at": "2026-11-29T18:38:40.000Z",
+      "created_at_bj": "2026-11-30 02:38",
+      "views": 4617,
+      "rate_per_hour": 194,
+      "basis": "delta",
+      "prev": {
+        "views": 4496,
+        "checked_at": "2026-11-30T11:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4617,
+        "like_count": 11,
+        "reply_count": 1,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 7
+      },
+      "already_pushed": false,
+      "text": "Made this whole scene as one continuous take with Kling 4 inside Artlist\n\nStoryboard → pulled the frames → 8 keyframes (start, 6 middles, end) → a short prompt for each transition\n\nNo cuts. Kling just stitches it all together into one shot. \n\nThe more time you put into your keyframes up front, the less you end up fighting the model later",
+      "text_zh": "用 Artlist 里的 Kling 4，把这场戏做成了一个连续长镜头\n\nStoryboard → 抽出画面 → 8 个关键帧（开头、6 个中间、结尾）→ 每个转场写一句简短 prompt\n\n没有剪辑。Kling 直接把它们拼成一个镜头。\n\n你在前期关键帧上花的时间越多，后面跟模型较劲的时间就越少",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127099729783951839",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127099729783951839",
+      "created_at": "2026-11-29T17:57:49.000Z",
+      "created_at_bj": "2026-11-30 01:57",
+      "views": 61688,
+      "rate_per_hour": 1761,
+      "basis": "delta",
+      "prev": {
+        "views": 60590,
+        "checked_at": "2026-11-30T11:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 61688,
+        "like_count": 1826,
+        "reply_count": 137,
+        "quote_count": 14,
+        "retweet_count": 62,
+        "bookmark_count": 88
+      },
+      "already_pushed": false,
+      "text": "Here's how Google suspensions should work I think\n\nYou do something bad on one product, you get suspended on that product only, and you can appeal\n\nNot a domino effect where your entire account gets wiped https://t.co/wjFlLu8lRS",
+      "text_zh": "我觉得 Google 的封禁应该这样来：\n\n你在某一个产品上做错了事，就只封禁那个产品，而且可以申诉\n\n而不是多米诺骨牌效应，把整个账号一锅端 https://t.co/wjFlLu8lRS",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127075055427563708",
+          "user": "TimSweeneyEpic",
+          "text": "Google needs to fix this ASAP. Like, engineers do not leave desk until fixed ASAP. It’s cancer for developer trust. https://t.co/BnuM6ZRqv6",
+          "text_zh": "Google 得马上修这个。工程师不修好就别离开工位那种马上。这对开发者信任来说就是癌症。https://t.co/BnuM6ZRqv6"
+        }
+      ]
+    },
+    {
+      "id": "2127080376837476599",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127080376837476599",
+      "created_at": "2026-11-29T16:40:55.000Z",
+      "created_at_bj": "2026-11-30 00:40",
+      "views": 28158,
+      "rate_per_hour": 643,
+      "basis": "delta",
+      "prev": {
+        "views": 27757,
+        "checked_at": "2026-11-30T11:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 28158,
+        "like_count": 63,
+        "reply_count": 25,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 22
+      },
+      "already_pushed": false,
+      "text": "Any tips on the best settings for DJI Osmo Action 6 for vlogging? \n\nIt sometimes does this weird sharpening filter, even outside in good light etc. I'd prefer it doesn't mess with the raw video too much?",
+      "text_zh": "有没有人能给点建议，DJI Osmo Action 6 拍 vlog 的最佳设置是什么？\n\n它有时候会加一种很奇怪的锐化滤镜，就算在户外光线很好的时候也是。我更希望它不要对 raw video 动手太多？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127077578100125985",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127077578100125985",
+      "created_at": "2026-11-29T16:29:48.000Z",
+      "created_at_bj": "2026-11-30 00:29",
+      "views": 32962,
+      "rate_per_hour": 778,
+      "basis": "delta",
+      "prev": {
+        "views": 32477,
+        "checked_at": "2026-11-30T11:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 32962,
+        "like_count": 185,
+        "reply_count": 46,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 57
+      },
+      "already_pushed": false,
+      "text": "After getting so annoyed by always getting questions about furniture from my gf \"do you like this? Or this? Why not this?\" while interior designing our house\n\n@theannalux built me 🪑 Furniture Tinder so she can find out what we both like without having to bug me\n\nShe just adds new stuff into it and I swipe!",
+      "text_zh": "在给房子做室内设计时，女朋友总是问我家具的问题「你喜欢这个？还是这个？为什么不喜欢这个？」，问得我很烦\n\n于是 @theannalux 给我做了个 🪑 Furniture Tinder，这样她就能知道我们俩都喜欢什么，而不用老来烦我\n\n她只要往里面加新东西，然后我来滑就行了！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2123119704193802643",
+          "user": "levelsio",
+          "text": "💯\n\nIn so many of my purchasing decisions these days I get frustrated that there is nothing that I want and I am getting scalped by crazy high prices for the most ordinary basic stuff\n\nThe basic end conclusion then is: I have to rip out the middle men\n\nIn case of furniture, the answer is design it myself and go to a carpenter to build it\n\nThere's going to be a big revival of artisanal jobs I think",
+          "text_zh": "💯\n\n最近很多购买决定都让我很沮丧：根本没有我想要的东西，而且最普通的基本款也被天价收割\n\n所以最基本的结论是：我得把中间商去掉\n\n就家具来说，办法就是自己设计，然后找木匠来做\n\n我觉得手工匠人的工作会迎来一次大复兴"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [
+      "2127062145653448977"
+    ],
+    "checked": 4,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 265,
+    "pushed_before": 265,
+    "snapshots_after": 4,
+    "snapshots_before": 5
+  }
+}
