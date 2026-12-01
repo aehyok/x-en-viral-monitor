@@ -1,0 +1,196 @@
+{
+  "run_at": "2026-12-01T15:09:07+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1508",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "fetch_errors": [
+    {
+      "account": "levelsio",
+      "error": "The request to X failed, so X reads are temporarily unavailable. This is not the user's X read limit. Do not retry X tools this turn; tell the user.",
+      "snapshots_kept": [
+        "2127639085561102472",
+        "2127634793219449058"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2127619116639162653",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127619116639162653",
+      "created_at": "2026-12-01T04:21:41.000Z",
+      "created_at_bj": "2026-12-01 12:21",
+      "views": 19696,
+      "rate_per_hour": 2345,
+      "basis": "delta",
+      "prev": {
+        "views": 18564,
+        "checked_at": "2026-12-01T14:40:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 19696,
+        "like_count": 72,
+        "reply_count": 12,
+        "quote_count": 0,
+        "retweet_count": 4,
+        "bookmark_count": 21
+      },
+      "already_pushed": true,
+      "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+      "text_zh": "这个故事最令人印象深刻的部分是，这一切都是用 GPT Instant 完成的。 https://t.co/N7EjC3pa7M",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127550175057248365",
+          "user": "ShakeelHashim",
+          "text": "This @stvnhsieh piece is one of my favorite things we've published on Transformer — read it here: https://t.co/5qB5HmLvYD",
+          "text_zh": "这篇 @stvnhsieh 的文章是我们在 Transformer 上发布过的我最喜欢的作品之一——点这里阅读：https://t.co/5qB5HmLvYD"
+        }
+      ]
+    },
+    {
+      "id": "2127601591977164996",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127601591977164996",
+      "created_at": "2026-12-01T03:12:03.000Z",
+      "created_at_bj": "2026-12-01 11:12",
+      "views": 192624,
+      "rate_per_hour": 33833,
+      "basis": "delta",
+      "prev": {
+        "views": 176290,
+        "checked_at": "2026-12-01T14:40:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 192624,
+        "like_count": 2531,
+        "reply_count": 108,
+        "quote_count": 26,
+        "retweet_count": 59,
+        "bookmark_count": 728
+      },
+      "already_pushed": true,
+      "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+      "text_zh": "我这么干了 18 个月。\n\n后来才意识到，差不多所有人都在做同一件事，而且现在又难又慢的事情，到了 n+1 的时候就会变得又简单又快。\n\n不过还是挺有意思的。 https://t.co/wHWWmXuw57",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127401341572337778",
+          "user": "gabriel1",
+          "text": "agents destroy my sleep\n\nlast thing i do every day is spending 1h making sure my agents will do the right stuff \n\nand first hour of waking i'll wake up excited to poke around in results",
+          "text_zh": "agents 让我睡不好。\n\n每天晚上最后一件事，是花 1 小时确认我的 agents 会把该做的事做对；早上醒来的第一个小时，我又会兴奋地去翻看结果。"
+        }
+      ]
+    },
+    {
+      "id": "2127583478761836574",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127583478761836574",
+      "created_at": "2026-12-01T02:00:04.000Z",
+      "created_at_bj": "2026-12-01 10:00",
+      "views": 30449,
+      "rate_per_hour": 4120,
+      "basis": "delta",
+      "prev": {
+        "views": 28460,
+        "checked_at": "2026-12-01T14:40:09+08:00"
+      },
+      "edit_of": "2127568829987639536",
+      "metrics": {
+        "impression_count": 30449,
+        "like_count": 323,
+        "reply_count": 52,
+        "quote_count": 4,
+        "retweet_count": 19,
+        "bookmark_count": 523
+      },
+      "already_pushed": true,
+      "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+      "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC",
+      "hit": false
+    },
+    {
+      "id": "2127518604203864384",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "created_at": "2026-11-30T21:42:17.000Z",
+      "created_at_bj": "2026-12-01 05:42",
+      "views": 437570,
+      "rate_per_hour": 27075,
+      "basis": "delta",
+      "prev": {
+        "views": 424499,
+        "checked_at": "2026-12-01T14:40:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 437570,
+        "like_count": 5765,
+        "reply_count": 627,
+        "quote_count": 99,
+        "retweet_count": 111,
+        "bookmark_count": 269
+      },
+      "already_pushed": true,
+      "text": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+      "text_zh": "把 Cursor 改名为 Grok Build，这个举动让人摸不着头脑。在我看来，Grok 这个品牌意味着低审查、毫无节制的 NSFW 动漫 Annie，而不是一个严肃的企业级产品。",
+      "hit": false
+    },
+    {
+      "id": "2127508486913482920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127508486913482920",
+      "created_at": "2026-11-30T21:02:05.000Z",
+      "created_at_bj": "2026-12-01 05:02",
+      "views": 3267,
+      "rate_per_hour": 162,
+      "basis": "delta",
+      "prev": {
+        "views": 3189,
+        "checked_at": "2026-12-01T14:40:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 3267,
+        "like_count": 102,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 23
+      },
+      "already_pushed": false,
+      "text": "Daredevil https://t.co/vUSaDGSWz3",
+      "text_zh": "Daredevil（夜魔侠）",
+      "hit": false
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 5,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 3,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 278,
+    "pushed_before": 278,
+    "snapshots_after": 7,
+    "snapshots_before": 7
+  }
+}
