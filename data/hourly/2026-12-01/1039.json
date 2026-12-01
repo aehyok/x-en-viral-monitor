@@ -1,0 +1,301 @@
+{
+  "run_at": "2026-12-01T10:39:43+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1039",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127583478761836574",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127583478761836574",
+      "created_at": "2026-12-01T02:00:04.000Z",
+      "created_at_bj": "2026-12-01 10:00",
+      "views": 7436,
+      "rate_per_hour": 7665,
+      "basis": "delta",
+      "prev": {
+        "views": 3844,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": "2127568829987639536",
+      "metrics": {
+        "impression_count": 7436,
+        "like_count": 54,
+        "reply_count": 12,
+        "quote_count": 1,
+        "retweet_count": 5,
+        "bookmark_count": 86
+      },
+      "already_pushed": true,
+      "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+      "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127518604203864384",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "created_at": "2026-11-30T21:42:17.000Z",
+      "created_at_bj": "2026-12-01 05:42",
+      "views": 274648,
+      "rate_per_hour": 36907,
+      "basis": "delta",
+      "prev": {
+        "views": 257353,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 274648,
+        "like_count": 4053,
+        "reply_count": 497,
+        "quote_count": 72,
+        "retweet_count": 72,
+        "bookmark_count": 197
+      },
+      "already_pushed": true,
+      "text": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+      "text_zh": "把 Cursor 改名为 Grok Build，这个举动让人摸不着头脑。在我看来，Grok 这个品牌意味着低审查、毫无节制的 NSFW 动漫 Annie，而不是一个严肃的企业级产品。",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127508486913482920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127508486913482920",
+      "created_at": "2026-11-30T21:02:05.000Z",
+      "created_at_bj": "2026-12-01 05:02",
+      "views": 2519,
+      "rate_per_hour": 207,
+      "basis": "delta",
+      "prev": {
+        "views": 2422,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2519,
+        "like_count": 82,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 20
+      },
+      "already_pushed": false,
+      "text": "Daredevil https://t.co/vUSaDGSWz3",
+      "text_zh": "Daredevil（夜魔侠）",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127459129140957321",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127459129140957321",
+      "created_at": "2026-11-30T17:45:57.000Z",
+      "created_at_bj": "2026-12-01 01:45",
+      "views": 64010,
+      "rate_per_hour": 2217,
+      "basis": "delta",
+      "prev": {
+        "views": 62971,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 64010,
+        "like_count": 373,
+        "reply_count": 110,
+        "quote_count": 6,
+        "retweet_count": 1,
+        "bookmark_count": 27
+      },
+      "already_pushed": false,
+      "text": "Emirates from Dubai to Singapore had the most useless WiFi, it didn't work for about 95% of the flight\n\nI don't get why they don't just install Starlink or what's taking them so long to install Starlink\n\nIt's obviously possible cause most Qatar flights already have it? Why does it take until late 2027 if at all to get Starlink installed? That's like 1 plane a day\n\nWhy is Emirates so basic in everything now? It is cost cutting? I really do wanna like Emirates more cause UAE but quality wise Qatar is just light years ahead?",
+      "text_zh": "Emirates 从迪拜飞新加坡的 WiFi 简直没用，大约 95% 的航程都连不上\n\n我不明白他们为什么不直接装 Starlink，或者说装 Starlink 到底还要拖多久\n\n这明明做得到，因为大多数 Qatar 航班已经有了？为什么要拖到 2027 年底才装上 Starlink，甚至不一定能装上？那相当于一天才改一架飞机\n\n为什么 Emirates 现在干什么都这么基本款？是在削减成本吗？我其实很想更喜欢 Emirates，因为是 UAE，但论品质，Qatar 已经领先好几个光年了？",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127457982065561710",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127457982065561710",
+      "created_at": "2026-11-30T17:41:23.000Z",
+      "created_at_bj": "2026-12-01 01:41",
+      "views": 1804,
+      "rate_per_hour": 51,
+      "basis": "delta",
+      "prev": {
+        "views": 1780,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1804,
+        "like_count": 13,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 8
+      },
+      "already_pushed": false,
+      "text": "Micro dramas are blowing up right now and they're way cheaper to make than you'd think\n\nMade this 15 sec scene in 2K with @VivixLabs_HQ's W1.2 model and it came out better than I expected 👇\n\nhttps://t.co/KLcpNefPFP\n\nSay a creator posts a 20 min episode on Youtube. It could cost as little as ~$35 in AI tools and at 50K views that's roughly $110 in ads (assuming a $2.20 RPM). So ~$75 left per episode.\n\nDo that consistently and it adds up fast.\n\nW1.2's Black Friday / Cyber Monday deal just dropped 2K to $0.015/sec, so $15 gets you 100 x 10 sec clips, all in 2K. That's still 81% cheaper per second than MAGI-2 at 1080p and it's higher res. Worth grabbing some credits while it lasts.",
+      "text_zh": "微短剧现在正在爆发，而且制作成本比你想的便宜得多\n\n我用 @VivixLabs_HQ 的 W1.2 模型做了这段 15 秒、2K 的场景，效果比预期还好 👇\n\nhttps://t.co/KLcpNefPFP\n\n假设一个创作者在 Youtube 上发一集 20 分钟的内容。AI 工具成本可以低到大约 $35，而 5 万播放量大约能带来 $110 广告收入（按 $2.20 RPM 估算）。这样每集大概还能剩 $75。\n\n持续做下去，很快就能积少成多。\n\nW1.2 的 Black Friday / Cyber Monday 优惠刚把 2K 降到 $0.015/秒，所以 $15 就能做 100 条 10 秒的 2K 视频。每秒成本仍比 1080p 的 MAGI-2 便宜 81%，分辨率还更高。趁还在，值得囤一点 credits。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126380451220926918",
+          "user": "VivixLabs_HQ",
+          "text": "Vivix W1.2 is live in 2K.  \n\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K. \nAnd a 15s clip is ready in under 20 seconds.  \n\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.  \n\nTry it yourself → https://t.co/Nv5yY1wlGu",
+          "text_zh": "Vivix W1.2 已上线 2K。\n\n按 $0.015/秒计算，$15 就能做 100 条 10 秒的 2K 视频。\n而且一条 15 秒的片子不到 20 秒就能生成。\n\n能看到细微表情、自然的皮肤纹理和织物细节，镜头运动流畅，参考图还原度高。\n\n自己试试看 → https://t.co/Nv5yY1wlGu"
+        }
+      ]
+    },
+    {
+      "id": "2127453369501425945",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127453369501425945",
+      "created_at": "2026-11-30T17:23:04.000Z",
+      "created_at_bj": "2026-12-01 01:23",
+      "views": 52236,
+      "rate_per_hour": 2288,
+      "basis": "delta",
+      "prev": {
+        "views": 51164,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 52236,
+        "like_count": 591,
+        "reply_count": 96,
+        "quote_count": 8,
+        "retweet_count": 44,
+        "bookmark_count": 830
+      },
+      "already_pushed": false,
+      "text": "Kinda crazy that you can use Claude Code with this GitHub repo to detect where people are in a room using WiFi with 0 cameras involved https://t.co/nBnHaGokKK",
+      "text_zh": "有点不可思议，你可以用 Claude Code 加上这个 GitHub 仓库，在完全不用摄像头的情况下，靠 WiFi 检测房间里的人在哪里",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127429198973403189",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127429198973403189",
+      "created_at": "2026-11-30T15:47:01.000Z",
+      "created_at_bj": "2026-11-30 23:47",
+      "views": 15571,
+      "rate_per_hour": 548,
+      "basis": "delta",
+      "prev": {
+        "views": 15314,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 15571,
+        "like_count": 85,
+        "reply_count": 35,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 19
+      },
+      "already_pushed": false,
+      "text": "Day 14 into the $150K Hackathon:\n\n🥈 @joshiii999 crossed the $10K mark (with 86 followers)\n💵 188 participants have made $1+\n💰 $82,337 total revenue\n\nThe revenue leaderboard → https://t.co/5XIpga2stf\n\n16 days left... https://t.co/6jyjDIJWsM",
+      "text_zh": "$150K Hackathon 进入第 14 天：\n\n🥈 @joshiii999 突破了 $10K（只有 86 个粉丝）\n💵 188 名参赛者已经赚到了 $1 以上\n💰 总营收 $82,337\n\n营收排行榜 → https://t.co/5XIpga2stf\n\n还剩 16 天...",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127418508115906943",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127418508115906943",
+      "created_at": "2026-11-30T15:04:32.000Z",
+      "created_at_bj": "2026-11-30 23:04",
+      "views": 15197,
+      "rate_per_hour": 640,
+      "basis": "delta",
+      "prev": {
+        "views": 14897,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 15197,
+        "like_count": 674,
+        "reply_count": 11,
+        "quote_count": 4,
+        "retweet_count": 94,
+        "bookmark_count": 177
+      },
+      "already_pushed": false,
+      "text": "A little piece of Ethiopia https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA",
+      "text_zh": "一小片埃塞俄比亚",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127056228530438458",
+          "user": "egeberkina",
+          "text": "How far Nigeria? https://t.co/QPCcj49R3e https://t.co/MhFHkSOHS6",
+          "text_zh": "尼日利亚还有多远？"
+        }
+      ]
+    },
+    {
+      "id": "2127418010818457695",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127418010818457695",
+      "created_at": "2026-11-30T15:02:33.000Z",
+      "created_at_bj": "2026-11-30 23:02",
+      "views": 8947,
+      "rate_per_hour": 299,
+      "basis": "delta",
+      "prev": {
+        "views": 8807,
+        "checked_at": "2026-12-01T10:11:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 8947,
+        "like_count": 27,
+        "reply_count": 12,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 14
+      },
+      "already_pushed": true,
+      "text": "This movie is underrated https://t.co/L1jFHcqYUB",
+      "text_zh": "这部电影被低估了",
+      "hit": false,
+      "quoted": null
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [],
+    "checked": 9,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "pushed_after": 274,
+    "pushed_before": 274,
+    "snapshots_after": 9,
+    "snapshots_before": 9
+  }
+}
