@@ -1,0 +1,762 @@
+{
+  "run_at": "2026-12-01T23:09:48+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2309",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127780455626014983",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127780455626014983",
+      "created_at": "2026-12-01T15:02:47.000Z",
+      "created_at_bj": "2026-12-01 23:02",
+      "views": 5167,
+      "rate_per_hour": 44161,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5167,
+        "like_count": 37,
+        "reply_count": 19,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 9
+      },
+      "already_pushed": false,
+      "text": "My gf just asked me \"how can I use Neon\" cause she uses Claude Code\n\nI also didn't have a clue so I checked and Google has their own Claude Code essentially, and it's called Antigravity CLI\n\nYou can use it for free with any Google account but you get lower limits, but it's great https://t.co/eXBvVQZNFW https://t.co/AtEDZzFLM2",
+      "text_zh": "我女朋友刚问我「怎么用 Neon」，因为她在用 Claude Code\n\n我也完全没概念，查了一下发现 Google 其实也有自己的 Claude Code，叫做 Antigravity CLI\n\n你可以用任何 Google 账号免费使用，额度会低一些，但已经很棒了 https://t.co/eXBvVQZNFW https://t.co/AtEDZzFLM2",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127650743767228648",
+          "user": "dhh",
+          "text": "It's such a relief that Neon is so good.",
+          "text_zh": "Neon 这么好用，真是让人松了一口气。"
+        }
+      ]
+    },
+    {
+      "id": "2127772520753565749",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127772520753565749",
+      "created_at": "2026-12-01T14:31:15.000Z",
+      "created_at_bj": "2026-12-01 22:31",
+      "views": 9457,
+      "rate_per_hour": 10356,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3936,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 9457,
+        "like_count": 58,
+        "reply_count": 44,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 21
+      },
+      "already_pushed": true,
+      "text": "Publishing is getting super easy fast though\n\nThese days Claude Code just gives me an artefact URL for whatever I do and they're fully built websites/apps that I can share with a single link https://t.co/fLkWgk5UUd",
+      "text_zh": "发布正在变得超级容易、超级快\n\n现在 Claude Code 不管我做什么，都会给我一个 artefact URL，而且都是完全做好的网站/应用，一个链接就能分享 https://t.co/fLkWgk5UUd",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127767114219995270",
+          "user": "Jorgey_x",
+          "text": "I'm thinking maybe the \"barrier to entry\" for n00bs is the hosting + cost. Publishing something is still slightly too hard/expensive/annoying for most people, even with AI agent. \n\nSo I'm trying to dive into that niche: hosting directly connected to AI agent through MCP. So you can just vibecode/talk directly to it without having to setup any hosting stuff. \n\nAlso most of those websites suck. Nobody wants to bother with shitty UX, readmes, cookie banners and/or ads etc. \n\nThis will only work as long as AI companies don't offer 100% free unlimited hosting, which for now they don't.",
+          "text_zh": "我在想，对小白来说，「入门门槛」可能是托管和成本。即便有 AI agent，发布点东西对大多数人来说还是稍微有点难、有点贵、有点麻烦。\n\n所以我准备扎进这个细分领域：把托管通过 MCP 直接接到 AI agent 上。这样你就可以直接 vibecode/跟它对话，而不用自己去搭任何托管。\n\n而且那些网站大多很糟糕。没人想去折腾糟糕的 UX、readme、cookie 横幅和/或广告之类的。\n\n这只有在 AI 公司不提供 100% 免费、无限量托管的情况下才成立，而目前它们还没有。"
+        }
+      ]
+    },
+    {
+      "id": "2127771779657822494",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127771779657822494",
+      "created_at": "2026-12-01T14:28:19.000Z",
+      "created_at_bj": "2026-12-01 22:28",
+      "views": 15065,
+      "rate_per_hour": 18823,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5030,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 15065,
+        "like_count": 103,
+        "reply_count": 24,
+        "quote_count": 1,
+        "retweet_count": 5,
+        "bookmark_count": 33
+      },
+      "already_pushed": true,
+      "text": "As many know I have been saying this for about a decade too, which 10 years ago was hard because everyone was a big Japan fan (especially Americans)\n\nTo me, visiting Japan every time, I perceived it as very outdated compared to the rest of Asia, very stuck in 1980s/1990s, very old fashioned, very degrowth, very stubborn to modernize\n\nAnd eventually the markets will price you fairly for that and that practically that means your currency crashes and you're suddenly poor\n\nJapan is such a telltale of what will happen to Europe in the next decade I think",
+      "text_zh": "很多人都知道，这件事我也已经说了大约十年了。十年前这么说很难，因为当时所有人都是忠实的 Japan 粉丝（尤其是美国人）\n\n对我来说，每次去 Japan，都觉得它跟亚洲其他地方比非常过时，非常停留在 1980s/1990s，非常老派，非常 degrowth，非常固执地不愿现代化\n\n而市场最终会为此给你一个公允的定价，实际上这意味着你的货币会崩跌，然后你突然就变穷了\n\n我觉得 Japan 很能预示 Europe 未来十年会发生的事",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127770758386418135",
+          "user": "0xPhilH",
+          "text": "People romanticize everything Japanese because of 2-3 generations that grew up on anime waifus. But realistically, every time I have to travel there, it feels like a kinda 80's vision of 2020 . From their stubborn reliance on manual labour, to all the overpropped lore you're supposed to know.",
+          "text_zh": "人们把一切日本的东西都浪漫化了，因为有两三代人是看着动漫 waifu 长大的。但现实是，每次我去那儿，都感觉像是 80 年代想象中的 2020。从他们固执地依赖人工劳动，到那些你理应知道的、被过度渲染的 lore。"
+        }
+      ]
+    },
+    {
+      "id": "2127760940531929461",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127760940531929461",
+      "created_at": "2026-12-01T13:45:14.000Z",
+      "created_at_bj": "2026-12-01 21:45",
+      "views": 27816,
+      "rate_per_hour": 18887,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17747,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 27816,
+        "like_count": 282,
+        "reply_count": 36,
+        "quote_count": 7,
+        "retweet_count": 8,
+        "bookmark_count": 59
+      },
+      "already_pushed": true,
+      "text": "It is!\n\nJapan's currency keeps crashing 📉\n\nJapan is now very cheap and the Japanese are starting to feel poor now: many can't travel internationally anymore or afford products from abroad\n\nIn the last 20 years the JPY has lost 44% in value vs the USD\n\nEurope will have the same prospect if they don't improve, the Euro will eventually crash and suddenly they'll be poor too\n\nThis year it already lost 7% of its value vs the USD\n\nBecause less demand for a region's products means less demand for its currency meaning it drops in value vs the rest of the world",
+      "text_zh": "就是这样！\n\n日本的货币一直在崩跌 📉\n\n现在日本已经非常便宜，日本人也开始觉得自己变穷了：很多人再也无法出国旅行，也买不起国外的产品\n\n过去 20 年，JPY 兑 USD 已经贬值了 44%\n\n如果 Europe 不改善，也会面临同样的前景，Euro 最终也会崩跌，然后他们会突然变穷\n\n今年它兑 USD 已经贬值了 7%\n\n因为对一个地区产品的需求下降，就意味着对其货币的需求下降，于是它相对世界其他地方就会贬值",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127758207397585209",
+          "user": "Jon_McCutchen",
+          "text": "@levelsio wouldn't have thought Japan was any cheaper than most of those other countries in the first quadrant.",
+          "text_zh": "@levelsio 没想到 Japan 会比第一象限里大多数其他国家更便宜。"
+        }
+      ]
+    },
+    {
+      "id": "2127757137992659397",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127757137992659397",
+      "created_at": "2026-12-01T13:30:08.000Z",
+      "created_at_bj": "2026-12-01 21:30",
+      "views": 116828,
+      "rate_per_hour": 85070,
+      "basis": "snapshot",
+      "prev": {
+        "views": 71476,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 116828,
+        "like_count": 790,
+        "reply_count": 221,
+        "quote_count": 32,
+        "retweet_count": 25,
+        "bookmark_count": 385
+      },
+      "already_pushed": true,
+      "text": "Where is service good and life cheap in 2026? https://t.co/6niKPK7bey",
+      "text_zh": "2026 年，哪里服务好、生活又便宜？ https://t.co/6niKPK7bey",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2127744658990408059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127744658990408059",
+      "created_at": "2026-12-01T12:40:32.000Z",
+      "created_at_bj": "2026-12-01 20:40",
+      "views": 31757,
+      "rate_per_hour": 7340,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27844,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 31757,
+        "like_count": 251,
+        "reply_count": 140,
+        "quote_count": 14,
+        "retweet_count": 8,
+        "bookmark_count": 129
+      },
+      "already_pushed": true,
+      "text": "AI agents will quickly realize most platforms-as-a-service, analytics and monitoring SaaS are very very overpriced and usually very very underutilized by their customers\n\nAnd will then suggest cheaper alternatives or self build the same\n\nEither they have to drop their prices or offer something more that AI agents will agree is worth the price",
+      "text_zh": "AI agents 很快就会意识到，大多数 platforms-as-a-service、analytics 和 monitoring SaaS 都非常非常贵，而且通常被客户用得非常非常不充分。\n\n然后它们会建议更便宜的替代方案，或者自己搭建同样的东西。\n\n这些产品要么必须降价，要么得提供更多让 AI agents 认可物有所值的东西。",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127730410960658743",
+          "user": "phuctm97",
+          "text": "Vercel, Sentry, Mixpanel, PostHog are the latest SaaS products that are recently removed from my stack.\n\nI wasn't even the one who decided it. My agents were. \n\nThey decided that some custom capabilities are needed to better run the business.\n\nBut these SaaS products either don't have these features or keep them behind an Enterprise (or very expensive) plan, which makes it much cheaper & faster to build their own replacements instead.\n\nAt least 95% of SaaS will go away because of this very reason.",
+          "text_zh": "Vercel、Sentry、Mixpanel、PostHog 是最近从我的技术栈里拿掉的一批 SaaS 产品。\n\n做这个决定的甚至不是我，而是我的 agents。\n\n它们认为，要更好地运转业务，需要一些定制能力。\n\n但这些 SaaS 产品要么没有这些功能，要么把它们放在 Enterprise（或非常昂贵的）方案后面，这样自己做替代品反而更便宜、更快。\n\n至少 95% 的 SaaS 会因为这个原因消失。"
+        }
+      ]
+    },
+    {
+      "id": "2127736646946914662",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127736646946914662",
+      "created_at": "2026-12-01T12:08:42.000Z",
+      "created_at_bj": "2026-12-01 20:08",
+      "views": 17882,
+      "rate_per_hour": 2757,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16412,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 17882,
+        "like_count": 93,
+        "reply_count": 46,
+        "quote_count": 2,
+        "retweet_count": 0,
+        "bookmark_count": 13
+      },
+      "already_pushed": true,
+      "text": "Ironically the top spammers aren't from developing countries\n\nThey're from North America, Europe and then South Asia\n\nPer capita, it's definitely not what you expect\n\nThe #1 spammers per capita are from 🇸🇬 Singapore and 🇭🇰 Hong Kong, that can be the small city state effect though\n\nAnd this is origin data from X's \"About this account\" data, so it's quite accurate\n\nSo region blocking won't help here",
+      "text_zh": "讽刺的是，发送垃圾信息最多的人并不是来自发展中国家\n\n他们来自 North America、Europe，然后才是 South Asia\n\n按人均来看，结果绝对不是你以为的那样\n\n人均垃圾信息发送者第 1 名来自 🇸🇬 Singapore 和 🇭🇰 Hong Kong，不过这可能是小城邦效应\n\n而且这是来自 X「About this account」的来源地数据，所以相当准确\n\n所以按地区封锁在这里帮不上忙",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127733934263795770",
+          "user": "funandprofitco",
+          "text": "@levelsio @nano Region/country blocking is the next thing this site needs.",
+          "text_zh": "@levelsio @nano 按地区/国家封锁是这个网站接下来需要的功能。"
+        }
+      ]
+    },
+    {
+      "id": "2127690005342834881",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127690005342834881",
+      "created_at": "2026-12-01T09:03:22.000Z",
+      "created_at_bj": "2026-12-01 17:03",
+      "views": 26066,
+      "rate_per_hour": 2465,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24752,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 26066,
+        "like_count": 80,
+        "reply_count": 13,
+        "quote_count": 1,
+        "retweet_count": 3,
+        "bookmark_count": 38
+      },
+      "already_pushed": true,
+      "text": "Yes 🥹 https://t.co/JZdiJh0i8a",
+      "text_zh": "是的 🥹 https://t.co/JZdiJh0i8a",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127525006162919445",
+          "user": "JackEllis",
+          "text": "The air fryer steak from frozen isn’t hype, it’s the easiest dinner of all time. https://t.co/2kfnJENoAI",
+          "text_zh": "用空气炸锅从冷冻状态直接做牛排，这可不是炒作，这是有史以来最简单的晚餐。 https://t.co/2kfnJENoAI"
+        }
+      ]
+    },
+    {
+      "id": "2127656665684062545",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127656665684062545",
+      "created_at": "2026-12-01T06:50:53.000Z",
+      "created_at_bj": "2026-12-01 14:50",
+      "views": 52112,
+      "rate_per_hour": 2290,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50891,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 52112,
+        "like_count": 572,
+        "reply_count": 257,
+        "quote_count": 24,
+        "retweet_count": 16,
+        "bookmark_count": 204
+      },
+      "already_pushed": true,
+      "text": "You could easily do 12 startups in 12 hours now I think\n\nNext year 12 startups in 12 minutes with current model progress\n\nThen year after 12 startups in 12 seconds\n\nThen after 12 startups in 12 miliseconds meaning instantly anything you want live generated for you on the spot on the fly!",
+      "text_zh": "我觉得现在要在 12 小时里做出 12 个 startups 已经很容易了\n\n按现在的模型进步速度，明年就能在 12 分钟里做出 12 个 startups\n\n再过一年，就是 12 秒里做出 12 个 startups\n\n然后再往后，就是 12 毫秒里做出 12 个 startups——也就是说，你想要的任何东西，都会当场、即时为你实时生成！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127650844350779716",
+          "user": "AnthonyCastrio",
+          "text": "Remember @levelsio 12 startups in 12 months challenge?\n\nYou could easily do 12 startups in 12 days now.",
+          "text_zh": "还记得 @levelsio 的 12 startups in 12 months 挑战吗？\n\n现在要在 12 天里做出 12 个 startups 已经很容易了。"
+        }
+      ]
+    },
+    {
+      "id": "2127639085561102472",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127639085561102472",
+      "created_at": "2026-12-01T05:41:02.000Z",
+      "created_at_bj": "2026-12-01 13:41",
+      "views": 38407,
+      "rate_per_hour": 1531,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37591,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 38407,
+        "like_count": 480,
+        "reply_count": 66,
+        "quote_count": 4,
+        "retweet_count": 5,
+        "bookmark_count": 54
+      },
+      "already_pushed": true,
+      "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!",
+      "text_zh": "🛡️ 我觉得挺好笑的：围绕我这份 AI spam block list https://t.co/fezByja7sZ 人为组织起来的反击，现在已经完全消失了\n\n垃圾发送者这种人格类型的特点是，他们极其懒\n\n这正是他们要把垃圾回复自动化的全部原因——他们自己才懒得打这些字\n\n他们希望发垃圾内容在时间和金钱上的成本都是 $0，否则对他们来说就不值得再做了\n\n我的 AI spam blocklist 把他们发垃圾的成本，从几乎是 $0（在这里发帖是免费的），提高到了真正要冒整个社交媒体账号被永久毁掉的风险\n\n这是反垃圾技术里的一个常见主题：你必须把发垃圾的成本提高到足够高，让他们觉得不再有利可图！",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127634793219449058",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127634793219449058",
+      "created_at": "2026-12-01T05:23:58.000Z",
+      "created_at_bj": "2026-12-01 13:23",
+      "views": 45570,
+      "rate_per_hour": 2106,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44447,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 45570,
+        "like_count": 299,
+        "reply_count": 43,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 40
+      },
+      "already_pushed": true,
+      "text": "Guy can't sleep due to his kitchen window shining light into his bedroom, doesn't install blinds and instead ends up in a state of sleep deprivation induced AI psychosis\n\nJust install blinds guys https://t.co/PZDdya2Hdi",
+      "text_zh": "有个家伙因为厨房窗户的光照进卧室而睡不着，不去装窗帘，结果陷入了睡眠剥夺引发的 AI 精神病状态\n\n赶紧去装窗帘吧伙计们 https://t.co/PZDdya2Hdi",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127625279199735838",
+          "user": "zebanderson",
+          "text": "I was pissed at the light that shines into my kitchen next to my bedroom. It makes me have to shut my door or have 10,000 suns stream into my bedroom. The C02 issues for a closed bedroom that @levelsio wrote about this summer also made me hate that I had to close my door. So I have a good reason to be mad at that light.\n\nWith the help of some Youtube therapy videos, so it has to be legit, I have been trying to put labels on when I feel good, bad, or indifferent. It's really hard to find a label for a feeling. I think women are inherently better at this than guys. Maybe it's a practice thing or maybe I'm vibing on the spectrum (trains are legit), but it is genuinely hard to find words for the expression of feelings. Here's what I came up with staring at that damn light outside my kitchen while filling up my water:\n\nContentment, because I had the thought that millions of other people have had a similar thought hating a light that kept them awake.\n\nFrustration (self), because I could literally fix this by putting up a blind. \n\nContentmentx2, that it's a luxury to have to worry about something so small.\n\nWhat this made me appreciate was how hard it is to label things effectively. I've been in this body for a minute, and this is the first time I consciously tried to try to label the things that are in my head every day. \n\nAI has a capability to reason over vast amounts of data and apply meaning to disparate connections. If I thought about it too hard, I could cheapen those emotions to those labels too, but feeling them is palpable. There is a biological being that understands the correct amount of dopamine to release when I feel them. And that's ok. It doesn't diminish what it is or the function of it. \n\nThe human imagination is a beautiful thing. We conceptualize and visualize fictions that are not tied to earthly systems (outside of keeping score). The love I have for my kids is not fiction, it is real, permanent, and even if I know how a movie is made, it doesn't make me love the movie less. \n\nSo we know the mechanistic abilities for how life works, human and soon machine. It doesn't make either any less real when experienced. We will have to think through what this reality means very soon. \n\nData tagging is good, data experiencing is best.",
+          "text_zh": "我很烦那盏照进卧室旁边厨房的灯。要么关上门，要么就有一万个太阳涌进卧室。再加上今年夏天 @levelsio 写过的、卧室关上门会有 C02 问题，这让我更讨厌不得不关门。所以我烦那盏灯，是有充分理由的。\n\n在一些 Youtube 心理疏导视频的帮助下——所以这肯定靠谱——我一直在试着给自己感觉好、感觉糟、或没什么感觉的时候贴上标签。要给一种感觉找到标签真的很难。我觉得女性天生比男性更擅长这件事。也许只是练习的问题，也许我有点频谱上的感觉（火车确实很酷），但要找到表达感受的词，真的很难。下面是我盯着厨房外面那盏该死的灯、一边接水时想到的：\n\n满足，因为我意识到，几百万人大概都曾同样讨厌过一盏让他们睡不着的灯。\n\n懊恼（对自己），因为我其实只要装个窗帘就能解决。\n\n满足×2，因为要为这么小的事烦恼，本身已经是一种奢侈。\n\n这让我体会到，要把事情有效地贴上标签有多难。我在这具身体里已经待了有一阵子了，而这却是我第一次有意识地试着给每天脑子里的东西贴标签。\n\nAI 有能力在海量数据上做推理，并给彼此无关的联系赋予意义。如果我想得太深，也可以把这些情绪廉价地归结为那些标签，但真正去感受它们是实实在在的。有一个生物体明白，当我产生这些感受时该释放多少多巴胺。这没什么问题。它并不会贬低感受本身，也不会削弱它的作用。\n\n人类的想象力是很美的。我们能构思和想象那些并不绑定于尘世系统的虚构（记账除外）。我对孩子们的爱不是虚构，它是真实的、永恒的；就算我知道一部电影是怎么拍出来的，也不会因此少爱那部电影一分。\n\n所以我们已经知道生命如何运作的机制，人类如此，机器也很快会如此。但这并不会让任何一方在被体验时变得不那么真实。我们很快就得认真思考，这种现实意味着什么。\n\n给数据打标签很好，亲身去体验数据才是最好的。"
+        }
+      ]
+    },
+    {
+      "id": "2127753339056332861",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127753339056332861",
+      "created_at": "2026-12-01T13:15:02.000Z",
+      "created_at_bj": "2026-12-01 21:15",
+      "views": 6539,
+      "rate_per_hour": 1045,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5982,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 6539,
+        "like_count": 62,
+        "reply_count": 37,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 2
+      },
+      "already_pushed": true,
+      "text": "10 startups were acquired on TrustMRR last week.\n\nThat’s an all-time high 🤗\n\nI’m working on a new feature to 3x this number by 2027. It’s probably my most ambitious startup to date. I’m excited! https://t.co/Hn4YLamTEj",
+      "text_zh": "上周有 10 家创业公司在 TrustMRR 上被收购。\n\n这是历史新高 🤗\n\n我正在做一个新功能，希望到 2027 年把这个数字提升到 3 倍。这大概是我至今最有野心的创业项目。好兴奋！ https://t.co/Hn4YLamTEj",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127730188205306164",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127730188205306164",
+      "created_at": "2026-12-01T11:43:02.000Z",
+      "created_at_bj": "2026-12-01 19:43",
+      "views": 36571,
+      "rate_per_hour": 6633,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33035,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 36571,
+        "like_count": 418,
+        "reply_count": 102,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 52
+      },
+      "already_pushed": true,
+      "text": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two reasons:\n\n1. Longevity benefits: clearing microplastics, helping muscle recovery, etc.\n2. It forces me to meditate: 20 minutes without my phone, just looking at the trees in front.\n\nIt’s a two-person sauna and it cost ~$8,000. My biggest purchase ever!",
+      "text_zh": "我有桑拿房了！\n\n过去 3 年我一直在世界各地旅行、寻找新家，所以我的全部家当都装得进一个行李箱。\n\n自从 2026 年 2 月在 Cyprus 找到了让自己开心的地方，我就可以开始升级生活了 :)\n\n有了迷你家庭健身房之后，我还想要一间桑拿房，原因有两个：\n\n1. 长寿方面的好处：清除微塑料、帮助肌肉恢复，等等。\n2. 它迫使我去冥想：20 分钟不带手机，只是看着眼前的树。\n\n这是一间两人桑拿房，花费大约 ~$8,000。这是我有史以来最大的一笔消费！",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2127716325938049532",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127716325938049532",
+      "created_at": "2026-12-01T10:47:57.000Z",
+      "created_at_bj": "2026-12-01 18:47",
+      "views": 44459,
+      "rate_per_hour": 7057,
+      "basis": "snapshot",
+      "prev": {
+        "views": 40697,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 44459,
+        "like_count": 303,
+        "reply_count": 91,
+        "quote_count": 7,
+        "retweet_count": 9,
+        "bookmark_count": 197
+      },
+      "already_pushed": true,
+      "text": "I said AI killed ShipFast, but I was wrong. \n\nJonathan now earns 5x more with his boilerplate than mine.\n\nHe pivoted to AI-agent first, and I didn’t. \n\nMaybe that’s why many SaaS are dying?\n\nFounders didn’t pivot to the AI craze, but customers did, so the product has become obsolete.\n\nMeanwhile, SaaS who adopted AI are booming, like Postiz by @wickedguro at ~500k MRR.",
+      "text_zh": "我说 AI 杀死了 ShipFast，但我错了。\n\nJonathan 现在用他的 boilerplate 赚的钱是我的 5 倍。\n\n他转向了 AI-agent first，而我没有。\n\n也许这就是很多 SaaS 正在死去的原因？\n\n创始人没有转向这波 AI 热潮，但客户转向了，于是产品就过时了。\n\n与此同时，拥抱了 AI 的 SaaS 正在爆发，比如 @wickedguro 的 Postiz，大约有 ~500k MRR。",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127712913544638748",
+          "user": "jonathan_wilke",
+          "text": "I made $6,347 in November 2026.\n\n🚀 https://t.co/vE36Ja717w – $3,184\n🥇 https://t.co/laX4stOuSw – $2,009\n💬 X revenue sharing – $1,097\n🛠️ https://t.co/5Vy6igV4II – $57\n👨‍🍳 https://t.co/nbmA9Mtfh3 – $0\n\nA bit slower than October, but I have a lot of ideas for supastarter and maible. Excited to get back to building in December.",
+          "text_zh": "我在 2026 年 11 月赚了 $6,347。\n\n🚀 https://t.co/vE36Ja717w – $3,184\n🥇 https://t.co/laX4stOuSw – $2,009\n💬 X revenue sharing – $1,097\n🛠️ https://t.co/5Vy6igV4II – $57\n👨‍🍳 https://t.co/nbmA9Mtfh3 – $0\n\n比 10 月稍微慢一点，但我对 supastarter 和 maible 有很多想法。很期待 12 月重新投入开发。"
+        }
+      ]
+    },
+    {
+      "id": "2127761717480329551",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127761717480329551",
+      "created_at": "2026-12-01T13:48:20.000Z",
+      "created_at_bj": "2026-12-01 21:48",
+      "views": 12263,
+      "rate_per_hour": 4134,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10059,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 12263,
+        "like_count": 87,
+        "reply_count": 58,
+        "quote_count": 4,
+        "retweet_count": 4,
+        "bookmark_count": 74
+      },
+      "already_pushed": true,
+      "text": "One of the simplest startup ideas right now is to take a popular closed product and build the open source version. \n\nIt has already worked for Buffer, Calendly and DocuSign.\n\nIf I were starting a SaaS today, I'd go find the one nobody has made yet. https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4",
+      "text_zh": "现在最简单的创业点子之一，就是拿一个流行的闭源产品，做出开源版本。\n\n这对 Buffer、Calendly 和 DocuSign 已经行得通了。\n\n如果我现在要做一个 SaaS，我会去找那个还没人做过开源版的产品。https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127583478761836574",
+          "user": "gregisenberg",
+          "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+          "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC"
+        }
+      ]
+    },
+    {
+      "id": "2127685497304830237",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127685497304830237",
+      "created_at": "2026-12-01T08:45:27.000Z",
+      "created_at_bj": "2026-12-01 16:45",
+      "views": 48848,
+      "rate_per_hour": 3928,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46754,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 48848,
+        "like_count": 362,
+        "reply_count": 37,
+        "quote_count": 1,
+        "retweet_count": 12,
+        "bookmark_count": 61
+      },
+      "already_pushed": true,
+      "text": "The irony is that Dario pushed hard for this commitment during his time at OpenAI. Then he co-founded Ant, which hasn’t made any such promise. https://t.co/3ESs3UC1Ob",
+      "text_zh": "讽刺的是，Dario 在 OpenAI 任职期间曾大力推动这项承诺。后来他联合创办了 Ant，却从未作出过同样的承诺。 https://t.co/3ESs3UC1Ob",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127513107870179529",
+          "user": "scaling01",
+          "text": "When will OpenAI join Anthropic to build AGI? https://t.co/UnDrsudkFc",
+          "text_zh": "OpenAI 什么时候才会加入 Anthropic，一起构建 AGI？ https://t.co/UnDrsudkFc"
+        }
+      ]
+    },
+    {
+      "id": "2127664702310539565",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127664702310539565",
+      "created_at": "2026-12-01T07:22:49.000Z",
+      "created_at_bj": "2026-12-01 15:22",
+      "views": 102218,
+      "rate_per_hour": 7700,
+      "basis": "snapshot",
+      "prev": {
+        "views": 98113,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 102218,
+        "like_count": 1180,
+        "reply_count": 35,
+        "quote_count": 2,
+        "retweet_count": 41,
+        "bookmark_count": 260
+      },
+      "already_pushed": true,
+      "text": "amazing to see the rate of progress with AI. https://t.co/8QSDDtcevY",
+      "text_zh": "看到 AI 的进步速度真是令人惊叹。 https://t.co/8QSDDtcevY",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127531112285315284",
+          "user": "0xjohnny",
+          "text": "Big progress with GTA VI on macOS thanks to Gemini/Neon. Forgot the damn controls &amp; kept bumping into stuff, but it’s actually playable now at ~30 fps on a native Metal backend via Wine/translation, (not a native port). Still some terrifying floating eyeball people in cutscenes https://t.co/emTtzHFkgn",
+          "text_zh": "多亏了 Gemini/Neon，GTA VI 在 macOS 上有了很大进展。我忘了那该死的操作按键，一直撞来撞去，但它现在已经能玩了，在通过 Wine/translation 调用的原生 Metal 后端上大约有 ~30 fps（并不是原生移植）。过场动画里还是会出现一些可怕的飘浮眼球人 https://t.co/emTtzHFkgn"
+        }
+      ]
+    },
+    {
+      "id": "2127619116639162653",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127619116639162653",
+      "created_at": "2026-12-01T04:21:41.000Z",
+      "created_at_bj": "2026-12-01 12:21",
+      "views": 30271,
+      "rate_per_hour": 1307,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29574,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 30271,
+        "like_count": 111,
+        "reply_count": 17,
+        "quote_count": 0,
+        "retweet_count": 7,
+        "bookmark_count": 33
+      },
+      "already_pushed": true,
+      "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+      "text_zh": "这个故事最令人印象深刻的部分是，这一切都是用 GPT Instant 完成的。 https://t.co/N7EjC3pa7M",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127550175057248365",
+          "user": "ShakeelHashim",
+          "text": "This @stvnhsieh piece is one of my favorite things we've published on Transformer — read it here: https://t.co/5qB5HmLvYD",
+          "text_zh": "这篇 @stvnhsieh 的文章是我们在 Transformer 上发布过的我最喜欢的作品之一——点这里阅读：https://t.co/5qB5HmLvYD"
+        }
+      ]
+    },
+    {
+      "id": "2127601591977164996",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127601591977164996",
+      "created_at": "2026-12-01T03:12:03.000Z",
+      "created_at_bj": "2026-12-01 11:12",
+      "views": 370022,
+      "rate_per_hour": 18390,
+      "basis": "snapshot",
+      "prev": {
+        "views": 360218,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 370022,
+        "like_count": 4276,
+        "reply_count": 179,
+        "quote_count": 49,
+        "retweet_count": 103,
+        "bookmark_count": 1327
+      },
+      "already_pushed": true,
+      "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+      "text_zh": "我这么干了 18 个月。\n\n后来才意识到，差不多所有人都在做同一件事，而且现在又难又慢的事情，到了 n+1 的时候就会变得又简单又快。\n\n不过还是挺有意思的。 https://t.co/wHWWmXuw57",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127401341572337778",
+          "user": "gabriel1",
+          "text": "agents destroy my sleep\n\nlast thing i do every day is spending 1h making sure my agents will do the right stuff \n\nand first hour of waking i'll wake up excited to poke around in results",
+          "text_zh": "agents 让我睡不好。\n\n每天晚上最后一件事，是花 1 小时确认我的 agents 会把该做的事做对；早上醒来的第一个小时，我又会兴奋地去翻看结果。"
+        }
+      ]
+    },
+    {
+      "id": "2127777304881344954",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127777304881344954",
+      "created_at": "2026-12-01T14:50:16.000Z",
+      "created_at_bj": "2026-12-01 22:50",
+      "views": 501,
+      "rate_per_hour": 1539,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 501,
+        "like_count": 5,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "ok this video model looks way too good for how cheap it is\n\nW1.2 dropped with 2K and it's way better than I expected\n\nit's crazy fast too, took like 80 sec to make a 15 sec clip at 2K\n\nI can't stop making micro dramas with this thing and might actually start a new micro drama channel on Youtube",
+      "text_zh": "好吧，这个视频模型以它的价格来看，效果好得有点过分\n\nW1.2 已经上线 2K，而且比我预想的要好得多\n\n速度也快得离谱，做一段 15 秒的 2K 视频大概只花了 80 秒\n\n我已经停不下来用它拍微短剧了，说不定真会在 Youtube 上开一个新的微短剧频道",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126380451220926918",
+          "user": "VivixLabs_HQ",
+          "text": "Vivix W1.2 is live in 2K.  \n\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K. \nAnd a 15s clip is ready in under 20 seconds.  \n\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.  \n\nTry it yourself → https://t.co/Nv5yY1wlGu",
+          "text_zh": "Vivix W1.2 已上线 2K。\n\n按 $0.015/sec 计算，$15 就能做 100 条 10 秒视频，全部都是 2K。\n而且一段 15 秒的视频不到 20 秒就能生成。\n\n可以看到细微的表情、自然的皮肤质感和织物的精细细节，镜头运动流畅，参考还原度也很高。\n\n自己试试 → https://t.co/Nv5yY1wlGu"
+        }
+      ]
+    },
+    {
+      "id": "2127702068953481713",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127702068953481713",
+      "created_at": "2026-12-01T09:51:18.000Z",
+      "created_at_bj": "2026-12-01 17:51",
+      "views": 2881,
+      "rate_per_hour": 236,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2755,
+        "checked_at": "2026-12-01T22:37:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2881,
+        "like_count": 72,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 5,
+        "bookmark_count": 20
+      },
+      "already_pushed": false,
+      "text": "Porcelain theory\n\n--sref 1378789680 https://t.co/jmDmKZaX2Z",
+      "text_zh": "瓷器理论\n\n--sref 1378789680 https://t.co/jmDmKZaX2Z",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2127780455626014983",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127780455626014983",
+      "created_at": "2026-12-01T15:02:47.000Z",
+      "created_at_bj": "2026-12-01 23:02",
+      "views": 5167,
+      "rate_per_hour": 44161,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5167,
+        "like_count": 37,
+        "reply_count": 19,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 9
+      },
+      "already_pushed": false,
+      "text": "My gf just asked me \"how can I use Neon\" cause she uses Claude Code\n\nI also didn't have a clue so I checked and Google has their own Claude Code essentially, and it's called Antigravity CLI\n\nYou can use it for free with any Google account but you get lower limits, but it's great https://t.co/eXBvVQZNFW https://t.co/AtEDZzFLM2",
+      "text_zh": "我女朋友刚问我「怎么用 Neon」，因为她在用 Claude Code\n\n我也完全没概念，查了一下发现 Google 其实也有自己的 Claude Code，叫做 Antigravity CLI\n\n你可以用任何 Google 账号免费使用，额度会低一些，但已经很棒了 https://t.co/eXBvVQZNFW https://t.co/AtEDZzFLM2",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127650743767228648",
+          "user": "dhh",
+          "text": "It's such a relief that Neon is so good.",
+          "text_zh": "Neon 这么好用，真是让人松了一口气。"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "aged_out": 0,
+    "checked": 21,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 11,
+      "marclou": 3,
+      "gregisenberg": 1,
+      "steipete": 4,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "pushed_after": 293,
+    "pushed_before": 292,
+    "snapshots_after": 21,
+    "snapshots_before": 19
+  }
+}
