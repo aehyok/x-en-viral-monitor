@@ -1,0 +1,247 @@
+{
+  "run_at": "2026-12-01T12:10:56+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1209",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127601591977164996",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127601591977164996",
+      "created_at": "2026-12-01T03:12:03.000.000Z",
+      "created_at_bj": "2026-12-01 11:12",
+      "views": 37307,
+      "rate_per_hour": 52275,
+      "basis": "delta",
+      "prev": {
+        "views": 12854,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 37307,
+        "like_count": 580,
+        "reply_count": 43,
+        "quote_count": 10,
+        "retweet_count": 17,
+        "bookmark_count": 148
+      },
+      "already_pushed": true,
+      "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+      "text_zh": "我这么干了 18 个月。\n\n后来才意识到，差不多所有人都在做同一件事，而且现在又难又慢的事情，到了 n+1 的时候就会变得又简单又快。\n\n不过还是挺有意思的。 https://t.co/wHWWmXuw57",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127401341572337778",
+          "user": "gabriel1",
+          "text": "agents destroy my sleep\n\nlast thing i do every day is spending 1h making sure my agents will do the right stuff \n\nand first hour of waking i'll wake up excited to poke around in results",
+          "text_zh": "agents 让我睡不好。\n\n每天晚上最后一件事，是花 1 小时确认我的 agents 会把该做的事做对；早上醒来的第一个小时，我又会兴奋地去翻看结果。"
+        }
+      ]
+    },
+    {
+      "id": "2127583478761836574",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127583478761836574",
+      "created_at": "2026-12-01T02:00:04.000.000Z",
+      "created_at_bj": "2026-12-01 10:00",
+      "views": 18297,
+      "rate_per_hour": 6099,
+      "basis": "delta",
+      "prev": {
+        "views": 15444,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": "2127568829987639536",
+      "metrics": {
+        "impression_count": 18297,
+        "like_count": 199,
+        "reply_count": 29,
+        "quote_count": 2,
+        "retweet_count": 11,
+        "bookmark_count": 277
+      },
+      "already_pushed": true,
+      "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+      "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127518604203864384",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "created_at": "2026-11-30T21:42:17.000.000Z",
+      "created_at_bj": "2026-12-01 05:42",
+      "views": 332730,
+      "rate_per_hour": 40459,
+      "basis": "delta",
+      "prev": {
+        "views": 313804,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 332730,
+        "like_count": 4702,
+        "reply_count": 547,
+        "quote_count": 81,
+        "retweet_count": 88,
+        "bookmark_count": 227
+      },
+      "already_pushed": true,
+      "text": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+      "text_zh": "把 Cursor 改名为 Grok Build，这个举动让人摸不着头脑。在我看来，Grok 这个品牌意味着低审查、毫无节制的 NSFW 动漫 Annie，而不是一个严肃的企业级产品。",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127508486913482920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127508486913482920",
+      "created_at": "2026-11-30T21:02:05.000.000Z",
+      "created_at_bj": "2026-12-01 05:02",
+      "views": 2816,
+      "rate_per_hour": 177,
+      "basis": "delta",
+      "prev": {
+        "views": 2733,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2816,
+        "like_count": 89,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 21
+      },
+      "already_pushed": false,
+      "text": "Daredevil https://t.co/vUSaDGSWz3",
+      "text_zh": "Daredevil（夜魔侠）",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127459129140957321",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127459129140957321",
+      "created_at": "2026-11-30T17:45:57.000.000Z",
+      "created_at_bj": "2026-12-01 01:45",
+      "views": 67585,
+      "rate_per_hour": 2358,
+      "basis": "delta",
+      "prev": {
+        "views": 66482,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 67585,
+        "like_count": 387,
+        "reply_count": 117,
+        "quote_count": 8,
+        "retweet_count": 1,
+        "bookmark_count": 30
+      },
+      "already_pushed": false,
+      "text": "Emirates from Dubai to Singapore had the most useless WiFi, it didn't work for about 95% of the flight\n\nI don't get why they don't just install Starlink or what's taking them so long to install Starlink\n\nIt's obviously possible cause most Qatar flights already have it? Why does it take until late 2027 if at all to get Starlink installed? That's like 1 plane a day\n\nWhy is Emirates so basic in everything now? It is cost cutting? I really do wanna like Emirates more cause UAE but quality wise Qatar is just light years ahead?",
+      "text_zh": "Emirates 从迪拜飞新加坡的 WiFi 简直没用，大约 95% 的航程都连不上\n\n我不明白他们为什么不直接装 Starlink，或者说装 Starlink 到底还要拖多久\n\n这明明做得到，因为大多数 Qatar 航班已经有了？为什么要拖到 2027 年底才装上 Starlink，甚至不一定能装上？那相当于一天才改一架飞机\n\n为什么 Emirates 现在干什么都这么基本款？是在削减成本吗？我其实很想更喜欢 Emirates，因为是 UAE，但论品质，Qatar 已经领先好几个光年了？",
+      "hit": false,
+      "quoted": null
+    },
+    {
+      "id": "2127457982065561710",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127457982065561710",
+      "created_at": "2026-11-30T17:41:23.000.000Z",
+      "created_at_bj": "2026-12-01 01:41",
+      "views": 1993,
+      "rate_per_hour": 111,
+      "basis": "delta",
+      "prev": {
+        "views": 1941,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1993,
+        "like_count": 14,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 8
+      },
+      "already_pushed": false,
+      "text": "Micro dramas are blowing up right now and they're way cheaper to make than you'd think\n\nMade this 15 sec scene in 2K with @VivixLabs_HQ's W1.2 model and it came out better than I expected 👇\n\nhttps://t.co/KLcpNefPFP\n\nSay a creator posts a 20 min episode on Youtube. It could cost as little as ~$35 in AI tools and at 50K views that's roughly $110 in ads (assuming a $2.20 RPM). So ~$75 left per episode.\n\nDo that consistently and it adds up fast.\n\nW1.2's Black Friday / Cyber Monday deal just dropped 2K to $0.015/sec, so $15 gets you 100 x 10 sec clips, all in 2K. That's still 81% cheaper per second than MAGI-2 at 1080p and it's higher res. Worth grabbing some credits while it lasts.",
+      "text_zh": "微短剧现在正在爆发，而且制作成本比你想的便宜得多\n\n我用 @VivixLabs_HQ 的 W1.2 模型做了这段 15 秒、2K 的场景，效果比预期还好 👇\n\nhttps://t.co/KLcpNefPFP\n\n假设一个创作者在 Youtube 上发一集 20 分钟的内容。AI 工具成本可以低到大约 $35，而 5 万播放量大约能带来 $110 广告收入（按 $2.20 RPM 估算）。这样每集大概还能剩 $75。\n\n持续做下去，很快就能积少成多。\n\nW1.2 的 Black Friday / Cyber Monday 优惠刚把 2K 降到 $0.015/秒，所以 $15 就能做 100 条 10 秒的 2K 视频。每秒成本仍比 1080p 的 MAGI-2 便宜 81%，分辨率还更高。趁还在，值得囤一点 credits。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126380451220926918",
+          "user": "VivixLabs_HQ",
+          "text": "Vivix W1.2 is live in 2K.  \n\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K. \nAnd a 15s clip is ready in under 20 seconds.  \n\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.  \n\nTry it yourself → https://t.co/Nv5yY1wlGu",
+          "text_zh": "Vivix W1.2 已上线 2K。\n\n按 $0.015/秒计算，$15 就能做 100 条 10 秒的 2K 视频。\n而且一条 15 秒的片子不到 20 秒就能生成。\n\n能看到细微表情、自然的皮肤纹理和织物细节，镜头运动流畅，参考图还原度高。\n\n自己试试看 → https://t.co/Nv5yY1wlGu"
+        }
+      ]
+    },
+    {
+      "id": "2127453369501425945",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127453369501425945",
+      "created_at": "2026-11-30T17:23:04.000.000Z",
+      "created_at_bj": "2026-12-01 01:23",
+      "views": 55926,
+      "rate_per_hour": 2403,
+      "basis": "delta",
+      "prev": {
+        "views": 54802,
+        "checked_at": "2026-12-01T11:42:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 55926,
+        "like_count": 639,
+        "reply_count": 100,
+        "quote_count": 8,
+        "retweet_count": 47,
+        "bookmark_count": 894
+      },
+      "already_pushed": false,
+      "text": "Kinda crazy that you can use Claude Code with this GitHub repo to detect where people are in a room using WiFi with 0 cameras involved https://t.co/nBnHaGokKK",
+      "text_zh": "有点不可思议，你可以用 Claude Code 加上这个 GitHub 仓库，在完全不用摄像头的情况下，靠 WiFi 检测房间里的人在哪里",
+      "hit": false,
+      "quoted": null
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "aged_out": [
+      "2127429198973403189"
+    ],
+    "checked": 7,
+    "new_hits": 0,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 2,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "pushed_after": 275,
+    "pushed_before": 275,
+    "snapshots_after": 7,
+    "snapshots_before": 8
+  }
+}
