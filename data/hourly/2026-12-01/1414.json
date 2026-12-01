@@ -1,0 +1,273 @@
+{
+  "run_at": "2026-12-01T14:17:30+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1414",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127639085561102472",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127639085561102472",
+      "created_at": "2026-12-01T05:41:02.000Z",
+      "created_at_bj": "2026-12-01 13:41",
+      "views": 7178,
+      "rate_per_hour": 11810,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 7178,
+        "like_count": 67,
+        "reply_count": 15,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!",
+      "text_zh": "🛡️ 我觉得挺好笑的：围绕我这份 AI spam block list https://t.co/fezByja7sZ 人为组织起来的反击，现在已经完全消失了\n\n垃圾发送者这种人格类型的特点是，他们极其懒\n\n这正是他们要把垃圾回复自动化的全部原因——他们自己才懒得打这些字\n\n他们希望发垃圾内容在时间和金钱上的成本都是 $0，否则对他们来说就不值得再做了\n\n我的 AI spam blocklist 把他们发垃圾的成本，从几乎是 $0（在这里发帖是免费的），提高到了真正要冒整个社交媒体账号被永久毁掉的风险\n\n这是反垃圾技术里的一个常见主题：你必须把发垃圾的成本提高到足够高，让他们觉得不再有利可图！",
+      "hit": true
+    },
+    {
+      "id": "2127634793219449058",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127634793219449058",
+      "created_at": "2026-12-01T05:23:58.000Z",
+      "created_at_bj": "2026-12-01 13:23",
+      "views": 12394,
+      "rate_per_hour": 10533,
+      "basis": "delta",
+      "prev": {
+        "views": 5404,
+        "checked_at": "2026-12-01T13:37:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 12394,
+        "like_count": 82,
+        "reply_count": 21,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 12
+      },
+      "already_pushed": true,
+      "text": "Guy can't sleep due to his kitchen window shining light into his bedroom, doesn't install blinds and instead ends up in a state of sleep deprivation induced AI psychosis\n\nJust install blinds guys https://t.co/PZDdya2Hdi",
+      "text_zh": "有个家伙因为厨房窗户的光照进卧室而睡不着，不去装窗帘，结果陷入了睡眠剥夺引发的 AI 精神病状态\n\n赶紧去装窗帘吧伙计们 https://t.co/PZDdya2Hdi",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127625279199735838",
+          "user": "zebanderson",
+          "text": "I was pissed at the light that shines into my kitchen next to my bedroom. It makes me have to shut my door or have 10,000 suns stream into my bedroom. The C02 issues for a closed bedroom that @levelsio wrote about this summer also made me hate that I had to close my door. So I have a good reason to be mad at that light.\n\nWith the help of some Youtube therapy videos, so it has to be legit, I have been trying to put labels on when I feel good, bad, or indifferent. It's really hard to find a label for a feeling. I think women are inherently better at this than guys. Maybe it's a practice thing or maybe I'm vibing on the spectrum (trains are legit), but it is genuinely hard to find words for the expression of feelings. Here's what I came up with staring at that damn light outside my kitchen while filling up my water:\n\nContentment, because I had the thought that millions of other people have had a similar thought hating a light that kept them awake.\n\nFrustration (self), because I could literally fix this by putting up a blind. \n\nContentmentx2, that it's a luxury to have to worry about something so small.\n\nWhat this made me appreciate was how hard it is to label things effectively. I've been in this body for a minute, and this is the first time I consciously tried to try to label the things that are in my head every day. \n\nAI has a capability to reason over vast amounts of data and apply meaning to disparate connections. If I thought about it too hard, I could cheapen those emotions to those labels too, but feeling them is palpable. There is a biological being that understands the correct amount of dopamine to release when I feel them. And that's ok. It doesn't diminish what it is or the function of it. \n\nThe human imagination is a beautiful thing. We conceptualize and visualize fictions that are not tied to earthly systems (outside of keeping score). The love I have for my kids is not fiction, it is real, permanent, and even if I know how a movie is made, it doesn't make me love the movie less. \n\nSo we know the mechanistic abilities for how life works, human and soon machine. It doesn't make either any less real when experienced. We will have to think through what this reality means very soon. \n\nData tagging is good, data experiencing is best.",
+          "text_zh": "我很烦那盏照进卧室旁边厨房的灯。要么关上门，要么就有一万个太阳涌进卧室。再加上今年夏天 @levelsio 写过的、卧室关上门会有 C02 问题，这让我更讨厌不得不关门。所以我烦那盏灯，是有充分理由的。\n\n在一些 Youtube 心理疏导视频的帮助下——所以这肯定靠谱——我一直在试着给自己感觉好、感觉糟、或没什么感觉的时候贴上标签。要给一种感觉找到标签真的很难。我觉得女性天生比男性更擅长这件事。也许只是练习的问题，也许我有点频谱上的感觉（火车确实很酷），但要找到表达感受的词，真的很难。下面是我盯着厨房外面那盏该死的灯、一边接水时想到的：\n\n满足，因为我意识到，几百万人大概都曾同样讨厌过一盏让他们睡不着的灯。\n\n懊恼（对自己），因为我其实只要装个窗帘就能解决。\n\n满足×2，因为要为这么小的事烦恼，本身已经是一种奢侈。\n\n这让我体会到，要把事情有效地贴上标签有多难。我在这具身体里已经待了有一阵子了，而这却是我第一次有意识地试着给每天脑子里的东西贴标签。\n\nAI 有能力在海量数据上做推理，并给彼此无关的联系赋予意义。如果我想得太深，也可以把这些情绪廉价地归结为那些标签，但真正去感受它们是实实在在的。有一个生物体明白，当我产生这些感受时该释放多少多巴胺。这没什么问题。它并不会贬低感受本身，也不会削弱它的作用。\n\n人类的想象力是很美的。我们能构思和想象那些并不绑定于尘世系统的虚构（记账除外）。我对孩子们的爱不是虚构，它是真实的、永恒的；就算我知道一部电影是怎么拍出来的，也不会因此少爱那部电影一分。\n\n所以我们已经知道生命如何运作的机制，人类如此，机器也很快会如此。但这并不会让任何一方在被体验时变得不那么真实。我们很快就得认真思考，这种现实意味着什么。\n\n给数据打标签很好，亲身去体验数据才是最好的。"
+        }
+      ]
+    },
+    {
+      "id": "2127619116639162653",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127619116639162653",
+      "created_at": "2026-12-01T04:21:41.000Z",
+      "created_at_bj": "2026-12-01 12:21",
+      "views": 17431,
+      "rate_per_hour": 4167,
+      "basis": "delta",
+      "prev": {
+        "views": 14666,
+        "checked_at": "2026-12-01T13:37:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 17431,
+        "like_count": 66,
+        "reply_count": 9,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 17
+      },
+      "already_pushed": true,
+      "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+      "text_zh": "这个故事最令人印象深刻的部分是，这一切都是用 GPT Instant 完成的。 https://t.co/N7EjC3pa7M",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127550175057248365",
+          "user": "ShakeelHashim",
+          "text": "This @stvnhsieh piece is one of my favorite things we've published on Transformer — read it here: https://t.co/5qB5HmLvYD",
+          "text_zh": "这篇 @stvnhsieh 的文章是我们在 Transformer 上发布过的我最喜欢的作品之一——点这里阅读：https://t.co/5qB5HmLvYD"
+        }
+      ]
+    },
+    {
+      "id": "2127601591977164996",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127601591977164996",
+      "created_at": "2026-12-01T03:12:03.000Z",
+      "created_at_bj": "2026-12-01 11:12",
+      "views": 161776,
+      "rate_per_hour": 49870,
+      "basis": "delta",
+      "prev": {
+        "views": 128682,
+        "checked_at": "2026-12-01T13:37:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 161776,
+        "like_count": 2229,
+        "reply_count": 95,
+        "quote_count": 22,
+        "retweet_count": 50,
+        "bookmark_count": 609
+      },
+      "already_pushed": true,
+      "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+      "text_zh": "我这么干了 18 个月。\n\n后来才意识到，差不多所有人都在做同一件事，而且现在又难又慢的事情，到了 n+1 的时候就会变得又简单又快。\n\n不过还是挺有意思的。 https://t.co/wHWWmXuw57",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127401341572337778",
+          "user": "gabriel1",
+          "text": "agents destroy my sleep\n\nlast thing i do every day is spending 1h making sure my agents will do the right stuff \n\nand first hour of waking i'll wake up excited to poke around in results",
+          "text_zh": "agents 让我睡不好。\n\n每天晚上最后一件事，是花 1 小时确认我的 agents 会把该做的事做对；早上醒来的第一个小时，我又会兴奋地去翻看结果。"
+        }
+      ]
+    },
+    {
+      "id": "2127583478761836574",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127583478761836574",
+      "created_at": "2026-12-01T02:00:04.000Z",
+      "created_at_bj": "2026-12-01 10:00",
+      "views": 27062,
+      "rate_per_hour": 4111,
+      "basis": "delta",
+      "prev": {
+        "views": 24334,
+        "checked_at": "2026-12-01T13:37:41+08:00"
+      },
+      "edit_of": "2127568829987639536",
+      "metrics": {
+        "impression_count": 27062,
+        "like_count": 294,
+        "reply_count": 46,
+        "quote_count": 3,
+        "retweet_count": 18,
+        "bookmark_count": 463
+      },
+      "already_pushed": true,
+      "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+      "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC",
+      "hit": false
+    },
+    {
+      "id": "2127518604203864384",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "created_at": "2026-11-30T21:42:17.000Z",
+      "created_at_bj": "2026-12-01 05:42",
+      "views": 412370,
+      "rate_per_hour": 33367,
+      "basis": "delta",
+      "prev": {
+        "views": 390227,
+        "checked_at": "2026-12-01T13:37:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 412370,
+        "like_count": 5507,
+        "reply_count": 614,
+        "quote_count": 92,
+        "retweet_count": 107,
+        "bookmark_count": 262
+      },
+      "already_pushed": true,
+      "text": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+      "text_zh": "把 Cursor 改名为 Grok Build，这个举动让人摸不着头脑。在我看来，Grok 这个品牌意味着低审查、毫无节制的 NSFW 动漫 Annie，而不是一个严肃的企业级产品。",
+      "hit": false
+    },
+    {
+      "id": "2127508486913482920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127508486913482920",
+      "created_at": "2026-11-30T21:02:05.000Z",
+      "created_at_bj": "2026-12-01 05:02",
+      "views": 3122,
+      "rate_per_hour": 151,
+      "basis": "delta",
+      "prev": {
+        "views": 3022,
+        "checked_at": "2026-12-01T13:37:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 3122,
+        "like_count": 100,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 22
+      },
+      "already_pushed": false,
+      "text": "Daredevil https://t.co/vUSaDGSWz3",
+      "text_zh": "Daredevil（夜魔侠）",
+      "hit": false
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2127639085561102472",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127639085561102472",
+      "created_at": "2026-12-01T05:41:02.000Z",
+      "created_at_bj": "2026-12-01 13:41",
+      "views": 7178,
+      "rate_per_hour": 11810,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 7178,
+        "like_count": 67,
+        "reply_count": 15,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!",
+      "text_zh": "🛡️ 我觉得挺好笑的：围绕我这份 AI spam block list https://t.co/fezByja7sZ 人为组织起来的反击，现在已经完全消失了\n\n垃圾发送者这种人格类型的特点是，他们极其懒\n\n这正是他们要把垃圾回复自动化的全部原因——他们自己才懒得打这些字\n\n他们希望发垃圾内容在时间和金钱上的成本都是 $0，否则对他们来说就不值得再做了\n\n我的 AI spam blocklist 把他们发垃圾的成本，从几乎是 $0（在这里发帖是免费的），提高到了真正要冒整个社交媒体账号被永久毁掉的风险\n\n这是反垃圾技术里的一个常见主题：你必须把发垃圾的成本提高到足够高，让他们觉得不再有利可图！",
+      "hit": true
+    }
+  ],
+  "counts": {
+    "aged_out": [
+      "2127459129140957321",
+      "2127457982065561710"
+    ],
+    "checked": 7,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 3,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "pushed_after": 278,
+    "pushed_before": 277,
+    "snapshots_after": 7,
+    "snapshots_before": 8
+  }
+}
