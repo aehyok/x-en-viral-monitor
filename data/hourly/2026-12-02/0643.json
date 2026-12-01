@@ -1,0 +1,638 @@
+{
+  "run_at": "2026-12-02T06:44:52+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0643",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127838244343791924",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127838244343791924",
+      "created_at": "2026-12-01T18:52:25.000Z",
+      "created_at_bj": "2026-12-02 02:52",
+      "views": 14311,
+      "rate_per_hour": 1251,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13673,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14311,
+        "like_count": 56,
+        "reply_count": 21,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 18
+      },
+      "already_pushed": false,
+      "text": "AI reply here but a good one: \"Engels' pause\" https://t.co/7KbpnQ4nuz https://t.co/hIgoSPykkS",
+      "text_zh": "这是一条 AI 回复，但写得很好：「Engels' pause」 https://t.co/7KbpnQ4nuz https://t.co/hIgoSPykkS",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127833497565827558",
+          "user": "0x_Ellison",
+          "text": "@levelsio the worst stretch of those 80 years even has a name, engels pause. from 1780 to 1840 output per worker in britain rose 46% and real wages only 12%",
+          "text_zh": "@levelsio 那 80 年里最糟糕的一段甚至有个名字，叫 engels pause。从 1780 年到 1840 年，英国每个工人的产出上升了 46%，实际工资却只涨了 12%。"
+        }
+      ]
+    },
+    {
+      "id": "2127832171171946553",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127832171171946553",
+      "created_at": "2026-12-01T18:28:17.000Z",
+      "created_at_bj": "2026-12-02 02:28",
+      "views": 83642,
+      "rate_per_hour": 11835,
+      "basis": "snapshot",
+      "prev": {
+        "views": 77605,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 83642,
+        "like_count": 870,
+        "reply_count": 86,
+        "quote_count": 10,
+        "retweet_count": 33,
+        "bookmark_count": 388
+      },
+      "already_pushed": false,
+      "text": "Same, we're 100% fully in the transition time right now\n\nIndustrial Revolution's transition time took 80 years for society, the economy and the job market to reshape\n\nNow in our time people think it might take 5 to 20 years\n\nThis is definitely the first year I think and it'll be a bumpy ride",
+      "text_zh": "同感，我们现在百分之百正处于转型期\n\n工业革命的转型期花了 80 年，才让社会、经济和就业市场完成重塑\n\n而现在这个时代，人们觉得可能只要 5 到 20 年\n\n我想这绝对是第一年，而且会是一段颠簸的历程",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127778851895877971",
+          "user": "rameerez",
+          "text": "In the past few weeks / months, I’ve heard the following stories:\n\n- “My girlfriend who does UX is jobless and can’t find a single job opening, I’ve been supporting her for months now”\n\n- “That girl from the gym who is a freelance copywriter hasn’t had a gig in months and had to move out because she can’t afford rent now”\n\n- “The company I work for started doing this thing in-house instead of paying a fortune to an agency to do it”\n\n- “My friend who was a software engineer / team lead at this company for 6 years was fired because he was made redundant by AI; in fact the entire company is sinking because of AI”\n\n- “I have to fire most of my employees in the next few weeks because revenue is down and margins are thin”\n\nAll very recent stories, all from different people, in different countries, in different industries\n\nI know it’s all anecdotal etc but I’m starting to see a VERY CLEAR pattern\n\nIt’s obviously clear we’re in the singularity, the world is changing profoundly right this moment, and we’ll all start to hear many many many more stories like this soon",
+          "text_zh": "过去几周/几个月里，我听到了下面这些事：\n\n- “我做 UX 的女朋友现在没有工作，连一个职位空缺都找不到，这几个月都是我在养她”\n\n- “健身房里那个做自由撰稿的女孩已经几个月没接到活了，付不起房租，只好搬走”\n\n- “我任职的公司开始把这件事改成内部做，不再花大价钱请 agency 来做了”\n\n- “我有个朋友在这家公司做软件工程师/团队负责人做了 6 年，因为被 AI 替代而裁掉了；其实整个公司都因为 AI 在往下沉”\n\n- “接下来几周我得解雇大部分员工，因为收入在下降，利润很薄”\n\n这些都是最近发生的事，来自不同的人、不同的国家、不同的行业\n\n我知道这都是 anecdotal（个案），但我开始看到一个非常清晰的模式\n\n很明显，我们正处在 singularity 之中，世界此刻正在深刻地改变，我们很快会听到更多、更多、更多这样的故事"
+        }
+      ]
+    },
+    {
+      "id": "2127793229303288304",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127793229303288304",
+      "created_at": "2026-12-01T15:53:33.000Z",
+      "created_at_bj": "2026-12-01 23:53",
+      "views": 30794,
+      "rate_per_hour": 1511,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30023,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 30794,
+        "like_count": 234,
+        "reply_count": 120,
+        "quote_count": 6,
+        "retweet_count": 5,
+        "bookmark_count": 54
+      },
+      "already_pushed": false,
+      "text": "What's next is that the AI labs remove the human element from the equation (which is us prompting)\n\nAt some point there's no reason to even have us do it when the AGI can come up with endless ideas to build and build it perfectly without our feedback https://t.co/oXhCNngelh",
+      "text_zh": "接下来会发生的是，AI labs 会把方程里的人这一项去掉（也就是我们写 prompt）\n\n到了某个时点，既然 AGI 能自己想出无穷无尽的点子、再完美地做出来，而且不需要我们给反馈，那就再也没有理由让我们来做这件事了 https://t.co/oXhCNngelh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127774184272953679",
+          "user": "Kwebbelkop",
+          "text": "@levelsio First we vibe code the SaaS, then we vibe code the platforms and finally we vibe code the employees. What’s next?",
+          "text_zh": "@levelsio 我们先 vibe code 出 SaaS，然后 vibe code 平台，最后再 vibe code 员工。接下来呢？"
+        }
+      ]
+    },
+    {
+      "id": "2127780455626014983",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127780455626014983",
+      "created_at": "2026-12-01T15:02:47.000Z",
+      "created_at_bj": "2026-12-01 23:02",
+      "views": 112581,
+      "rate_per_hour": 5436,
+      "basis": "snapshot",
+      "prev": {
+        "views": 109808,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 112581,
+        "like_count": 1026,
+        "reply_count": 185,
+        "quote_count": 13,
+        "retweet_count": 14,
+        "bookmark_count": 352
+      },
+      "already_pushed": true,
+      "text": "My gf just asked me \"how can I use Neon\" cause she uses Claude Code\n\nI also didn't have a clue so I checked and Google has their own Claude Code essentially, and it's called Antigravity CLI\n\nYou can use it for free with any Google account but you get lower limits, but it's great to try Google's new model I think!",
+      "text_zh": "我女朋友刚问我「怎么用 Neon」，因为她在用 Claude Code\n\n我也完全没概念，查了一下发现 Google 其实也有自己的 Claude Code，叫做 Antigravity CLI\n\n你可以用任何 Google 账号免费使用，额度会低一些，但我觉得很适合用来试试 Google 的新模型！",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127650743767228648",
+          "user": "dhh",
+          "text": "It's such a relief that Neon is so good.",
+          "text_zh": "Neon 这么好用，真是让人松了一口气。"
+        }
+      ]
+    },
+    {
+      "id": "2127772520753565749",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127772520753565749",
+      "created_at": "2026-12-01T14:31:15.000Z",
+      "created_at_bj": "2026-12-01 22:31",
+      "views": 19923,
+      "rate_per_hour": 692,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19570,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 19923,
+        "like_count": 122,
+        "reply_count": 78,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 32
+      },
+      "already_pushed": true,
+      "text": "Publishing is getting super easy fast though\n\nThese days Claude Code just gives me an artefact URL for whatever I do and they're fully built websites/apps that I can share with a single link https://t.co/fLkWgk5UUd",
+      "text_zh": "发布正在变得超级容易、超级快\n\n现在 Claude Code 不管我做什么，都会给我一个 artefact URL，而且都是完全做好的网站/应用，一个链接就能分享 https://t.co/fLkWgk5UUd",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127767114219995270",
+          "user": "Jorgey_x",
+          "text": "I'm thinking maybe the \"barrier to entry\" for n00bs is the hosting + cost. Publishing something is still slightly too hard/expensive/annoying for most people, even with AI agent. \n\nSo I'm trying to dive into that niche: hosting directly connected to AI agent through MCP. So you can just vibecode/talk directly to it without having to setup any hosting stuff. \n\nAlso most of those websites suck. Nobody wants to bother with shitty UX, readmes, cookie banners and/or ads etc. \n\nThis will only work as long as AI companies don't offer 100% free unlimited hosting, which for now they don't.",
+          "text_zh": "我在想，对小白来说，「入门门槛」可能是托管和成本。即便有 AI agent，发布点东西对大多数人来说还是稍微有点难、有点贵、有点麻烦。\n\n所以我准备扎进这个细分领域：把托管通过 MCP 直接接到 AI agent 上。这样你就可以直接 vibecode/跟它对话，而不用自己去搭任何托管。\n\n而且那些网站大多很糟糕。没人想去折腾糟糕的 UX、readme、cookie 横幅和/或广告之类的。\n\n这只有在 AI 公司不提供 100% 免费、无限量托管的情况下才成立，而目前它们还没有。"
+        }
+      ]
+    },
+    {
+      "id": "2127771779657822494",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127771779657822494",
+      "created_at": "2026-12-01T14:28:19.000Z",
+      "created_at_bj": "2026-12-01 22:28",
+      "views": 120819,
+      "rate_per_hour": 6560,
+      "basis": "snapshot",
+      "prev": {
+        "views": 117473,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 120819,
+        "like_count": 796,
+        "reply_count": 91,
+        "quote_count": 8,
+        "retweet_count": 21,
+        "bookmark_count": 244
+      },
+      "already_pushed": true,
+      "text": "As many know I have been saying this for about a decade too, which 10 years ago was hard because everyone was a big Japan fan (especially Americans)\n\nTo me, visiting Japan every time, I perceived it as very outdated compared to the rest of Asia, very stuck in 1980s/1990s, very old fashioned, very degrowth, very stubborn to modernize\n\nAnd eventually the markets will price you fairly for that and that practically that means your currency crashes and you're suddenly poor\n\nJapan is such a telltale of what will happen to Europe in the next decade I think",
+      "text_zh": "很多人都知道，这件事我也已经说了大约十年了。十年前这么说很难，因为当时所有人都是忠实的 Japan 粉丝（尤其是美国人）\n\n对我来说，每次去 Japan，都觉得它跟亚洲其他地方比非常过时，非常停留在 1980s/1990s，非常老派，非常 degrowth，非常固执地不愿现代化\n\n而市场最终会为此给你一个公允的定价，实际上这意味着你的货币会崩跌，然后你突然就变穷了\n\n我觉得 Japan 很能预示 Europe 未来十年会发生的事",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127770758386418135",
+          "user": "0xPhilH",
+          "text": "People romanticize everything Japanese because of 2-3 generations that grew up on anime waifus. But realistically, every time I have to travel there, it feels like a kinda 80's vision of 2020 . From their stubborn reliance on manual labour, to all the overpropped lore you're supposed to know.",
+          "text_zh": "人们把一切日本的东西都浪漫化了，因为有两三代人是看着动漫 waifu 长大的。但现实是，每次我去那儿，都感觉像是 80 年代想象中的 2020。从他们固执地依赖人工劳动，到那些你理应知道的、被过度渲染的 lore。"
+        }
+      ]
+    },
+    {
+      "id": "2127760940531929461",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127760940531929461",
+      "created_at": "2026-12-01T13:45:14.000Z",
+      "created_at_bj": "2026-12-01 21:45",
+      "views": 105669,
+      "rate_per_hour": 4466,
+      "basis": "snapshot",
+      "prev": {
+        "views": 103391,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 105669,
+        "like_count": 999,
+        "reply_count": 81,
+        "quote_count": 20,
+        "retweet_count": 35,
+        "bookmark_count": 237
+      },
+      "already_pushed": true,
+      "text": "It is!\n\nJapan's currency keeps crashing 📉\n\nJapan is now very cheap and the Japanese are starting to feel poor now: many can't travel internationally anymore or afford products from abroad\n\nIn the last 20 years the JPY has lost 44% in value vs the USD\n\nEurope will have the same prospect if they don't improve, the Euro will eventually crash and suddenly they'll be poor too\n\nThis year it already lost 7% of its value vs the USD\n\nBecause less demand for a region's products means less demand for its currency meaning it drops in value vs the rest of the world",
+      "text_zh": "就是这样！\n\n日本的货币一直在崩跌 📉\n\n现在日本已经非常便宜，日本人也开始觉得自己变穷了：很多人再也无法出国旅行，也买不起国外的产品\n\n过去 20 年，JPY 兑 USD 已经贬值了 44%\n\n如果 Europe 不改善，也会面临同样的前景，Euro 最终也会崩跌，然后他们会突然变穷\n\n今年它兑 USD 已经贬值了 7%\n\n因为对一个地区产品的需求下降，就意味着对其货币的需求下降，于是它相对世界其他地方就会贬值",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127758207397585209",
+          "user": "Jon_McCutchen",
+          "text": "@levelsio wouldn't have thought Japan was any cheaper than most of those other countries in the first quadrant.",
+          "text_zh": "@levelsio 没想到 Japan 会比第一象限里大多数其他国家更便宜。"
+        }
+      ]
+    },
+    {
+      "id": "2127757137992659397",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127757137992659397",
+      "created_at": "2026-12-01T13:30:08.000Z",
+      "created_at_bj": "2026-12-01 21:30",
+      "views": 270806,
+      "rate_per_hour": 4197,
+      "basis": "snapshot",
+      "prev": {
+        "views": 268665,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 270806,
+        "like_count": 1535,
+        "reply_count": 360,
+        "quote_count": 52,
+        "retweet_count": 49,
+        "bookmark_count": 782
+      },
+      "already_pushed": true,
+      "text": "Where is service good and life cheap in 2026? https://t.co/6niKPK7bey",
+      "text_zh": "2026 年，哪里服务好、生活又便宜？ https://t.co/6niKPK7bey",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127744658990408059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127744658990408059",
+      "created_at": "2026-12-01T12:40:32.000Z",
+      "created_at_bj": "2026-12-01 20:40",
+      "views": 56127,
+      "rate_per_hour": 2370,
+      "basis": "snapshot",
+      "prev": {
+        "views": 54918,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 56127,
+        "like_count": 444,
+        "reply_count": 206,
+        "quote_count": 29,
+        "retweet_count": 17,
+        "bookmark_count": 240
+      },
+      "already_pushed": true,
+      "text": "AI agents will quickly realize most platforms-as-a-service, analytics and monitoring SaaS are very very overpriced and usually very very underutilized by their customers\n\nAnd will then suggest cheaper alternatives or self build the same\n\nEither they have to drop their prices or offer something more that AI agents will agree is worth the price",
+      "text_zh": "AI agents 很快就会意识到，大多数 platforms-as-a-service、analytics 和 monitoring SaaS 都非常非常贵，而且通常被客户用得非常非常不充分。\n\n然后它们会建议更便宜的替代方案，或者自己搭建同样的东西。\n\n这些产品要么必须降价，要么得提供更多让 AI agents 认可物有所值的东西。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127730410960658743",
+          "user": "phuctm97",
+          "text": "Vercel, Sentry, Mixpanel, PostHog are the latest SaaS products that are recently removed from my stack.\n\nI wasn't even the one who decided it. My agents were. \n\nThey decided that some custom capabilities are needed to better run the business.\n\nBut these SaaS products either don't have these features or keep them behind an Enterprise (or very expensive) plan, which makes it much cheaper & faster to build their own replacements instead.\n\nAt least 95% of SaaS will go away because of this very reason.",
+          "text_zh": "Vercel、Sentry、Mixpanel、PostHog 是最近从我的技术栈里拿掉的一批 SaaS 产品。\n\n做这个决定的甚至不是我，而是我的 agents。\n\n它们认为，要更好地运转业务，需要一些定制能力。\n\n但这些 SaaS 产品要么没有这些功能，要么把它们放在 Enterprise（或非常昂贵的）方案后面，这样自己做替代品反而更便宜、更快。\n\n至少 95% 的 SaaS 会因为这个原因消失。"
+        }
+      ]
+    },
+    {
+      "id": "2127736646946914662",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127736646946914662",
+      "created_at": "2026-12-01T12:08:42.000Z",
+      "created_at_bj": "2026-12-01 20:08",
+      "views": 33124,
+      "rate_per_hour": 845,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32693,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 33124,
+        "like_count": 219,
+        "reply_count": 67,
+        "quote_count": 3,
+        "retweet_count": 4,
+        "bookmark_count": 39
+      },
+      "already_pushed": true,
+      "text": "Ironically the top spammers aren't from developing countries\n\nThey're from North America, Europe and then South Asia\n\nPer capita, it's definitely not what you expect\n\nThe #1 spammers per capita are from 🇸🇬 Singapore and 🇭🇰 Hong Kong, that can be the small city state effect though\n\nAnd this is origin data from X's \"About this account\" data, so it's quite accurate\n\nSo region blocking won't help here",
+      "text_zh": "讽刺的是，发送垃圾信息最多的人并不是来自发展中国家\n\n他们来自 North America、Europe，然后才是 South Asia\n\n按人均来看，结果绝对不是你以为的那样\n\n人均垃圾信息发送者第 1 名来自 🇸🇬 Singapore 和 🇭🇰 Hong Kong，不过这可能是小城邦效应\n\n而且这是来自 X「About this account」的来源地数据，所以相当准确\n\n所以按地区封锁在这里帮不上忙",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127733934263795770",
+          "user": "funandprofitco",
+          "text": "@levelsio @nano Region/country blocking is the next thing this site needs.",
+          "text_zh": "@levelsio @nano 按地区/国家封锁是这个网站接下来需要的功能。"
+        }
+      ]
+    },
+    {
+      "id": "2127753339056332861",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127753339056332861",
+      "created_at": "2026-12-01T13:15:02.000Z",
+      "created_at_bj": "2026-12-01 21:15",
+      "views": 10079,
+      "rate_per_hour": 1464,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9332,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 10079,
+        "like_count": 89,
+        "reply_count": 54,
+        "quote_count": 2,
+        "retweet_count": 3,
+        "bookmark_count": 3
+      },
+      "already_pushed": true,
+      "text": "10 startups were acquired on TrustMRR last week.\n\nThat’s an all-time high 🤗\n\nI’m working on a new feature to 3x this number by 2027. It’s probably my most ambitious startup to date. I’m excited! https://t.co/Hn4YLamTEj",
+      "text_zh": "上周有 10 家创业公司在 TrustMRR 上被收购。\n\n这是历史新高 🤗\n\n我正在做一个新功能，希望到 2027 年把这个数字提升到 3 倍。这大概是我至今最有野心的创业项目。好兴奋！ https://t.co/Hn4YLamTEj",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127730188205306164",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127730188205306164",
+      "created_at": "2026-12-01T11:43:02.000Z",
+      "created_at_bj": "2026-12-01 19:43",
+      "views": 62336,
+      "rate_per_hour": 1753,
+      "basis": "snapshot",
+      "prev": {
+        "views": 61442,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 62336,
+        "like_count": 610,
+        "reply_count": 144,
+        "quote_count": 7,
+        "retweet_count": 7,
+        "bookmark_count": 81
+      },
+      "already_pushed": true,
+      "text": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two reasons:\n\n1. Longevity benefits: clearing microplastics, helping muscle recovery, etc.\n2. It forces me to meditate: 20 minutes without my phone, just looking at the trees in front.\n\nIt’s a two-person sauna and it cost ~$8,000. My biggest purchase ever!",
+      "text_zh": "我有桑拿房了！\n\n过去 3 年我一直在世界各地旅行、寻找新家，所以我的全部家当都装得进一个行李箱。\n\n自从 2026 年 2 月在 Cyprus 找到了让自己开心的地方，我就可以开始升级生活了 :)\n\n有了迷你家庭健身房之后，我还想要一间桑拿房，原因有两个：\n\n1. 长寿方面的好处：清除微塑料、帮助肌肉恢复，等等。\n2. 它迫使我去冥想：20 分钟不带手机，只是看着眼前的树。\n\n这是一间两人桑拿房，花费大约 ~$8,000。这是我有史以来最大的一笔消费！",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127716325938049532",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2127716325938049532",
+      "created_at": "2026-12-01T10:47:57.000Z",
+      "created_at_bj": "2026-12-01 18:47",
+      "views": 75481,
+      "rate_per_hour": 2841,
+      "basis": "snapshot",
+      "prev": {
+        "views": 74032,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 75481,
+        "like_count": 476,
+        "reply_count": 118,
+        "quote_count": 6,
+        "retweet_count": 16,
+        "bookmark_count": 345
+      },
+      "already_pushed": true,
+      "text": "I said AI killed ShipFast, but I was wrong. \n\nJonathan now earns 5x more with his boilerplate than mine.\n\nHe pivoted to AI-agent first, and I didn’t. \n\nMaybe that’s why many SaaS are dying?\n\nFounders didn’t pivot to the AI craze, but customers did, so the product has become obsolete.\n\nMeanwhile, SaaS who adopted AI are booming, like Postiz by @wickedguro at ~500k MRR.",
+      "text_zh": "我说 AI 杀死了 ShipFast，但我错了。\n\nJonathan 现在用他的 boilerplate 赚的钱是我的 5 倍。\n\n他转向了 AI-agent first，而我没有。\n\n也许这就是很多 SaaS 正在死去的原因？\n\n创始人没有转向这波 AI 热潮，但客户转向了，于是产品就过时了。\n\n与此同时，拥抱了 AI 的 SaaS 正在爆发，比如 @wickedguro 的 Postiz，大约有 ~500k MRR。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127712913544638748",
+          "user": "jonathan_wilke",
+          "text": "I made $6,347 in November 2026.\n\n🚀 https://t.co/vE36Ja717w – $3,184\n🥇 https://t.co/laX4stOuSw – $2,009\n💬 X revenue sharing – $1,097\n🛠️ https://t.co/5Vy6igV4II – $57\n👨‍🍳 https://t.co/nbmA9Mtfh3 – $0\n\nA bit slower than October, but I have a lot of ideas for supastarter and maible. Excited to get back to building in December.",
+          "text_zh": "我在 2026 年 11 月赚了 $6,347。\n\n🚀 https://t.co/vE36Ja717w – $3,184\n🥇 https://t.co/laX4stOuSw – $2,009\n💬 X revenue sharing – $1,097\n🛠️ https://t.co/5Vy6igV4II – $57\n👨‍🍳 https://t.co/nbmA9Mtfh3 – $0\n\n比 10 月稍微慢一点，但我对 supastarter 和 maible 有很多想法。很期待 12 月重新投入开发。"
+        }
+      ]
+    },
+    {
+      "id": "2127761717480329551",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127761717480329551",
+      "created_at": "2026-12-01T13:48:20.000Z",
+      "created_at_bj": "2026-12-01 21:48",
+      "views": 24784,
+      "rate_per_hour": 1129,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24208,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 24784,
+        "like_count": 173,
+        "reply_count": 115,
+        "quote_count": 7,
+        "retweet_count": 10,
+        "bookmark_count": 156
+      },
+      "already_pushed": true,
+      "text": "One of the simplest startup ideas right now is to take a popular closed product and build the open source version. \n\nIt has already worked for Buffer, Calendly and DocuSign.\n\nIf I were starting a SaaS today, I'd go find the one nobody has made yet. https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4",
+      "text_zh": "现在最简单的创业点子之一，就是拿一个流行的闭源产品，做出开源版本。\n\n这对 Buffer、Calendly 和 DocuSign 已经行得通了。\n\n如果我现在要做一个 SaaS，我会去找那个还没人做过开源版的产品。https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127583478761836574",
+          "user": "gregisenberg",
+          "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+          "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC"
+        }
+      ]
+    },
+    {
+      "id": "2127868638975910238",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127868638975910238",
+      "created_at": "2026-12-01T20:53:12.000Z",
+      "created_at_bj": "2026-12-02 04:53",
+      "views": 1116,
+      "rate_per_hour": 227,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1000,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1116,
+        "like_count": 29,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "Goodbye Sir Michael Caine https://t.co/X56y4hWeYz",
+      "text_zh": "再见了，Sir Michael Caine https://t.co/X56y4hWeYz",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127818260188201134",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127818260188201134",
+      "created_at": "2026-12-01T17:33:00.000Z",
+      "created_at_bj": "2026-12-02 01:33",
+      "views": 11442,
+      "rate_per_hour": 3829,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9489,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 11442,
+        "like_count": 485,
+        "reply_count": 6,
+        "quote_count": 3,
+        "retweet_count": 79,
+        "bookmark_count": 91
+      },
+      "already_pushed": false,
+      "text": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+      "text_zh": "Xin chào Vietnam（你好，越南） https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127418508115906943",
+          "user": "egeberkina",
+          "text": "A little piece of Ethiopia https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA",
+          "text_zh": "埃塞俄比亚的一小片 https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA"
+        }
+      ]
+    },
+    {
+      "id": "2127777304881344954",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127777304881344954",
+      "created_at": "2026-12-01T14:50:16.000Z",
+      "created_at_bj": "2026-12-01 22:50",
+      "views": 1566,
+      "rate_per_hour": 143,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1493,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1566,
+        "like_count": 6,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "ok this video model looks way too good for how cheap it is\n\nW1.2 dropped with 2K and it's way better than I expected\n\nit's crazy fast too, took like 80 sec to make a 15 sec clip at 2K\n\nI can't stop making micro dramas with this thing and might actually start a new micro drama channel on Youtube",
+      "text_zh": "好吧，这个视频模型以它的价格来看，效果好得有点过分\n\nW1.2 已经上线 2K，而且比我预想的要好得多\n\n速度也快得离谱，做一段 15 秒的 2K 视频大概只花了 80 秒\n\n我已经停不下来用它拍微短剧了，说不定真会在 Youtube 上开一个新的微短剧频道",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126380451220926918",
+          "user": "VivixLabs_HQ",
+          "text": "Vivix W1.2 is live in 2K.  \n\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K. \nAnd a 15s clip is ready in under 20 seconds.  \n\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.  \n\nTry it yourself → https://t.co/Nv5yY1wlGu",
+          "text_zh": "Vivix W1.2 已上线 2K。\n\n按 $0.015/sec 计算，$15 就能做 100 条 10 秒视频，全部都是 2K。\n而且一段 15 秒的视频不到 20 秒就能生成。\n\n可以看到细微的表情、自然的皮肤质感和织物的精细细节，镜头运动流畅，参考还原度也很高。\n\n自己试试 → https://t.co/Nv5yY1wlGu"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2127832171171946553",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127832171171946553",
+      "created_at": "2026-12-01T18:28:17.000Z",
+      "created_at_bj": "2026-12-02 02:28",
+      "views": 83642,
+      "rate_per_hour": 11835,
+      "basis": "snapshot",
+      "prev": {
+        "views": 77605,
+        "checked_at": "2026-12-02T06:14:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 83642,
+        "like_count": 870,
+        "reply_count": 86,
+        "quote_count": 10,
+        "retweet_count": 33,
+        "bookmark_count": 388
+      },
+      "already_pushed": false,
+      "text": "Same, we're 100% fully in the transition time right now\n\nIndustrial Revolution's transition time took 80 years for society, the economy and the job market to reshape\n\nNow in our time people think it might take 5 to 20 years\n\nThis is definitely the first year I think and it'll be a bumpy ride",
+      "text_zh": "同感，我们现在百分之百正处于转型期\n\n工业革命的转型期花了 80 年，才让社会、经济和就业市场完成重塑\n\n而现在这个时代，人们觉得可能只要 5 到 20 年\n\n我想这绝对是第一年，而且会是一段颠簸的历程",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127778851895877971",
+          "user": "rameerez",
+          "text": "In the past few weeks / months, I’ve heard the following stories:\n\n- “My girlfriend who does UX is jobless and can’t find a single job opening, I’ve been supporting her for months now”\n\n- “That girl from the gym who is a freelance copywriter hasn’t had a gig in months and had to move out because she can’t afford rent now”\n\n- “The company I work for started doing this thing in-house instead of paying a fortune to an agency to do it”\n\n- “My friend who was a software engineer / team lead at this company for 6 years was fired because he was made redundant by AI; in fact the entire company is sinking because of AI”\n\n- “I have to fire most of my employees in the next few weeks because revenue is down and margins are thin”\n\nAll very recent stories, all from different people, in different countries, in different industries\n\nI know it’s all anecdotal etc but I’m starting to see a VERY CLEAR pattern\n\nIt’s obviously clear we’re in the singularity, the world is changing profoundly right this moment, and we’ll all start to hear many many many more stories like this soon",
+          "text_zh": "过去几周/几个月里，我听到了下面这些事：\n\n- “我做 UX 的女朋友现在没有工作，连一个职位空缺都找不到，这几个月都是我在养她”\n\n- “健身房里那个做自由撰稿的女孩已经几个月没接到活了，付不起房租，只好搬走”\n\n- “我任职的公司开始把这件事改成内部做，不再花大价钱请 agency 来做了”\n\n- “我有个朋友在这家公司做软件工程师/团队负责人做了 6 年，因为被 AI 替代而裁掉了；其实整个公司都因为 AI 在往下沉”\n\n- “接下来几周我得解雇大部分员工，因为收入在下降，利润很薄”\n\n这些都是最近发生的事，来自不同的人、不同的国家、不同的行业\n\n我知道这都是 anecdotal（个案），但我开始看到一个非常清晰的模式\n\n很明显，我们正处在 singularity 之中，世界此刻正在深刻地改变，我们很快会听到更多、更多、更多这样的故事"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "aged_out": 0,
+    "checked": 17,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 10,
+      "marclou": 3,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "pushed_after": 294,
+    "pushed_before": 293,
+    "snapshots_after": 17,
+    "snapshots_before": 17
+  }
+}
