@@ -1,0 +1,315 @@
+{
+  "run_at": "2026-12-01T13:37:41+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1336",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127634793219449058",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127634793219449058",
+      "created_at": "2026-12-01T05:23:58.000Z",
+      "created_at_bj": "2026-12-01 13:23",
+      "views": 5404,
+      "rate_per_hour": 23638,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5404,
+        "like_count": 32,
+        "reply_count": 7,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "Guy can't sleep due to his kitchen window shining light into his bedroom, doesn't install blinds and instead ends up in a state of sleep deprivation induced AI psychosis\n\nJust install blinds guys https://t.co/PZDdya2Hdi",
+      "text_zh": "有个家伙因为厨房窗户的光照进卧室而睡不着，不去装窗帘，结果陷入了睡眠剥夺引发的 AI 精神病状态\n\n赶紧去装窗帘吧伙计们 https://t.co/PZDdya2Hdi",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127625279199735838",
+          "user": "zebanderson",
+          "text": "I was pissed at the light that shines into my kitchen next to my bedroom. It makes me have to shut my door or have 10,000 suns stream into my bedroom. The C02 issues for a closed bedroom that @levelsio wrote about this summer also made me hate that I had to close my door. So I have a good reason to be mad at that light.\n\nWith the help of some Youtube therapy videos, so it has to be legit, I have been trying to put labels on when I feel good, bad, or indifferent. It's really hard to find a label for a feeling. I think women are inherently better at this than guys. Maybe it's a practice thing or maybe I'm vibing on the spectrum (trains are legit), but it is genuinely hard to find words for the expression of feelings. Here's what I came up with staring at that damn light outside my kitchen while filling up my water:\n\nContentment, because I had the thought that millions of other people have had a similar thought hating a light that kept them awake.\n\nFrustration (self), because I could literally fix this by putting up a blind. \n\nContentmentx2, that it's a luxury to have to worry about something so small.\n\nWhat this made me appreciate was how hard it is to label things effectively. I've been in this body for a minute, and this is the first time I consciously tried to try to label the things that are in my head every day. \n\nAI has a capability to reason over vast amounts of data and apply meaning to disparate connections. If I thought about it too hard, I could cheapen those emotions to those labels too, but feeling them is palpable. There is a biological being that understands the correct amount of dopamine to release when I feel them. And that's ok. It doesn't diminish what it is or the function of it. \n\nThe human imagination is a beautiful thing. We conceptualize and visualize fictions that are not tied to earthly systems (outside of keeping score). The love I have for my kids is not fiction, it is real, permanent, and even if I know how a movie is made, it doesn't make me love the movie less. \n\nSo we know the mechanistic abilities for how life works, human and soon machine. It doesn't make either any less real when experienced. We will have to think through what this reality means very soon. \n\nData tagging is good, data experiencing is best.",
+          "text_zh": "我很烦那盏照进卧室旁边厨房的灯。要么关上门，要么就有一万个太阳涌进卧室。再加上今年夏天 @levelsio 写过的、卧室关上门会有 C02 问题，这让我更讨厌不得不关门。所以我烦那盏灯，是有充分理由的。\n\n在一些 Youtube 心理疏导视频的帮助下——所以这肯定靠谱——我一直在试着给自己感觉好、感觉糟、或没什么感觉的时候贴上标签。要给一种感觉找到标签真的很难。我觉得女性天生比男性更擅长这件事。也许只是练习的问题，也许我有点频谱上的感觉（火车确实很酷），但要找到表达感受的词，真的很难。下面是我盯着厨房外面那盏该死的灯、一边接水时想到的：\n\n满足，因为我意识到，几百万人大概都曾同样讨厌过一盏让他们睡不着的灯。\n\n懊恼（对自己），因为我其实只要装个窗帘就能解决。\n\n满足×2，因为要为这么小的事烦恼，本身已经是一种奢侈。\n\n这让我体会到，要把事情有效地贴上标签有多难。我在这具身体里已经待了有一阵子了，而这却是我第一次有意识地试着给每天脑子里的东西贴标签。\n\nAI 有能力在海量数据上做推理，并给彼此无关的联系赋予意义。如果我想得太深，也可以把这些情绪廉价地归结为那些标签，但真正去感受它们是实实在在的。有一个生物体明白，当我产生这些感受时该释放多少多巴胺。这没什么问题。它并不会贬低感受本身，也不会削弱它的作用。\n\n人类的想象力是很美的。我们能构思和想象那些并不绑定于尘世系统的虚构（记账除外）。我对孩子们的爱不是虚构，它是真实的、永恒的；就算我知道一部电影是怎么拍出来的，也不会因此少爱那部电影一分。\n\n所以我们已经知道生命如何运作的机制，人类如此，机器也很快会如此。但这并不会让任何一方在被体验时变得不那么真实。我们很快就得认真思考，这种现实意味着什么。\n\n给数据打标签很好，亲身去体验数据才是最好的。"
+        }
+      ]
+    },
+    {
+      "id": "2127619116639162653",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127619116639162653",
+      "created_at": "2026-12-01T04:21:41.000Z",
+      "created_at_bj": "2026-12-01 12:21",
+      "views": 14666,
+      "rate_per_hour": 5108,
+      "basis": "delta",
+      "prev": {
+        "views": 12640,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14666,
+        "like_count": 58,
+        "reply_count": 7,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 16
+      },
+      "already_pushed": true,
+      "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+      "text_zh": "这个故事最令人印象深刻的部分是，这一切都是用 GPT Instant 完成的。 https://t.co/N7EjC3pa7M",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127550175057248365",
+          "user": "ShakeelHashim",
+          "text": "This @stvnhsieh piece is one of my favorite things we've published on Transformer — read it here: https://t.co/5qB5HmLvYD",
+          "text_zh": "这篇 @stvnhsieh 的文章是我们在 Transformer 上发布过的我最喜欢的作品之一——点这里阅读：https://t.co/5qB5HmLvYD"
+        }
+      ]
+    },
+    {
+      "id": "2127601591977164996",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127601591977164996",
+      "created_at": "2026-12-01T03:12:03.000Z",
+      "created_at_bj": "2026-12-01 11:12",
+      "views": 128682,
+      "rate_per_hour": 59302,
+      "basis": "delta",
+      "prev": {
+        "views": 105159,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 128682,
+        "like_count": 1889,
+        "reply_count": 82,
+        "quote_count": 19,
+        "retweet_count": 45,
+        "bookmark_count": 494
+      },
+      "already_pushed": true,
+      "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+      "text_zh": "我这么干了 18 个月。\n\n后来才意识到，差不多所有人都在做同一件事，而且现在又难又慢的事情，到了 n+1 的时候就会变得又简单又快。\n\n不过还是挺有意思的。 https://t.co/wHWWmXuw57",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127401341572337778",
+          "user": "gabriel1",
+          "text": "agents destroy my sleep\n\nlast thing i do every day is spending 1h making sure my agents will do the right stuff \n\nand first hour of waking i'll wake up excited to poke around in results",
+          "text_zh": "agents 让我睡不好。\n\n每天晚上最后一件事，是花 1 小时确认我的 agents 会把该做的事做对；早上醒来的第一个小时，我又会兴奋地去翻看结果。"
+        }
+      ]
+    },
+    {
+      "id": "2127583478761836574",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2127583478761836574",
+      "created_at": "2026-12-01T02:00:04.000Z",
+      "created_at_bj": "2026-12-01 10:00",
+      "views": 24334,
+      "rate_per_hour": 3580,
+      "basis": "delta",
+      "prev": {
+        "views": 22914,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": "2127568829987639536",
+      "metrics": {
+        "impression_count": 24334,
+        "like_count": 267,
+        "reply_count": 42,
+        "quote_count": 2,
+        "retweet_count": 18,
+        "bookmark_count": 410
+      },
+      "already_pushed": true,
+      "text": "Open source is having a SERIOUS moment.\n\nThere are bootstrapped founders giving their code away on GitHub and making over $500K+ a month (Postiz and others).\n\nHow to build open source, get your first stars and turn it into revenue:\n\nhttps://t.co/cy6G9gFHIC https://t.co/wHFY3kjKuD",
+      "text_zh": "开源正在迎来一个非常关键的时刻。\n\n已经有一些靠自己做起来的创始人，把代码免费放到 GitHub 上，每个月却能赚超过 $500K+（Postiz 和其他一些例子）。\n\n如何做开源、拿到第一批 star，并把它变成收入：\n\nhttps://t.co/cy6G9gFHIC",
+      "hit": false
+    },
+    {
+      "id": "2127518604203864384",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "created_at": "2026-11-30T21:42:17.000Z",
+      "created_at_bj": "2026-12-01 05:42",
+      "views": 390227,
+      "rate_per_hour": 36930,
+      "basis": "delta",
+      "prev": {
+        "views": 375578,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 390227,
+        "like_count": 5280,
+        "reply_count": 598,
+        "quote_count": 89,
+        "retweet_count": 101,
+        "bookmark_count": 254
+      },
+      "already_pushed": true,
+      "text": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+      "text_zh": "把 Cursor 改名为 Grok Build，这个举动让人摸不着头脑。在我看来，Grok 这个品牌意味着低审查、毫无节制的 NSFW 动漫 Annie，而不是一个严肃的企业级产品。",
+      "hit": false
+    },
+    {
+      "id": "2127508486913482920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127508486913482920",
+      "created_at": "2026-11-30T21:02:05.000Z",
+      "created_at_bj": "2026-12-01 05:02",
+      "views": 3022,
+      "rate_per_hour": 113,
+      "basis": "delta",
+      "prev": {
+        "views": 2977,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 3022,
+        "like_count": 97,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 22
+      },
+      "already_pushed": false,
+      "text": "Daredevil https://t.co/vUSaDGSWz3",
+      "text_zh": "Daredevil（夜魔侠）",
+      "hit": false
+    },
+    {
+      "id": "2127459129140957321",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127459129140957321",
+      "created_at": "2026-11-30T17:45:57.000Z",
+      "created_at_bj": "2026-12-01 01:45",
+      "views": 71983,
+      "rate_per_hour": 3456,
+      "basis": "delta",
+      "prev": {
+        "views": 70612,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 71983,
+        "like_count": 406,
+        "reply_count": 128,
+        "quote_count": 8,
+        "retweet_count": 1,
+        "bookmark_count": 34
+      },
+      "already_pushed": false,
+      "text": "Emirates from Dubai to Singapore had the most useless WiFi, it didn't work for about 95% of the flight\n\nI don't get why they don't just install Starlink or what's taking them so long to install Starlink\n\nIt's obviously possible cause most Qatar flights already have it? Why does it take until late 2027 if at all to get Starlink installed? That's like 1 plane a day\n\nWhy is Emirates so basic in everything now? It is cost cutting? I really do wanna like Emirates more cause UAE but quality wise Qatar is just light years ahead?",
+      "text_zh": "Emirates 从迪拜飞新加坡的 WiFi 简直没用，大约 95% 的航程都连不上\n\n我不明白他们为什么不直接装 Starlink，或者说装 Starlink 到底还要拖多久\n\n这明明做得到，因为大多数 Qatar 航班已经有了？为什么要拖到 2027 年底才装上 Starlink，甚至不一定能装上？那相当于一天才改一架飞机\n\n为什么 Emirates 现在干什么都这么基本款？是在削减成本吗？我其实很想更喜欢 Emirates，因为是 UAE，但论品质，Qatar 已经领先好几个光年了？",
+      "hit": false
+    },
+    {
+      "id": "2127457982065561710",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127457982065561710",
+      "created_at": "2026-11-30T17:41:23.000Z",
+      "created_at_bj": "2026-12-01 01:41",
+      "views": 2141,
+      "rate_per_hour": 78,
+      "basis": "delta",
+      "prev": {
+        "views": 2110,
+        "checked_at": "2026-12-01T13:13:53+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2141,
+        "like_count": 15,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 10
+      },
+      "already_pushed": false,
+      "text": "Micro dramas are blowing up right now and they're way cheaper to make than you'd think\n\nMade this 15 sec scene in 2K with @VivixLabs_HQ's W1.2 model and it came out better than I expected 👇\n\nhttps://t.co/KLcpNefPFP\n\nSay a creator posts a 20 min episode on Youtube. It could cost as little as ~$35 in AI tools and at 50K views that's roughly $110 in ads (assuming a $2.20 RPM). So ~$75 left per episode.\n\nDo that consistently and it adds up fast.\n\nW1.2's Black Friday / Cyber Monday deal just dropped 2K to $0.015/sec, so $15 gets you 100 x 10 sec clips, all in 2K. That's still 81% cheaper per second than MAGI-2 at 1080p and it's higher res. Worth grabbing some credits while it lasts.",
+      "text_zh": "微短剧现在正在爆发，而且制作成本比你想的便宜得多\n\n我用 @VivixLabs_HQ 的 W1.2 模型做了这段 15 秒、2K 的场景，效果比预期还好 👇\n\nhttps://t.co/KLcpNefPFP\n\n假设一个创作者在 Youtube 上发一集 20 分钟的内容。AI 工具成本可以低到大约 $35，而 5 万播放量大约能带来 $110 广告收入（按 $2.20 RPM 估算）。这样每集大概还能剩 $75。\n\n持续做下去，很快就能积少成多。\n\nW1.2 的 Black Friday / Cyber Monday 优惠刚把 2K 降到 $0.015/秒，所以 $15 就能做 100 条 10 秒的 2K 视频。每秒成本仍比 1080p 的 MAGI-2 便宜 81%，分辨率还更高。趁还在，值得囤一点 credits。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126380451220926918",
+          "user": "VivixLabs_HQ",
+          "text": "Vivix W1.2 is live in 2K.  \n\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K. \nAnd a 15s clip is ready in under 20 seconds.  \n\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.  \n\nTry it yourself → https://t.co/Nv5yY1wlGu",
+          "text_zh": "Vivix W1.2 已上线 2K。\n\n按 $0.015/秒计算，$15 就能做 100 条 10 秒的 2K 视频。\n而且一条 15 秒的片子不到 20 秒就能生成。\n\n能看到细微表情、自然的皮肤纹理和织物细节，镜头运动流畅，参考图还原度高。\n\n自己试试看 → https://t.co/Nv5yY1wlGu"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2127634793219449058",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127634793219449058",
+      "created_at": "2026-12-01T05:23:58.000Z",
+      "created_at_bj": "2026-12-01 13:23",
+      "views": 5404,
+      "rate_per_hour": 23638,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5404,
+        "like_count": 32,
+        "reply_count": 7,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "Guy can't sleep due to his kitchen window shining light into his bedroom, doesn't install blinds and instead ends up in a state of sleep deprivation induced AI psychosis\n\nJust install blinds guys https://t.co/PZDdya2Hdi",
+      "text_zh": "有个家伙因为厨房窗户的光照进卧室而睡不着，不去装窗帘，结果陷入了睡眠剥夺引发的 AI 精神病状态\n\n赶紧去装窗帘吧伙计们 https://t.co/PZDdya2Hdi",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127625279199735838",
+          "user": "zebanderson",
+          "text": "I was pissed at the light that shines into my kitchen next to my bedroom. It makes me have to shut my door or have 10,000 suns stream into my bedroom. The C02 issues for a closed bedroom that @levelsio wrote about this summer also made me hate that I had to close my door. So I have a good reason to be mad at that light.\n\nWith the help of some Youtube therapy videos, so it has to be legit, I have been trying to put labels on when I feel good, bad, or indifferent. It's really hard to find a label for a feeling. I think women are inherently better at this than guys. Maybe it's a practice thing or maybe I'm vibing on the spectrum (trains are legit), but it is genuinely hard to find words for the expression of feelings. Here's what I came up with staring at that damn light outside my kitchen while filling up my water:\n\nContentment, because I had the thought that millions of other people have had a similar thought hating a light that kept them awake.\n\nFrustration (self), because I could literally fix this by putting up a blind. \n\nContentmentx2, that it's a luxury to have to worry about something so small.\n\nWhat this made me appreciate was how hard it is to label things effectively. I've been in this body for a minute, and this is the first time I consciously tried to try to label the things that are in my head every day. \n\nAI has a capability to reason over vast amounts of data and apply meaning to disparate connections. If I thought about it too hard, I could cheapen those emotions to those labels too, but feeling them is palpable. There is a biological being that understands the correct amount of dopamine to release when I feel them. And that's ok. It doesn't diminish what it is or the function of it. \n\nThe human imagination is a beautiful thing. We conceptualize and visualize fictions that are not tied to earthly systems (outside of keeping score). The love I have for my kids is not fiction, it is real, permanent, and even if I know how a movie is made, it doesn't make me love the movie less. \n\nSo we know the mechanistic abilities for how life works, human and soon machine. It doesn't make either any less real when experienced. We will have to think through what this reality means very soon. \n\nData tagging is good, data experiencing is best.",
+          "text_zh": "我很烦那盏照进卧室旁边厨房的灯。要么关上门，要么就有一万个太阳涌进卧室。再加上今年夏天 @levelsio 写过的、卧室关上门会有 C02 问题，这让我更讨厌不得不关门。所以我烦那盏灯，是有充分理由的。\n\n在一些 Youtube 心理疏导视频的帮助下——所以这肯定靠谱——我一直在试着给自己感觉好、感觉糟、或没什么感觉的时候贴上标签。要给一种感觉找到标签真的很难。我觉得女性天生比男性更擅长这件事。也许只是练习的问题，也许我有点频谱上的感觉（火车确实很酷），但要找到表达感受的词，真的很难。下面是我盯着厨房外面那盏该死的灯、一边接水时想到的：\n\n满足，因为我意识到，几百万人大概都曾同样讨厌过一盏让他们睡不着的灯。\n\n懊恼（对自己），因为我其实只要装个窗帘就能解决。\n\n满足×2，因为要为这么小的事烦恼，本身已经是一种奢侈。\n\n这让我体会到，要把事情有效地贴上标签有多难。我在这具身体里已经待了有一阵子了，而这却是我第一次有意识地试着给每天脑子里的东西贴标签。\n\nAI 有能力在海量数据上做推理，并给彼此无关的联系赋予意义。如果我想得太深，也可以把这些情绪廉价地归结为那些标签，但真正去感受它们是实实在在的。有一个生物体明白，当我产生这些感受时该释放多少多巴胺。这没什么问题。它并不会贬低感受本身，也不会削弱它的作用。\n\n人类的想象力是很美的。我们能构思和想象那些并不绑定于尘世系统的虚构（记账除外）。我对孩子们的爱不是虚构，它是真实的、永恒的；就算我知道一部电影是怎么拍出来的，也不会因此少爱那部电影一分。\n\n所以我们已经知道生命如何运作的机制，人类如此，机器也很快会如此。但这并不会让任何一方在被体验时变得不那么真实。我们很快就得认真思考，这种现实意味着什么。\n\n给数据打标签很好，亲身去体验数据才是最好的。"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "aged_out": [
+      "2127453369501425945"
+    ],
+    "checked": 8,
+    "new_hits": 1,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 3,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "pushed_after": 277,
+    "pushed_before": 276,
+    "snapshots_after": 8,
+    "snapshots_before": 8
+  }
+}
