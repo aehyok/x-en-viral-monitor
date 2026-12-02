@@ -1,0 +1,422 @@
+{
+  "run_at": "2026-12-03T06:38:19+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0638",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128235704492994787",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128235704492994787",
+      "created_at": "2026-12-02T21:11:47.000Z",
+      "created_at_bj": "2026-12-03 05:11",
+      "views": 9165,
+      "rate_per_hour": 2180,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8294,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 9165,
+        "like_count": 37,
+        "reply_count": 18,
+        "quote_count": 2,
+        "retweet_count": 4,
+        "bookmark_count": 55
+      },
+      "already_pushed": false,
+      "text": "How to get 1000+ GitHub stars on your open source project https://t.co/9sHxw5X162 https://t.co/LntgV3tRc0",
+      "text_zh": "如何让你的开源项目拿到 1000+ GitHub star https://t.co/9sHxw5X162 https://t.co/LntgV3tRc0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127761717480329551",
+          "user": "gregisenberg",
+          "text": "One of the simplest startup ideas right now is to take a popular closed product and build the open source version. \n\nIt has already worked for Buffer, Calendly and DocuSign.\n\nIf I were starting a SaaS today, I'd go find the one nobody has made yet. https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4",
+          "text_zh": "现在最简单的创业点子之一，就是拿一个流行的闭源产品，做出开源版本。\n\n这对 Buffer、Calendly 和 DocuSign 已经行得通了。\n\n如果我现在要做一个 SaaS，我会去找那个还没人做过开源版的产品。https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4"
+        }
+      ]
+    },
+    {
+      "id": "2128207986464100821",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128207986464100821",
+      "created_at": "2026-12-02T19:21:38.000Z",
+      "created_at_bj": "2026-12-03 03:21",
+      "views": 9581,
+      "rate_per_hour": 1572,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8953,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 9581,
+        "like_count": 66,
+        "reply_count": 22,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 19
+      },
+      "already_pushed": false,
+      "text": "&gt; list your startup on TrustMRR\n&gt; sell for $10,000 two weeks later https://t.co/DidIw1ClSe https://t.co/iv5uvIOaEa",
+      "text_zh": "&gt; 把你的创业项目挂到 TrustMRR 上\n&gt; 两周后就卖了 $10,000 https://t.co/DidIw1ClSe https://t.co/iv5uvIOaEa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128191430531444870",
+          "user": "trust_mrr",
+          "text": "ACQUIRED ✅ 🎉\n\nA mobile app just got acquired on TrustMRR.\n\n💰 Sold for $10K\n🤑 $1.6K revenue last 30 days\n📈 0.5x multiple\n\nIt took 15 days from listing. Huge congrats to the seller @appsbyfinn, the buyer, and the broker @marclou 👏\n\nAcquisition #239 on TrustMRR 🎉 https://t.co/Ae7drZRbKV",
+          "text_zh": "已成交 ✅ 🎉\n\n一款移动应用刚在 TrustMRR 上被收购。\n\n💰 售价 $10K\n🤑 近 30 天收入 $1.6K\n📈 估值倍数 0.5x\n\n从上架到成交只用了 15 天。恭喜卖家 @appsbyfinn、买家，以及经纪人 @marclou 👏\n\n这是 TrustMRR 上的第 239 笔收购 🎉 https://t.co/Ae7drZRbKV"
+        }
+      ]
+    },
+    {
+      "id": "2128179399115558928",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128179399115558928",
+      "created_at": "2026-12-02T17:28:03.000Z",
+      "created_at_bj": "2026-12-03 01:28",
+      "views": 8255,
+      "rate_per_hour": 1700,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7576,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 8255,
+        "like_count": 8,
+        "reply_count": 3,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "every ai video i make looks fire until somebody opens their mouth\n\nso now i do the voice first. this is seed tts 3.0, 80+ emotion tags and the most cost effective tts out there\n\nhe's just an old man telling how he met his wife and somehow i'm emotional over an ai voice\n\ndid 4 of these, the last one's my fav",
+      "text_zh": "我做的每条 AI 视频，在有人开口说话之前看起来都很燃\n\n所以现在我先做配音。这是 seed tts 3.0，有 80 多种情绪标签，也是目前性价比最高的 TTS\n\n不过是一个老头在讲他怎么遇上妻子的故事，我居然被一条 AI 声音打动了\n\n做了 4 条，最后一条是我最喜欢的",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128177313670123864",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128177313670123864",
+      "created_at": "2026-12-02T17:19:45.000Z",
+      "created_at_bj": "2026-12-03 01:19",
+      "views": 34118,
+      "rate_per_hour": 2303,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33198,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 34118,
+        "like_count": 224,
+        "reply_count": 62,
+        "quote_count": 2,
+        "retweet_count": 3,
+        "bookmark_count": 18
+      },
+      "already_pushed": false,
+      "text": "Great but PSA: Dutch people just eat plain stroopwafels, all the mixed ones with chocolate and flavors are made for tourists to sell more, because plain would be too boring\n\nMore important is that you get fresh stroopwafels, they should NOT be rubbery on outside (that means they're old), they should be crispy on outside, then rubbery on the outside (from the sugar syrup)\n\nAlso they shouldn't be too sweet\n\nAnd yes put them on your tea or coffee to melt them\n\nEnjoy 🇳🇱",
+      "text_zh": "很好，但提醒一句：荷兰人只吃原味 stroopwafel，那些加了巧克力和各种口味的混搭款都是做给游客好卖的，因为原味会显得太单调。\n\n更重要的是要买到新鲜的 stroopwafel：外层不应该是橡胶般发韧的（那说明不新鲜了），外层应该是脆的，然后因糖浆而带有韧性。\n\n另外也不应该太甜。\n\n对了，可以把它们放在茶或咖啡上烤化了再吃。\n\n享用 🇳🇱",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128120540435227076",
+          "user": "leebuild01",
+          "text": "@levelsio I got this https://t.co/nzpliAIo3L",
+          "text_zh": "@levelsio 我搞到了这个 https://t.co/nzpliAIo3L"
+        }
+      ]
+    },
+    {
+      "id": "2128136612097704377",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128136612097704377",
+      "created_at": "2026-12-02T14:38:01.000Z",
+      "created_at_bj": "2026-12-02 22:38",
+      "views": 14751,
+      "rate_per_hour": 473,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14562,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14751,
+        "like_count": 135,
+        "reply_count": 66,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 24
+      },
+      "already_pushed": true,
+      "text": "I built a mini app for my sauna:\n\n🌡️ Live temp in my menu bar\n🔥 Start/stop it from my Mac\n🎯 Set the target temp\n⏰ Schedule session\n💡 Light on/off\n🚨 Alerts me if heating cuts out\n📈 Logs every session https://t.co/RKpz9fC4iF https://t.co/HI01aLovYh",
+      "text_zh": "我给自己的桑拿房做了个小应用：\n\n🌡️ 菜单栏实时显示温度\n🔥 能从 Mac 上启动/关闭\n🎯 设定目标温度\n⏰ 预约使用时段\n💡 开关灯光\n🚨 加热中断会提醒我\n📈 记录每一次使用 https://t.co/RKpz9fC4iF https://t.co/HI01aLovYh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127730188205306164",
+          "user": "marclou",
+          "text": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two reasons:\n\n1. Longevity benefits: clearing microplastics, helping muscle recovery, etc.\n2. It forces me to meditate: 20 minutes without my phone, just looking at the trees in front.\n\nIt’s a two-person sauna and it cost ~$8,000. My biggest purchase ever!",
+          "text_zh": "我有桑拿房了！\n\n过去 3 年我一直在全球旅行寻找新家，所以我的全部家当都能装进一个行李箱。\n\n自 2026 年 2 月在塞浦路斯找到让自己开心的地方后，我可以开始升级生活了 :)\n\n有了迷你家庭健身房之后，我想要一个桑拿房，有两个原因：\n\n1. 长寿益处：清除微塑料、帮助肌肉恢复，等等。\n2. 它迫使我冥想：20 分钟不用手机，只是看着面前的树。\n\n这是两人用的桑拿房，花费约 $8,000。这是我有史以来最大的一笔采购！"
+        }
+      ]
+    },
+    {
+      "id": "2128134628313591863",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128134628313591863",
+      "created_at": "2026-12-02T14:30:08.000Z",
+      "created_at_bj": "2026-12-02 22:30",
+      "views": 131378,
+      "rate_per_hour": 6969,
+      "basis": "snapshot",
+      "prev": {
+        "views": 128594,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 131378,
+        "like_count": 4527,
+        "reply_count": 55,
+        "quote_count": 20,
+        "retweet_count": 204,
+        "bookmark_count": 232
+      },
+      "already_pushed": true,
+      "text": "Apple's homepage today https://t.co/TtrlJMWg0H",
+      "text_zh": "今天的 Apple 官网首页 https://t.co/TtrlJMWg0H",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128128042723877170",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128128042723877170",
+      "created_at": "2026-12-02T14:03:58.000Z",
+      "created_at_bj": "2026-12-02 22:03",
+      "views": 532220,
+      "rate_per_hour": 44396,
+      "basis": "snapshot",
+      "prev": {
+        "views": 514484,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 532220,
+        "like_count": 31072,
+        "reply_count": 227,
+        "quote_count": 186,
+        "retweet_count": 4396,
+        "bookmark_count": 7302
+      },
+      "already_pushed": false,
+      "text": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+      "text_zh": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127818260188201134",
+          "user": "egeberkina",
+          "text": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+          "text_zh": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y"
+        }
+      ]
+    },
+    {
+      "id": "2128115473023979590",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128115473023979590",
+      "created_at": "2026-12-02T13:14:01.000Z",
+      "created_at_bj": "2026-12-02 21:14",
+      "views": 18586,
+      "rate_per_hour": 1785,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17873,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 18586,
+        "like_count": 119,
+        "reply_count": 101,
+        "quote_count": 12,
+        "retweet_count": 6,
+        "bookmark_count": 18
+      },
+      "already_pushed": true,
+      "text": "Median 30-day revenue by listed tech for TrustMRR startups:\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\nOnly startups with revenue above $0.\n\n$17.15M revenue combined. https://t.co/N7hPEv69Pa",
+      "text_zh": "TrustMRR 上已列出技术栈、且收入大于 $0 的创业公司，30 天收入中位数：\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\n仅统计收入大于 $0 的创业公司。\n\n合计收入 $17.15M。https://t.co/N7hPEv69Pa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128113029753811185",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128113029753811185",
+      "created_at": "2026-12-02T13:04:19.000Z",
+      "created_at_bj": "2026-12-02 21:04",
+      "views": 27679,
+      "rate_per_hour": 633,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27426,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 27679,
+        "like_count": 131,
+        "reply_count": 52,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 6
+      },
+      "already_pushed": true,
+      "text": "I think I found 🇳🇱 Dutch pepernoten in 🇸🇬 Singapore\n\nAnd apparently they're related and they ALSO eat them for holidays https://t.co/2gsGSTwbs0",
+      "text_zh": "我觉得我在新加坡🇸🇬找到了荷兰🇳🇱的 pepernoten\n\n而且它们显然有渊源，这边过节的时候也会吃这个 https://t.co/2gsGSTwbs0",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128092569896898713",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128092569896898713",
+      "created_at": "2026-12-02T11:43:01.000Z",
+      "created_at_bj": "2026-12-02 19:43",
+      "views": 20548,
+      "rate_per_hour": 653,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20287,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 20548,
+        "like_count": 144,
+        "reply_count": 40,
+        "quote_count": 5,
+        "retweet_count": 6,
+        "bookmark_count": 17
+      },
+      "already_pushed": true,
+      "text": "JUST IN: @joshiii999 just overtook @indexsy to claim the #1 spot in the $150K Hackathon 🥇 https://t.co/Tdpfb0lNDW",
+      "text_zh": "最新消息：@joshiii999 刚刚超越 @indexsy，登上 $150K Hackathon 第 1 名 🥇 https://t.co/Tdpfb0lNDW",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128089261480001550",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128089261480001550",
+      "created_at": "2026-12-02T11:29:52.000Z",
+      "created_at_bj": "2026-12-02 19:29",
+      "views": 4449,
+      "rate_per_hour": 150,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4389,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4449,
+        "like_count": 48,
+        "reply_count": 2,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 9
+      },
+      "already_pushed": false,
+      "text": "More is more, sometimes https://t.co/K6DPNsgHtG https://t.co/Ej8NE0AK6H",
+      "text_zh": "有时候，多就是多 https://t.co/K6DPNsgHtG https://t.co/Ej8NE0AK6H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127702068953481713",
+          "user": "egeberkina",
+          "text": "Porcelain theory\n\n--sref 1378789680 https://t.co/jmDmKZaX2Z",
+          "text_zh": "瓷器理论\n\n--sref 1378789680 https://t.co/jmDmKZaX2Z"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2128128042723877170",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128128042723877170",
+      "created_at": "2026-12-02T14:03:58.000Z",
+      "created_at_bj": "2026-12-02 22:03",
+      "views": 532220,
+      "rate_per_hour": 44396,
+      "basis": "snapshot",
+      "prev": {
+        "views": 514484,
+        "checked_at": "2026-12-03T06:14:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 532220,
+        "like_count": 31072,
+        "reply_count": 227,
+        "quote_count": 186,
+        "retweet_count": 4396,
+        "bookmark_count": 7302
+      },
+      "already_pushed": false,
+      "text": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+      "text_zh": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127818260188201134",
+          "user": "egeberkina",
+          "text": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+          "text_zh": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y"
+        }
+      ]
+    }
+  ],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 11,
+    "new_hits": 1,
+    "snapshots_before": 11,
+    "snapshots_after": 11,
+    "pushed_before": 308,
+    "pushed_after": 309,
+    "hours_since_prev": 0.39949277777777775,
+    "account_counts": {
+      "levelsio": 2,
+      "marclou": 4,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    }
+  }
+}
