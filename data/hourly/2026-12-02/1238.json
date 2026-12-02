@@ -1,0 +1,244 @@
+{
+  "run_at": "2026-12-02T12:38:11+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1238",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127838244343791924",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127838244343791924",
+      "created_at": "2026-12-01T18:52:25.000Z",
+      "created_at_bj": "2026-12-02 02:52",
+      "views": 18748,
+      "rate_per_hour": 874,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18330,
+        "checked_at": "2026-12-02T12:09:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 18748,
+        "like_count": 73,
+        "reply_count": 26,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 25
+      },
+      "already_pushed": false,
+      "text": "AI reply here but a good one: \"Engels' pause\" https://t.co/7KbpnQ4nuz https://t.co/hIgoSPykkS",
+      "text_zh": "这是一条 AI 回复，但写得很好：「Engels' pause」 https://t.co/7KbpnQ4nuz https://t.co/hIgoSPykkS",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127833497565827558",
+          "user": "0x_Ellison",
+          "text": "@levelsio the worst stretch of those 80 years even has a name, engels pause. from 1780 to 1840 output per worker in britain rose 46% and real wages only 12%",
+          "text_zh": "@levelsio 那 80 年里最糟糕的一段甚至有个名字，叫 engels pause。从 1780 年到 1840 年，英国每个工人的产出上升了 46%，实际工资却只涨了 12%。"
+        }
+      ]
+    },
+    {
+      "id": "2127832171171946553",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127832171171946553",
+      "created_at": "2026-12-01T18:28:17.000Z",
+      "created_at_bj": "2026-12-02 02:28",
+      "views": 132286,
+      "rate_per_hour": 7487,
+      "basis": "snapshot",
+      "prev": {
+        "views": 128704,
+        "checked_at": "2026-12-02T12:09:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 132286,
+        "like_count": 1306,
+        "reply_count": 105,
+        "quote_count": 15,
+        "retweet_count": 49,
+        "bookmark_count": 618
+      },
+      "already_pushed": true,
+      "text": "Same, we're 100% fully in the transition time right now\n\nIndustrial Revolution's transition time took 80 years for society, the economy and the job market to reshape\n\nNow in our time people think it might take 5 to 20 years\n\nThis is definitely the first year I think and it'll be a bumpy ride",
+      "text_zh": "同感，我们现在百分之百正处于转型期\n\n工业革命的转型期花了 80 年，才让社会、经济和就业市场完成重塑\n\n而现在这个时代，人们觉得可能只要 5 到 20 年\n\n我想这绝对是第一年，而且会是一段颠簸的历程",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127778851895877971",
+          "user": "rameerez",
+          "text": "In the past few weeks / months, I’ve heard the following stories:\n\n- “My girlfriend who does UX is jobless and can’t find a single job opening, I’ve been supporting her for months now”\n\n- “That girl from the gym who is a freelance copywriter hasn’t had a gig in months and had to move out because she can’t afford rent now”\n\n- “The company I work for started doing this thing in-house instead of paying a fortune to an agency to do it”\n\n- “My friend who was a software engineer / team lead at this company for 6 years was fired because he was made redundant by AI; in fact the entire company is sinking because of AI”\n\n- “I have to fire most of my employees in the next few weeks because revenue is down and margins are thin”\n\nAll very recent stories, all from different people, in different countries, in different industries\n\nI know it’s all anecdotal etc but I’m starting to see a VERY CLEAR pattern\n\nIt’s obviously clear we’re in the singularity, the world is changing profoundly right this moment, and we’ll all start to hear many many many more stories like this soon",
+          "text_zh": "过去几周/几个月里，我听到了下面这些事：\n\n- “我做 UX 的女朋友现在没有工作，连一个职位空缺都找不到，这几个月都是我在养她”\n\n- “健身房里那个做自由撰稿的女孩已经几个月没接到活了，付不起房租，只好搬走”\n\n- “我任职的公司开始把这件事改成内部做，不再花大价钱请 agency 来做了”\n\n- “我有个朋友在这家公司做软件工程师/团队负责人做了 6 年，因为被 AI 替代而裁掉了；其实整个公司都因为 AI 在往下沉”\n\n- “接下来几周我得解雇大部分员工，因为收入在下降，利润很薄”\n\n这些都是最近发生的事，来自不同的人、不同的国家、不同的行业\n\n我知道这都是 anecdotal（个案），但我开始看到一个非常清晰的模式\n\n很明显，我们正处在 singularity 之中，世界此刻正在深刻地改变，我们很快会听到更多、更多、更多这样的故事"
+        }
+      ]
+    },
+    {
+      "id": "2127983650272919662",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127983650272919662",
+      "created_at": "2026-12-02T04:30:12.000Z",
+      "created_at_bj": "2026-12-02 12:30",
+      "views": 3826,
+      "rate_per_hour": 28738,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 3826,
+        "like_count": 12,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
+      "text_zh": "试想一下，如果每家软件厂商都能对独立的兼容性软件行使不受限制的否决权，计算世界会变成什么样子。https://t.co/z0coumfZHl",
+      "hit": true
+    },
+    {
+      "id": "2127976238937784585",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127976238937784585",
+      "created_at": "2026-12-02T04:00:45.000Z",
+      "created_at_bj": "2026-12-02 12:00",
+      "views": 8537,
+      "rate_per_hour": 11369,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3098,
+        "checked_at": "2026-12-02T12:09:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 8537,
+        "like_count": 58,
+        "reply_count": 22,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 3
+      },
+      "already_pushed": true,
+      "text": "I love how codex still talks about \"handwritten code\" 😅",
+      "text_zh": "我超喜欢 Codex 居然还在说「handwritten code」（手写代码）😅",
+      "hit": false
+    },
+    {
+      "id": "2127868638975910238",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127868638975910238",
+      "created_at": "2026-12-01T20:53:12.000Z",
+      "created_at_bj": "2026-12-02 04:53",
+      "views": 2222,
+      "rate_per_hour": 242,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2106,
+        "checked_at": "2026-12-02T12:09:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2222,
+        "like_count": 47,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 4,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "Goodbye Sir Michael Caine https://t.co/X56y4hWeYz",
+      "text_zh": "再见了，Sir Michael Caine https://t.co/X56y4hWeYz",
+      "hit": false
+    },
+    {
+      "id": "2127818260188201134",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127818260188201134",
+      "created_at": "2026-12-01T17:33:00.000Z",
+      "created_at_bj": "2026-12-02 01:33",
+      "views": 54899,
+      "rate_per_hour": 13794,
+      "basis": "snapshot",
+      "prev": {
+        "views": 48300,
+        "checked_at": "2026-12-02T12:09:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 54899,
+        "like_count": 2881,
+        "reply_count": 22,
+        "quote_count": 14,
+        "retweet_count": 524,
+        "bookmark_count": 413
+      },
+      "already_pushed": true,
+      "text": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+      "text_zh": "Xin chào Vietnam（你好，越南） https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127418508115906943",
+          "user": "egeberkina",
+          "text": "A little piece of Ethiopia https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA",
+          "text_zh": "埃塞俄比亚的一小片 https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2127983650272919662",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127983650272919662",
+      "created_at": "2026-12-02T04:30:12.000Z",
+      "created_at_bj": "2026-12-02 12:30",
+      "views": 3826,
+      "rate_per_hour": 28738,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 3826,
+        "like_count": 12,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
+      "text_zh": "试想一下，如果每家软件厂商都能对独立的兼容性软件行使不受限制的否决权，计算世界会变成什么样子。https://t.co/z0coumfZHl",
+      "hit": true
+    }
+  ],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 296,
+    "pushed_after": 297,
+    "hours_since_prev": 0.47841,
+    "account_counts": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 2,
+      "egeberkina": 2,
+      "karpathy": 0
+    }
+  }
+}
