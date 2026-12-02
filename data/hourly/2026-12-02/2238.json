@@ -1,0 +1,493 @@
+{
+  "run_at": "2026-12-02T22:38:16+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2238",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128134628313591863",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128134628313591863",
+      "created_at": "2026-12-02T14:30:08.000Z",
+      "created_at_bj": "2026-12-02 22:30",
+      "views": 4652,
+      "rate_per_hour": 34318,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4652,
+        "like_count": 58,
+        "reply_count": 7,
+        "quote_count": 1,
+        "retweet_count": 4,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "Apple's homepage today https://t.co/TtrlJMWg0H",
+      "text_zh": "今天的 Apple 官网首页 https://t.co/TtrlJMWg0H",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2128128042723877170",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128128042723877170",
+      "created_at": "2026-12-02T14:03:58.000Z",
+      "created_at_bj": "2026-12-02 22:03",
+      "views": 1770,
+      "rate_per_hour": 3034,
+      "basis": "snapshot",
+      "prev": {
+        "views": 445,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1770,
+        "like_count": 54,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 5,
+        "bookmark_count": 9
+      },
+      "already_pushed": false,
+      "text": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+      "text_zh": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127818260188201134",
+          "user": "egeberkina",
+          "text": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+          "text_zh": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y"
+        }
+      ]
+    },
+    {
+      "id": "2128115473023979590",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128115473023979590",
+      "created_at": "2026-12-02T13:14:01.000Z",
+      "created_at_bj": "2026-12-02 21:14",
+      "views": 9096,
+      "rate_per_hour": 2331,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8078,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 9096,
+        "like_count": 60,
+        "reply_count": 56,
+        "quote_count": 5,
+        "retweet_count": 3,
+        "bookmark_count": 9
+      },
+      "already_pushed": true,
+      "text": "Median 30-day revenue by listed tech for TrustMRR startups:\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\nOnly startups with revenue above $0.\n\n$17.15M revenue combined. https://t.co/N7hPEv69Pa",
+      "text_zh": "TrustMRR 上已列出技术栈、且收入大于 $0 的创业公司，30 天收入中位数：\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\n仅统计收入大于 $0 的创业公司。\n\n合计收入 $17.15M。https://t.co/N7hPEv69Pa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128113029753811185",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128113029753811185",
+      "created_at": "2026-12-02T13:04:19.000Z",
+      "created_at_bj": "2026-12-02 21:04",
+      "views": 15712,
+      "rate_per_hour": 3408,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14224,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 15712,
+        "like_count": 81,
+        "reply_count": 37,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 5
+      },
+      "already_pushed": true,
+      "text": "I think I found 🇳🇱 Dutch pepernoten in 🇸🇬 Singapore\n\nAnd apparently they're related and they ALSO eat them for holidays https://t.co/2gsGSTwbs0",
+      "text_zh": "我觉得我在新加坡🇸🇬找到了荷兰🇳🇱的 pepernoten\n\n而且它们显然有渊源，这边过节的时候也会吃这个 https://t.co/2gsGSTwbs0",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128092569896898713",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128092569896898713",
+      "created_at": "2026-12-02T11:43:01.000Z",
+      "created_at_bj": "2026-12-02 19:43",
+      "views": 12971,
+      "rate_per_hour": 2508,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11876,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 12971,
+        "like_count": 104,
+        "reply_count": 35,
+        "quote_count": 1,
+        "retweet_count": 4,
+        "bookmark_count": 10
+      },
+      "already_pushed": true,
+      "text": "JUST IN: @joshiii999 just overtook @indexsy to claim the #1 spot in the $150K Hackathon 🥇 https://t.co/Tdpfb0lNDW",
+      "text_zh": "最新消息：@joshiii999 刚刚超越 @indexsy，登上 $150K Hackathon 第 1 名 🥇 https://t.co/Tdpfb0lNDW",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128089261480001550",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128089261480001550",
+      "created_at": "2026-12-02T11:29:52.000Z",
+      "created_at_bj": "2026-12-02 19:29",
+      "views": 1552,
+      "rate_per_hour": 213,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1459,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1552,
+        "like_count": 19,
+        "reply_count": 2,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "More is more, sometimes https://t.co/K6DPNsgHtG https://t.co/Ej8NE0AK6H",
+      "text_zh": "有时候，多就是多 https://t.co/K6DPNsgHtG https://t.co/Ej8NE0AK6H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127702068953481713",
+          "user": "egeberkina",
+          "text": "Porcelain theory\n\n--sref 1378789680 https://t.co/jmDmKZaX2Z",
+          "text_zh": "瓷器理论\n\n--sref 1378789680 https://t.co/jmDmKZaX2Z"
+        }
+      ]
+    },
+    {
+      "id": "2128065676262957509",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128065676262957509",
+      "created_at": "2026-12-02T09:56:09.000Z",
+      "created_at_bj": "2026-12-02 17:56",
+      "views": 43539,
+      "rate_per_hour": 5306,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41222,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 43539,
+        "like_count": 890,
+        "reply_count": 102,
+        "quote_count": 14,
+        "retweet_count": 60,
+        "bookmark_count": 148
+      },
+      "already_pushed": true,
+      "text": "This is really important too\n\nBy being so fast at essentially outlawing AI in Europe in 2023 with the famous EU AI Act just when it became of extreme geopolitical importance to have AI companies\n\nEU cemented its future position as completely irrelevant and long term possibly very poor\n\nThe replacement of software engineers means money that used to be paid for salaries (including EU salaries) is now spent on AI tokens, but most of that spend will flow to the US (and maybe China), not EU\n\nSo you're talking about a historically significant transfer of wealth from EU to US\n\nFor Americans at least the money stays in the US, as it's spent on American AI companies, which is then taxed and can be redistributed by the US government as welfare or universal basic income (UBI) to support job losses caused by AI\n\nEurope does not have anything to tax, because it doesn't have any significant AI companies, so it won't have the money to support the job losses\n\nOf course this is why the EU keeps fining US tech companies, to try get money from somewhere to fund their budgets\n\nYou can thank the people below",
+      "text_zh": "这一点其实也很重要\n\n欧盟在 2023 年用那部著名的 EU AI Act，几乎是在 AI 公司变得具有极端地缘政治重要性的同一时刻，就以极快的速度在欧洲实质上禁止了 AI\n\n欧盟由此固化了自己未来完全无足轻重、长期来看甚至可能非常贫穷的位置\n\n软件工程师被替代，意味着过去用于支付薪水（包括欧盟境内的薪水）的钱，现在被花在 AI tokens 上，但这些支出大部分会流向美国（也许还有中国），而不是欧盟\n\n所以你面对的，是一场从欧盟到美国的、具有历史意义的财富转移\n\n至少对美国人来说，钱还留在美国——因为它花在了美国的 AI 公司身上，随后会被征税，可以由美国政府以福利或全民基本收入（UBI）的形式再分配，来支撑 AI 造成的失业\n\n欧洲没有可征税的对象，因为它没有什么重要的 AI 公司，所以也没有钱来支撑这些失业\n\n当然，这也是为什么欧盟不断对美国科技公司开罚单，好从别处弄到钱来填补预算\n\n你可以感谢下面这些人",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128044797562614218",
+          "user": "AlesInvests",
+          "text": "@levelsio An often overlooked fact is also that a lot salaries went to people in Europe and all over the world but paying for tokens mostly goes to US only. Basically the entire EU is now sending massive amounts of money to US. That is a massive shift in money flows",
+          "text_zh": "@levelsio 还有一个常被忽视的事实是：过去很多薪水发到了欧洲和世界各地的人手里，但支付 tokens 的钱大多只流向美国。基本上整个欧盟现在都在向美国输送大量资金。这是资金流向的一次巨大转变。"
+        }
+      ]
+    },
+    {
+      "id": "2128062772823183383",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128062772823183383",
+      "created_at": "2026-12-02T09:44:37.000Z",
+      "created_at_bj": "2026-12-02 17:44",
+      "views": 229008,
+      "rate_per_hour": 39749,
+      "basis": "snapshot",
+      "prev": {
+        "views": 211651,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 229008,
+        "like_count": 1426,
+        "reply_count": 360,
+        "quote_count": 33,
+        "retweet_count": 15,
+        "bookmark_count": 409
+      },
+      "already_pushed": true,
+      "text": "Now she is walking around Singapore with her MacBook open to keep Claude Code running\n\nShe is not VPS-pilled yet (that's next) https://t.co/lXSptJ096i https://t.co/EEnRqtnpiD",
+      "text_zh": "现在她正开着 MacBook 在新加坡到处走，好让 Claude Code 继续跑着\n\n她还没 VPS-pilled（那是下一步）https://t.co/lXSptJ096i https://t.co/EEnRqtnpiD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127780455626014983",
+          "user": "levelsio",
+          "text": "My gf just asked me \"how can I use Neon\" cause she uses Claude Code\n\nI also didn't have a clue so I checked and Google has their own Claude Code essentially, and it's called Antigravity CLI\n\nYou can use it for free with any Google account but you get lower limits, but it's great to try Google's new model I think!",
+          "text_zh": "我女朋友刚问我「怎么用 Neon」，因为她在用 Claude Code\n\n我也完全没概念，查了一下发现 Google 其实也有自己的 Claude Code，叫做 Antigravity CLI\n\n你可以用任何 Google 账号免费使用，额度会低一些，但我觉得很适合用来试试 Google 的新模型！"
+        }
+      ]
+    },
+    {
+      "id": "2128007946017910801",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128007946017910801",
+      "created_at": "2026-12-02T06:06:45.000Z",
+      "created_at_bj": "2026-12-02 14:06",
+      "views": 50561,
+      "rate_per_hour": 3149,
+      "basis": "snapshot",
+      "prev": {
+        "views": 49186,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 50561,
+        "like_count": 480,
+        "reply_count": 150,
+        "quote_count": 11,
+        "retweet_count": 17,
+        "bookmark_count": 182
+      },
+      "already_pushed": true,
+      "text": "The theory is that a lot of software spending will instead concentrate to AI and tech companies like Anthropic, OpenAI, Google, Amazon etc. and show up as cost savings for businesses and consumers later\n\nThe money people paid for software used to go to software engineers, and parts of that now go to paying for AI usage tokens which end up at the AI and tech companies\n\nFarming is a good analogy: farming became highly automated, and lost 90%+ of its workforce, and food became cheap, people then spent the money saved on other products and services\n\nWe're still in the first phase, cost savings show up as higher profit margins first (like very lean startups), but then once a competitor starts lowering their prices, you start getting heavy price competition and prices drop\n\nSo TL;DR, many software engineers will lose their income, and part of that money will now instead go to AI and tech companies (and their shareholders)\n\nBut then most of it will show up as cost savings to businesses and consumers later as prices drop (but we're not in that phase yet)",
+      "text_zh": "理论是：大量软件支出会转而集中到 Anthropic、OpenAI、Google、Amazon 等 AI 和科技公司，并在之后以企业与消费者的成本节省的形式体现出来\n\n人们过去为软件支付的钱，会流向软件工程师；现在其中一部分会用来支付 AI 用量 tokens，最终进了这些 AI 和科技公司\n\n农业是一个很好的类比：农业高度自动化后，流失了 90% 以上的劳动力，食品也变得便宜，人们于是把省下来的钱花在了其他产品和服务上\n\n我们仍处在第一阶段，成本节省会先体现为更高的利润率（比如非常精简的创业公司），但一旦有竞争对手开始降价，就会出现激烈的价格竞争，价格随之下跌\n\n所以 TL;DR：很多软件工程师会失去收入，其中一部分钱现在会转而流向 AI 和科技公司（以及它们的股东）\n\n但随后大部分会在价格下跌时，体现为企业与消费者的成本节省（只是我们还没到那个阶段）",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128003211931824331",
+          "user": "bduffez",
+          "text": "one thing i don't understand is where does the money go\n\nok people are paying anthropic but that's not the point. they're not paying anthropic $100k a year\n\nis money concentrated in a few companies that manage to rake all? i don't think so\n\nor simply the size of the market has shrunk so much? like the value of the output of 10k engineers was $1B (each $100k) and now their value is only $100M max (at $10k/year in anthropic tokens each) or $10M ($1k/year)\n\nhowever the output produced is the same, so consumers should get the goods for cheaper, or get more for the same?\n\nbut it's not the case??\nso where is the money from a $1B spend on 10k engineers to a $10M to $100M spend in anthropic tokens?\n\nand i'm just talking about 10k engineers, which is nothing\n\ni don't understand",
+          "text_zh": "有一件事我不理解：钱到底去哪了\n\n好吧，人们确实在向 Anthropic 付钱，但重点不在这儿。他们并没有每年付给 Anthropic 10 万美元\n\n是钱集中到了少数能够通吃的公司手里吗？我觉得不是\n\n还是说市场规模已经大幅收缩了？比如 1 万名工程师的产出价值是 10 亿美元（每人 10 万美元），而现在他们的价值最多只有 1 亿美元（每人每年 1 万美元的 Anthropic tokens），或者 1000 万美元（每人每年 1000 美元）\n\n然而产出是一样的，所以消费者应该能以便宜的价格买到这些商品，或者花同样的钱得到更多？\n\n但事实并非如此？？\n那么，从花 10 亿美元雇 1 万名工程师，变成只花 1000 万到 1 亿美元买 Anthropic tokens，中间少掉的钱去哪了？\n\n而且我只是在说 1 万名工程师，这根本不算什么\n\n我不理解"
+        }
+      ]
+    },
+    {
+      "id": "2128004805549535407",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128004805549535407",
+      "created_at": "2026-12-02T05:54:16.000Z",
+      "created_at_bj": "2026-12-02 13:54",
+      "views": 20860,
+      "rate_per_hour": 737,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20538,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 20860,
+        "like_count": 95,
+        "reply_count": 48,
+        "quote_count": 3,
+        "retweet_count": 2,
+        "bookmark_count": 10
+      },
+      "already_pushed": true,
+      "text": "200+ RSVPs for the 9 December coworking in 🇹🇭 Bangkok! I've only approved 4 yet! Will pump it into Claude and start approving more guests ASAP\n\nhttps://t.co/1r86DRhKhA\n\nCapacity limited so register quick, make sure to add your X or I have no idea who you are https://t.co/BQ9sHwW7US https://t.co/lx6gP4s3kY",
+      "text_zh": "12 月 9 日在 🇹🇭 Bangkok 的 coworking 已经有 200 多份 RSVP 了！我目前只批准了 4 位！马上把名单丢给 Claude，尽快多批准一些来宾\n\nhttps://t.co/1r86DRhKhA\n\n名额有限，请尽快报名，务必填上你的 X 账号，否则我不知道你是谁 https://t.co/BQ9sHwW7US https://t.co/lx6gP4s3kY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126968889397661999",
+          "user": "levelsio",
+          "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+          "text_zh": "🌏 第二场全球 coworking day 在 🇹🇭 Bangkok 开始报名了！\n\n12 月 9 日星期三，我们会一起 cowork、带上电脑、喝 ☕️ 咖啡，聊聊生活和 AGI！\n\n想参加的话，请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/pa59ScwGdm\n\n👋 到时见！\n\nP.S. 我在为场地找赞助，如果你们公司愿意赞助，请告诉我！"
+        }
+      ]
+    },
+    {
+      "id": "2128000557592031665",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128000557592031665",
+      "created_at": "2026-12-02T05:37:23.000Z",
+      "created_at_bj": "2026-12-02 13:37",
+      "views": 54967,
+      "rate_per_hour": 2373,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53931,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 54967,
+        "like_count": 1973,
+        "reply_count": 46,
+        "quote_count": 6,
+        "retweet_count": 58,
+        "bookmark_count": 63
+      },
+      "already_pushed": true,
+      "text": "🙏 RIP Warren Buffet \n\nBeautiful and poetic he dies at Berkshire Hathaway's chart peak\n\nA life well lived https://t.co/cdOYL6ptBv",
+      "text_zh": "🙏 RIP Warren Buffet\n\n既美丽又富有诗意的是，他在 Berkshire Hathaway 的走势图处于巅峰时离世\n\n一生过得很圆满 https://t.co/cdOYL6ptBv",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127986497282580686",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127986497282580686",
+      "created_at": "2026-12-02T04:41:31.000Z",
+      "created_at_bj": "2026-12-02 12:41",
+      "views": 32216,
+      "rate_per_hour": 987,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31785,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 32216,
+        "like_count": 217,
+        "reply_count": 32,
+        "quote_count": 4,
+        "retweet_count": 10,
+        "bookmark_count": 71
+      },
+      "already_pushed": true,
+      "text": "\"Imagine how much more powerful these calls for regulation would be if they came jointly from Anthropic, OpenAI, and Google. This is what I wish the labs were working towards. We can’t afford to spend the next few months playing memetic jiu-jitsu through public essays while the relationships between the labs continue to deteriorate.\" https://t.co/YdPb5T61iH",
+      "text_zh": "「试想一下，如果这些呼吁监管的声音能由 Anthropic、OpenAI 和 Google 联合发出，会有多大的力量。这正是我希望各实验室共同努力的方向。我们负担不起再用几个月时间，通过公开文章玩模因柔术（memetic jiu-jitsu），而实验室之间的关系却持续恶化。」https://t.co/YdPb5T61iH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127983650272919662",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127983650272919662",
+      "created_at": "2026-12-02T04:30:12.000Z",
+      "created_at_bj": "2026-12-02 12:30",
+      "views": 40626,
+      "rate_per_hour": 2155,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39685,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 40626,
+        "like_count": 361,
+        "reply_count": 18,
+        "quote_count": 3,
+        "retweet_count": 29,
+        "bookmark_count": 97
+      },
+      "already_pushed": true,
+      "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
+      "text_zh": "试想一下，如果每家软件厂商都能对独立的兼容性软件行使不受限制的否决权，计算世界会变成什么样子。https://t.co/z0coumfZHl",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2127976238937784585",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127976238937784585",
+      "created_at": "2026-12-02T04:00:45.000Z",
+      "created_at_bj": "2026-12-02 12:00",
+      "views": 52378,
+      "rate_per_hour": 2329,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51361,
+        "checked_at": "2026-12-02T22:12:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 52378,
+        "like_count": 590,
+        "reply_count": 110,
+        "quote_count": 4,
+        "retweet_count": 8,
+        "bookmark_count": 19
+      },
+      "already_pushed": true,
+      "text": "I love how codex still talks about \"handwritten code\" 😅",
+      "text_zh": "我超喜欢 Codex 居然还在说「handwritten code」（手写代码）😅",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2128134628313591863",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128134628313591863",
+      "created_at": "2026-12-02T14:30:08.000Z",
+      "created_at_bj": "2026-12-02 22:30",
+      "views": 4652,
+      "rate_per_hour": 34318,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4652,
+        "like_count": 58,
+        "reply_count": 7,
+        "quote_count": 1,
+        "retweet_count": 4,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "Apple's homepage today https://t.co/TtrlJMWg0H",
+      "text_zh": "今天的 Apple 官网首页 https://t.co/TtrlJMWg0H",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 14,
+    "new_hits": 1,
+    "snapshots_before": 13,
+    "snapshots_after": 14,
+    "pushed_before": 306,
+    "pushed_after": 307,
+    "hours_since_prev": 0.43666666666666665,
+    "account_counts": {
+      "levelsio": 6,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 3,
+      "egeberkina": 2,
+      "karpathy": 0
+    }
+  }
+}
