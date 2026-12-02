@@ -1,0 +1,276 @@
+{
+  "run_at": "2026-12-02T10:36:29+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1035",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2127838244343791924",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127838244343791924",
+      "created_at": "2026-12-01T18:52:25.000Z",
+      "created_at_bj": "2026-12-02 02:52",
+      "views": 17385,
+      "rate_per_hour": 539,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17117,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 17385,
+        "like_count": 69,
+        "reply_count": 26,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 22
+      },
+      "already_pushed": false,
+      "text": "AI reply here but a good one: \"Engels' pause\" https://t.co/7KbpnQ4nuz https://t.co/hIgoSPykkS",
+      "text_zh": "这是一条 AI 回复，但写得很好：「Engels' pause」 https://t.co/7KbpnQ4nuz https://t.co/hIgoSPykkS",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127833497565827558",
+          "user": "0x_Ellison",
+          "text": "@levelsio the worst stretch of those 80 years even has a name, engels pause. from 1780 to 1840 output per worker in britain rose 46% and real wages only 12%",
+          "text_zh": "@levelsio 那 80 年里最糟糕的一段甚至有个名字，叫 engels pause。从 1780 年到 1840 年，英国每个工人的产出上升了 46%，实际工资却只涨了 12%。"
+        }
+      ]
+    },
+    {
+      "id": "2127832171171946553",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127832171171946553",
+      "created_at": "2026-12-01T18:28:17.000Z",
+      "created_at_bj": "2026-12-02 02:28",
+      "views": 116962,
+      "rate_per_hour": 8683,
+      "basis": "snapshot",
+      "prev": {
+        "views": 112647,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 116962,
+        "like_count": 1156,
+        "reply_count": 100,
+        "quote_count": 13,
+        "retweet_count": 41,
+        "bookmark_count": 545
+      },
+      "already_pushed": true,
+      "text": "Same, we're 100% fully in the transition time right now\n\nIndustrial Revolution's transition time took 80 years for society, the economy and the job market to reshape\n\nNow in our time people think it might take 5 to 20 years\n\nThis is definitely the first year I think and it'll be a bumpy ride",
+      "text_zh": "同感，我们现在百分之百正处于转型期\n\n工业革命的转型期花了 80 年，才让社会、经济和就业市场完成重塑\n\n而现在这个时代，人们觉得可能只要 5 到 20 年\n\n我想这绝对是第一年，而且会是一段颠簸的历程",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127778851895877971",
+          "user": "rameerez",
+          "text": "In the past few weeks / months, I’ve heard the following stories:\n\n- “My girlfriend who does UX is jobless and can’t find a single job opening, I’ve been supporting her for months now”\n\n- “That girl from the gym who is a freelance copywriter hasn’t had a gig in months and had to move out because she can’t afford rent now”\n\n- “The company I work for started doing this thing in-house instead of paying a fortune to an agency to do it”\n\n- “My friend who was a software engineer / team lead at this company for 6 years was fired because he was made redundant by AI; in fact the entire company is sinking because of AI”\n\n- “I have to fire most of my employees in the next few weeks because revenue is down and margins are thin”\n\nAll very recent stories, all from different people, in different countries, in different industries\n\nI know it’s all anecdotal etc but I’m starting to see a VERY CLEAR pattern\n\nIt’s obviously clear we’re in the singularity, the world is changing profoundly right this moment, and we’ll all start to hear many many many more stories like this soon",
+          "text_zh": "过去几周/几个月里，我听到了下面这些事：\n\n- “我做 UX 的女朋友现在没有工作，连一个职位空缺都找不到，这几个月都是我在养她”\n\n- “健身房里那个做自由撰稿的女孩已经几个月没接到活了，付不起房租，只好搬走”\n\n- “我任职的公司开始把这件事改成内部做，不再花大价钱请 agency 来做了”\n\n- “我有个朋友在这家公司做软件工程师/团队负责人做了 6 年，因为被 AI 替代而裁掉了；其实整个公司都因为 AI 在往下沉”\n\n- “接下来几周我得解雇大部分员工，因为收入在下降，利润很薄”\n\n这些都是最近发生的事，来自不同的人、不同的国家、不同的行业\n\n我知道这都是 anecdotal（个案），但我开始看到一个非常清晰的模式\n\n很明显，我们正处在 singularity 之中，世界此刻正在深刻地改变，我们很快会听到更多、更多、更多这样的故事"
+        }
+      ]
+    },
+    {
+      "id": "2127793229303288304",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127793229303288304",
+      "created_at": "2026-12-01T15:53:33.000Z",
+      "created_at_bj": "2026-12-01 23:53",
+      "views": 35694,
+      "rate_per_hour": 821,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35286,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 35694,
+        "like_count": 281,
+        "reply_count": 127,
+        "quote_count": 8,
+        "retweet_count": 9,
+        "bookmark_count": 64
+      },
+      "already_pushed": false,
+      "text": "What's next is that the AI labs remove the human element from the equation (which is us prompting)\n\nAt some point there's no reason to even have us do it when the AGI can come up with endless ideas to build and build it perfectly without our feedback https://t.co/oXhCNngelh",
+      "text_zh": "接下来会发生的是，AI labs 会把方程里的人这一项去掉（也就是我们写 prompt）\n\n到了某个时点，既然 AGI 能自己想出无穷无尽的点子、再完美地做出来，而且不需要我们给反馈，那就再也没有理由让我们来做这件事了 https://t.co/oXhCNngelh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127774184272953679",
+          "user": "Kwebbelkop",
+          "text": "@levelsio First we vibe code the SaaS, then we vibe code the platforms and finally we vibe code the employees. What’s next?",
+          "text_zh": "@levelsio 我们先 vibe code 出 SaaS，然后 vibe code 平台，最后再 vibe code 员工。接下来呢？"
+        }
+      ]
+    },
+    {
+      "id": "2127780455626014983",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2127780455626014983",
+      "created_at": "2026-12-01T15:02:47.000Z",
+      "created_at_bj": "2026-12-01 23:02",
+      "views": 128651,
+      "rate_per_hour": 3473,
+      "basis": "snapshot",
+      "prev": {
+        "views": 126925,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 128651,
+        "like_count": 1167,
+        "reply_count": 196,
+        "quote_count": 15,
+        "retweet_count": 15,
+        "bookmark_count": 404
+      },
+      "already_pushed": true,
+      "text": "My gf just asked me \"how can I use Neon\" cause she uses Claude Code\n\nI also didn't have a clue so I checked and Google has their own Claude Code essentially, and it's called Antigravity CLI\n\nYou can use it for free with any Google account but you get lower limits, but it's great to try Google's new model I think!",
+      "text_zh": "我女朋友刚问我「怎么用 Neon」，因为她在用 Claude Code\n\n我也完全没概念，查了一下发现 Google 其实也有自己的 Claude Code，叫做 Antigravity CLI\n\n你可以用任何 Google 账号免费使用，额度会低一些，但我觉得很适合用来试试 Google 的新模型！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127650743767228648",
+          "user": "dhh",
+          "text": "It's such a relief that Neon is so good.",
+          "text_zh": "Neon 这么好用，真是让人松了一口气。"
+        }
+      ]
+    },
+    {
+      "id": "2127868638975910238",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127868638975910238",
+      "created_at": "2026-12-01T20:53:12.000Z",
+      "created_at_bj": "2026-12-02 04:53",
+      "views": 1817,
+      "rate_per_hour": 205,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1715,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1817,
+        "like_count": 39,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 2
+      },
+      "already_pushed": false,
+      "text": "Goodbye Sir Michael Caine https://t.co/X56y4hWeYz",
+      "text_zh": "再见了，Sir Michael Caine https://t.co/X56y4hWeYz",
+      "hit": false
+    },
+    {
+      "id": "2127818260188201134",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127818260188201134",
+      "created_at": "2026-12-01T17:33:00.000Z",
+      "created_at_bj": "2026-12-02 01:33",
+      "views": 33157,
+      "rate_per_hour": 9401,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28485,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 33157,
+        "like_count": 1810,
+        "reply_count": 12,
+        "quote_count": 7,
+        "retweet_count": 328,
+        "bookmark_count": 277
+      },
+      "already_pushed": true,
+      "text": "Xin chào Vietnam https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+      "text_zh": "Xin chào Vietnam（你好，越南） https://t.co/0dQkSKM9xU https://t.co/thu0f7zo0Y",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127418508115906943",
+          "user": "egeberkina",
+          "text": "A little piece of Ethiopia https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA",
+          "text_zh": "埃塞俄比亚的一小片 https://t.co/vmt2XsMQ9M https://t.co/HD1tkywJhA"
+        }
+      ]
+    },
+    {
+      "id": "2127777304881344954",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2127777304881344954",
+      "created_at": "2026-12-01T14:50:16.000Z",
+      "created_at_bj": "2026-12-01 22:50",
+      "views": 2025,
+      "rate_per_hour": 121,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1965,
+        "checked_at": "2026-12-02T10:06:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2025,
+        "like_count": 7,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "ok this video model looks way too good for how cheap it is\n\nW1.2 dropped with 2K and it's way better than I expected\n\nit's crazy fast too, took like 80 sec to make a 15 sec clip at 2K\n\nI can't stop making micro dramas with this thing and might actually start a new micro drama channel on Youtube",
+      "text_zh": "好吧，这个视频模型以它的价格来看，效果好得有点过分\n\nW1.2 已经上线 2K，而且比我预想的要好得多\n\n速度也快得离谱，做一段 15 秒的 2K 视频大概只花了 80 秒\n\n我已经停不下来用它拍微短剧了，说不定真会在 Youtube 上开一个新的微短剧频道",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126380451220926918",
+          "user": "VivixLabs_HQ",
+          "text": "Vivix W1.2 is live in 2K.  \n\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K. \nAnd a 15s clip is ready in under 20 seconds.  \n\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.  \n\nTry it yourself → https://t.co/Nv5yY1wlGu",
+          "text_zh": "Vivix W1.2 已上线 2K。\n\n按 $0.015/sec 计算，$15 就能做 100 条 10 秒视频，全部都是 2K。\n而且一段 15 秒的视频不到 20 秒就能生成。\n\n可以看到细微的表情、自然的皮肤质感和织物的精细细节，镜头运动流畅，参考还原度也很高。\n\n自己试试 → https://t.co/Nv5yY1wlGu"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "dropped_snapshot_ids": [
+    "2127772520753565749",
+    "2127771779657822494"
+  ],
+  "stats": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 9,
+    "snapshots_after": 7,
+    "pushed_before": 295,
+    "pushed_after": 295,
+    "hours_since_prev": 0.49694444444444447,
+    "account_counts": {
+      "levelsio": 4,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    }
+  }
+}
