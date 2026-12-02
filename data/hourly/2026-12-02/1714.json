@@ -1,0 +1,216 @@
+{
+  "run_at": "2026-12-02T17:17:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1714",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128007946017910801",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128007946017910801",
+      "created_at": "2026-12-02T06:06:45.000Z",
+      "created_at_bj": "2026-12-02 14:06",
+      "views": 28273,
+      "rate_per_hour": 5772,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24308,
+        "checked_at": "2026-12-02T16:35:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 28273,
+        "like_count": 263,
+        "reply_count": 103,
+        "quote_count": 6,
+        "retweet_count": 12,
+        "bookmark_count": 102
+      },
+      "already_pushed": true,
+      "text": "The theory is that a lot of software spending will instead concentrate to AI and tech companies like Anthropic, OpenAI, Google, Amazon etc. and show up as cost savings for businesses and consumers later\n\nThe money people paid for software used to go to software engineers, and parts of that now go to paying for AI usage tokens which end up at the AI and tech companies\n\nFarming is a good analogy: farming became highly automated, and lost 90%+ of its workforce, and food became cheap, people then spent the money saved on other products and services\n\nWe're still in the first phase, cost savings show up as higher profit margins first (like very lean startups), but then once a competitor starts lowering their prices, you start getting heavy price competition and prices drop\n\nSo TL;DR, many software engineers will lose their income, and part of that money will now instead go to AI and tech companies (and their shareholders)\n\nBut then most of it will show up as cost savings to businesses and consumers later as prices drop (but we're not in that phase yet)",
+      "text_zh": "理论是：大量软件支出会转而集中到 Anthropic、OpenAI、Google、Amazon 等 AI 和科技公司，并在之后以企业与消费者的成本节省的形式体现出来\n\n人们过去为软件支付的钱，会流向软件工程师；现在其中一部分会用来支付 AI 用量 tokens，最终进了这些 AI 和科技公司\n\n农业是一个很好的类比：农业高度自动化后，流失了 90% 以上的劳动力，食品也变得便宜，人们于是把省下来的钱花在了其他产品和服务上\n\n我们仍处在第一阶段，成本节省会先体现为更高的利润率（比如非常精简的创业公司），但一旦有竞争对手开始降价，就会出现激烈的价格竞争，价格随之下跌\n\n所以 TL;DR：很多软件工程师会失去收入，其中一部分钱现在会转而流向 AI 和科技公司（以及它们的股东）\n\n但随后大部分会在价格下跌时，体现为企业与消费者的成本节省（只是我们还没到那个阶段）",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128003211931824331",
+          "user": "bduffez",
+          "text": "one thing i don't understand is where does the money go\n\nok people are paying anthropic but that's not the point. they're not paying anthropic $100k a year\n\nis money concentrated in a few companies that manage to rake all? i don't think so\n\nor simply the size of the market has shrunk so much? like the value of the output of 10k engineers was $1B (each $100k) and now their value is only $100M max (at $10k/year in anthropic tokens each) or $10M ($1k/year)\n\nhowever the output produced is the same, so consumers should get the goods for cheaper, or get more for the same?\n\nbut it's not the case??\nso where is the money from a $1B spend on 10k engineers to a $10M to $100M spend in anthropic tokens?\n\nand i'm just talking about 10k engineers, which is nothing\n\ni don't understand",
+          "text_zh": "有一件事我不理解：钱到底去哪了\n\n好吧，人们确实在向 Anthropic 付钱，但重点不在这儿。他们并没有每年付给 Anthropic 10 万美元\n\n是钱集中到了少数能够通吃的公司手里吗？我觉得不是\n\n还是说市场规模已经大幅收缩了？比如 1 万名工程师的产出价值是 10 亿美元（每人 10 万美元），而现在他们的价值最多只有 1 亿美元（每人每年 1 万美元的 Anthropic tokens），或者 1000 万美元（每人每年 1000 美元）\n\n然而产出是一样的，所以消费者应该能以便宜的价格买到这些商品，或者花同样的钱得到更多？\n\n但事实并非如此？？\n那么，从花 10 亿美元雇 1 万名工程师，变成只花 1000 万到 1 亿美元买 Anthropic tokens，中间少掉的钱去哪了？\n\n而且我只是在说 1 万名工程师，这根本不算什么\n\n我不理解"
+        }
+      ]
+    },
+    {
+      "id": "2128004805549535407",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128004805549535407",
+      "created_at": "2026-12-02T05:54:16.000Z",
+      "created_at_bj": "2026-12-02 13:54",
+      "views": 15038,
+      "rate_per_hour": 1828,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13782,
+        "checked_at": "2026-12-02T16:35:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 15038,
+        "like_count": 71,
+        "reply_count": 36,
+        "quote_count": 2,
+        "retweet_count": 1,
+        "bookmark_count": 9
+      },
+      "already_pushed": true,
+      "text": "200+ RSVPs for the 9 December coworking in 🇹🇭 Bangkok! I've only approved 4 yet! Will pump it into Claude and start approving more guests ASAP\n\nhttps://t.co/1r86DRhKhA\n\nCapacity limited so register quick, make sure to add your X or I have no idea who you are https://t.co/BQ9sHwW7US https://t.co/lx6gP4s3kY",
+      "text_zh": "12 月 9 日在 🇹🇭 Bangkok 的 coworking 已经有 200 多份 RSVP 了！我目前只批准了 4 位！马上把名单丢给 Claude，尽快多批准一些来宾\n\nhttps://t.co/1r86DRhKhA\n\n名额有限，请尽快报名，务必填上你的 X 账号，否则我不知道你是谁 https://t.co/BQ9sHwW7US https://t.co/lx6gP4s3kY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126968889397661999",
+          "user": "levelsio",
+          "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+          "text_zh": "🌏 第二场全球 coworking day 在 🇹🇭 Bangkok 开始报名了！\n\n12 月 9 日星期三，我们会一起 cowork、带上电脑、喝 ☕️ 咖啡，聊聊生活和 AGI！\n\n想参加的话，请在下面的 Luma 报名，并填上你的 X 用户名，好让我知道谁会来！\n\nhttps://t.co/pa59ScwGdm\n\n👋 到时见！\n\nP.S. 我在为场地找赞助，如果你们公司愿意赞助，请告诉我！"
+        }
+      ]
+    },
+    {
+      "id": "2128000557592031665",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128000557592031665",
+      "created_at": "2026-12-02T05:37:23.000Z",
+      "created_at_bj": "2026-12-02 13:37",
+      "views": 35651,
+      "rate_per_hour": 6057,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31490,
+        "checked_at": "2026-12-02T16:35:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 35651,
+        "like_count": 1337,
+        "reply_count": 38,
+        "quote_count": 5,
+        "retweet_count": 47,
+        "bookmark_count": 41
+      },
+      "already_pushed": true,
+      "text": "🙏 RIP Warren Buffet \n\nBeautiful and poetic he dies at Berkshire Hathaway's chart peak\n\nA life well lived https://t.co/cdOYL6ptBv",
+      "text_zh": "🙏 RIP Warren Buffet\n\n既美丽又富有诗意的是，他在 Berkshire Hathaway 的走势图处于巅峰时离世\n\n一生过得很圆满 https://t.co/cdOYL6ptBv",
+      "hit": true
+    },
+    {
+      "id": "2127986497282580686",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127986497282580686",
+      "created_at": "2026-12-02T04:41:31.000Z",
+      "created_at_bj": "2026-12-02 12:41",
+      "views": 24106,
+      "rate_per_hour": 2463,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22414,
+        "checked_at": "2026-12-02T16:35:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 24106,
+        "like_count": 153,
+        "reply_count": 27,
+        "quote_count": 4,
+        "retweet_count": 5,
+        "bookmark_count": 54
+      },
+      "already_pushed": true,
+      "text": "\"Imagine how much more powerful these calls for regulation would be if they came jointly from Anthropic, OpenAI, and Google. This is what I wish the labs were working towards. We can’t afford to spend the next few months playing memetic jiu-jitsu through public essays while the relationships between the labs continue to deteriorate.\" https://t.co/YdPb5T61iH",
+      "text_zh": "「试想一下，如果这些呼吁监管的声音能由 Anthropic、OpenAI 和 Google 联合发出，会有多大的力量。这正是我希望各实验室共同努力的方向。我们负担不起再用几个月时间，通过公开文章玩模因柔术（memetic jiu-jitsu），而实验室之间的关系却持续恶化。」https://t.co/YdPb5T61iH",
+      "hit": false
+    },
+    {
+      "id": "2127983650272919662",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127983650272919662",
+      "created_at": "2026-12-02T04:30:12.000Z",
+      "created_at_bj": "2026-12-02 12:30",
+      "views": 27374,
+      "rate_per_hour": 3195,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25179,
+        "checked_at": "2026-12-02T16:35:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 27374,
+        "like_count": 233,
+        "reply_count": 15,
+        "quote_count": 2,
+        "retweet_count": 16,
+        "bookmark_count": 63
+      },
+      "already_pushed": true,
+      "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
+      "text_zh": "试想一下，如果每家软件厂商都能对独立的兼容性软件行使不受限制的否决权，计算世界会变成什么样子。https://t.co/z0coumfZHl",
+      "hit": false
+    },
+    {
+      "id": "2127976238937784585",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2127976238937784585",
+      "created_at": "2026-12-02T04:00:45.000Z",
+      "created_at_bj": "2026-12-02 12:00",
+      "views": 35165,
+      "rate_per_hour": 3954,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32449,
+        "checked_at": "2026-12-02T16:35:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 35165,
+        "like_count": 369,
+        "reply_count": 72,
+        "quote_count": 1,
+        "retweet_count": 6,
+        "bookmark_count": 9
+      },
+      "already_pushed": true,
+      "text": "I love how codex still talks about \"handwritten code\" 😅",
+      "text_zh": "我超喜欢 Codex 居然还在说「handwritten code」（手写代码）😅",
+      "hit": false
+    }
+  ],
+  "new_hits": [],
+  "dropped_snapshot_ids": [
+    "2127868638975910238"
+  ],
+  "stats": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 6,
+    "pushed_before": 301,
+    "pushed_after": 301,
+    "hours_since_prev": 0.6869444444444445,
+    "account_counts": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 3,
+      "egeberkina": 0,
+      "karpathy": 0
+    }
+  }
+}
