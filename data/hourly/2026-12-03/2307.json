@@ -1,0 +1,253 @@
+{
+  "run_at": "2026-12-03T23:08:30+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2307",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128485934375301390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128485934375301390",
+      "created_at": "2026-12-03T13:46:06.000Z",
+      "created_at_bj": "2026-12-03 21:46",
+      "views": 14614,
+      "rate_per_hour": 3849,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12855,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14614,
+        "like_count": 81,
+        "reply_count": 22,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 11
+      },
+      "already_pushed": true,
+      "text": "My PHP 🥹🥹🥹 https://t.co/LdcvKmvVEh",
+      "text_zh": "我的 PHP 🥹🥹🥹 https://t.co/LdcvKmvVEh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128115473023979590",
+          "user": "marclou",
+          "text": "Median 30-day revenue by listed tech for TrustMRR startups:\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\nOnly startups with revenue above $0.\n\n$17.15M revenue combined. https://t.co/N7hPEv69Pa",
+          "text_zh": "TrustMRR 上有营收的创业公司，按所列技术统计的 30 天收入中位数：\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\n仅统计收入高于 $0 的创业公司。\n\n合计收入 $17.15M。https://t.co/N7hPEv69Pa"
+        }
+      ]
+    },
+    {
+      "id": "2128485778917650939",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128485778917650939",
+      "created_at": "2026-12-03T13:45:29.000Z",
+      "created_at_bj": "2026-12-03 21:45",
+      "views": 34094,
+      "rate_per_hour": 12581,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28344,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 34094,
+        "like_count": 673,
+        "reply_count": 42,
+        "quote_count": 8,
+        "retweet_count": 23,
+        "bookmark_count": 108
+      },
+      "already_pushed": true,
+      "text": "Tailscale just added post-quantum cryptography to stay safe! https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn",
+      "text_zh": "Tailscale 刚刚加入了抗量子加密，以便更安全！https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128419105510408690",
+          "user": "NilsIRL",
+          "text": "Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://t.co/4zHcGhc3Oe",
+          "text_zh": "今天发布的 Tailscale v1.106.3 新增了对后量子加密（post-quantum cryptography）的支持 https://t.co/4zHcGhc3Oe"
+        }
+      ]
+    },
+    {
+      "id": "2128344296235704742",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128344296235704742",
+      "created_at": "2026-12-03T04:23:17.000Z",
+      "created_at_bj": "2026-12-03 12:23",
+      "views": 71872,
+      "rate_per_hour": 3558,
+      "basis": "snapshot",
+      "prev": {
+        "views": 70246,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 71872,
+        "like_count": 820,
+        "reply_count": 168,
+        "quote_count": 12,
+        "retweet_count": 35,
+        "bookmark_count": 186
+      },
+      "already_pushed": true,
+      "text": "Smartest thing ever to do\n\nAI is completely language ambiguous so why have a PHP framework be tied to one language\n\nIt should be as language ambiguous as AI is\n\nI used to write only PHP and jQuery, now my new sites/apps are often written in TypeScript, Node, Python, Rust and even C!\n\nI've even coded Windows 3.11 and Windows XP apps now\n\nLanguage is mostly irrelevant now as AI will just pick whichever fits a project best",
+      "text_zh": "有史以来最聪明的做法\n\nAI 完全不绑定某一种语言，那为什么 PHP 框架还要被绑在一种语言上？\n\n它应该像 AI 一样对语言保持开放。\n\n我以前只会写 PHP 和 jQuery，现在我的新网站/应用经常用 TypeScript、Node、Python、Rust，甚至 C 来写！\n\n我现在甚至还做过 Windows 3.11 和 Windows XP 的应用\n\n语言如今大多已经无关紧要了，因为 AI 会直接挑最适合项目的那一种",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127835529156719011",
+          "user": "laravel",
+          "text": "Laravel Rust is a new open-source framework from @taylorotwell.\n\nIt has everything you love about Laravel: Models, queues, mail, auth, and more.\n\nAnd it’s really, really fast.\n\n@samwhoo ran the benchmarks: 18× the throughput of Laravel PHP.\n\nRead more → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq",
+          "text_zh": "Laravel Rust 是 @taylorotwell 推出的新开源框架。\n\n它包含你喜欢的 Laravel 的一切：Models、队列、邮件、auth 等等。\n\n而且真的、真的很快。\n\n@samwhoo 跑了基准测试：吞吐量是 Laravel PHP 的 18 倍。\n\n了解更多 → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq"
+        }
+      ]
+    },
+    {
+      "id": "2128479119419875580",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128479119419875580",
+      "created_at": "2026-12-03T13:19:01.000Z",
+      "created_at_bj": "2026-12-03 21:19",
+      "views": 8222,
+      "rate_per_hour": 1405,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7580,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 8222,
+        "like_count": 62,
+        "reply_count": 38,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 17
+      },
+      "already_pushed": true,
+      "text": "I just shipped this to https://t.co/D3PMnJqNa5:\n\n🎬 Videos in issues\n🏷️ Tag & field actions in automations\n✍️ Signup texts in any language\n🔑 API keys for your team\n📮 Name your shared address\n🧹 List cleanup, always on\n📬 Why it wasn't delivered\n📄 GDPR data processing agreement\n🤖 MCP ready for ChatGPT & Claude approval",
+      "text_zh": "我刚刚把这些功能上线到 https://t.co/D3PMnJqNa5：\n\n🎬 期刊（issues）里的视频\n🏷️ 自动化中的 Tag 与 field 操作\n✍️ 任意语言的注册文案\n🔑 团队 API keys\n📮 给共享地址命名\n🧹 列表清理，始终开启\n📬 为什么没有送达\n📄 GDPR 数据处理协议\n🤖 MCP 已就绪，可供 ChatGPT 与 Claude 审批",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128456467594568014",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128456467594568014",
+      "created_at": "2026-12-03T11:49:01.000Z",
+      "created_at_bj": "2026-12-03 19:49",
+      "views": 9535,
+      "rate_per_hour": 1125,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9021,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 9535,
+        "like_count": 125,
+        "reply_count": 54,
+        "quote_count": 3,
+        "retweet_count": 2,
+        "bookmark_count": 9
+      },
+      "already_pushed": true,
+      "text": "Road to $10K MRR for my beehiiv alternative:\n\n🟩🟩🟩🟩⬜️⬜️⬜️⬜️⬜️⬜️ 40%\n\n— Sent from my basement https://t.co/U4ycTCEoT9",
+      "text_zh": "我的 beehiiv 替代产品迈向 $10K MRR 之路：\n\n🟩🟩🟩🟩⬜️⬜️⬜️⬜️⬜️⬜️ 40%\n\n——发自我的地下室 https://t.co/U4ycTCEoT9",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128446432067940691",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128446432067940691",
+      "created_at": "2026-12-03T11:09:08.000Z",
+      "created_at_bj": "2026-12-03 19:09",
+      "views": 20963,
+      "rate_per_hour": 3302,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19454,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 20963,
+        "like_count": 170,
+        "reply_count": 52,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 21
+      },
+      "already_pushed": true,
+      "text": "Me while @bot is doing customer support https://t.co/G6oXlFNJPQ",
+      "text_zh": "当 @bot 在做客户支持时的我 https://t.co/G6oXlFNJPQ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128434197065044377",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128434197065044377",
+      "created_at": "2026-12-03T10:20:31.000Z",
+      "created_at_bj": "2026-12-03 18:20",
+      "views": 1828,
+      "rate_per_hour": 175,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1748,
+        "checked_at": "2026-12-03T22:41:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1828,
+        "like_count": 32,
+        "reply_count": 2,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "liquid light https://t.co/7W905MsTyA",
+      "text_zh": "液态光 https://t.co/7W905MsTyA",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 317,
+    "pushed_after": 317,
+    "hours_since_prev": 0.4570369444444445,
+    "account_counts": {
+      "levelsio": 3,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    }
+  }
+}
