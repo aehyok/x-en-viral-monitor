@@ -1,0 +1,141 @@
+{
+  "run_at": "2026-12-03T18:36:38+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": 1836,
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128344296235704742",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128344296235704742",
+      "created_at": "2026-12-03T04:23:17.000Z",
+      "created_at_bj": "2026-12-03 12:23",
+      "views": 49813,
+      "rate_per_hour": 4466,
+      "basis": "snapshot",
+      "prev": {
+        "views": 47594,
+        "checked_at": "2026-12-03T18:06:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 49813,
+        "like_count": 563,
+        "reply_count": 114,
+        "quote_count": 6,
+        "retweet_count": 21,
+        "bookmark_count": 134
+      },
+      "already_pushed": true,
+      "text": "Smartest thing ever to do\n\nAI is completely language ambiguous so why have a PHP framework be tied to one language\n\nIt should be as language ambiguous as AI is\n\nI used to write only PHP and jQuery, now my new sites/apps are often written in TypeScript, Node, Python, Rust and even C!\n\nI've even coded Windows 3.11 and Windows XP apps now\n\nLanguage is mostly irrelevant now as AI will just pick whichever fits a project best",
+      "text_zh": "有史以来最聪明的做法\n\nAI 完全不绑定某一种语言，那为什么 PHP 框架还要被绑在一种语言上？\n\n它应该像 AI 一样对语言保持开放。\n\n我以前只会写 PHP 和 jQuery，现在我的新网站/应用经常用 TypeScript、Node、Python、Rust，甚至 C 来写！\n\n我现在甚至还做过 Windows 3.11 和 Windows XP 的应用\n\n语言如今大多已经无关紧要了，因为 AI 会直接挑最适合项目的那一种",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127835529156719011",
+          "user": "laravel",
+          "text": "Laravel Rust is a new open-source framework from @taylorotwell.\n\nIt has everything you love about Laravel: Models, queues, mail, auth, and more.\n\nAnd it’s really, really fast.\n\n@samwhoo ran the benchmarks: 18× the throughput of Laravel PHP.\n\nRead more → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq",
+          "text_zh": "Laravel Rust 是 @taylorotwell 推出的新开源框架。\n\n它包含你喜欢的 Laravel 的一切：Models、队列、邮件、auth 等等。\n\n而且真的、真的很快。\n\n@samwhoo 跑了基准测试：吞吐量是 Laravel PHP 的 18 倍。\n\n了解更多 → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq"
+        }
+      ]
+    },
+    {
+      "id": "2128313928493195622",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2128313928493195622",
+      "created_at": "2026-12-03T02:22:37.000Z",
+      "created_at_bj": "2026-12-03 10:22",
+      "views": 45705,
+      "rate_per_hour": 2860,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44284,
+        "checked_at": "2026-12-03T18:06:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 45705,
+        "like_count": 973,
+        "reply_count": 45,
+        "quote_count": 1,
+        "retweet_count": 27,
+        "bookmark_count": 40
+      },
+      "already_pushed": true,
+      "text": "nature is healing https://t.co/NEeBuiy5ni",
+      "text_zh": "自然正在愈合 https://t.co/NEeBuiy5ni",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128274521883054094",
+          "user": "build",
+          "text": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).  \n\nWe are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS",
+          "text_zh": "OpenAI 模型现在将登陆 Grok Build，包括整个 GPT 6 系列模型（Astra、Sol 6.2）。\n\n我们致力于支持多种第三方模型，让你可以自由选择要用哪一个。https://t.co/Aqw4bo6SsS"
+        }
+      ]
+    },
+    {
+      "id": "2128265624392524031",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128265624392524031",
+      "created_at": "2026-12-02T23:10:40.000Z",
+      "created_at_bj": "2026-12-03 07:10",
+      "views": 14092,
+      "rate_per_hour": 380,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13903,
+        "checked_at": "2026-12-03T18:06:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14092,
+        "like_count": 83,
+        "reply_count": 34,
+        "quote_count": 1,
+        "retweet_count": 6,
+        "bookmark_count": 9
+      },
+      "already_pushed": true,
+      "text": "Thank you to everyone who listened to the @startupideaspod in 2026.\n\nSpotify says you watched longer, commented more and shared more than 99% of other shows this year!!\n\nMy plan for you for 2027 is simple, I'm going to find the tactics, workflows, AI tools and startup ideas that are working right now and give them to you BEFORE anyone else does.\n\nI will find the things people gatekeep, and I will give every single one of them to you for 100% free.\n\nAll I ask is you build your ideas because 2027 is yours if you want it. \n\nIt kinda feels like the most chaotic time ever to build anything in AI, but in the chaos lies the chance of a lifetime, and I'd hate for you to watch it from the sidelines.\n\nSo take your wildest idea, point some AI agents at it and see how far you get.\n\nEach time you do that I'm sipping a martini or drinking a coffee cheersing you on.\n\n2027 is yours if you want it.\n\nNow go make me proud.",
+      "text_zh": "感谢 2026 年收听 @startupideaspod 的每一个人。\n\nSpotify 说，你们今年听得更久、评论更多、分享也更多，超过了 99% 的其他节目！！\n\n我为你们准备的 2027 计划很简单：我会去找当下正在奏效的战术、工作流、AI 工具和创业点子，在任何人之前先交给你们。\n\n我会把那些被人 gatekeep 的东西找出来，然后每一个都 100% 免费给你们。\n\n我只希望你们把想法做出来，因为只要你想，2027 就是你的。\n\n现在做任何 AI 相关的事情，大概都是有史以来最混乱的时候，但混乱之中藏着一生难遇的机会，我不愿看到你只在场边看着。\n\n所以拿出你最疯狂的那个想法，把一些 AI agent 用上去，看看能走多远。\n\n每次你这样做，我都在一边啜着马提尼或喝着咖啡，为你干杯加油。\n\n只要你想，2027 就是你的。\n\n现在去让我为你骄傲吧。",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128434197065044377",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128434197065044377",
+      "created_at": "2026-12-03T10:20:31.000Z",
+      "created_at_bj": "2026-12-03 18:20",
+      "views": 422,
+      "rate_per_hour": 1570,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 422,
+        "like_count": 6,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "liquid light https://t.co/7W905MsTyA",
+      "text_zh": "液态光 https://t.co/7W905MsTyA",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": []
+}
