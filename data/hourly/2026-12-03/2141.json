@@ -1,0 +1,241 @@
+{
+  "run_at": "2026-12-03T21:41:42+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": 2141,
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128344296235704742",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128344296235704742",
+      "created_at": "2026-12-03T04:23:17.000Z",
+      "created_at_bj": "2026-12-03 12:23",
+      "views": 66319,
+      "rate_per_hour": 5377,
+      "basis": "snapshot",
+      "prev": {
+        "views": 63361,
+        "checked_at": "2026-12-03T21:08:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 66319,
+        "like_count": 750,
+        "reply_count": 154,
+        "quote_count": 9,
+        "retweet_count": 33,
+        "bookmark_count": 175
+      },
+      "already_pushed": true,
+      "text": "Smartest thing ever to do\n\nAI is completely language ambiguous so why have a PHP framework be tied to one language\n\nIt should be as language ambiguous as AI is\n\nI used to write only PHP and jQuery, now my new sites/apps are often written in TypeScript, Node, Python, Rust and even C!\n\nI've even coded Windows 3.11 and Windows XP apps now\n\nLanguage is mostly irrelevant now as AI will just pick whichever fits a project best",
+      "text_zh": "有史以来最聪明的做法\n\nAI 完全不绑定某一种语言，那为什么 PHP 框架还要被绑在一种语言上？\n\n它应该像 AI 一样对语言保持开放。\n\n我以前只会写 PHP 和 jQuery，现在我的新网站/应用经常用 TypeScript、Node、Python、Rust，甚至 C 来写！\n\n我现在甚至还做过 Windows 3.11 和 Windows XP 的应用\n\n语言如今大多已经无关紧要了，因为 AI 会直接挑最适合项目的那一种",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127835529156719011",
+          "user": "laravel",
+          "text": "Laravel Rust is a new open-source framework from @taylorotwell.\n\nIt has everything you love about Laravel: Models, queues, mail, auth, and more.\n\nAnd it’s really, really fast.\n\n@samwhoo ran the benchmarks: 18× the throughput of Laravel PHP.\n\nRead more → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq",
+          "text_zh": "Laravel Rust 是 @taylorotwell 推出的新开源框架。\n\n它包含你喜欢的 Laravel 的一切：Models、队列、邮件、auth 等等。\n\n而且真的、真的很快。\n\n@samwhoo 跑了基准测试：吞吐量是 Laravel PHP 的 18 倍。\n\n了解更多 → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq"
+        }
+      ]
+    },
+    {
+      "id": "2128479119419875580",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128479119419875580",
+      "created_at": "2026-12-03T13:19:01.000Z",
+      "created_at_bj": "2026-12-03 21:19",
+      "views": 4794,
+      "rate_per_hour": 12675,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4794,
+        "like_count": 41,
+        "reply_count": 24,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 14
+      },
+      "already_pushed": false,
+      "text": "I just shipped this to https://t.co/D3PMnJqNa5:\n\n🎬 Videos in issues\n🏷️ Tag & field actions in automations\n✍️ Signup texts in any language\n🔑 API keys for your team\n📮 Name your shared address\n🧹 List cleanup, always on\n📬 Why it wasn't delivered\n📄 GDPR data processing agreement\n🤖 MCP ready for ChatGPT & Claude approval",
+      "text_zh": "我刚刚把这些功能上线到 https://t.co/D3PMnJqNa5：\n\n🎬 期刊（issues）里的视频\n🏷️ 自动化中的 Tag 与 field 操作\n✍️ 任意语言的注册文案\n🔑 团队 API keys\n📮 给共享地址命名\n🧹 列表清理，始终开启\n📬 为什么没有送达\n📄 GDPR 数据处理协议\n🤖 MCP 已就绪，可供 ChatGPT 与 Claude 审批",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2128456467594568014",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128456467594568014",
+      "created_at": "2026-12-03T11:49:01.000Z",
+      "created_at_bj": "2026-12-03 19:49",
+      "views": 7640,
+      "rate_per_hour": 1948,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6568,
+        "checked_at": "2026-12-03T21:08:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 7640,
+        "like_count": 96,
+        "reply_count": 46,
+        "quote_count": 3,
+        "retweet_count": 2,
+        "bookmark_count": 8
+      },
+      "already_pushed": true,
+      "text": "Road to $10K MRR for my beehiiv alternative:\n\n🟩🟩🟩🟩⬜️⬜️⬜️⬜️⬜️⬜️ 40%\n\n— Sent from my basement https://t.co/U4ycTCEoT9",
+      "text_zh": "我的 beehiiv 替代产品迈向 $10K MRR 之路：\n\n🟩🟩🟩🟩⬜️⬜️⬜️⬜️⬜️⬜️ 40%\n\n——发自我的地下室 https://t.co/U4ycTCEoT9",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128446432067940691",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128446432067940691",
+      "created_at": "2026-12-03T11:09:08.000Z",
+      "created_at_bj": "2026-12-03 19:09",
+      "views": 16288,
+      "rate_per_hour": 3952,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14114,
+        "checked_at": "2026-12-03T21:08:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 16288,
+        "like_count": 148,
+        "reply_count": 44,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 17
+      },
+      "already_pushed": true,
+      "text": "Me while @bot is doing customer support https://t.co/G6oXlFNJPQ",
+      "text_zh": "当 @bot 在做客户支持时的我 https://t.co/G6oXlFNJPQ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128313928493195622",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2128313928493195622",
+      "created_at": "2026-12-03T02:22:37.000Z",
+      "created_at_bj": "2026-12-03 10:22",
+      "views": 54192,
+      "rate_per_hour": 2606,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52758,
+        "checked_at": "2026-12-03T21:08:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 54192,
+        "like_count": 1169,
+        "reply_count": 59,
+        "quote_count": 2,
+        "retweet_count": 32,
+        "bookmark_count": 47
+      },
+      "already_pushed": true,
+      "text": "nature is healing https://t.co/NEeBuiy5ni",
+      "text_zh": "自然正在愈合 https://t.co/NEeBuiy5ni",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128274521883054094",
+          "user": "build",
+          "text": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).  \n\nWe are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS",
+          "text_zh": "OpenAI 模型现在将登陆 Grok Build，包括整个 GPT 6 系列模型（Astra、Sol 6.2）。\n\n我们致力于支持多种第三方模型，让你可以自由选择要用哪一个。https://t.co/Aqw4bo6SsS"
+        }
+      ]
+    },
+    {
+      "id": "2128434197065044377",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128434197065044377",
+      "created_at": "2026-12-03T10:20:31.000Z",
+      "created_at_bj": "2026-12-03 18:20",
+      "views": 1520,
+      "rate_per_hour": 189,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1416,
+        "checked_at": "2026-12-03T21:08:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1520,
+        "like_count": 28,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "liquid light https://t.co/7W905MsTyA",
+      "text_zh": "液态光 https://t.co/7W905MsTyA",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2128479119419875580",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128479119419875580",
+      "created_at": "2026-12-03T13:19:01.000Z",
+      "created_at_bj": "2026-12-03 21:19",
+      "views": 4794,
+      "rate_per_hour": 12675,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4794,
+        "like_count": 41,
+        "reply_count": 24,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 14
+      },
+      "already_pushed": false,
+      "text": "I just shipped this to https://t.co/D3PMnJqNa5:\n\n🎬 Videos in issues\n🏷️ Tag & field actions in automations\n✍️ Signup texts in any language\n🔑 API keys for your team\n📮 Name your shared address\n🧹 List cleanup, always on\n📬 Why it wasn't delivered\n📄 GDPR data processing agreement\n🤖 MCP ready for ChatGPT & Claude approval",
+      "text_zh": "我刚刚把这些功能上线到 https://t.co/D3PMnJqNa5：\n\n🎬 期刊（issues）里的视频\n🏷️ 自动化中的 Tag 与 field 操作\n✍️ 任意语言的注册文案\n🔑 团队 API keys\n📮 给共享地址命名\n🧹 列表清理，始终开启\n📬 为什么没有送达\n📄 GDPR 数据处理协议\n🤖 MCP 已就绪，可供 ChatGPT 与 Claude 审批",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 314,
+    "pushed_after": 315,
+    "hours_since_prev": 0.5501686111111111,
+    "account_counts": {
+      "levelsio": 1,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    }
+  }
+}
