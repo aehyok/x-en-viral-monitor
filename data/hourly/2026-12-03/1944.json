@@ -1,0 +1,187 @@
+{
+  "run_at": "2026-12-03T19:44:05+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": 1944,
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128344296235704742",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128344296235704742",
+      "created_at": "2026-12-03T04:23:17.000Z",
+      "created_at_bj": "2026-12-03 12:23",
+      "views": 55312,
+      "rate_per_hour": 5118,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52064,
+        "checked_at": "2026-12-03T19:06:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 55312,
+        "like_count": 636,
+        "reply_count": 126,
+        "quote_count": 7,
+        "retweet_count": 27,
+        "bookmark_count": 151
+      },
+      "already_pushed": true,
+      "text": "Smartest thing ever to do\n\nAI is completely language ambiguous so why have a PHP framework be tied to one language\n\nIt should be as language ambiguous as AI is\n\nI used to write only PHP and jQuery, now my new sites/apps are often written in TypeScript, Node, Python, Rust and even C!\n\nI've even coded Windows 3.11 and Windows XP apps now\n\nLanguage is mostly irrelevant now as AI will just pick whichever fits a project best",
+      "text_zh": "有史以来最聪明的做法\n\nAI 完全不绑定某一种语言，那为什么 PHP 框架还要被绑在一种语言上？\n\n它应该像 AI 一样对语言保持开放。\n\n我以前只会写 PHP 和 jQuery，现在我的新网站/应用经常用 TypeScript、Node、Python、Rust，甚至 C 来写！\n\n我现在甚至还做过 Windows 3.11 和 Windows XP 的应用\n\n语言如今大多已经无关紧要了，因为 AI 会直接挑最适合项目的那一种",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127835529156719011",
+          "user": "laravel",
+          "text": "Laravel Rust is a new open-source framework from @taylorotwell.\n\nIt has everything you love about Laravel: Models, queues, mail, auth, and more.\n\nAnd it’s really, really fast.\n\n@samwhoo ran the benchmarks: 18× the throughput of Laravel PHP.\n\nRead more → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq",
+          "text_zh": "Laravel Rust 是 @taylorotwell 推出的新开源框架。\n\n它包含你喜欢的 Laravel 的一切：Models、队列、邮件、auth 等等。\n\n而且真的、真的很快。\n\n@samwhoo 跑了基准测试：吞吐量是 Laravel PHP 的 18 倍。\n\n了解更多 → https://t.co/scXyIKhhvt https://t.co/lrqLfBVepq"
+        }
+      ]
+    },
+    {
+      "id": "2128446432067940691",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128446432067940691",
+      "created_at": "2026-12-03T11:09:08.000Z",
+      "created_at_bj": "2026-12-03 19:09",
+      "views": 6333,
+      "rate_per_hour": 10869,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 6333,
+        "like_count": 59,
+        "reply_count": 20,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 9
+      },
+      "already_pushed": false,
+      "text": "Me while @bot is doing customer support https://t.co/G6oXlFNJPQ",
+      "text_zh": "当 @bot 在做客户支持时的我 https://t.co/G6oXlFNJPQ",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2128313928493195622",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2128313928493195622",
+      "created_at": "2026-12-03T02:22:37.000Z",
+      "created_at_bj": "2026-12-03 10:22",
+      "views": 49034,
+      "rate_per_hour": 3002,
+      "basis": "snapshot",
+      "prev": {
+        "views": 47129,
+        "checked_at": "2026-12-03T19:06:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 49034,
+        "like_count": 1043,
+        "reply_count": 51,
+        "quote_count": 1,
+        "retweet_count": 31,
+        "bookmark_count": 42
+      },
+      "already_pushed": true,
+      "text": "nature is healing https://t.co/NEeBuiy5ni",
+      "text_zh": "自然正在愈合 https://t.co/NEeBuiy5ni",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128274521883054094",
+          "user": "build",
+          "text": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).  \n\nWe are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS",
+          "text_zh": "OpenAI 模型现在将登陆 Grok Build，包括整个 GPT 6 系列模型（Astra、Sol 6.2）。\n\n我们致力于支持多种第三方模型，让你可以自由选择要用哪一个。https://t.co/Aqw4bo6SsS"
+        }
+      ]
+    },
+    {
+      "id": "2128434197065044377",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128434197065044377",
+      "created_at": "2026-12-03T10:20:31.000Z",
+      "created_at_bj": "2026-12-03 18:20",
+      "views": 975,
+      "rate_per_hour": 375,
+      "basis": "snapshot",
+      "prev": {
+        "views": 737,
+        "checked_at": "2026-12-03T19:06:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 975,
+        "like_count": 17,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "liquid light https://t.co/7W905MsTyA",
+      "text_zh": "液态光 https://t.co/7W905MsTyA",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2128446432067940691",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128446432067940691",
+      "created_at": "2026-12-03T11:09:08.000Z",
+      "created_at_bj": "2026-12-03 19:09",
+      "views": 6333,
+      "rate_per_hour": 10869,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 6333,
+        "like_count": 59,
+        "reply_count": 20,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 9
+      },
+      "already_pushed": false,
+      "text": "Me while @bot is doing customer support https://t.co/G6oXlFNJPQ",
+      "text_zh": "当 @bot 在做客户支持时的我 https://t.co/G6oXlFNJPQ",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "dropped_snapshot_ids": [
+    "2128265624392524031"
+  ],
+  "stats": {
+    "checked": 4,
+    "new_hits": 1,
+    "snapshots_before": 4,
+    "snapshots_after": 4,
+    "pushed_before": 312,
+    "pushed_after": 313,
+    "hours_since_prev": 0.6346066666666667,
+    "account_counts": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    }
+  }
+}
