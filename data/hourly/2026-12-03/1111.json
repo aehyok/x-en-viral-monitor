@@ -1,0 +1,232 @@
+{
+  "run_at": "2026-12-03T11:11:09+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1111",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128313928493195622",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2128313928493195622",
+      "created_at": "2026-12-03T02:22:37.000Z",
+      "created_at_bj": "2026-12-03 10:22",
+      "views": 12565,
+      "rate_per_hour": 11448,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6243,
+        "checked_at": "2026-12-03T10:38:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 12565,
+        "like_count": 243,
+        "reply_count": 18,
+        "quote_count": 1,
+        "retweet_count": 7,
+        "bookmark_count": 10
+      },
+      "already_pushed": true,
+      "text": "nature is healing https://t.co/NEeBuiy5ni",
+      "text_zh": "自然正在愈合 https://t.co/NEeBuiy5ni",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128274521883054094",
+          "user": "build",
+          "text": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).\n\nWe are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS",
+          "text_zh": "OpenAI 模型现在将登陆 Grok Build，包括整个 GPT 6 系列模型（Astra、Sol 6.2）。\n\n我们致力于支持多种第三方模型，让你可以自由选择要用哪一个。https://t.co/Aqw4bo6SsS"
+        }
+      ]
+    },
+    {
+      "id": "2128265624392524031",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128265624392524031",
+      "created_at": "2026-12-02T23:10:40.000Z",
+      "created_at_bj": "2026-12-03 07:10",
+      "views": 10087,
+      "rate_per_hour": 782,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9655,
+        "checked_at": "2026-12-03T10:38:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 10087,
+        "like_count": 60,
+        "reply_count": 24,
+        "quote_count": 1,
+        "retweet_count": 4,
+        "bookmark_count": 9
+      },
+      "already_pushed": true,
+      "text": "Thank you to everyone who listened to the @startupideaspod in 2026.\n\nSpotify says you watched longer, commented more and shared more than 99% of other shows this year!!\n\nMy plan for you for 2027 is simple, I'm going to find the tactics, workflows, AI tools and startup ideas that are working right now and give them to you BEFORE anyone else does.\n\nI will find the things people gatekeep, and I will give every single one of them to you for 100% free.\n\nAll I ask is you build your ideas because 2027 is yours if you want it. \n\nIt kinda feels like the most chaotic time ever to build anything in AI, but in the chaos lies the chance of a lifetime, and I'd hate for you to watch it from the sidelines.\n\nSo take your wildest idea, point some AI agents at it and see how far you get.\n\nEach time you do that I'm sipping a martini or drinking a coffee cheersing you on.\n\n2027 is yours if you want it.\n\nNow go make me proud.",
+      "text_zh": "感谢 2026 年收听 @startupideaspod 的每一个人。\n\nSpotify 说，你们今年听得更久、评论更多、分享也更多，超过了 99% 的其他节目！！\n\n我为你们准备的 2027 计划很简单：我会去找当下正在奏效的战术、工作流、AI 工具和创业点子，在任何人之前先交给你们。\n\n我会把那些被人 gatekeep 的东西找出来，然后每一个都 100% 免费给你们。\n\n我只希望你们把想法做出来，因为只要你想，2027 就是你的。\n\n现在做任何 AI 相关的事情，大概都是有史以来最混乱的时候，但混乱之中藏着一生难遇的机会，我不愿看到你只在场边看着。\n\n所以拿出你最疯狂的那个想法，把一些 AI agent 用上去，看看能走多远。\n\n每次你这样做，我都在一边啜着马提尼或喝着咖啡，为你干杯加油。\n\n只要你想，2027 就是你的。\n\n现在去让我为你骄傲吧。",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128235704492994787",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128235704492994787",
+      "created_at": "2026-12-02T21:11:47.000Z",
+      "created_at_bj": "2026-12-03 05:11",
+      "views": 13104,
+      "rate_per_hour": 587,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12780,
+        "checked_at": "2026-12-03T10:38:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13104,
+        "like_count": 59,
+        "reply_count": 22,
+        "quote_count": 2,
+        "retweet_count": 5,
+        "bookmark_count": 72
+      },
+      "already_pushed": false,
+      "text": "How to get 1000+ GitHub stars on your open source project https://t.co/9sHxw5X162 https://t.co/LntgV3tRc0",
+      "text_zh": "如何让你的开源项目拿到 1000+ GitHub star https://t.co/9sHxw5X162 https://t.co/LntgV3tRc0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127761717480329551",
+          "user": "gregisenberg",
+          "text": "One of the simplest startup ideas right now is to take a popular closed product and build the open source version. \n\nIt has already worked for Buffer, Calendly and DocuSign.\n\nIf I were starting a SaaS today, I'd go find the one nobody has made yet. https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4",
+          "text_zh": "现在最简单的创业点子之一，就是拿一个流行的闭源产品，做出开源版本。\n\n这对 Buffer、Calendly 和 DocuSign 已经行得通了。\n\n如果我现在要做一个 SaaS，我会去找那个还没人做过开源版的产品。https://t.co/iNGdCXr1Xt https://t.co/9CMnKG94v4"
+        }
+      ]
+    },
+    {
+      "id": "2128207986464100821",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128207986464100821",
+      "created_at": "2026-12-02T19:21:38.000Z",
+      "created_at_bj": "2026-12-03 03:21",
+      "views": 13591,
+      "rate_per_hour": 761,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13171,
+        "checked_at": "2026-12-03T10:38:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13591,
+        "like_count": 87,
+        "reply_count": 25,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 28
+      },
+      "already_pushed": false,
+      "text": "&gt; list your startup on TrustMRR\n&gt; sell for $10,000 two weeks later https://t.co/DidIw1ClSe https://t.co/iv5uvIOaEa",
+      "text_zh": "&gt; 把你的创业项目挂到 TrustMRR 上\n&gt; 两周后就卖了 $10,000 https://t.co/DidIw1ClSe https://t.co/iv5uvIOaEa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128191430531444870",
+          "user": "trust_mrr",
+          "text": "ACQUIRED ✅ 🎉\n\nA mobile app just got acquired on TrustMRR.\n\n💰 Sold for $10K\n🤑 $1.6K revenue last 30 days\n📈 0.5x multiple\n\nIt took 15 days from listing. Huge congrats to the seller @appsbyfinn, the buyer, and the broker @marclou 👏\n\nAcquisition #239 on TrustMRR 🎉 https://t.co/Ae7drZRbKV",
+          "text_zh": "已成交 ✅ 🎉\n\n一款移动应用刚在 TrustMRR 上被收购。\n\n💰 售价 $10K\n🤑 近 30 天收入 $1.6K\n📈 估值倍数 0.5x\n\n从上架到成交只用了 15 天。恭喜卖家 @appsbyfinn、买家，以及经纪人 @marclou 👏\n\n这是 TrustMRR 上的第 239 笔收购 🎉 https://t.co/Ae7drZRbKV"
+        }
+      ]
+    },
+    {
+      "id": "2128179399115558928",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128179399115558928",
+      "created_at": "2026-12-02T17:28:03.000Z",
+      "created_at_bj": "2026-12-03 01:28",
+      "views": 14396,
+      "rate_per_hour": 1228,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13718,
+        "checked_at": "2026-12-03T10:38:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14396,
+        "like_count": 10,
+        "reply_count": 3,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "every ai video i make looks fire until somebody opens their mouth\n\nso now i do the voice first. this is seed tts 3.0, 80+ emotion tags and the most cost effective tts out there\n\nhe's just an old man telling how he met his wife and somehow i'm emotional over an ai voice\n\ndid 4 of these, the last one's my fav",
+      "text_zh": "我做的每条 AI 视频，在有人开口说话之前看起来都很燃\n\n所以现在我先做配音。这是 seed tts 3.0，有 80 多种情绪标签，也是目前性价比最高的 TTS\n\n不过是一个老头在讲他怎么遇上妻子的故事，我居然被一条 AI 声音打动了\n\n做了 4 条，最后一条是我最喜欢的",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128177313670123864",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128177313670123864",
+      "created_at": "2026-12-02T17:19:45.000Z",
+      "created_at_bj": "2026-12-03 01:19",
+      "views": 41177,
+      "rate_per_hour": 1059,
+      "basis": "snapshot",
+      "prev": {
+        "views": 40592,
+        "checked_at": "2026-12-03T10:38:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 41177,
+        "like_count": 263,
+        "reply_count": 66,
+        "quote_count": 3,
+        "retweet_count": 3,
+        "bookmark_count": 23
+      },
+      "already_pushed": false,
+      "text": "Great but PSA: Dutch people just eat plain stroopwafels, all the mixed ones with chocolate and flavors are made for tourists to sell more, because plain would be too boring\n\nMore important is that you get fresh stroopwafels, they should NOT be rubbery on outside (that means they're old), they should be crispy on outside, then rubbery on the outside (from the sugar syrup)\n\nAlso they shouldn't be too sweet\n\nAnd yes put them on your tea or coffee to melt them\n\nEnjoy 🇳🇱",
+      "text_zh": "很好，但提醒一句：荷兰人只吃原味 stroopwafel，那些加了巧克力和各种口味的混搭款都是做给游客好卖的，因为原味会显得太单调。\n\n更重要的是要买到新鲜的 stroopwafel：外层不应该是橡胶般发韧的（那说明不新鲜了），外层应该是脆的，然后再因糖浆而变得有韧性。\n\n另外也不应该太甜。\n\n对了，可以把它们放在茶或咖啡上烤化了再吃。\n\n享用 🇳🇱",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128120540435227076",
+          "user": "leebuild01",
+          "text": "@levelsio I got this https://t.co/nzpliAIo3L",
+          "text_zh": "@levelsio 我搞到了这个 https://t.co/nzpliAIo3L"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 311,
+    "pushed_after": 311,
+    "hours_since_prev": 0.552225,
+    "account_counts": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    }
+  }
+}
