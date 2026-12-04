@@ -1,0 +1,202 @@
+{
+  "run_at": "2026-12-05T07:09:33+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0708",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128839247951970714",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128839247951970714",
+      "created_at": "2026-12-04T13:10:03.000Z",
+      "created_at_bj": "2026-12-04 21:10",
+      "views": 62496,
+      "rate_per_hour": 1969,
+      "basis": "snapshot",
+      "prev": {
+        "views": 61689,
+        "checked_at": "2026-12-05T06:44:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 62496,
+        "like_count": 834,
+        "reply_count": 75,
+        "quote_count": 4,
+        "retweet_count": 13,
+        "bookmark_count": 161
+      },
+      "already_pushed": true,
+      "text": "Which is why most new Boiler Room DJs are hot Instagram models now\n\nBecause being hot is a distribution edge https://t.co/dZxeFaxUgZ",
+      "text_zh": "这就是为什么现在大多数新的 Boiler Room DJ 都是身材火辣的 Instagram 模特\n\n因为好看本身就是一种分发优势 https://t.co/dZxeFaxUgZ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128827004590198892",
+          "user": null,
+          "text": "@levelsio Absolutely. \n\nMusic got here a number of years ago. \n\nOnce anyone could make a track on a laptop, making it stopped being the hardest part and getting someone to listen became as important if not more. \n\nCycles. :)",
+          "text_zh": "@levelsio 完全同意。\n\n音乐行业几年前就走到这一步了。\n\n一旦谁都能在笔记本上做曲子，创作本身就不再是最难的部分，让人听进去变得同样重要，甚至更重要。\n\n周期而已。:)"
+        }
+      ]
+    },
+    {
+      "id": "2128917683353854094",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128917683353854094",
+      "created_at": "2026-12-04T18:21:43.000Z",
+      "created_at_bj": "2026-12-05 02:21",
+      "views": 38013,
+      "rate_per_hour": 5289,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35845,
+        "checked_at": "2026-12-05T06:44:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 38013,
+        "like_count": 148,
+        "reply_count": 79,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 35
+      },
+      "already_pushed": true,
+      "text": "chat, i need to root into my sauna controller to disable the safety sensor because it's faulty.\n\nqwen3.5 refused because it's \"not safe\".\n\nplz send help https://t.co/8mTwOHrWeD",
+      "text_zh": "chat，我需要 root 进桑拿控制器，把那个坏掉的安全传感器关掉。\n\nqwen3.5 拒绝了，理由是「不安全」。\n\n救命 https://t.co/8mTwOHrWeD",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2128852796900339911",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128852796900339911",
+      "created_at": "2026-12-04T14:03:53.000Z",
+      "created_at_bj": "2026-12-04 22:03",
+      "views": 14630,
+      "rate_per_hour": 529,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14413,
+        "checked_at": "2026-12-05T06:44:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14630,
+        "like_count": 93,
+        "reply_count": 50,
+        "quote_count": 7,
+        "retweet_count": 1,
+        "bookmark_count": 20
+      },
+      "already_pushed": true,
+      "text": "How many times TrustMRR was shown on Google generative AI https://t.co/zJmUO55696 https://t.co/bgPl2XDrfT",
+      "text_zh": "TrustMRR 在 Google generative AI 里被展示了多少次 https://t.co/zJmUO55696 https://t.co/bgPl2XDrfT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127757235967201762",
+          "user": null,
+          "text": "Excited with all the new Search Console capabilities 💙 We're announcing AI query groups and impression share, AI Clicks and CTR, Generative AI reporting for platform properties, and Unified overview with property groups 🎉  https://t.co/3TRn8YkrRa https://t.co/IcQlp3hn8o",
+          "text_zh": "为 Search Console 的新能力感到兴奋 💙 我们宣布了 AI 查询分组与展示份额、AI 点击与 CTR、面向平台属性的 Generative AI 报告，以及带属性组的统一总览 🎉  https://t.co/3TRn8YkrRa https://t.co/IcQlp3hn8o"
+        }
+      ]
+    },
+    {
+      "id": "2128879047392322006",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128879047392322006",
+      "created_at": "2026-12-04T15:48:12.000Z",
+      "created_at_bj": "2026-12-04 23:48",
+      "views": 13105,
+      "rate_per_hour": 983,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12702,
+        "checked_at": "2026-12-05T06:44:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13105,
+        "like_count": 384,
+        "reply_count": 4,
+        "quote_count": 2,
+        "retweet_count": 29,
+        "bookmark_count": 77
+      },
+      "already_pushed": false,
+      "text": "Hallo Deutschland https://t.co/uKVNJCl34H https://t.co/cnTdyzyD7O",
+      "text_zh": "Hallo Deutschland https://t.co/uKVNJCl34H https://t.co/cnTdyzyD7O",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128522485671010416",
+          "user": null,
+          "text": "Hala UAE https://t.co/bb0hxSUft2 https://t.co/qnEFSXdzqR",
+          "text_zh": "Hala UAE https://t.co/bb0hxSUft2 https://t.co/qnEFSXdzqR"
+        }
+      ]
+    },
+    {
+      "id": "2128971175728414973",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128971175728414973",
+      "created_at": "2026-12-04T21:54:17.000Z",
+      "created_at_bj": "2026-12-05 05:54",
+      "views": 1172,
+      "rate_per_hour": 554,
+      "basis": "snapshot",
+      "prev": {
+        "views": 945,
+        "checked_at": "2026-12-05T06:44:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1172,
+        "like_count": 22,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 3
+      },
+      "already_pushed": false,
+      "text": "NITROUS\n\nDon Toliver × Porsche https://t.co/GveK6RLF66",
+      "text_zh": "NITROUS\n\nDon Toliver × Porsche https://t.co/GveK6RLF66",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "stats": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 335,
+    "pushed_after": 335,
+    "removed_from_window": [],
+    "account_counts": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "skipped_replies": [
+      "levelsio:2128886132540944668",
+      "levelsio:2128873197147992172",
+      "marclou:2128921440418160811"
+    ],
+    "interval_hours": 0.4098913888888889
+  }
+}
