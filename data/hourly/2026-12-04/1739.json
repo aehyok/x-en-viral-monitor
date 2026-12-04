@@ -1,0 +1,370 @@
+{
+  "run_at": "2026-12-04T17:39:15+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1739",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128783312680333619",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128783312680333619",
+      "created_at": "2026-12-04T09:27:47.000Z",
+      "created_at_bj": "2026-12-04 17:27",
+      "views": 4192,
+      "rate_per_hour": 21909,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4192,
+        "like_count": 27,
+        "reply_count": 15,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "Yes this exactly\n\nI feel creating with AI can be kinda like entertainment on crack\n\nYou can make whatever you want and go deep in full AI psychosis with absolutely no limits\n\nYou make something that is very very very cool for yourself but then you show it to other people and they mostly don't care \"oh yeah cool man\"\n\nBecause they're in their own AI creating bubble as well which is much more interesting\n\nThat's kinda of a first time where creating has become like consuming, and it's less interesting what you made also because everyone knows you didn't put that much effort into it, it's like showing someone else's work\n\n10 years ago there was the filter bubble from social networks so it's kinda like that, but everyone's in their own creating things for themselves bubble\n\nNot always of course, sometimes people create really exceptional things that hit a vein with people and it goes viral",
+      "text_zh": "是的，就是这样\n\n我感觉用 AI 创作有点像嗑了药的娱乐\n\n你想做什么都能做，还能毫无限制地深入「AI 精神病」（AI psychosis）状态\n\n你给自己做出一件非常非常非常酷的东西，然后拿给别人看，他们大多并不在意，「哦，对，挺酷的哥们」\n\n因为他们也沉浸在自己的 AI 创作泡沫里，而那要有趣得多\n\n这大概是第一次，创作变得像消费一样；而且你做出来的东西也没那么让人感兴趣了，因为大家都知道你并没有投入那么多精力，就像在展示别人的作品\n\n10 年前有社交网络带来的过滤气泡（filter bubble），现在有点像那样，只不过每个人都处在为自己创作东西的泡沫里\n\n当然并不总是如此，有时候人们会创造出真正出色的东西，正好戳中大家的点，然后就爆火了",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128778833947938839",
+          "user": "jsteneros",
+          "text": "@levelsio Creating is the new form of consuming.",
+          "text_zh": "@levelsio 创作正在成为新的消费形式。"
+        }
+      ]
+    },
+    {
+      "id": "2128740350986780707",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128740350986780707",
+      "created_at": "2026-12-04T06:37:04.000Z",
+      "created_at_bj": "2026-12-04 14:37",
+      "views": 36829,
+      "rate_per_hour": 7766,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33216,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 36829,
+        "like_count": 470,
+        "reply_count": 49,
+        "quote_count": 4,
+        "retweet_count": 9,
+        "bookmark_count": 17
+      },
+      "already_pushed": true,
+      "text": "🥶 So good to be in Asia where the AC is at max freezing cold while you're on the tarmac 😍\n\nAC in planes in degrowth Europe these days is off on tarmac to save the environment so it's usually hot, sweaty and then smelly!\n\nNot in hypergrowth Asia 👊 https://t.co/oMxZh49vVa",
+      "text_zh": "🥶 待在亚洲真好，停在停机坪上时空调开到最大、冻得要命 😍\n\n现在「去增长」的欧洲，飞机停在停机坪上时会关掉空调来保护环境，所以通常又热又闷，然后还很臭！\n\n高速增长的亚洲可不会这样 👊 https://t.co/oMxZh49vVa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128739070125965727",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128739070125965727",
+      "created_at": "2026-12-04T06:31:59.000Z",
+      "created_at_bj": "2026-12-04 14:31",
+      "views": 87469,
+      "rate_per_hour": 35817,
+      "basis": "snapshot",
+      "prev": {
+        "views": 70806,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 87469,
+        "like_count": 1636,
+        "reply_count": 180,
+        "quote_count": 54,
+        "retweet_count": 134,
+        "bookmark_count": 521
+      },
+      "already_pushed": true,
+      "text": "Everyone creates but nobody consumes https://t.co/yV7DnpVvuC",
+      "text_zh": "每个人都在创造，却没有人在消费 https://t.co/yV7DnpVvuC",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128738952769343682",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128738952769343682",
+      "created_at": "2026-12-04T06:31:31.000Z",
+      "created_at_bj": "2026-12-04 14:31",
+      "views": 14480,
+      "rate_per_hour": 1810,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13638,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14480,
+        "like_count": 162,
+        "reply_count": 12,
+        "quote_count": 2,
+        "retweet_count": 1,
+        "bookmark_count": 14
+      },
+      "already_pushed": true,
+      "text": "How I feel when I say \"yeah I'm post-quantum now\" https://t.co/Nv9whaw5js https://t.co/xWPBncScJs",
+      "text_zh": "当我说「yeah I'm post-quantum now」时的感觉 https://t.co/Nv9whaw5js https://t.co/xWPBncScJs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128542436276437407",
+          "user": "levelsio",
+          "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+          "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84"
+        }
+      ]
+    },
+    {
+      "id": "2128734698419695621",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128734698419695621",
+      "created_at": "2026-12-04T06:14:36.000Z",
+      "created_at_bj": "2026-12-04 14:14",
+      "views": 11006,
+      "rate_per_hour": 1187,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10454,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 11006,
+        "like_count": 10,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": true,
+      "text": "Spotted myself and spotted @sobedominik who spotted himself 😬 https://t.co/z1IsPnjUN0",
+      "text_zh": "发现了我自己，还发现了发现了自己的 @sobedominik 😬 https://t.co/z1IsPnjUN0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128732217472172469",
+          "user": "sobedominik",
+          "text": "spotted myself and spotted Marc who spotted himself 😁 https://t.co/ecAJ8E6UMI",
+          "text_zh": "发现了我自己，还发现了发现了自己的 Marc 😁 https://t.co/ecAJ8E6UMI"
+        }
+      ]
+    },
+    {
+      "id": "2128732870764372272",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128732870764372272",
+      "created_at": "2026-12-04T06:07:20.000Z",
+      "created_at_bj": "2026-12-04 14:07",
+      "views": 19136,
+      "rate_per_hour": 4922,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16846,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 19136,
+        "like_count": 109,
+        "reply_count": 37,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 83
+      },
+      "already_pushed": true,
+      "text": "Offline Wikipedia in case shit goes down \n\nStore entire Wikipedia on your phone (somehow?)\n\nhttps://t.co/IIaYTPBUeR https://t.co/SFLozPzKwM",
+      "text_zh": "离线版 Wikipedia，以防出事的时候能用\n\n把整个 Wikipedia 存到你的手机上（不知怎么做到的？）\n\nhttps://t.co/IIaYTPBUeR https://t.co/SFLozPzKwM",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128713573945967014",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128713573945967014",
+      "created_at": "2026-12-04T04:50:40.000Z",
+      "created_at_bj": "2026-12-04 12:50",
+      "views": 57205,
+      "rate_per_hour": 6700,
+      "basis": "snapshot",
+      "prev": {
+        "views": 54088,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 57205,
+        "like_count": 1206,
+        "reply_count": 83,
+        "quote_count": 6,
+        "retweet_count": 27,
+        "bookmark_count": 58
+      },
+      "already_pushed": true,
+      "text": "Google you have to fix this or nobody is ever going to use your models https://t.co/eqQrJgvUJt",
+      "text_zh": "Google 你们必须把这个问题修好，否则永远不会有人用你们的模型 https://t.co/eqQrJgvUJt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128349653909541276",
+          "user": "aaronfeledy",
+          "text": "Just got suspended for ToS violation two prompts in to a session with Antigravity on t3code. Google's automated banning system apparently hasn't been updated to match their so-called blessings. I should have known better. https://t.co/YIbk414e6W",
+          "text_zh": "刚在 t3code 上用 Antigravity 开了一个会话，才输入两次提示就被以违反 ToS 封禁了。Google 的自动封禁系统显然还没更新到能匹配他们所谓的放行承诺。我早该料到的。https://t.co/YIbk414e6W"
+        }
+      ]
+    },
+    {
+      "id": "2128708837217833088",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128708837217833088",
+      "created_at": "2026-12-04T04:31:50.000Z",
+      "created_at_bj": "2026-12-04 12:31",
+      "views": 13969,
+      "rate_per_hour": 1049,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13481,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13969,
+        "like_count": 48,
+        "reply_count": 12,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 3
+      },
+      "already_pushed": true,
+      "text": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "text_zh": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128510418997916063",
+          "user": "AravelGroup",
+          "text": "Air France-KLM opens a new era and becomes Aravel Group https://t.co/wXbWvz2ZXd",
+          "text_zh": "Air France-KLM 开启新时代，更名为 Aravel Group https://t.co/wXbWvz2ZXd"
+        }
+      ]
+    },
+    {
+      "id": "2128695348961169558",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128695348961169558",
+      "created_at": "2026-12-04T03:38:15.000Z",
+      "created_at_bj": "2026-12-04 11:38",
+      "views": 121794,
+      "rate_per_hour": 12708,
+      "basis": "snapshot",
+      "prev": {
+        "views": 115882,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 121794,
+        "like_count": 1640,
+        "reply_count": 65,
+        "quote_count": 6,
+        "retweet_count": 68,
+        "bookmark_count": 455
+      },
+      "already_pushed": true,
+      "text": "This guy is so amazing\n\nLike one of the first common sense politicians that actually understands things and thinks for himself\n\nHe's completely right here https://t.co/S9cuHTDqTy",
+      "text_zh": "这家伙太厉害了\n\n简直是最早一批真正有常识、能把事情想明白、还会自己独立思考的政客之一\n\n他说得完全对 https://t.co/S9cuHTDqTy",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128264430538621403",
+          "user": "RepThomasMassie",
+          "text": "My take on the alleged AI / GPU scandal… https://t.co/VWIjewQhER",
+          "text_zh": "我对所谓的 AI / GPU 丑闻的看法… https://t.co/VWIjewQhER"
+        }
+      ]
+    },
+    {
+      "id": "2128619911375421709",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128619911375421709",
+      "created_at": "2026-12-03T22:38:29.000Z",
+      "created_at_bj": "2026-12-04 06:38",
+      "views": 2274,
+      "rate_per_hour": 82,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2236,
+        "checked_at": "2026-12-04T17:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2274,
+        "like_count": 42,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 6
+      },
+      "already_pushed": false,
+      "text": "The Stath https://t.co/zvtJzONy6H",
+      "text_zh": "The Stath https://t.co/zvtJzONy6H",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2128783312680333619",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128783312680333619",
+      "created_at": "2026-12-04T09:27:47.000Z",
+      "created_at_bj": "2026-12-04 17:27",
+      "views": 4192,
+      "rate_per_hour": 21909,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 4192,
+        "like_count": 27,
+        "reply_count": 15,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 4
+      },
+      "already_pushed": false,
+      "text": "Yes this exactly\n\nI feel creating with AI can be kinda like entertainment on crack\n\nYou can make whatever you want and go deep in full AI psychosis with absolutely no limits\n\nYou make something that is very very very cool for yourself but then you show it to other people and they mostly don't care \"oh yeah cool man\"\n\nBecause they're in their own AI creating bubble as well which is much more interesting\n\nThat's kinda of a first time where creating has become like consuming, and it's less interesting what you made also because everyone knows you didn't put that much effort into it, it's like showing someone else's work\n\n10 years ago there was the filter bubble from social networks so it's kinda like that, but everyone's in their own creating things for themselves bubble\n\nNot always of course, sometimes people create really exceptional things that hit a vein with people and it goes viral",
+      "text_zh": "是的，就是这样\n\n我感觉用 AI 创作有点像嗑了药的娱乐\n\n你想做什么都能做，还能毫无限制地深入「AI 精神病」（AI psychosis）状态\n\n你给自己做出一件非常非常非常酷的东西，然后拿给别人看，他们大多并不在意，「哦，对，挺酷的哥们」\n\n因为他们也沉浸在自己的 AI 创作泡沫里，而那要有趣得多\n\n这大概是第一次，创作变得像消费一样；而且你做出来的东西也没那么让人感兴趣了，因为大家都知道你并没有投入那么多精力，就像在展示别人的作品\n\n10 年前有社交网络带来的过滤气泡（filter bubble），现在有点像那样，只不过每个人都处在为自己创作东西的泡沫里\n\n当然并不总是如此，有时候人们会创造出真正出色的东西，正好戳中大家的点，然后就爆火了",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128778833947938839",
+          "user": "jsteneros",
+          "text": "@levelsio Creating is the new form of consuming.",
+          "text_zh": "@levelsio 创作正在成为新的消费形式。"
+        }
+      ]
+    }
+  ]
+}
