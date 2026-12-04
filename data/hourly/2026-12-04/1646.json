@@ -1,0 +1,305 @@
+{
+  "run_at": "2026-12-04T16:46:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1646",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128740350986780707",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128740350986780707",
+      "created_at": "2026-12-04T06:37:04.000Z",
+      "created_at_bj": "2026-12-04 14:37",
+      "views": 30147,
+      "rate_per_hour": 8395,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25872,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 30147,
+        "like_count": 375,
+        "reply_count": 44,
+        "quote_count": 4,
+        "retweet_count": 6,
+        "bookmark_count": 13
+      },
+      "already_pushed": true,
+      "text": "🥶 So good to be in Asia where the AC is at max freezing cold while you're on the tarmac 😍\n\nAC in planes in degrowth Europe these days is off on tarmac to save the environment so it's usually hot, sweaty and then smelly!\n\nNot in hypergrowth Asia 👊 https://t.co/oMxZh49vVa",
+      "text_zh": "🥶 待在亚洲真好，停在停机坪上时空调开到最大、冻得要命 😍\n\n现在「去增长」的欧洲，飞机停在停机坪上时会关掉空调来保护环境，所以通常又热又闷，然后还很臭！\n\n高速增长的亚洲可不会这样 👊 https://t.co/oMxZh49vVa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128739070125965727",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128739070125965727",
+      "created_at": "2026-12-04T06:31:59.000Z",
+      "created_at_bj": "2026-12-04 14:31",
+      "views": 56603,
+      "rate_per_hour": 35499,
+      "basis": "snapshot",
+      "prev": {
+        "views": 38527,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 56603,
+        "like_count": 1063,
+        "reply_count": 135,
+        "quote_count": 37,
+        "retweet_count": 90,
+        "bookmark_count": 322
+      },
+      "already_pushed": true,
+      "text": "Everyone creates but nobody consumes https://t.co/yV7DnpVvuC",
+      "text_zh": "每个人都在创造，却没有人在消费 https://t.co/yV7DnpVvuC",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128738952769343682",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128738952769343682",
+      "created_at": "2026-12-04T06:31:31.000Z",
+      "created_at_bj": "2026-12-04 14:31",
+      "views": 12781,
+      "rate_per_hour": 2364,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11577,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 12781,
+        "like_count": 136,
+        "reply_count": 10,
+        "quote_count": 2,
+        "retweet_count": 0,
+        "bookmark_count": 12
+      },
+      "already_pushed": true,
+      "text": "How I feel when I say \"yeah I'm post-quantum now\" https://t.co/Nv9whaw5js https://t.co/xWPBncScJs",
+      "text_zh": "当我说「yeah I'm post-quantum now」时的感觉 https://t.co/Nv9whaw5js https://t.co/xWPBncScJs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128542436276437407",
+          "user": "levelsio",
+          "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+          "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84"
+        }
+      ]
+    },
+    {
+      "id": "2128734698419695621",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128734698419695621",
+      "created_at": "2026-12-04T06:14:36.000Z",
+      "created_at_bj": "2026-12-04 14:14",
+      "views": 9975,
+      "rate_per_hour": 1396,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9264,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 9975,
+        "like_count": 9,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": true,
+      "text": "Spotted myself and spotted @sobedominik who spotted himself 😬 https://t.co/z1IsPnjUN0",
+      "text_zh": "发现了我自己，还发现了发现了自己的 @sobedominik 😬 https://t.co/z1IsPnjUN0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128732217472172469",
+          "user": "sobedominik",
+          "text": "spotted myself and spotted Marc who spotted himself 😁 https://t.co/ecAJ8E6UMI",
+          "text_zh": "发现了我自己，还发现了发现了自己的 Marc 😁 https://t.co/ecAJ8E6UMI"
+        }
+      ]
+    },
+    {
+      "id": "2128732870764372272",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128732870764372272",
+      "created_at": "2026-12-04T06:07:20.000Z",
+      "created_at_bj": "2026-12-04 14:07",
+      "views": 14404,
+      "rate_per_hour": 3704,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12518,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 14404,
+        "like_count": 77,
+        "reply_count": 27,
+        "quote_count": 1,
+        "retweet_count": 2,
+        "bookmark_count": 61
+      },
+      "already_pushed": true,
+      "text": "Offline Wikipedia in case shit goes down \n\nStore entire Wikipedia on your phone (somehow?)\n\nhttps://t.co/IIaYTPBUeR https://t.co/SFLozPzKwM",
+      "text_zh": "离线版 Wikipedia，以防出事的时候能用\n\n把整个 Wikipedia 存到你的手机上（不知怎么做到的？）\n\nhttps://t.co/IIaYTPBUeR https://t.co/SFLozPzKwM",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128713573945967014",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128713573945967014",
+      "created_at": "2026-12-04T04:50:40.000Z",
+      "created_at_bj": "2026-12-04 12:50",
+      "views": 50769,
+      "rate_per_hour": 8755,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46311,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 50769,
+        "like_count": 1070,
+        "reply_count": 78,
+        "quote_count": 5,
+        "retweet_count": 27,
+        "bookmark_count": 52
+      },
+      "already_pushed": true,
+      "text": "Google you have to fix this or nobody is ever going to use your models https://t.co/eqQrJgvUJt",
+      "text_zh": "Google 你们必须把这个问题修好，否则永远不会有人用你们的模型 https://t.co/eqQrJgvUJt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128349653909541276",
+          "user": "aaronfeledy",
+          "text": "Just got suspended for ToS violation two prompts in to a session with Antigravity on t3code. Google's automated banning system apparently hasn't been updated to match their so-called blessings. I should have known better. https://t.co/YIbk414e6W",
+          "text_zh": "刚在 t3code 上用 Antigravity 开了一个会话，才输入两次提示就被以违反 ToS 封禁了。Google 的自动封禁系统显然还没更新到能匹配他们所谓的放行承诺。我早该料到的。https://t.co/YIbk414e6W"
+        }
+      ]
+    },
+    {
+      "id": "2128708837217833088",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128708837217833088",
+      "created_at": "2026-12-04T04:31:50.000Z",
+      "created_at_bj": "2026-12-04 12:31",
+      "views": 12983,
+      "rate_per_hour": 1298,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12322,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 12983,
+        "like_count": 46,
+        "reply_count": 11,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 3
+      },
+      "already_pushed": true,
+      "text": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "text_zh": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128510418997916063",
+          "user": "AravelGroup",
+          "text": "Air France-KLM opens a new era and becomes Aravel Group https://t.co/wXbWvz2ZXd",
+          "text_zh": "Air France-KLM 开启新时代，更名为 Aravel Group https://t.co/wXbWvz2ZXd"
+        }
+      ]
+    },
+    {
+      "id": "2128695348961169558",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128695348961169558",
+      "created_at": "2026-12-04T03:38:15.000Z",
+      "created_at_bj": "2026-12-04 11:38",
+      "views": 110804,
+      "rate_per_hour": 11887,
+      "basis": "snapshot",
+      "prev": {
+        "views": 104751,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 110804,
+        "like_count": 1495,
+        "reply_count": 60,
+        "quote_count": 6,
+        "retweet_count": 63,
+        "bookmark_count": 408
+      },
+      "already_pushed": true,
+      "text": "This guy is so amazing\n\nLike one of the first common sense politicians that actually understands things and thinks for himself\n\nHe's completely right here https://t.co/S9cuHTDqTy",
+      "text_zh": "这家伙太厉害了\n\n简直是最早一批真正有常识、能把事情想明白、还会自己独立思考的政客之一\n\n他说得完全对 https://t.co/S9cuHTDqTy",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128264430538621403",
+          "user": "RepThomasMassie",
+          "text": "My take on the alleged AI / GPU scandal… https://t.co/VWIjewQhER",
+          "text_zh": "我对所谓的 AI / GPU 丑闻的看法… https://t.co/VWIjewQhER"
+        }
+      ]
+    },
+    {
+      "id": "2128619911375421709",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128619911375421709",
+      "created_at": "2026-12-03T22:38:29.000Z",
+      "created_at_bj": "2026-12-04 06:38",
+      "views": 2193,
+      "rate_per_hour": 77,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2154,
+        "checked_at": "2026-12-04T16:15:27+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 2193,
+        "like_count": 41,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 2,
+        "bookmark_count": 6
+      },
+      "already_pushed": false,
+      "text": "The Stath https://t.co/zvtJzONy6H",
+      "text_zh": "The Stath https://t.co/zvtJzONy6H",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": []
+}
