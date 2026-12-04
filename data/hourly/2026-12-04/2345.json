@@ -1,0 +1,417 @@
+{
+  "run_at": "2026-12-04T23:45:33+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2334",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128852796900339911",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128852796900339911",
+      "created_at": "2026-12-04T14:03:53.000Z",
+      "created_at_bj": "2026-12-04 22:03",
+      "views": 8115,
+      "rate_per_hour": 2202,
+      "basis": "delta",
+      "prev": {
+        "views": 6839,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 8115,
+        "like_count": 54,
+        "reply_count": 31,
+        "quote_count": 4,
+        "retweet_count": 0,
+        "bookmark_count": 11
+      },
+      "already_pushed": true,
+      "text": "How many times TrustMRR was shown on Google generative AI https://t.co/zJmUO55696 https://t.co/bgPl2XDrfT",
+      "text_zh": "TrustMRR 在 Google generative AI 中出现了多少次 https://t.co/zJmUO55696 https://t.co/bgPl2XDrfT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127757235967201762",
+          "user": "danielwaisberg",
+          "text": "Excited with all the new Search Console capabilities 💙 We're announcing AI query groups and impression share, AI Clicks and CTR, Generative AI reporting for platform properties, and Unified overview with property groups 🎉  https://t.co/3TRn8YkrRa https://t.co/IcQlp3hn8o",
+          "text_zh": "对 Search Console 的所有这些新能力感到兴奋 💙 我们宣布了 AI query groups 和 impression share、AI Clicks 和 CTR、面向 platform properties 的 Generative AI 报告，以及带 property groups 的 Unified overview 🎉  https://t.co/3TRn8YkrRa https://t.co/IcQlp3hn8o"
+        }
+      ]
+    },
+    {
+      "id": "2128839247951970714",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128839247951970714",
+      "created_at": "2026-12-04T13:10:03.000Z",
+      "created_at_bj": "2026-12-04 21:10",
+      "views": 33752,
+      "rate_per_hour": 8614,
+      "basis": "delta",
+      "prev": {
+        "views": 28761,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 33752,
+        "like_count": 490,
+        "reply_count": 54,
+        "quote_count": 3,
+        "retweet_count": 8,
+        "bookmark_count": 80
+      },
+      "already_pushed": true,
+      "text": "Which is why most new Boiler Room DJs are hot Instagram models now\n\nBecause being hot is a distribution edge https://t.co/dZxeFaxUgZ",
+      "text_zh": "这就是为什么现在大多数新的 Boiler Room DJ 都是长得好看的 Instagram 模特\n\n因为长得好看本身就是一种分发优势 https://t.co/dZxeFaxUgZ",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128827004590198892",
+          "user": "olivercookson",
+          "text": "@levelsio Absolutely. \n\nMusic got here a number of years ago. \n\nOnce anyone could make a track on a laptop, making it stopped being the hardest part and getting someone to listen became as important if not more. \n\nCycles. :)",
+          "text_zh": "@levelsio 完全同意。\n\n音乐圈几年前就已经走到这一步了。\n\n一旦任何人都能在笔记本电脑上做一首曲子，制作本身就不再是最难的部分，让别人听（你的作品）变得同样重要，甚至更重要。\n\n周期循环。:)"
+        }
+      ]
+    },
+    {
+      "id": "2128798637958582422",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128798637958582422",
+      "created_at": "2026-12-04T10:28:41.000Z",
+      "created_at_bj": "2026-12-04 18:28",
+      "views": 57108,
+      "rate_per_hour": 9143,
+      "basis": "delta",
+      "prev": {
+        "views": 51810,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 57108,
+        "like_count": 418,
+        "reply_count": 207,
+        "quote_count": 19,
+        "retweet_count": 11,
+        "bookmark_count": 138
+      },
+      "already_pushed": true,
+      "text": "💯 \n\nEssentially SaaS worked so well because you didn't wanna hire a developer to make something and repeat the work other people already did\n\nAnd SaaS could use the economies of scale of offering the same software to thousands of people to then offer it for much cheaper than paying a developer to build the same\n\nBut now everyone has their own AI as a super cheap developer so you can pay for a $100/mo Claude/Codex subscription instead of $5,000/mo (so 100x cheaper)\n\nAnd you have the benefit of finally being able to make it completely personalized",
+      "text_zh": "💯\n\n本质上，SaaS 之所以这么成功，是因为你不想雇一个开发者去做一个别人已经做过的东西、重复那些工作\n\n而 SaaS 可以利用规模经济，把同一套软件提供给成千上万的人，从而能以远低于雇开发者单独开发的价格来提供它\n\n但现在每个人都有了自己的 AI，就像一个超级便宜的开发者，所以你只要付 $100/mo 的 Claude/Codex 订阅，而不是 $5,000/mo（所以便宜了 100 倍）\n\n而且你还能享受到终于可以完全按自己需求定制的好处",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128791398535290979",
+          "user": "flightalerts247",
+          "text": "@levelsio @erichgoeswild Frankly a lot of these billion-dollar SaaS companies only flourished because most people didn't know how to write if/then statements or set up cron jobs.",
+          "text_zh": "@levelsio @erichgoeswild 老实说，很多这些市值数十亿美元的 SaaS 公司之所以能做大，只是因为大多数人不会写 if/then statements，也不会 set up cron jobs。"
+        }
+      ]
+    },
+    {
+      "id": "2128793575898951688",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128793575898951688",
+      "created_at": "2026-12-04T10:08:34.000Z",
+      "created_at_bj": "2026-12-04 18:08",
+      "views": 1732,
+      "rate_per_hour": 124,
+      "basis": "delta",
+      "prev": {
+        "views": 1660,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1732,
+        "like_count": 31,
+        "reply_count": 0,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 10
+      },
+      "already_pushed": false,
+      "text": "Off the beaten path\n\n--sref 2147276440 https://t.co/hwQCfJ4p38 https://t.co/gdp94dRNv5",
+      "text_zh": "不走寻常路\n\n--sref 2147276440 https://t.co/hwQCfJ4p38 https://t.co/gdp94dRNv5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128434197065044377",
+          "user": "egeberkina",
+          "text": "liquid light https://t.co/7W905MsTyA",
+          "text_zh": "liquid light https://t.co/7W905MsTyA"
+        }
+      ]
+    },
+    {
+      "id": "2128783312680333619",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128783312680333619",
+      "created_at": "2026-12-04T09:27:47.000Z",
+      "created_at_bj": "2026-12-04 17:27",
+      "views": 46654,
+      "rate_per_hour": 4432,
+      "basis": "delta",
+      "prev": {
+        "views": 44086,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 46654,
+        "like_count": 774,
+        "reply_count": 157,
+        "quote_count": 9,
+        "retweet_count": 33,
+        "bookmark_count": 223
+      },
+      "already_pushed": true,
+      "text": "Yes this exactly\n\nI feel creating with AI can be kinda like entertainment on crack\n\nYou can make whatever you want and go deep in full AI psychosis with absolutely no limits\n\nYou make something that is very very very cool for yourself but then you show it to other people and they mostly don't care \"oh yeah cool man\"\n\nBecause they're in their own AI creating bubble as well which is much more interesting\n\nThat's kinda of a first time where creating has become like consuming, and it's less interesting what you made also because everyone knows you didn't put that much effort into it, it's like showing someone else's work\n\n10 years ago there was the filter bubble from social networks so it's kinda like that, but everyone's in their own creating things for themselves bubble\n\nNot always of course, sometimes people create really exceptional things that hit a vein with people and it goes viral",
+      "text_zh": "是的，就是这样\n\n我感觉用 AI 创作有点像嗑了药的娱乐\n\n你想做什么都能做，还能毫无限制地深入「AI 精神病」（AI psychosis）状态\n\n你给自己做出一件非常非常非常酷的东西，然后拿给别人看，他们大多并不在意，「哦，对，挺酷的哥们」\n\n因为他们也沉浸在自己的 AI 创作泡沫里，而那要有趣得多\n\n这大概是第一次，创作变得像消费一样；而且你做出来的东西也没那么让人感兴趣了，因为大家都知道你并没有投入那么多精力，就像在展示别人的作品\n\n10 年前有社交网络带来的过滤气泡（filter bubble），现在有点像那样，只不过每个人都处在为自己创作东西的泡沫里\n\n当然并不总是如此，有时候人们会创造出真正出色的东西，正好戳中大家的点，然后就爆火了",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128778833947938839",
+          "user": "jsteneros",
+          "text": "@levelsio Creating is the new form of consuming.",
+          "text_zh": "@levelsio 创作正在成为新的消费形式。"
+        }
+      ]
+    },
+    {
+      "id": "2128740350986780707",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128740350986780707",
+      "created_at": "2026-12-04T06:37:04.000Z",
+      "created_at_bj": "2026-12-04 14:37",
+      "views": 62184,
+      "rate_per_hour": 3039,
+      "basis": "delta",
+      "prev": {
+        "views": 60423,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 62184,
+        "like_count": 843,
+        "reply_count": 65,
+        "quote_count": 4,
+        "retweet_count": 14,
+        "bookmark_count": 26
+      },
+      "already_pushed": true,
+      "text": "🥶 So good to be in Asia where the AC is at max freezing cold while you're on the tarmac 😍\n\nAC in planes in degrowth Europe these days is off on tarmac to save the environment so it's usually hot, sweaty and then smelly!\n\nNot in hypergrowth Asia 👊 https://t.co/oMxZh49vVa",
+      "text_zh": "🥶 待在亚洲真好，停在停机坪上时空调开到最大、冻得要命 😍\n\n现在「去增长」的欧洲，飞机停在停机坪上时会关掉空调来保护环境，所以通常又热又闷，然后还很臭！\n\n高速增长的亚洲可不会这样 👊 https://t.co/oMxZh49vVa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128739070125965727",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128739070125965727",
+      "created_at": "2026-12-04T06:31:59.000Z",
+      "created_at_bj": "2026-12-04 14:31",
+      "views": 304512,
+      "rate_per_hour": 38316,
+      "basis": "delta",
+      "prev": {
+        "views": 282310,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": "2128738592872870163",
+      "metrics": {
+        "impression_count": 304512,
+        "like_count": 4587,
+        "reply_count": 410,
+        "quote_count": 214,
+        "retweet_count": 395,
+        "bookmark_count": 1507
+      },
+      "already_pushed": true,
+      "text": "Everyone creates but nobody consumes https://t.co/yV7DnpVvuC",
+      "text_zh": "每个人都在创造，却没有人在消费 https://t.co/yV7DnpVvuC",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2128738952769343682",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128738952769343682",
+      "created_at": "2026-12-04T06:31:31.000Z",
+      "created_at_bj": "2026-12-04 14:31",
+      "views": 24707,
+      "rate_per_hour": 1503,
+      "basis": "delta",
+      "prev": {
+        "views": 23836,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 24707,
+        "like_count": 373,
+        "reply_count": 19,
+        "quote_count": 4,
+        "retweet_count": 5,
+        "bookmark_count": 29
+      },
+      "already_pushed": true,
+      "text": "How I feel when I say \"yeah I'm post-quantum now\" https://t.co/Nv9whaw5js https://t.co/xWPBncScJs",
+      "text_zh": "当我说「yeah I'm post-quantum now」时的感觉 https://t.co/Nv9whaw5js https://t.co/xWPBncScJs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128542436276437407",
+          "user": "levelsio",
+          "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+          "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84"
+        }
+      ]
+    },
+    {
+      "id": "2128734698419695621",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128734698419695621",
+      "created_at": "2026-12-04T06:14:36.000Z",
+      "created_at_bj": "2026-12-04 14:14",
+      "views": 19372,
+      "rate_per_hour": 609,
+      "basis": "delta",
+      "prev": {
+        "views": 19019,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 19372,
+        "like_count": 19,
+        "reply_count": 4,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": true,
+      "text": "Spotted myself and spotted @sobedominik who spotted himself 😬 https://t.co/z1IsPnjUN0",
+      "text_zh": "发现了我自己，还发现了发现了自己的 @sobedominik 😬 https://t.co/z1IsPnjUN0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128732217472172469",
+          "user": "sobedominik",
+          "text": "spotted myself and spotted Marc who spotted himself 😁 https://t.co/ecAJ8E6UMI",
+          "text_zh": "发现了我自己，还发现了发现了自己的 Marc 😁 https://t.co/ecAJ8E6UMI"
+        }
+      ]
+    },
+    {
+      "id": "2128732870764372272",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128732870764372272",
+      "created_at": "2026-12-04T06:07:20.000Z",
+      "created_at_bj": "2026-12-04 14:07",
+      "views": 37574,
+      "rate_per_hour": 1988,
+      "basis": "delta",
+      "prev": {
+        "views": 36422,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 37574,
+        "like_count": 247,
+        "reply_count": 49,
+        "quote_count": 0,
+        "retweet_count": 4,
+        "bookmark_count": 194
+      },
+      "already_pushed": true,
+      "text": "Offline Wikipedia in case shit goes down \n\nStore entire Wikipedia on your phone (somehow?)\n\nhttps://t.co/IIaYTPBUeR https://t.co/SFLozPzKwM",
+      "text_zh": "离线版 Wikipedia，以防出事的时候能用\n\n把整个 Wikipedia 存到你的手机上（不知怎么做到的？）\n\nhttps://t.co/IIaYTPBUeR https://t.co/SFLozPzKwM",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128713573945967014",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128713573945967014",
+      "created_at": "2026-12-04T04:50:40.000Z",
+      "created_at_bj": "2026-12-04 12:50",
+      "views": 88160,
+      "rate_per_hour": 4123,
+      "basis": "delta",
+      "prev": {
+        "views": 85771,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 88160,
+        "like_count": 1789,
+        "reply_count": 112,
+        "quote_count": 6,
+        "retweet_count": 50,
+        "bookmark_count": 87
+      },
+      "already_pushed": true,
+      "text": "Google you have to fix this or nobody is ever going to use your models https://t.co/eqQrJgvUJt",
+      "text_zh": "Google 你们必须把这个问题修好，否则永远不会有人用你们的模型 https://t.co/eqQrJgvUJt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128349653909541276",
+          "user": "aaronfeledy",
+          "text": "Just got suspended for ToS violation two prompts in to a session with Antigravity on t3code. Google's automated banning system apparently hasn't been updated to match their so-called blessings. I should have known better. https://t.co/YIbk414e6W",
+          "text_zh": "刚在 t3code 上用 Antigravity 开了一个会话，才输入两次提示就被以违反 ToS 封禁了。Google 的自动封禁系统显然还没更新到能匹配他们所谓的放行承诺。我早该料到的。https://t.co/YIbk414e6W"
+        }
+      ]
+    },
+    {
+      "id": "2128708837217833088",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128708837217833088",
+      "created_at": "2026-12-04T04:31:50.000Z",
+      "created_at_bj": "2026-12-04 12:31",
+      "views": 22178,
+      "rate_per_hour": 1753,
+      "basis": "delta",
+      "prev": {
+        "views": 21162,
+        "checked_at": "2026-12-04T23:10:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 22178,
+        "like_count": 77,
+        "reply_count": 15,
+        "quote_count": 1,
+        "retweet_count": 1,
+        "bookmark_count": 6
+      },
+      "already_pushed": true,
+      "text": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "text_zh": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128510418997916063",
+          "user": "AravelGroup",
+          "text": "Air France-KLM opens a new era and becomes Aravel Group https://t.co/wXbWvz2ZXd",
+          "text_zh": "Air France-KLM 开启新时代，更名为 Aravel Group https://t.co/wXbWvz2ZXd"
+        }
+      ]
+    }
+  ],
+  "new_hits": []
+}
