@@ -1,0 +1,365 @@
+{
+  "run_at": "2026-12-04T08:45:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0845",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128619911375421709",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128619911375421709",
+      "created_at": "2026-12-03T22:38:29.000Z",
+      "created_at_bj": "2026-12-04 06:38",
+      "views": 1029,
+      "rate_per_hour": 230,
+      "basis": "snapshot",
+      "prev": {
+        "views": 900,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1029,
+        "like_count": 19,
+        "reply_count": 1,
+        "quote_count": 0,
+        "retweet_count": 0,
+        "bookmark_count": 7
+      },
+      "already_pushed": false,
+      "text": "The Stath https://t.co/zvtJzONy6H",
+      "text_zh": "The Stath https://t.co/zvtJzONy6H",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128546860163879229",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "created_at": "2026-12-03T17:48:12.000Z",
+      "created_at_bj": "2026-12-04 01:48",
+      "views": 263505,
+      "rate_per_hour": 28498,
+      "basis": "snapshot",
+      "prev": {
+        "views": 247546,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 263505,
+        "like_count": 3126,
+        "reply_count": 95,
+        "quote_count": 24,
+        "retweet_count": 229,
+        "bookmark_count": 8676
+      },
+      "already_pushed": true,
+      "text": "https://t.co/Z4i8dvjHxv\n\nHow to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)\n\nThe defacto guide for using AI agents and getting more out of 'em. Probably the most important skill to learn right now if you're starting a company, wanting to get hired or want to get a raise. If you stick around to the end of this article, you'll probably be able to use AI better than 99.9% of people.\n\n（X Article 长文，全文约 32408 字符，见帖内链接。）",
+      "text_zh": "https://t.co/Z4i8dvjHxv\n\n如何把 AI agents 用到危险地好（Claude、Grok Bot、Gemini 等）\n\n这是一份关于如何使用 AI agents、并把它们用出更多效果的事实标准指南。如果你正在创业、想被录用，或想加薪，这大概是现在最该学的技能。如果你能看到这篇文章的结尾，你大概就能把 AI 用得比 99.9% 的人更好。\n\n（这是一篇 X Article 长文，全文约 32408 字符，见帖内链接。）",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128543707595153603",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128543707595153603",
+      "created_at": "2026-12-03T17:35:40.000Z",
+      "created_at_bj": "2026-12-04 01:35",
+      "views": 91862,
+      "rate_per_hour": 5866,
+      "basis": "snapshot",
+      "prev": {
+        "views": 88577,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 91862,
+        "like_count": 1481,
+        "reply_count": 83,
+        "quote_count": 15,
+        "retweet_count": 95,
+        "bookmark_count": 1919
+      },
+      "already_pushed": true,
+      "text": "You can check if your SSH connection is ✅ post-quantum\n\nssh -v -p <port> user@<server> exit 2>&1 | grep 'kex: algorithm'\n\nIf you see \"mlkem768x25519-sha256\" you're good\n\nMeaning:\n\nML-KEM (post-quantum method)\n768 (size of ML-KEM)\nx25519 (classic method)\nsha256 (hash function that mixes them)\n\nIf not ask your clanker to make it post-quantum safe!",
+      "text_zh": "你可以检查自己的 SSH 连接是否已经 ✅ 后量子安全\n\nssh -v -p <port> user@<server> exit 2>&1 | grep 'kex: algorithm'\n\n如果看到 \"mlkem768x25519-sha256\" 就说明没问题\n\n含义：\n\nML-KEM（后量子方法）\n768（ML-KEM 的规模）\nx25519（经典方法）\nsha256（把两者混合在一起的哈希函数）\n\n如果没有，就让你的 clanker 把它改成后量子安全的！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128542436276437407",
+          "user": "levelsio",
+          "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+          "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84"
+        }
+      ]
+    },
+    {
+      "id": "2128542436276437407",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128542436276437407",
+      "created_at": "2026-12-03T17:30:37.000Z",
+      "created_at_bj": "2026-12-04 01:30",
+      "views": 214241,
+      "rate_per_hour": 13398,
+      "basis": "snapshot",
+      "prev": {
+        "views": 206738,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 214241,
+        "like_count": 2947,
+        "reply_count": 87,
+        "quote_count": 12,
+        "retweet_count": 80,
+        "bookmark_count": 1606
+      },
+      "already_pushed": true,
+      "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+      "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128485778917650939",
+          "user": "levelsio",
+          "text": "Tailscale just added post-quantum cryptography to stay safe! https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn",
+          "text_zh": "Tailscale 刚刚加入了抗量子加密，以便更安全！https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn"
+        }
+      ]
+    },
+    {
+      "id": "2128528761192853794",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128528761192853794",
+      "created_at": "2026-12-03T16:36:17.000Z",
+      "created_at_bj": "2026-12-04 00:36",
+      "views": 39504,
+      "rate_per_hour": 2554,
+      "basis": "snapshot",
+      "prev": {
+        "views": 38074,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 39504,
+        "like_count": 318,
+        "reply_count": 56,
+        "quote_count": 1,
+        "retweet_count": 9,
+        "bookmark_count": 47
+      },
+      "already_pushed": false,
+      "text": "🌏 Today's first global coworking was super fun!\n\nIt was kind of an experiment because after holding 75+ sessions in Portugal (in my home) we wanted to try do it in other places too\n\n❤️ Thank you @RazerAI and @minliangtan for being so kind to host us at your office and @parker_lyman from @manusAI sponsoring us at such short notice! And @theannalux for doing a great job helping to organize it\n\n🎟️ 206 people RSVP'd in the end! But we only had space for about 50, so sadly we couldn't host everyone!\n\nSo what I did was ask Claude to analyze the RSVP guest list and curate the guest list: it analyzed people's tweets, their businesses, also metrics like MRR and followers, to see who was most interesting to have attend. I was kinda forced to do this cause venue limitations, but also it accidentally worked out really well as the level of this meetup was higher than I've ever had!\n\nThere was people from @OpenAI, @GoogleDeepMind and @Nvidia, and the median MRR was $28,000/month with revenue ranging all the way from $0 to $50,000,000/year!\n\nI met lots of cool people and it was great to talk to everyone. The general thing on literally everyone's mind (from small to big companies) is that we're in such a state of flux now and everyone is wondering where things are going next, and for the first time I think really nobody knows. People are unsure of the future of their businesses, their jobs and well their lives!\n\nBut oddly I didn't feel people were depressed about it, it seems these people are exactly the types of personalities that get excited and thrive in times of uncertainty, like kinda Type A entrepreneurial people\n\nSo I felt there was a real energy that people are curious and excited to find the next thing to build, and people also agree that that thing has to be pretty much anything that AI can not just vibecode in a day (which frankly is most SaaS businesses now)\n\nThe stuff that's promising is I saw people building on:\n- hardware products, like one guy made a drone he now sells to military (and he has no background in hardware)\n- AGI-related harness type stuff (more typical but it works)\n- products with network effects (communities, travel, IRL meetup stuff)\n- half AI half IRL businesses\n\nWe even had 🇳🇱 Dutch poffertjes (mini pancakes) from @fikimacfadden and after went for (slightly tourist but great) street food in 🇸🇬 Lau Pa Sat! 😋\n\n👋 Thanks everyone for coming!\n\nFor the meetup in Bangkok we've already got a big venue that can host 300+ people! We have about 283 RSVPs already, so RSVP here fast and register if you'd like to join! 👉 https://t.co/HeVTEjc19N",
+      "text_zh": "🌏 今天第一场全球联合办公活动超级开心！\n\n这其实有点像一次实验，因为我们在葡萄牙（我家里）已经办了 75 多场，想试试在其他地方也能办。\n\n❤️ 感谢 @RazerAI 和 @minliangtan 这么热心地把办公室借给我们用，也感谢 @manusAI 的 @parker_lyman 这么临时还能赞助我们！还有 @theannalux，组织工作做得很棒。\n\n🎟️ 最后有 206 人 RSVP！但我们只有大约 50 个位子，所以很遗憾没办法接待所有人！\n\n于是我让 Claude 去分析 RSVP 嘉宾名单并做筛选：它会分析大家的推文、他们的业务，还有 MRR、粉丝数这类指标，看谁来参加会最有意思。我其实是因为场地限制才不得不这么做，但结果意外地很好，这场活动的水平是我办过的最高的！\n\n现场有来自 @OpenAI、@GoogleDeepMind 和 @Nvidia 的人，MRR 中位数是 $28,000/月，收入从 $0 一直到 $50,000,000/年都有！\n\n我见到了很多很酷的人，跟大家聊天也很愉快。几乎所有人（从小公司到大公司）脑子里想的都是同一件事：我们正处在剧烈变动之中，大家都在想下一步会怎样，而我觉得这是第一次真的没有人知道。人们不确定自己的生意、工作，乃至生活的未来！\n\n但奇怪的是，我并没有觉得大家很沮丧。这批人似乎正好是那种会在不确定中感到兴奋、还能活得很好的性格，有点像 A 型的创业者。\n\n所以我感觉现场有一种真实的能量：大家好奇、兴奋，想找到下一件要做的事；而且大家都同意，那件事得是 AI 没法一天就 vibecode 出来的（老实说，现在大部分 SaaS 业务都已经可以了）。\n\n我看到比较有前景的方向是：\n- 硬件产品，比如有个家伙做了无人机，现在卖给军方（而他完全没有硬件背景）\n- 和 AGI 相关的 harness 类东西（比较典型，但确实有用）\n- 有网络效应的产品（社区、旅行、线下面基一类）\n- 一半 AI、一半线下（IRL）的生意\n\n我们还吃了 @fikimacfadden 带来的 🇳🇱 荷兰 poffertjes（迷你煎饼），之后去 🇸🇬 Lau Pa Sat 吃了（稍微有点游客向、但很好吃的）街头小吃！😋\n\n👋 谢谢大家来参加！\n\n曼谷那场活动我们已经找到一个能容纳 300+ 人的大场地！现在大概已经有 283 个 RSVP 了，想参加的话赶快在这里登记！👉 https://t.co/HeVTEjc19N",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128412472097050649",
+          "user": "RazerAI",
+          "text": "@levelsio's Coworking Day is happening today in Singapore, and it's happening at Razer SEA HQ 🐍🤖 \n\nA room full of founders building with AI: that's where #RazerAI wants to be. https://t.co/cJWCvhkOQZ https://t.co/vgR4BEU1DR",
+          "text_zh": "@levelsio 的 Coworking Day 今天在新加坡举办，地点就在 Razer SEA HQ 🐍🤖\n\n满屋都是用 AI 做产品的创始人：这正是 #RazerAI 想在的地方。https://t.co/cJWCvhkOQZ https://t.co/vgR4BEU1DR"
+        }
+      ]
+    },
+    {
+      "id": "2128522485671010416",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128522485671010416",
+      "created_at": "2026-12-03T16:11:21.000Z",
+      "created_at_bj": "2026-12-04 00:11",
+      "views": 5535,
+      "rate_per_hour": 214,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5415,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5535,
+        "like_count": 161,
+        "reply_count": 2,
+        "quote_count": 1,
+        "retweet_count": 12,
+        "bookmark_count": 41
+      },
+      "already_pushed": false,
+      "text": "Hala UAE https://t.co/bb0hxSUft2 https://t.co/qnEFSXdzqR",
+      "text_zh": "Hala UAE https://t.co/bb0hxSUft2 https://t.co/qnEFSXdzqR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128128042723877170",
+          "user": "egeberkina",
+          "text": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo",
+          "text_zh": "Che Argentina https://t.co/5LHlC3Wry2 https://t.co/AID7NpL2wo"
+        }
+      ]
+    },
+    {
+      "id": "2128514596285960463",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128514596285960463",
+      "created_at": "2026-12-03T15:40:00.000Z",
+      "created_at_bj": "2026-12-03 23:40",
+      "views": 36410,
+      "rate_per_hour": 1711,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35452,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 36410,
+        "like_count": 183,
+        "reply_count": 84,
+        "quote_count": 6,
+        "retweet_count": 4,
+        "bookmark_count": 86
+      },
+      "already_pushed": true,
+      "text": "He’s at $30K in revenue now 🤯\n\nMeanwhile, @ErnestoSOFTWARE just took 🥈 from @indexsy and is already almost $2K ahead.\n\nOne thing I noticed: Top 5 products are selling for $39–$99+ as a one-time payment 👀\n\n→ https://t.co/5XIpga2stf https://t.co/0cMy0XMakR https://t.co/Vc6B0KenSR",
+      "text_zh": "他现在已经有 $30K 的收入了 🤯\n\n与此同时，@ErnestoSOFTWARE 刚从 @indexsy 手里拿下了🥈，而且已经领先将近 $2K。\n\n我注意到一件事：排名前 5 的产品都是以 $39–$99+ 的一次性付款在卖 👀\n\n→ https://t.co/5XIpga2stf https://t.co/0cMy0XMakR https://t.co/Vc6B0KenSR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128092569896898713",
+          "user": "marclou",
+          "text": "JUST IN: @joshiii999 just overtook @indexsy to claim the #1 spot in the $150K Hackathon 🥇 https://t.co/Tdpfb0lNDW",
+          "text_zh": "最新消息：@joshiii999 刚刚超越 @indexsy，拿下 $150K Hackathon 的第 1 名 🥇 https://t.co/Tdpfb0lNDW"
+        }
+      ]
+    },
+    {
+      "id": "2128485934375301390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128485934375301390",
+      "created_at": "2026-12-03T13:46:06.000Z",
+      "created_at_bj": "2026-12-03 21:46",
+      "views": 25701,
+      "rate_per_hour": 525,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25407,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 25701,
+        "like_count": 157,
+        "reply_count": 34,
+        "quote_count": 1,
+        "retweet_count": 4,
+        "bookmark_count": 27
+      },
+      "already_pushed": true,
+      "text": "My PHP 🥹🥹🥹 https://t.co/LdcvKmvVEh",
+      "text_zh": "我的 PHP 🥹🥹🥹 https://t.co/LdcvKmvVEh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128115473023979590",
+          "user": "marclou",
+          "text": "Median 30-day revenue by listed tech for TrustMRR startups:\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\nOnly startups with revenue above $0.\n\n$17.15M revenue combined. https://t.co/N7hPEv69Pa",
+          "text_zh": "TrustMRR 上有营收的创业公司，按所列技术统计的 30 天收入中位数：\n\n• PHP: $234\n• Go: $223\n• Node.js: $193\n• Python: $193\n• TypeScript: $151\n• JavaScript: $121\n\n仅统计收入高于 $0 的创业公司。\n\n合计收入 $17.15M。https://t.co/N7hPEv69Pa"
+        }
+      ]
+    },
+    {
+      "id": "2128485778917650939",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128485778917650939",
+      "created_at": "2026-12-03T13:45:29.000Z",
+      "created_at_bj": "2026-12-03 21:45",
+      "views": 201834,
+      "rate_per_hour": 8939,
+      "basis": "snapshot",
+      "prev": {
+        "views": 196828,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 201834,
+        "like_count": 1593,
+        "reply_count": 73,
+        "quote_count": 12,
+        "retweet_count": 68,
+        "bookmark_count": 375
+      },
+      "already_pushed": true,
+      "text": "Tailscale just added post-quantum cryptography to stay safe! https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn",
+      "text_zh": "Tailscale 刚刚加入了抗量子加密，以便更安全！https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128419105510408690",
+          "user": "NilsIRL",
+          "text": "Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://t.co/4zHcGhc3Oe",
+          "text_zh": "今天发布的 Tailscale v1.106.3 新增了对后量子加密（post-quantum cryptography）的支持 https://t.co/4zHcGhc3Oe"
+        }
+      ]
+    },
+    {
+      "id": "2128479119419875580",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2128479119419875580",
+      "created_at": "2026-12-03T13:19:01.000Z",
+      "created_at_bj": "2026-12-03 21:19",
+      "views": 13306,
+      "rate_per_hour": 307,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13134,
+        "checked_at": "2026-12-04T08:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 13306,
+        "like_count": 82,
+        "reply_count": 54,
+        "quote_count": 0,
+        "retweet_count": 3,
+        "bookmark_count": 26
+      },
+      "already_pushed": true,
+      "text": "I just shipped this to https://t.co/D3PMnJqNa5:\n\n🎬 Videos in issues\n🏷️ Tag & field actions in automations\n✍️ Signup texts in any language\n🔑 API keys for your team\n📮 Name your shared address\n🧹 List cleanup, always on\n📬 Why it wasn't delivered\n📄 GDPR data processing agreement\n🤖 MCP ready for ChatGPT & Claude approval",
+      "text_zh": "我刚刚把这些功能上线到 https://t.co/D3PMnJqNa5：\n\n🎬 期刊（issues）里的视频\n🏷️ 自动化中的 Tag 与 field 操作\n✍️ 任意语言的注册文案\n🔑 团队 API keys\n📮 给共享地址命名\n🧹 列表清理，始终开启\n📬 为什么没有送达\n📄 GDPR 数据处理协议\n🤖 MCP 已就绪，可供 ChatGPT 与 Claude 审批",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "dropped_snapshot_ids": [],
+  "stats": {
+    "checked": 10,
+    "new_hits": 0,
+    "snapshots_before": 10,
+    "snapshots_after": 10,
+    "pushed_before": 321,
+    "pushed_after": 321,
+    "hours_since_prev": 0.56,
+    "account_counts": {
+      "levelsio": 5,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    }
+  }
+}
