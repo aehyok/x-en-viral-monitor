@@ -1,0 +1,279 @@
+{
+  "run_at": "2026-12-04T13:09:41+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1309",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2128713573945967014",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128713573945967014",
+      "created_at": "2026-12-04T04:50:40.000Z",
+      "created_at_bj": "2026-12-04 12:50",
+      "views": 5628,
+      "rate_per_hour": 17747,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5628,
+        "like_count": 66,
+        "reply_count": 21,
+        "quote_count": 0,
+        "retweet_count": 4,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "Google you have to fix this or nobody is ever going to use your models https://t.co/eqQrJgvUJt",
+      "text_zh": "Google 你们必须把这个问题修好，否则永远不会有人用你们的模型 https://t.co/eqQrJgvUJt",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128349653909541276",
+          "user": "aaronfeledy",
+          "text": "Just got suspended for ToS violation two prompts in to a session with Antigravity on t3code. Google's automated banning system apparently hasn't been updated to match their so-called blessings. I should have known better. https://t.co/YIbk414e6W",
+          "text_zh": "刚在 t3code 上用 Antigravity 开了一个会话，才输入两次提示就被以违反 ToS 封禁了。Google 的自动封禁系统显然还没更新到能匹配他们所谓的放行承诺。我早该料到的。https://t.co/YIbk414e6W"
+        }
+      ]
+    },
+    {
+      "id": "2128708837217833088",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128708837217833088",
+      "created_at": "2026-12-04T04:31:50.000Z",
+      "created_at_bj": "2026-12-04 12:31",
+      "views": 5987,
+      "rate_per_hour": 5230,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3753,
+        "checked_at": "2026-12-04T12:44:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5987,
+        "like_count": 22,
+        "reply_count": 5,
+        "quote_count": 1,
+        "retweet_count": 0,
+        "bookmark_count": 1
+      },
+      "already_pushed": true,
+      "text": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "text_zh": "Laravel for Planes https://t.co/WwaxqcACtF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128510418997916063",
+          "user": "AravelGroup",
+          "text": "Air France-KLM opens a new era and becomes Aravel Group https://t.co/wXbWvz2ZXd",
+          "text_zh": "Air France-KLM 开启新时代，更名为 Aravel Group https://t.co/wXbWvz2ZXd"
+        }
+      ]
+    },
+    {
+      "id": "2128695348961169558",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128695348961169558",
+      "created_at": "2026-12-04T03:38:15.000Z",
+      "created_at_bj": "2026-12-04 11:38",
+      "views": 44330,
+      "rate_per_hour": 28748,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32051,
+        "checked_at": "2026-12-04T12:44:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 44330,
+        "like_count": 636,
+        "reply_count": 34,
+        "quote_count": 5,
+        "retweet_count": 23,
+        "bookmark_count": 159
+      },
+      "already_pushed": true,
+      "text": "This guy is so amazing\n\nLike one of the first common sense politicians that actually understands things and thinks for himself\n\nHe's completely right here https://t.co/S9cuHTDqTy",
+      "text_zh": "这家伙太厉害了\n\n简直是最早一批真正有常识、能把事情想明白、还会自己独立思考的政客之一\n\n他说得完全对 https://t.co/S9cuHTDqTy",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128264430538621403",
+          "user": "RepThomasMassie",
+          "text": "My take on the alleged AI / GPU scandal… https://t.co/VWIjewQhER",
+          "text_zh": "我对所谓的 AI / GPU 丑闻的看法… https://t.co/VWIjewQhER"
+        }
+      ]
+    },
+    {
+      "id": "2128619911375421709",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128619911375421709",
+      "created_at": "2026-12-03T22:38:29.000Z",
+      "created_at_bj": "2026-12-04 06:38",
+      "views": 1777,
+      "rate_per_hour": 150,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1713,
+        "checked_at": "2026-12-04T12:44:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 1777,
+        "like_count": 35,
+        "reply_count": 3,
+        "quote_count": 0,
+        "retweet_count": 1,
+        "bookmark_count": 7
+      },
+      "already_pushed": false,
+      "text": "The Stath https://t.co/zvtJzONy6H",
+      "text_zh": "The Stath https://t.co/zvtJzONy6H",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128546860163879229",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "created_at": "2026-12-03T17:48:12.000Z",
+      "created_at_bj": "2026-12-04 01:48",
+      "views": 397319,
+      "rate_per_hour": 30588,
+      "basis": "snapshot",
+      "prev": {
+        "views": 384254,
+        "checked_at": "2026-12-04T12:44:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 397319,
+        "like_count": 4522,
+        "reply_count": 120,
+        "quote_count": 41,
+        "retweet_count": 322,
+        "bookmark_count": 12697
+      },
+      "already_pushed": true,
+      "text": "https://t.co/Z4i8dvjHxv\n\nHow to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)\n\nThe defacto guide for using AI agents and getting more out of 'em. Probably the most important skill to learn right now if you're starting a company, wanting to get hired or want to get a raise. If you stick around to the end of this article, you'll probably be able to use AI better than 99.9% of people.\n\n（X Article 长文，全文约 32408 字符，见帖内链接。）",
+      "text_zh": "https://t.co/Z4i8dvjHxv\n\n如何把 AI agents 用到危险地好（Claude、Grok Bot、Gemini 等）\n\n这是一份关于如何使用 AI agents、并把它们用出更多效果的事实标准指南。如果你正在创业、想被录用，或想加薪，这大概是现在最该学的技能。如果你能看到这篇文章的结尾，你大概就能把 AI 用得比 99.9% 的人更好。\n\n（这是一篇 X Article 长文，全文约 32408 字符，见帖内链接。）",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128543707595153603",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128543707595153603",
+      "created_at": "2026-12-03T17:35:40.000Z",
+      "created_at_bj": "2026-12-04 01:35",
+      "views": 113359,
+      "rate_per_hour": 3477,
+      "basis": "snapshot",
+      "prev": {
+        "views": 111874,
+        "checked_at": "2026-12-04T12:44:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 113359,
+        "like_count": 1885,
+        "reply_count": 104,
+        "quote_count": 18,
+        "retweet_count": 127,
+        "bookmark_count": 2339
+      },
+      "already_pushed": true,
+      "text": "You can check if your SSH connection is ✅ post-quantum\n\nssh -v -p <port> user@<server> exit 2>&1 | grep 'kex: algorithm'\n\nIf you see \"mlkem768x25519-sha256\" you're good\n\nMeaning:\n\nML-KEM (post-quantum method)\n768 (size of ML-KEM)\nx25519 (classic method)\nsha256 (hash function that mixes them)\n\nIf not ask your clanker to make it post-quantum safe!",
+      "text_zh": "你可以检查自己的 SSH 连接是否已经 ✅ 后量子安全\n\nssh -v -p <port> user@<server> exit 2>&1 | grep 'kex: algorithm'\n\n如果看到 \"mlkem768x25519-sha256\" 就说明没问题\n\n含义：\n\nML-KEM（后量子方法）\n768（ML-KEM 的规模）\nx25519（经典方法）\nsha256（把两者混合在一起的哈希函数）\n\n如果没有，就让你的 clanker 把它改成后量子安全的！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128542436276437407",
+          "user": "levelsio",
+          "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+          "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84"
+        }
+      ]
+    },
+    {
+      "id": "2128542436276437407",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128542436276437407",
+      "created_at": "2026-12-03T17:30:37.000Z",
+      "created_at_bj": "2026-12-04 01:30",
+      "views": 259803,
+      "rate_per_hour": 7761,
+      "basis": "snapshot",
+      "prev": {
+        "views": 256488,
+        "checked_at": "2026-12-04T12:44:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 259803,
+        "like_count": 3461,
+        "reply_count": 97,
+        "quote_count": 16,
+        "retweet_count": 108,
+        "bookmark_count": 1860
+      },
+      "already_pushed": true,
+      "text": "My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+      "text_zh": "我的服务器现在已经 ✅ 后量子安全了 https://t.co/F8aHOhyI58 https://t.co/GQVj7goY84",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128485778917650939",
+          "user": "levelsio",
+          "text": "Tailscale just added post-quantum cryptography to stay safe! https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn",
+          "text_zh": "Tailscale 刚刚加入了抗量子加密，以便更安全！https://t.co/3tRkoglkAf https://t.co/ejCRNsbbdn"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2128713573945967014",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2128713573945967014",
+      "created_at": "2026-12-04T04:50:40.000Z",
+      "created_at_bj": "2026-12-04 12:50",
+      "views": 5628,
+      "rate_per_hour": 17747,
+      "basis": "first_sight",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "impression_count": 5628,
+        "like_count": 66,
+        "reply_count": 21,
+        "quote_count": 0,
+        "retweet_count": 4,
+        "bookmark_count": 1
+      },
+      "already_pushed": false,
+      "text": "Google you have to fix this or nobody is ever going to use your models https://t.co/eqQrJgvUJt",
+      "text_zh": "Google 你们必须把这个问题修好，否则永远不会有人用你们的模型 https://t.co/eqQrJgvUJt",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2128349653909541276",
+          "user": "aaronfeledy",
+          "text": "Just got suspended for ToS violation two prompts in to a session with Antigravity on t3code. Google's automated banning system apparently hasn't been updated to match their so-called blessings. I should have known better. https://t.co/YIbk414e6W",
+          "text_zh": "刚在 t3code 上用 Antigravity 开了一个会话，才输入两次提示就被以违反 ToS 封禁了。Google 的自动封禁系统显然还没更新到能匹配他们所谓的放行承诺。我早该料到的。https://t.co/YIbk414e6W"
+        }
+      ]
+    }
+  ]
+}
