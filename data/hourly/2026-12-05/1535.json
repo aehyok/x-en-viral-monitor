@@ -1,0 +1,101 @@
+{
+  "run_at": "2026-12-05T15:35:59+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1535",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129017904712814718",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129017904712814718",
+      "created_at": "2026-12-05T00:59:58.000Z",
+      "created_at_bj": "2026-12-05 08:59",
+      "views": 19057,
+      "rate_per_hour": 1031,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18620,
+        "checked_at": "2026-12-05T15:10:34+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 68,
+        "impression_count": 19057,
+        "like_count": 115,
+        "quote_count": 1,
+        "reply_count": 47,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "There's a new $3,499 small computer that uses local AI to learn everything about you.\n\nIt was invented by a 19 year old.\n\nIt knows things like when you forgot your keys or which night of the week you're most stressed.\n\nI think we're going to see a lot more AI products like this. https://t.co/QYmuuqzqUE",
+      "text_zh": "现在有一款售价 $3,499 的小型电脑，它用本地 AI 来了解关于你的一切。\n\n发明者是一名 19 岁的年轻人。\n\n它知道比如你什么时候忘了带钥匙，或者一周里哪天晚上你压力最大。\n\n我觉得以后会看到更多这样的 AI 产品。https://t.co/QYmuuqzqUE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128971175728414973",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128971175728414973",
+      "created_at": "2026-12-04T21:54:17.000Z",
+      "created_at_bj": "2026-12-05 05:54",
+      "views": 2833,
+      "rate_per_hour": 139,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2774,
+        "checked_at": "2026-12-05T15:10:34+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 2833,
+        "like_count": 68,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "NITROUS\n\nDon Toliver × Porsche https://t.co/GveK6RLF66",
+      "text_zh": "NITROUS\n\nDon Toliver × Porsche https://t.co/GveK6RLF66",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 2,
+    "new_hits": 0,
+    "snapshots_before": 2,
+    "snapshots_after": 2,
+    "pushed_before": 336,
+    "pushed_after": 336,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-05T07:36:19.084Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
