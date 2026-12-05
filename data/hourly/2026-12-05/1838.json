@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-05T18:38:42+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1838",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129151463515652155",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129151463515652155",
+      "created_at": "2026-12-05T09:50:41.000Z",
+      "created_at_bj": "2026-12-05 17:50",
+      "views": 17650,
+      "rate_per_hour": 22203,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6887,
+        "checked_at": "2026-12-05T18:09:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 135,
+        "impression_count": 17650,
+        "like_count": 305,
+        "quote_count": 3,
+        "reply_count": 49,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "It feels so good to get vindicated\n\nI never believed ADHD was a real thing, it's just behavioral traits of a different type of brain\n\nIt makes absolutely no sense to medicate someone who thinks differently, just to turn them into an NPC normie who can sit still in an office for https://t.co/cvFV6pGCAp https://t.co/SCKx64JMDk",
+      "text_zh": "It feels so good to get vindicated\n\nI never believed ADHD was a real thing, it's just behavioral traits of a different type of brain\n\nIt makes absolutely no sense to medicate someone who thinks differently, just to turn them into an NPC normie who can sit still in an office for https://t.co/cvFV6pGCAp https://t.co/SCKx64JMDk",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "1825317237110284745",
+          "user": "levelsio",
+          "text": "@awilkinson Please just start lifting weights and cardio and cut out all processed food\n\nADHD is a made up diagnosis\n\nWe all just have different personality and brain types\n\nAnd you have a $1.7T industry trying to profit off of that by medicating everyone\n\nYou gonna hate me for this but",
+          "text_zh": "@awilkinson Please just start lifting weights and cardio and cut out all processed food\n\nADHD is a made up diagnosis\n\nWe all just have different personality and brain types\n\nAnd you have a $1.7T industry trying to profit off of that by medicating everyone\n\nYou gonna hate me for this but"
+        }
+      ]
+    },
+    {
+      "id": "2129121693528625612",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129121693528625612",
+      "created_at": "2026-12-05T07:52:23.000Z",
+      "created_at_bj": "2026-12-05 15:52",
+      "views": 27390,
+      "rate_per_hour": 6601,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24190,
+        "checked_at": "2026-12-05T18:09:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 40,
+        "impression_count": 27390,
+        "like_count": 126,
+        "quote_count": 3,
+        "reply_count": 72,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "One thing that has red-pilled me more about hotels is seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name\n\nLike all the time!\n\nYou think a hotel is a place with a brand and a consistent quality, but actually it's just a real https://t.co/Te4SpaaSk9 https://t.co/3IIK5Pa1RD",
+      "text_zh": "One thing that has red-pilled me more about hotels is seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name\n\nLike all the time!\n\nYou think a hotel is a place with a brand and a consistent quality, but actually it's just a real https://t.co/Te4SpaaSk9 https://t.co/3IIK5Pa1RD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126740332264198353",
+          "user": "levelsio",
+          "text": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels https://t.co/Ei19dnzDZR https://t.co/syd2E3iMI6",
+          "text_zh": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels https://t.co/Ei19dnzDZR https://t.co/syd2E3iMI6"
+        }
+      ]
+    },
+    {
+      "id": "2129017904712814718",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129017904712814718",
+      "created_at": "2026-12-05T00:59:58.000Z",
+      "created_at_bj": "2026-12-05 08:59",
+      "views": 22101,
+      "rate_per_hour": 850,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21689,
+        "checked_at": "2026-12-05T18:09:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 77,
+        "impression_count": 22101,
+        "like_count": 147,
+        "quote_count": 1,
+        "reply_count": 61,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "There's a new $3,499 small computer that uses local AI to learn everything about you.\n\nIt was invented by a 19 year old.\n\nIt knows things like when you forgot your keys or which night of the week you're most stressed.\n\nI think we're going to see a lot more AI products like this. https://t.co/QYmuuqzqUE",
+      "text_zh": "现在有一款售价 $3,499 的小型电脑，它用本地 AI 来了解关于你的一切。\n\n发明者是一名 19 岁的年轻人。\n\n它知道比如你什么时候忘了带钥匙，或者一周里哪天晚上你压力最大。\n\n我觉得以后会看到更多这样的 AI 产品。https://t.co/QYmuuqzqUE",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 338,
+    "pushed_after": 338,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-05T10:39:04.784Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
