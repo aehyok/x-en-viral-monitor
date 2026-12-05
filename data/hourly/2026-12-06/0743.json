@@ -1,0 +1,297 @@
+{
+  "run_at": "2026-12-06T07:43:47+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0743",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129280271921148059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129280271921148059",
+      "created_at": "2026-12-05T18:22:31.000Z",
+      "created_at_bj": "2026-12-06 02:22",
+      "views": 27632,
+      "rate_per_hour": 1861,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26617,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 27632,
+        "like_count": 161,
+        "quote_count": 4,
+        "reply_count": 30,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yep, it's just amphetamines https://t.co/rEe8or8KPW https://t.co/i2k0elF5aq",
+      "text_zh": "Yep, it's just amphetamines https://t.co/rEe8or8KPW https://t.co/i2k0elF5aq",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129254610435014849",
+          "user": "",
+          "text": "ADHD medication == Speed/XTC\n\nStill amazes me we drug our children with this stuff\n\nI was an absolute robot on crack https://t.co/2xl246Rzsg",
+          "text_zh": "ADHD medication == Speed/XTC\n\nStill amazes me we drug our children with this stuff\n\nI was an absolute robot on crack https://t.co/2xl246Rzsg"
+        }
+      ]
+    },
+    {
+      "id": "2129307447638811008",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129307447638811008",
+      "created_at": "2026-12-05T20:10:30.000Z",
+      "created_at_bj": "2026-12-06 04:10",
+      "views": 58413,
+      "rate_per_hour": 14785,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50348,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": "2129307117748363569",
+      "metrics": {
+        "bookmark_count": 972,
+        "impression_count": 58413,
+        "like_count": 359,
+        "quote_count": 2,
+        "reply_count": 37,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "45,000+ people have bookmarked this guide.\n\nIf you run a company with 30+ people and you'd rather have it set up for you, my team does this. \n\nWe build your company brain, write the skills, deploy agents that work inside your real workflows, and stay embedded with your teams.\n\nWe https://t.co/UkQbDXDPb1",
+      "text_zh": "45,000+ people have bookmarked this guide.\n\nIf you run a company with 30+ people and you'd rather have it set up for you, my team does this. \n\nWe build your company brain, write the skills, deploy agents that work inside your real workflows, and stay embedded with your teams.\n\nWe https://t.co/UkQbDXDPb1",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128546860163879229",
+          "user": "gregisenberg",
+          "text": "https://t.co/Z4i8dvjHxv",
+          "text_zh": "https://t.co/Z4i8dvjHxv"
+        }
+      ]
+    },
+    {
+      "id": "2129344796506657146",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "created_at": "2026-12-05T22:38:55.000Z",
+      "created_at_bj": "2026-12-06 06:38",
+      "views": 34607,
+      "rate_per_hour": 37579,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14108,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 106,
+        "impression_count": 34607,
+        "like_count": 360,
+        "quote_count": 1,
+        "reply_count": 29,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "text_zh": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129337079465406498",
+          "user": "",
+          "text": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\"",
+          "text_zh": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\""
+        }
+      ]
+    },
+    {
+      "id": "2129331569391550546",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129331569391550546",
+      "created_at": "2026-12-05T21:46:21.000Z",
+      "created_at_bj": "2026-12-06 05:46",
+      "views": 19543,
+      "rate_per_hour": 4895,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16873,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 101,
+        "impression_count": 19543,
+        "like_count": 140,
+        "quote_count": 2,
+        "reply_count": 21,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "text_zh": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129329840520339954",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129329840520339954",
+      "created_at": "2026-12-05T21:39:29.000Z",
+      "created_at_bj": "2026-12-06 05:39",
+      "views": 79122,
+      "rate_per_hour": 42527,
+      "basis": "snapshot",
+      "prev": {
+        "views": 55924,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1166,
+        "impression_count": 79122,
+        "like_count": 766,
+        "quote_count": 6,
+        "reply_count": 79,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "text_zh": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129287599646720414",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129287599646720414",
+      "created_at": "2026-12-05T18:51:38.000Z",
+      "created_at_bj": "2026-12-06 02:51",
+      "views": 1293,
+      "rate_per_hour": 108,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1234,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1293,
+        "like_count": 19,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "One batch, two batch, penny and a dime\n\nThe Punisher https://t.co/cbKYmyYX9U",
+      "text_zh": "One batch, two batch, penny and a dime\n\nThe Punisher https://t.co/cbKYmyYX9U",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129239083381870943",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129239083381870943",
+      "created_at": "2026-12-05T15:38:51.000Z",
+      "created_at_bj": "2026-12-05 23:38",
+      "views": 1860,
+      "rate_per_hour": 51,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1832,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1860,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Rome on acid \n\n--sref 1989185393 https://t.co/dJMJK9kWjf https://t.co/KbjUeafsXS",
+      "text_zh": "Rome on acid \n\n--sref 1989185393 https://t.co/dJMJK9kWjf https://t.co/KbjUeafsXS",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129197552386048189",
+          "user": "egeberkina",
+          "text": "Surf culture https://t.co/tBrY3sOWO8",
+          "text_zh": "Surf culture https://t.co/tBrY3sOWO8"
+        }
+      ]
+    },
+    {
+      "id": "2129197552386048189",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129197552386048189",
+      "created_at": "2026-12-05T12:53:49.000Z",
+      "created_at_bj": "2026-12-05 20:53",
+      "views": 3650,
+      "rate_per_hour": 99,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3596,
+        "checked_at": "2026-12-06T07:11:04+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 3650,
+        "like_count": 52,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Surf culture https://t.co/tBrY3sOWO8",
+      "text_zh": "Surf culture https://t.co/tBrY3sOWO8",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 8,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 8,
+    "pushed_before": 342,
+    "pushed_after": 342,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-05T23:44:05.531Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 3,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
