@@ -1,0 +1,166 @@
+{
+  "run_at": "2026-12-05T16:06:53+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1606",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129121693528625612",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129121693528625612",
+      "created_at": "2026-12-05T07:52:23.000Z",
+      "created_at_bj": "2026-12-05 15:52",
+      "views": 5535,
+      "rate_per_hour": 22898,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5535,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "One thing that has red-pilled me more about hotels is seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name\n\nLike all the time!\n\nYou think a hotel is a place with a brand and a consistent quality, but actually it's just a real estate asset where the investors hire a management company who then license a hotel brand\n\nBut they switch brands and even owners all the time\n\nSo you can't rely at all on a specific hotel brand to be a certificate of quality everywhere\n\nThere's a very very very few amount of exceptions like Four Seasons (which Bill Gates owns) which have the same owners and management and can keep a guarantee of quality\n\nOr privately owned boutique hotels, but even they get swept up by private equity (PE), investors and then become franchise brand hotels",
+      "text_zh": "One thing that has red-pilled me more about hotels is seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name\n\nLike all the time!\n\nYou think a hotel is a place with a brand and a consistent quality, but actually it's just a real estate asset where the investors hire a management company who then license a hotel brand\n\nBut they switch brands and even owners all the time\n\nSo you can't rely at all on a specific hotel brand to be a certificate of quality everywhere\n\nThere's a very very very few amount of exceptions like Four Seasons (which Bill Gates owns) which have the same owners and management and can keep a guarantee of quality\n\nOr privately owned boutique hotels, but even they get swept up by private equity (PE), investors and then become franchise brand hotels",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2126740332264198353",
+          "user": "levelsio",
+          "text": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels\n\nhttps://t.co/KbykpoDp6q\n\nProbably because it's newly built, everything is fresh, the technology is modern and it's the first owner who wants to put the work in to make it a great success\n\nOnce a hotel hits 40 years, it reaches its absolute bottom. An outdated old property with no new investment and probably many owners have bought and sold it and the current one has no interest to improve it as it's just part of an investment portfolio with average expected returns\n\nWhat's interesting though is after a hotel 40 years old the rating starts crawling back up again, reaching a peak after its 110 years old (but never as high as a newly built hotel). This can probably be explained that most hotels perish and the hotels that do survive become historical luxury properties\n\nIt can also have something to do with what time they're built in though, it's hard for me to figure that out from the data. Maybe hotels built before 1930 are just better? And hotels built from the 1960s to 1990s are just really bad?\n\nI'm not sure, but I do now, it's almost always a good idea to book a newly built hotel and because I think that's so important my site Hotelist has a filter for that on the frontpage with [ 🏗️ Year built ]",
+          "text_zh": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels\n\nhttps://t.co/KbykpoDp6q\n\nProbably because it's newly built, everything is fresh, the technology is modern and it's the first owner who wants to put the work in to make it a great success\n\nOnce a hotel hits 40 years, it reaches its absolute bottom. An outdated old property with no new investment and probably many owners have bought and sold it and the current one has no interest to improve it as it's just part of an investment portfolio with average expected returns\n\nWhat's interesting though is after a hotel 40 years old the rating starts crawling back up again, reaching a peak after its 110 years old (but never as high as a newly built hotel). This can probably be explained that most hotels perish and the hotels that do survive become historical luxury properties\n\nIt can also have something to do with what time they're built in though, it's hard for me to figure that out from the data. Maybe hotels built before 1930 are just better? And hotels built from the 1960s to 1990s are just really bad?\n\nI'm not sure, but I do now, it's almost always a good idea to book a newly built hotel and because I think that's so important my site Hotelist has a filter for that on the frontpage with [ 🏗️ Year built ]"
+        }
+      ]
+    },
+    {
+      "id": "2129017904712814718",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129017904712814718",
+      "created_at": "2026-12-05T00:59:58.000Z",
+      "created_at_bj": "2026-12-05 08:59",
+      "views": 19574,
+      "rate_per_hour": 1004,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19057,
+        "checked_at": "2026-12-05T15:35:59+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 71,
+        "impression_count": 19574,
+        "like_count": 121,
+        "quote_count": 1,
+        "reply_count": 48,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "There's a new $3,499 small computer that uses local AI to learn everything about you.\n\nIt was invented by a 19 year old.\n\nIt knows things like when you forgot your keys or which night of the week you're most stressed.\n\nI think we're going to see a lot more AI products like this. https://t.co/QYmuuqzqUE",
+      "text_zh": "现在有一款售价 $3,499 的小型电脑，它用本地 AI 来了解关于你的一切。\n\n发明者是一名 19 岁的年轻人。\n\n它知道比如你什么时候忘了带钥匙，或者一周里哪天晚上你压力最大。\n\n我觉得以后会看到更多这样的 AI 产品。https://t.co/QYmuuqzqUE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2128971175728414973",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2128971175728414973",
+      "created_at": "2026-12-04T21:54:17.000Z",
+      "created_at_bj": "2026-12-05 05:54",
+      "views": 2897,
+      "rate_per_hour": 124,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2833,
+        "checked_at": "2026-12-05T15:35:59+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 2897,
+        "like_count": 69,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "NITROUS\n\nDon Toliver × Porsche https://t.co/GveK6RLF66",
+      "text_zh": "NITROUS\n\nDon Toliver × Porsche https://t.co/GveK6RLF66",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2129121693528625612",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129121693528625612",
+      "created_at": "2026-12-05T07:52:23.000Z",
+      "created_at_bj": "2026-12-05 15:52",
+      "views": 5535,
+      "rate_per_hour": 22898,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5535,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "One thing that has red-pilled me more about hotels is seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name\n\nLike all the time!\n\nYou think a hotel is a place with a brand and a consistent quality, but actually it's just a real estate asset where the investors hire a management company who then license a hotel brand\n\nBut they switch brands and even owners all the time\n\nSo you can't rely at all on a specific hotel brand to be a certificate of quality everywhere\n\nThere's a very very very few amount of exceptions like Four Seasons (which Bill Gates owns) which have the same owners and management and can keep a guarantee of quality\n\nOr privately owned boutique hotels, but even they get swept up by private equity (PE), investors and then become franchise brand hotels",
+      "text_zh": "One thing that has red-pilled me more about hotels is seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name\n\nLike all the time!\n\nYou think a hotel is a place with a brand and a consistent quality, but actually it's just a real estate asset where the investors hire a management company who then license a hotel brand\n\nBut they switch brands and even owners all the time\n\nSo you can't rely at all on a specific hotel brand to be a certificate of quality everywhere\n\nThere's a very very very few amount of exceptions like Four Seasons (which Bill Gates owns) which have the same owners and management and can keep a guarantee of quality\n\nOr privately owned boutique hotels, but even they get swept up by private equity (PE), investors and then become franchise brand hotels",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2126740332264198353",
+          "user": "levelsio",
+          "text": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels\n\nhttps://t.co/KbykpoDp6q\n\nProbably because it's newly built, everything is fresh, the technology is modern and it's the first owner who wants to put the work in to make it a great success\n\nOnce a hotel hits 40 years, it reaches its absolute bottom. An outdated old property with no new investment and probably many owners have bought and sold it and the current one has no interest to improve it as it's just part of an investment portfolio with average expected returns\n\nWhat's interesting though is after a hotel 40 years old the rating starts crawling back up again, reaching a peak after its 110 years old (but never as high as a newly built hotel). This can probably be explained that most hotels perish and the hotels that do survive become historical luxury properties\n\nIt can also have something to do with what time they're built in though, it's hard for me to figure that out from the data. Maybe hotels built before 1930 are just better? And hotels built from the 1960s to 1990s are just really bad?\n\nI'm not sure, but I do now, it's almost always a good idea to book a newly built hotel and because I think that's so important my site Hotelist has a filter for that on the frontpage with [ 🏗️ Year built ]",
+          "text_zh": "🏨 I wanted to know why when I book hotels that are newly built I almost always have an exceptionally great experience\n\nAm I just lucky or is it a real pattern?\n\nTurns out it's real: the most recently built hotels (like in the last 5 years ) are also the highest rated hotels\n\nhttps://t.co/KbykpoDp6q\n\nProbably because it's newly built, everything is fresh, the technology is modern and it's the first owner who wants to put the work in to make it a great success\n\nOnce a hotel hits 40 years, it reaches its absolute bottom. An outdated old property with no new investment and probably many owners have bought and sold it and the current one has no interest to improve it as it's just part of an investment portfolio with average expected returns\n\nWhat's interesting though is after a hotel 40 years old the rating starts crawling back up again, reaching a peak after its 110 years old (but never as high as a newly built hotel). This can probably be explained that most hotels perish and the hotels that do survive become historical luxury properties\n\nIt can also have something to do with what time they're built in though, it's hard for me to figure that out from the data. Maybe hotels built before 1930 are just better? And hotels built from the 1960s to 1990s are just really bad?\n\nI'm not sure, but I do now, it's almost always a good idea to book a newly built hotel and because I think that's so important my site Hotelist has a filter for that on the frontpage with [ 🏗️ Year built ]"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 3,
+    "new_hits": 1,
+    "snapshots_before": 2,
+    "snapshots_after": 3,
+    "pushed_before": 336,
+    "pushed_after": 337,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-05T08:07:13.108Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
