@@ -1,0 +1,227 @@
+{
+  "run_at": "2026-12-06T17:11:13+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1711",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129489619582640559",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129489619582640559",
+      "created_at": "2026-12-06T08:14:23.000Z",
+      "created_at_bj": "2026-12-06 16:14",
+      "views": 35443,
+      "rate_per_hour": 52446,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9781,
+        "checked_at": "2026-12-06T16:41:52+08:00"
+      },
+      "edit_of": "2129488354849042897",
+      "metrics": {
+        "bookmark_count": 118,
+        "impression_count": 35443,
+        "like_count": 342,
+        "quote_count": 3,
+        "reply_count": 72,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the center areas an Uber will arrive in less than a minute, and if it's 2am you can order a PS5 if you want, or literally any other thing you need and it'll arrive within 15-30mins, it's insane\n\n- everything is new, the hotel we stayed at was built 4 years ago, similar to Asia but newer, which means they have the latest tech, the fastest internet, the best ACs (freezing cold = good)\n\n- depending on how you see it can be cheap, we paid $400/night for a suite, we did get a free upgrade, but it's also just that most of the hotel felt not so busy or overbooked (like in rest of world everything feels over capacity)\n\n- related to that there's always enough staff to help you almost instantly, there's almost no \"capacity\" problems in UAE\n\n- the tax is very low, I think 9% company tax and 0% personal, but the government makes money in other ways like state owned companies (like Emirates airline, but also real estate) and gets dividends from them, so it kinda operates like a holding company instead of a government that taxes\n\n- because tax is low people have much more money left to spend, which in turns helps money flowing to businesses here, which in turn helps them to hire more people and create jobs, it's like a free trade or special economic zone, it feels like the government just stays out of the way of entrepreneurs, it's refreshing\n\n- it's super super super safe, we were getting a tour of the 25 Hours Hotel and were coworking downstairs, I was packing my laptop to bring and the guy was laughing at me \"this is Dubai, nobody steals\", if they do steal there's cameras everywhere and you're probably deported and will never come back\n\n- many people can't take that kind of enforcement, for me that seems fine, I don't have a criminal record and have no intention to steal or do crime, criminals here are criminals not victims like in the West!\n\n- it's a late night place, you see cafes, restaurants and even coworkings open late at night like 2am and busy with people!\n\n- they care about beauty, lots of indoor spaces have beautiful artwork and they commission artists from around the world to make art for them, and they pride them on this, and it's not the post-modernist disgusting slop you see in Europe these days, it's actually beautiful (and yes they're passed that Middle East kitsch now mostly except for the Emirates planes interior 😂)\n\n- UAE and Dubai is very pro-tech and high IQ, their government kinda operates like Estonia, everything is digital and takes minutes not months or years like in Europe (or decades like in Portugal!)\n\n- it's super diverse, it's people from all over the world, from all walks of life, it's not the typical people you think (Russian models and ecom bros), I mean you do see them too but it's mostly not them, it's lots of entrepreneurs and international biz ppl, lots of nomads and ex-nomads too\n\nNegatives:\n\n- no nature, every single person we talked to who lives here says the same, the grass you see is often fake and it's literally in a dessert, they're starting to build more parks but it's not there yet, they could do like Singapore does: add lots of plants to buildings to make everything more green\n\n- depending on how you make your money Dubai can be cheap or expensive, local jobs don't pay supergreat so you really need to own your own business to live well\n\n- it's not very walkable, it's a car city, sometimes a specific area is made walkable (like the Marina where you see people run, cycle and walk) but then you reach the edge and you need a car (or well Uber)\n\n- traffic can be bad esp in rush hour (not as bad as Bangkok though), but if you keep changing areas it will take you 30 mins every time, also cars like to honk\n\nAlso:\n\n- Dubai gets a lot of hate, but then I studied this and every single place in history that was new and suddenly became popular was demonized by the incumbent places/cities/countries, it's normal\n- in 1600s my country Holland became very popular and rich, and British spread lots of propaganda and bad information about it to avoid the Brits all leaving and moving there\n- in 1990s you saw Singapore boom and people talked shit about it in the same way \"it's boring\" etc\n- so you have to take the shit talking about Dubai with a mega huge grain of salt, it's expected, and what they say is probably true, but it's a very small cherrypicked part, you really have to visit to see it",
+      "text_zh": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the center areas an Uber will arrive in less than a minute, and if it's 2am you can order a PS5 if you want, or literally any other thing you need and it'll arrive within 15-30mins, it's insane\n\n- everything is new, the hotel we stayed at was built 4 years ago, similar to Asia but newer, which means they have the latest tech, the fastest internet, the best ACs (freezing cold = good)\n\n- depending on how you see it can be cheap, we paid $400/night for a suite, we did get a free upgrade, but it's also just that most of the hotel felt not so busy or overbooked (like in rest of world everything feels over capacity)\n\n- related to that there's always enough staff to help you almost instantly, there's almost no \"capacity\" problems in UAE\n\n- the tax is very low, I think 9% company tax and 0% personal, but the government makes money in other ways like state owned companies (like Emirates airline, but also real estate) and gets dividends from them, so it kinda operates like a holding company instead of a government that taxes\n\n- because tax is low people have much more money left to spend, which in turns helps money flowing to businesses here, which in turn helps them to hire more people and create jobs, it's like a free trade or special economic zone, it feels like the government just stays out of the way of entrepreneurs, it's refreshing\n\n- it's super super super safe, we were getting a tour of the 25 Hours Hotel and were coworking downstairs, I was packing my laptop to bring and the guy was laughing at me \"this is Dubai, nobody steals\", if they do steal there's cameras everywhere and you're probably deported and will never come back\n\n- many people can't take that kind of enforcement, for me that seems fine, I don't have a criminal record and have no intention to steal or do crime, criminals here are criminals not victims like in the West!\n\n- it's a late night place, you see cafes, restaurants and even coworkings open late at night like 2am and busy with people!\n\n- they care about beauty, lots of indoor spaces have beautiful artwork and they commission artists from around the world to make art for them, and they pride them on this, and it's not the post-modernist disgusting slop you see in Europe these days, it's actually beautiful (and yes they're passed that Middle East kitsch now mostly except for the Emirates planes interior 😂)\n\n- UAE and Dubai is very pro-tech and high IQ, their government kinda operates like Estonia, everything is digital and takes minutes not months or years like in Europe (or decades like in Portugal!)\n\n- it's super diverse, it's people from all over the world, from all walks of life, it's not the typical people you think (Russian models and ecom bros), I mean you do see them too but it's mostly not them, it's lots of entrepreneurs and international biz ppl, lots of nomads and ex-nomads too\n\nNegatives:\n\n- no nature, every single person we talked to who lives here says the same, the grass you see is often fake and it's literally in a dessert, they're starting to build more parks but it's not there yet, they could do like Singapore does: add lots of plants to buildings to make everything more green\n\n- depending on how you make your money Dubai can be cheap or expensive, local jobs don't pay supergreat so you really need to own your own business to live well\n\n- it's not very walkable, it's a car city, sometimes a specific area is made walkable (like the Marina where you see people run, cycle and walk) but then you reach the edge and you need a car (or well Uber)\n\n- traffic can be bad esp in rush hour (not as bad as Bangkok though), but if you keep changing areas it will take you 30 mins every time, also cars like to honk\n\nAlso:\n\n- Dubai gets a lot of hate, but then I studied this and every single place in history that was new and suddenly became popular was demonized by the incumbent places/cities/countries, it's normal\n- in 1600s my country Holland became very popular and rich, and British spread lots of propaganda and bad information about it to avoid the Brits all leaving and moving there\n- in 1990s you saw Singapore boom and people talked shit about it in the same way \"it's boring\" etc\n- so you have to take the shit talking about Dubai with a mega huge grain of salt, it's expected, and what they say is probably true, but it's a very small cherrypicked part, you really have to visit to see it",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129430174035030491",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129430174035030491",
+      "created_at": "2026-12-06T04:18:11.000Z",
+      "created_at_bj": "2026-12-06 12:18",
+      "views": 25298,
+      "rate_per_hour": 2520,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24065,
+        "checked_at": "2026-12-06T16:41:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 25298,
+        "like_count": 290,
+        "quote_count": 7,
+        "reply_count": 94,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be able to detect them with high accuracy\n\nThey are then moved into the hidden probable spam section at the bottom of comments\n\nAnd more importantly accounts who do AI reply spam become ineligible for monetization\n\nSo spamming really doesn't pay!",
+      "text_zh": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be able to detect them with high accuracy\n\nThey are then moved into the hidden probable spam section at the bottom of comments\n\nAnd more importantly accounts who do AI reply spam become ineligible for monetization\n\nSo spamming really doesn't pay!",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127639085561102472",
+          "user": "levelsio",
+          "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!",
+          "text_zh": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!"
+        }
+      ]
+    },
+    {
+      "id": "2129422364471628281",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129422364471628281",
+      "created_at": "2026-12-06T03:47:09.000Z",
+      "created_at_bj": "2026-12-06 11:47",
+      "views": 24852,
+      "rate_per_hour": 2405,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23675,
+        "checked_at": "2026-12-06T16:41:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 24852,
+        "like_count": 63,
+        "quote_count": 1,
+        "reply_count": 56,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "text_zh": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129344796506657146",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "created_at": "2026-12-05T22:38:55.000Z",
+      "created_at_bj": "2026-12-06 06:38",
+      "views": 198898,
+      "rate_per_hour": 12673,
+      "basis": "snapshot",
+      "prev": {
+        "views": 192697,
+        "checked_at": "2026-12-06T16:41:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 625,
+        "impression_count": 198898,
+        "like_count": 1905,
+        "quote_count": 16,
+        "reply_count": 99,
+        "retweet_count": 38
+      },
+      "already_pushed": true,
+      "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "text_zh": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129337079465406498",
+          "user": "",
+          "text": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\"",
+          "text_zh": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\""
+        }
+      ]
+    },
+    {
+      "id": "2129331569391550546",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129331569391550546",
+      "created_at": "2026-12-05T21:46:21.000Z",
+      "created_at_bj": "2026-12-06 05:46",
+      "views": 35269,
+      "rate_per_hour": 1349,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34609,
+        "checked_at": "2026-12-06T16:41:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 212,
+        "impression_count": 35269,
+        "like_count": 293,
+        "quote_count": 2,
+        "reply_count": 25,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "text_zh": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129329840520339954",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129329840520339954",
+      "created_at": "2026-12-05T21:39:29.000Z",
+      "created_at_bj": "2026-12-06 05:39",
+      "views": 234702,
+      "rate_per_hour": 12679,
+      "basis": "snapshot",
+      "prev": {
+        "views": 228498,
+        "checked_at": "2026-12-06T16:41:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3014,
+        "impression_count": 234702,
+        "like_count": 1995,
+        "quote_count": 15,
+        "reply_count": 140,
+        "retweet_count": 79
+      },
+      "already_pushed": true,
+      "text": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "text_zh": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 346,
+    "pushed_after": 346,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-06T09:11:35.611Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 3,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
