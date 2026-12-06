@@ -1,0 +1,327 @@
+{
+  "run_at": "2026-12-06T12:36:08+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1236",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129430174035030491",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129430174035030491",
+      "created_at": "2026-12-06T04:18:11.000Z",
+      "created_at_bj": "2026-12-06 12:18",
+      "views": 4909,
+      "rate_per_hour": 16408,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 4909,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "text_zh": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127639085561102472",
+          "user": "levelsio",
+          "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw",
+          "text_zh": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw"
+        }
+      ]
+    },
+    {
+      "id": "2129422364471628281",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129422364471628281",
+      "created_at": "2026-12-06T03:47:09.000Z",
+      "created_at_bj": "2026-12-06 11:47",
+      "views": 9441,
+      "rate_per_hour": 8175,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6021,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 9441,
+        "like_count": 25,
+        "quote_count": 1,
+        "reply_count": 28,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "text_zh": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129280271921148059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129280271921148059",
+      "created_at": "2026-12-05T18:22:31.000Z",
+      "created_at_bj": "2026-12-06 02:22",
+      "views": 33204,
+      "rate_per_hour": 727,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32900,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 58,
+        "impression_count": 33204,
+        "like_count": 191,
+        "quote_count": 4,
+        "reply_count": 34,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yep, it's just amphetamines https://t.co/rEe8or8KPW https://t.co/i2k0elF5aq",
+      "text_zh": "Yep, it's just amphetamines https://t.co/rEe8or8KPW https://t.co/i2k0elF5aq",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129254610435014849",
+          "user": "",
+          "text": "ADHD medication == Speed/XTC\n\nStill amazes me we drug our children with this stuff\n\nI was an absolute robot on crack https://t.co/2xl246Rzsg",
+          "text_zh": "ADHD medication == Speed/XTC\n\nStill amazes me we drug our children with this stuff\n\nI was an absolute robot on crack https://t.co/2xl246Rzsg"
+        }
+      ]
+    },
+    {
+      "id": "2129307447638811008",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129307447638811008",
+      "created_at": "2026-12-05T20:10:30.000Z",
+      "created_at_bj": "2026-12-06 04:10",
+      "views": 114235,
+      "rate_per_hour": 9176,
+      "basis": "snapshot",
+      "prev": {
+        "views": 110396,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": "2129307117748363569",
+      "metrics": {
+        "bookmark_count": 1796,
+        "impression_count": 114235,
+        "like_count": 673,
+        "quote_count": 5,
+        "reply_count": 53,
+        "retweet_count": 36
+      },
+      "already_pushed": true,
+      "text": "45,000+ people have bookmarked this guide.\n\nIf you run a company with 30+ people and you'd rather have it set up for you, my team does this. \n\nWe build your company brain, write the skills, deploy agents that work inside your real workflows, and stay embedded with your teams.\n\nWe https://t.co/UkQbDXDPb1",
+      "text_zh": "45,000+ people have bookmarked this guide.\n\nIf you run a company with 30+ people and you'd rather have it set up for you, my team does this. \n\nWe build your company brain, write the skills, deploy agents that work inside your real workflows, and stay embedded with your teams.\n\nWe https://t.co/UkQbDXDPb1",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128546860163879229",
+          "user": "gregisenberg",
+          "text": "https://t.co/Z4i8dvjHxv",
+          "text_zh": "https://t.co/Z4i8dvjHxv"
+        }
+      ]
+    },
+    {
+      "id": "2129344796506657146",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "created_at": "2026-12-05T22:38:55.000Z",
+      "created_at_bj": "2026-12-06 06:38",
+      "views": 137353,
+      "rate_per_hour": 13567,
+      "basis": "snapshot",
+      "prev": {
+        "views": 131677,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 456,
+        "impression_count": 137353,
+        "like_count": 1373,
+        "quote_count": 6,
+        "reply_count": 70,
+        "retweet_count": 26
+      },
+      "already_pushed": true,
+      "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "text_zh": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129337079465406498",
+          "user": "",
+          "text": "@steipete My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a",
+          "text_zh": "@steipete My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a"
+        }
+      ]
+    },
+    {
+      "id": "2129331569391550546",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129331569391550546",
+      "created_at": "2026-12-05T21:46:21.000Z",
+      "created_at_bj": "2026-12-06 05:46",
+      "views": 29638,
+      "rate_per_hour": 1336,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29079,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 185,
+        "impression_count": 29638,
+        "like_count": 240,
+        "quote_count": 2,
+        "reply_count": 25,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "text_zh": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129329840520339954",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129329840520339954",
+      "created_at": "2026-12-05T21:39:29.000Z",
+      "created_at_bj": "2026-12-06 05:39",
+      "views": 171562,
+      "rate_per_hour": 19842,
+      "basis": "snapshot",
+      "prev": {
+        "views": 163261,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2380,
+        "impression_count": 171562,
+        "like_count": 1573,
+        "quote_count": 12,
+        "reply_count": 110,
+        "retweet_count": 63
+      },
+      "already_pushed": true,
+      "text": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "text_zh": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129287599646720414",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129287599646720414",
+      "created_at": "2026-12-05T18:51:38.000Z",
+      "created_at_bj": "2026-12-06 02:51",
+      "views": 1928,
+      "rate_per_hour": 160,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1861,
+        "checked_at": "2026-12-06T12:11:02+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 1928,
+        "like_count": 27,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "One batch, two batch, penny and a dime\n\nThe Punisher https://t.co/cbKYmyYX9U",
+      "text_zh": "One batch, two batch, penny and a dime\n\nThe Punisher https://t.co/cbKYmyYX9U",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2129430174035030491",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129430174035030491",
+      "created_at": "2026-12-06T04:18:11.000Z",
+      "created_at_bj": "2026-12-06 12:18",
+      "views": 4909,
+      "rate_per_hour": 16408,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 4909,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "text_zh": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2127639085561102472",
+          "user": "levelsio",
+          "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw",
+          "text_zh": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 8,
+    "new_hits": 1,
+    "snapshots_before": 7,
+    "snapshots_after": 8,
+    "pushed_before": 343,
+    "pushed_after": 344,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-06T04:36:29.566Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 3,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
