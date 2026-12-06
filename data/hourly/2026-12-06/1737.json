@@ -1,0 +1,227 @@
+{
+  "run_at": "2026-12-06T17:37:48+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1737",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129489619582640559",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129489619582640559",
+      "created_at": "2026-12-06T08:14:23.000Z",
+      "created_at_bj": "2026-12-06 16:14",
+      "views": 64016,
+      "rate_per_hour": 64487,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35443,
+        "checked_at": "2026-12-06T17:11:13+08:00"
+      },
+      "edit_of": "2129488354849042897",
+      "metrics": {
+        "bookmark_count": 216,
+        "impression_count": 64016,
+        "like_count": 520,
+        "quote_count": 4,
+        "reply_count": 100,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the https://t.co/PKBycXl5Ep",
+      "text_zh": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the https://t.co/PKBycXl5Ep",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129430174035030491",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129430174035030491",
+      "created_at": "2026-12-06T04:18:11.000Z",
+      "created_at_bj": "2026-12-06 12:18",
+      "views": 26320,
+      "rate_per_hour": 2307,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25298,
+        "checked_at": "2026-12-06T17:11:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 26320,
+        "like_count": 310,
+        "quote_count": 8,
+        "reply_count": 100,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "text_zh": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127639085561102472",
+          "user": "levelsio",
+          "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw",
+          "text_zh": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw"
+        }
+      ]
+    },
+    {
+      "id": "2129422364471628281",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129422364471628281",
+      "created_at": "2026-12-06T03:47:09.000Z",
+      "created_at_bj": "2026-12-06 11:47",
+      "views": 25982,
+      "rate_per_hour": 2550,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24852,
+        "checked_at": "2026-12-06T17:11:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 25982,
+        "like_count": 66,
+        "quote_count": 1,
+        "reply_count": 58,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "text_zh": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129344796506657146",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "created_at": "2026-12-05T22:38:55.000Z",
+      "created_at_bj": "2026-12-06 06:38",
+      "views": 203865,
+      "rate_per_hour": 11210,
+      "basis": "snapshot",
+      "prev": {
+        "views": 198898,
+        "checked_at": "2026-12-06T17:11:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 645,
+        "impression_count": 203865,
+        "like_count": 1941,
+        "quote_count": 16,
+        "reply_count": 102,
+        "retweet_count": 39
+      },
+      "already_pushed": true,
+      "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "text_zh": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129337079465406498",
+          "user": "",
+          "text": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\"",
+          "text_zh": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\""
+        }
+      ]
+    },
+    {
+      "id": "2129331569391550546",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129331569391550546",
+      "created_at": "2026-12-05T21:46:21.000Z",
+      "created_at_bj": "2026-12-06 05:46",
+      "views": 35784,
+      "rate_per_hour": 1162,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35269,
+        "checked_at": "2026-12-06T17:11:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 218,
+        "impression_count": 35784,
+        "like_count": 298,
+        "quote_count": 2,
+        "reply_count": 25,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "text_zh": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129329840520339954",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129329840520339954",
+      "created_at": "2026-12-05T21:39:29.000Z",
+      "created_at_bj": "2026-12-06 05:39",
+      "views": 239792,
+      "rate_per_hour": 11488,
+      "basis": "snapshot",
+      "prev": {
+        "views": 234702,
+        "checked_at": "2026-12-06T17:11:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3062,
+        "impression_count": 239792,
+        "like_count": 2024,
+        "quote_count": 16,
+        "reply_count": 142,
+        "retweet_count": 79
+      },
+      "already_pushed": true,
+      "text": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "text_zh": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 346,
+    "pushed_after": 346,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-06T09:38:17.004Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 3,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
