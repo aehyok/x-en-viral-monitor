@@ -1,0 +1,255 @@
+{
+  "run_at": "2026-12-06T20:40:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2040",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129489619582640559",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129489619582640559",
+      "created_at": "2026-12-06T08:14:23.000Z",
+      "created_at_bj": "2026-12-06 16:14",
+      "views": 198486,
+      "rate_per_hour": 34946,
+      "basis": "snapshot",
+      "prev": {
+        "views": 181425,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": "2129488354849042897",
+      "metrics": {
+        "bookmark_count": 591,
+        "impression_count": 198486,
+        "like_count": 1342,
+        "quote_count": 11,
+        "reply_count": 178,
+        "retweet_count": 43
+      },
+      "already_pushed": true,
+      "text": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the center areas an Uber will arrive in less than a minute, and if it's 2am you can order a PS5 if you want, or literally any other thing you need and it'll arrive within 15-30mins, it's insane\n\n- everything is new, the hotel we stayed at was built 4 years ago, similar to Asia but newer, which means they have the latest tech, the fastest internet, the best ACs (freezing cold = good)\n\n- depending on how you see it can be cheap, we paid $400/night for a suite, we did get a free upgrade, but it's also just that most of the hotel felt not so busy or overbooked (like in rest of world everything feels over capacity)\n\n- related to that there's always enough staff to help you almost instantly, there's almost no \"capacity\" problems in UAE\n\n- the tax is very low, I think 9% company tax and 0% personal, but the government makes money in other ways like state owned companies (like Emirates airline, but also real estate) and gets dividends from them, so it kinda operates like a holding company instead of a government that taxes\n\n- because tax is low people have much more money left to spend, which in turns helps money flowing to businesses here, which in turn helps them to hire more people and create jobs, it's like a free trade or special economic zone, it feels like the government just stays out of the way of entrepreneurs, it's refreshing\n\n- it's super super super safe, we were getting a tour of the 25 Hours Hotel and were coworking downstairs, I was packing my laptop to bring and the guy was laughing at me \"this is Dubai, nobody steals\", if they do steal there's cameras everywhere and you're probably deported and will never come back\n\n- many people can't take that kind of enforcement, for me that seems fine, I don't have a criminal record and have no intention to steal or do crime, criminals here are criminals not victims like in the West!\n\n- it's a late night place, you see cafes, restaurants and even coworkings open late at night like 2am and busy with people!\n\n- they care about beauty, lots of indoor spaces have beautiful artwork and they commission artists from around the world to make art for them, and they pride them on this, and it's not the post-modernist disgusting slop you see in Europe these days, it's actually beautiful (and yes they're passed that Middle East kitsch now mostly except for the Emirates planes interior 😂)\n\n- UAE and Dubai is very pro-tech and high IQ, their government kinda operates like Estonia, everything is digital and takes minutes not months or years like in Europe (or decades like in Portugal!)\n\n- it's super diverse, it's people from all over the world, from all walks of life, it's not the typical people you think (Russian models and ecom bros), I mean you do see them too but it's mostly not them, it's lots of entrepreneurs and international biz ppl, lots of nomads and ex-nomads too\n\nNegatives:\n\n- no nature, every single person we talked to who lives here says the same, the grass you see is often fake and it's literally in a dessert, they're starting to build more parks but it's not there yet, they could do like Singapore does: add lots of plants to buildings to make everything more green\n\n- depending on how you make your money Dubai can be cheap or expensive, local jobs don't pay supergreat so you really need to own your own business to live well\n\n- it's not very walkable, it's a car city, sometimes a specific area is made walkable (like the Marina where you see people run, cycle and walk) but then you reach the edge and you need a car (or well Uber)\n\n- traffic can be bad esp in rush hour (not as bad as Bangkok though), but if you keep changing areas it will take you 30 mins every time, also cars like to honk\n\nAlso:\n\n- Dubai gets a lot of hate, but then I studied this and every single place in history that was new and suddenly became popular was demonized by the incumbent places/cities/countries, it's normal\n- in 1600s my country Holland became very popular and rich, and British spread lots of propaganda and bad information about it to avoid the Brits all leaving and moving there\n- in 1990s you saw Singapore boom and people talked shit about it in the same way \"it's boring\" etc\n- so you have to take the shit talking about Dubai with a mega huge grain of salt, it's expected, and what they say is probably true, but it's a very small cherrypicked part, you really have to visit to see it",
+      "text_zh": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the center areas an Uber will arrive in less than a minute, and if it's 2am you can order a PS5 if you want, or literally any other thing you need and it'll arrive within 15-30mins, it's insane\n\n- everything is new, the hotel we stayed at was built 4 years ago, similar to Asia but newer, which means they have the latest tech, the fastest internet, the best ACs (freezing cold = good)\n\n- depending on how you see it can be cheap, we paid $400/night for a suite, we did get a free upgrade, but it's also just that most of the hotel felt not so busy or overbooked (like in rest of world everything feels over capacity)\n\n- related to that there's always enough staff to help you almost instantly, there's almost no \"capacity\" problems in UAE\n\n- the tax is very low, I think 9% company tax and 0% personal, but the government makes money in other ways like state owned companies (like Emirates airline, but also real estate) and gets dividends from them, so it kinda operates like a holding company instead of a government that taxes\n\n- because tax is low people have much more money left to spend, which in turns helps money flowing to businesses here, which in turn helps them to hire more people and create jobs, it's like a free trade or special economic zone, it feels like the government just stays out of the way of entrepreneurs, it's refreshing\n\n- it's super super super safe, we were getting a tour of the 25 Hours Hotel and were coworking downstairs, I was packing my laptop to bring and the guy was laughing at me \"this is Dubai, nobody steals\", if they do steal there's cameras everywhere and you're probably deported and will never come back\n\n- many people can't take that kind of enforcement, for me that seems fine, I don't have a criminal record and have no intention to steal or do crime, criminals here are criminals not victims like in the West!\n\n- it's a late night place, you see cafes, restaurants and even coworkings open late at night like 2am and busy with people!\n\n- they care about beauty, lots of indoor spaces have beautiful artwork and they commission artists from around the world to make art for them, and they pride them on this, and it's not the post-modernist disgusting slop you see in Europe these days, it's actually beautiful (and yes they're passed that Middle East kitsch now mostly except for the Emirates planes interior 😂)\n\n- UAE and Dubai is very pro-tech and high IQ, their government kinda operates like Estonia, everything is digital and takes minutes not months or years like in Europe (or decades like in Portugal!)\n\n- it's super diverse, it's people from all over the world, from all walks of life, it's not the typical people you think (Russian models and ecom bros), I mean you do see them too but it's mostly not them, it's lots of entrepreneurs and international biz ppl, lots of nomads and ex-nomads too\n\nNegatives:\n\n- no nature, every single person we talked to who lives here says the same, the grass you see is often fake and it's literally in a dessert, they're starting to build more parks but it's not there yet, they could do like Singapore does: add lots of plants to buildings to make everything more green\n\n- depending on how you make your money Dubai can be cheap or expensive, local jobs don't pay supergreat so you really need to own your own business to live well\n\n- it's not very walkable, it's a car city, sometimes a specific area is made walkable (like the Marina where you see people run, cycle and walk) but then you reach the edge and you need a car (or well Uber)\n\n- traffic can be bad esp in rush hour (not as bad as Bangkok though), but if you keep changing areas it will take you 30 mins every time, also cars like to honk\n\nAlso:\n\n- Dubai gets a lot of hate, but then I studied this and every single place in history that was new and suddenly became popular was demonized by the incumbent places/cities/countries, it's normal\n- in 1600s my country Holland became very popular and rich, and British spread lots of propaganda and bad information about it to avoid the Brits all leaving and moving there\n- in 1990s you saw Singapore boom and people talked shit about it in the same way \"it's boring\" etc\n- so you have to take the shit talking about Dubai with a mega huge grain of salt, it's expected, and what they say is probably true, but it's a very small cherrypicked part, you really have to visit to see it",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129430174035030491",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129430174035030491",
+      "created_at": "2026-12-06T04:18:11.000Z",
+      "created_at_bj": "2026-12-06 12:18",
+      "views": 32305,
+      "rate_per_hour": 1757,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31447,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 32305,
+        "like_count": 420,
+        "quote_count": 11,
+        "reply_count": 119,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be able to detect them with high accuracy\n\nThey are then moved into the hidden probable spam section at the bottom of comments\n\nAnd more importantly accounts who do AI reply spam become ineligible for monetization\n\nSo spamming really doesn't pay!",
+      "text_zh": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be able to detect them with high accuracy\n\nThey are then moved into the hidden probable spam section at the bottom of comments\n\nAnd more importantly accounts who do AI reply spam become ineligible for monetization\n\nSo spamming really doesn't pay!",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127639085561102472",
+          "user": "levelsio",
+          "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!",
+          "text_zh": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/fezByja7sZ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, they won't type them themselves\n\nThey want the cost of spam to be $0 in time and money or it's not worth for them to do it anymore\n\nMy AI spam blocklist increased the cost of spamming for them from literally $0 (it's free to post on here) to actually having the cost of risking permanent destruction of their entire social media presence\n\nThis is a common theme in anti-spam techniques, you have to increase the cost of spamming to such a level so that it's not profitable for them anymore!"
+        }
+      ]
+    },
+    {
+      "id": "2129422364471628281",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129422364471628281",
+      "created_at": "2026-12-06T03:47:09.000Z",
+      "created_at_bj": "2026-12-06 11:47",
+      "views": 32196,
+      "rate_per_hour": 1602,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31414,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 32196,
+        "like_count": 80,
+        "quote_count": 1,
+        "reply_count": 63,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "text_zh": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129542394479812901",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129542394479812901",
+      "created_at": "2026-12-06T11:44:06.000Z",
+      "created_at_bj": "2026-12-06 19:44",
+      "views": 9303,
+      "rate_per_hour": 9543,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4644,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 9303,
+        "like_count": 49,
+        "quote_count": 0,
+        "reply_count": 24,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Best purchase of 2026.\n\nI bought a pair of @VIVOBAREFOOT 2 months ago.\n\nThey're the first pair of shoes I feel comfortable in after walking barefoot for 8 years in Bali, because there's no cushion and no raised heel, so it feels like I'm walking barefoot but protected from sharp objects and the cold.\n\nWorkouts, runs, date nights, I wear them all the time.\n\n(not sponsored)",
+      "text_zh": "Best purchase of 2026.\n\nI bought a pair of @VIVOBAREFOOT 2 months ago.\n\nThey're the first pair of shoes I feel comfortable in after walking barefoot for 8 years in Bali, because there's no cushion and no raised heel, so it feels like I'm walking barefoot but protected from sharp objects and the cold.\n\nWorkouts, runs, date nights, I wear them all the time.\n\n(not sponsored)",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129513140387717364",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129513140387717364",
+      "created_at": "2026-12-06T09:47:51.000Z",
+      "created_at_bj": "2026-12-06 17:47",
+      "views": 12039,
+      "rate_per_hour": 3013,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10568,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 12039,
+        "like_count": 132,
+        "quote_count": 1,
+        "reply_count": 34,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Cyprus will become the #1 digital nomad hotspot for Europeans within 5 years https://t.co/t6UOidIBKw",
+      "text_zh": "Cyprus will become the #1 digital nomad hotspot for Europeans within 5 years https://t.co/t6UOidIBKw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129508025337548846",
+          "user": "",
+          "text": "Morning run in Cyprus🇨🇾 with @marclou &amp; @veryayskiy https://t.co/PlyYaWL7d5",
+          "text_zh": "Morning run in Cyprus🇨🇾 with @marclou &amp; @veryayskiy https://t.co/PlyYaWL7d5"
+        }
+      ]
+    },
+    {
+      "id": "2129511931182518406",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129511931182518406",
+      "created_at": "2026-12-06T09:43:03.000Z",
+      "created_at_bj": "2026-12-06 17:43",
+      "views": 12073,
+      "rate_per_hour": 2980,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10618,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 12073,
+        "like_count": 91,
+        "quote_count": 1,
+        "reply_count": 43,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I’m slowly ramping up my running mileage to 50km/week, hopefully by the end of the year. \n\nI spent 4 months injured this year. My mind goes crazy when I can’t burn calories, so I’m more cautious now. \n\nMost of my runs are zone 2. Less V02 max specific training or threshold.\n\nI’m still surprised how easy it is to get injured running when hunting was the thing that kept us alive for 2 million years.",
+      "text_zh": "I’m slowly ramping up my running mileage to 50km/week, hopefully by the end of the year. \n\nI spent 4 months injured this year. My mind goes crazy when I can’t burn calories, so I’m more cautious now. \n\nMost of my runs are zone 2. Less V02 max specific training or threshold.\n\nI’m still surprised how easy it is to get injured running when hunting was the thing that kept us alive for 2 million years.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129517958942658942",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129517958942658942",
+      "created_at": "2026-12-06T10:07:00.000Z",
+      "created_at_bj": "2026-12-06 18:07",
+      "views": 1399,
+      "rate_per_hour": 391,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1208,
+        "checked_at": "2026-12-06T20:11:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 1399,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Rose tinted lens https://t.co/HO8h2lzJkg",
+      "text_zh": "Rose tinted lens https://t.co/HO8h2lzJkg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 349,
+    "pushed_after": 349,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-06T12:41:09.615Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
