@@ -1,0 +1,311 @@
+{
+  "run_at": "2026-12-06T18:10:03+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1810",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129489619582640559",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129489619582640559",
+      "created_at": "2026-12-06T08:14:23.000Z",
+      "created_at_bj": "2026-12-06 16:14",
+      "views": 98954,
+      "rate_per_hour": 64993,
+      "basis": "snapshot",
+      "prev": {
+        "views": 64016,
+        "checked_at": "2026-12-06T17:37:48+08:00"
+      },
+      "edit_of": "2129488354849042897",
+      "metrics": {
+        "bookmark_count": 313,
+        "impression_count": 98954,
+        "like_count": 730,
+        "quote_count": 6,
+        "reply_count": 126,
+        "retweet_count": 21
+      },
+      "already_pushed": true,
+      "text": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the https://t.co/PKBycXl5Ep",
+      "text_zh": "My review of 🇦🇪 Dubai\n\nLike any place it's not perfect, but it's pretty great, I like it a lot\n\n👍 Positives:\n\n- everything is super fast and convenient, I'd say the most out of any places I've ever been, even faster and more convenient than Asia, for example, in most of the https://t.co/PKBycXl5Ep",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129430174035030491",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129430174035030491",
+      "created_at": "2026-12-06T04:18:11.000Z",
+      "created_at_bj": "2026-12-06 12:18",
+      "views": 27524,
+      "rate_per_hour": 2240,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26320,
+        "checked_at": "2026-12-06T17:37:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 27524,
+        "like_count": 331,
+        "quote_count": 9,
+        "reply_count": 106,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "text_zh": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be https://t.co/iBiyfhEF7b https://t.co/DPiZRsijgI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127639085561102472",
+          "user": "levelsio",
+          "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw",
+          "text_zh": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://t.co/tr9O1X3hyQ has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies, https://t.co/Jk29CR4wOw"
+        }
+      ]
+    },
+    {
+      "id": "2129422364471628281",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129422364471628281",
+      "created_at": "2026-12-06T03:47:09.000Z",
+      "created_at_bj": "2026-12-06 11:47",
+      "views": 27261,
+      "rate_per_hour": 2379,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25982,
+        "checked_at": "2026-12-06T17:37:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 27261,
+        "like_count": 68,
+        "quote_count": 1,
+        "reply_count": 59,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "text_zh": "Does Luma actually verify emails? I think I get some fake signups sometimes?",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129513140387717364",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129513140387717364",
+      "created_at": "2026-12-06T09:47:51.000Z",
+      "created_at_bj": "2026-12-06 17:47",
+      "views": 3570,
+      "rate_per_hour": 9647,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3570,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Cyprus will become the #1 digital nomad hotspot for Europeans within 5 years https://t.co/t6UOidIBKw",
+      "text_zh": "Cyprus will become the #1 digital nomad hotspot for Europeans within 5 years https://t.co/t6UOidIBKw",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2129508025337548846",
+          "user": "",
+          "text": "Morning run in Cyprus🇨🇾 with @marclou &amp; @veryayskiy https://t.co/PlyYaWL7d5",
+          "text_zh": "Morning run in Cyprus🇨🇾 with @marclou &amp; @veryayskiy https://t.co/PlyYaWL7d5"
+        }
+      ]
+    },
+    {
+      "id": "2129511931182518406",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129511931182518406",
+      "created_at": "2026-12-06T09:43:03.000Z",
+      "created_at_bj": "2026-12-06 17:43",
+      "views": 3266,
+      "rate_per_hour": 7257,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3266,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I’m slowly ramping up my running mileage to 50km/week, hopefully by the end of the year. \n\nI spent 4 months injured this year. My mind goes crazy when I can’t burn calories, so I’m more cautious now. \n\nMost of my runs are zone 2. Less V02 max specific training or threshold.\n\nI’m still surprised how easy it is to get injured running when hunting was the thing that kept us alive for 2 million years.",
+      "text_zh": "I’m slowly ramping up my running mileage to 50km/week, hopefully by the end of the year. \n\nI spent 4 months injured this year. My mind goes crazy when I can’t burn calories, so I’m more cautious now. \n\nMost of my runs are zone 2. Less V02 max specific training or threshold.\n\nI’m still surprised how easy it is to get injured running when hunting was the thing that kept us alive for 2 million years.",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2129344796506657146",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "created_at": "2026-12-05T22:38:55.000Z",
+      "created_at_bj": "2026-12-06 06:38",
+      "views": 208881,
+      "rate_per_hour": 9331,
+      "basis": "snapshot",
+      "prev": {
+        "views": 203865,
+        "checked_at": "2026-12-06T17:37:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 662,
+        "impression_count": 208881,
+        "like_count": 1981,
+        "quote_count": 16,
+        "reply_count": 107,
+        "retweet_count": 41
+      },
+      "already_pushed": true,
+      "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "text_zh": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129337079465406498",
+          "user": "",
+          "text": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\"",
+          "text_zh": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a separate searchable archive; for flagging replies you owe, I can check the originals without making another copy.\""
+        }
+      ]
+    },
+    {
+      "id": "2129517958942658942",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129517958942658942",
+      "created_at": "2026-12-06T10:07:00.000Z",
+      "created_at_bj": "2026-12-06 18:07",
+      "views": 202,
+      "rate_per_hour": 3969,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 202,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Rose tinted lens https://t.co/HO8h2lzJkg",
+      "text_zh": "Rose tinted lens https://t.co/HO8h2lzJkg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2129513140387717364",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129513140387717364",
+      "created_at": "2026-12-06T09:47:51.000Z",
+      "created_at_bj": "2026-12-06 17:47",
+      "views": 3570,
+      "rate_per_hour": 9647,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3570,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Cyprus will become the #1 digital nomad hotspot for Europeans within 5 years https://t.co/t6UOidIBKw",
+      "text_zh": "Cyprus will become the #1 digital nomad hotspot for Europeans within 5 years https://t.co/t6UOidIBKw",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2129508025337548846",
+          "user": "",
+          "text": "Morning run in Cyprus🇨🇾 with @marclou &amp; @veryayskiy https://t.co/PlyYaWL7d5",
+          "text_zh": "Morning run in Cyprus🇨🇾 with @marclou &amp; @veryayskiy https://t.co/PlyYaWL7d5"
+        }
+      ]
+    },
+    {
+      "id": "2129511931182518406",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129511931182518406",
+      "created_at": "2026-12-06T09:43:03.000Z",
+      "created_at_bj": "2026-12-06 17:43",
+      "views": 3266,
+      "rate_per_hour": 7257,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3266,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I’m slowly ramping up my running mileage to 50km/week, hopefully by the end of the year. \n\nI spent 4 months injured this year. My mind goes crazy when I can’t burn calories, so I’m more cautious now. \n\nMost of my runs are zone 2. Less V02 max specific training or threshold.\n\nI’m still surprised how easy it is to get injured running when hunting was the thing that kept us alive for 2 million years.",
+      "text_zh": "I’m slowly ramping up my running mileage to 50km/week, hopefully by the end of the year. \n\nI spent 4 months injured this year. My mind goes crazy when I can’t burn calories, so I’m more cautious now. \n\nMost of my runs are zone 2. Less V02 max specific training or threshold.\n\nI’m still surprised how easy it is to get injured running when hunting was the thing that kept us alive for 2 million years.",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 7,
+    "new_hits": 2,
+    "snapshots_before": 6,
+    "snapshots_after": 7,
+    "pushed_before": 346,
+    "pushed_after": 348,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-06T10:10:20.749Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
