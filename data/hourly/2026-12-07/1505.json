@@ -1,0 +1,339 @@
+{
+  "run_at": "2026-12-07T15:05:57+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1505",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129820366231224830",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129820366231224830",
+      "created_at": "2026-12-07T06:08:40.000Z",
+      "created_at_bj": "2026-12-07 14:08",
+      "views": 11827,
+      "rate_per_hour": 9688,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7155,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 11827,
+        "like_count": 83,
+        "quote_count": 3,
+        "reply_count": 20,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Ah yes Dubai the oil state!\n\n\"Oil accounts for less than 1% of Dubai’s GDP, with non-oil sectors making up over 95% of its economy\" https://t.co/9vGtRvPVmF",
+      "text_zh": "Ah yes Dubai the oil state!\n\n\"Oil accounts for less than 1% of Dubai’s GDP, with non-oil sectors making up over 95% of its economy\" https://t.co/9vGtRvPVmF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129816649239023951",
+          "user": "",
+          "text": "@levelsio Dubai is reach because of assets in the ground. Netherlands became rich because of innovation and culture.",
+          "text_zh": "@levelsio Dubai is reach because of assets in the ground. Netherlands became rich because of innovation and culture."
+        }
+      ]
+    },
+    {
+      "id": "2129813318240231707",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129813318240231707",
+      "created_at": "2026-12-07T05:40:39.000Z",
+      "created_at_bj": "2026-12-07 13:40",
+      "views": 13104,
+      "rate_per_hour": 7262,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9602,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 13104,
+        "like_count": 105,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh",
+      "text_zh": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129674561591689680",
+          "user": "",
+          "text": "@rawsalerts people probably thought this guy was a nut job when he said this in 2018 https://t.co/uzNupcfiUy",
+          "text_zh": "@rawsalerts people probably thought this guy was a nut job when he said this in 2018 https://t.co/uzNupcfiUy"
+        }
+      ]
+    },
+    {
+      "id": "2129812145512824878",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129812145512824878",
+      "created_at": "2026-12-07T05:36:00.000Z",
+      "created_at_bj": "2026-12-07 13:36",
+      "views": 24155,
+      "rate_per_hour": 19331,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14833,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 82,
+        "impression_count": 24155,
+        "like_count": 614,
+        "quote_count": 4,
+        "reply_count": 41,
+        "retweet_count": 30
+      },
+      "already_pushed": true,
+      "text": "My great grandfather was a peat digger in Groningen, Netherlands\n\nBack breaking work and extremely poor\n\nThen his son (my grandfather) could afford to study and work at the Amsterdam municipality, still pretty poor\n\nThen his son (my father) could study and become a doctor, now upper middle class (it's NL after all, nobody's rich)\n\nThanks to all these people, I can now sit on my phone with Termius open and Claude Code on my server and type stuff to make money and be rich\n\nThe socialist illusion is you can somehow just \"skip\" these generational cycles\n\nYou have to be grateful and work hard for whatever generation you're born into",
+      "text_zh": "My great grandfather was a peat digger in Groningen, Netherlands\n\nBack breaking work and extremely poor\n\nThen his son (my grandfather) could afford to study and work at the Amsterdam municipality, still pretty poor\n\nThen his son (my father) could study and become a doctor, now upper middle class (it's NL after all, nobody's rich)\n\nThanks to all these people, I can now sit on my phone with Termius open and Claude Code on my server and type stuff to make money and be rich\n\nThe socialist illusion is you can somehow just \"skip\" these generational cycles\n\nYou have to be grateful and work hard for whatever generation you're born into",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129806265463566450",
+          "user": "",
+          "text": "@levelsio But in exchange they don’t get to see their kids grow up. They have one day of holiday a year. Now the conversation is starting here about what the right balance is. But for years that was just taken as normality and the way things are.",
+          "text_zh": "@levelsio But in exchange they don’t get to see their kids grow up. They have one day of holiday a year. Now the conversation is starting here about what the right balance is. But for years that was just taken as normality and the way things are."
+        }
+      ]
+    },
+    {
+      "id": "2129807895839875339",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129807895839875339",
+      "created_at": "2026-12-07T05:19:06.000Z",
+      "created_at_bj": "2026-12-07 13:19",
+      "views": 13448,
+      "rate_per_hour": 5072,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11002,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 13448,
+        "like_count": 131,
+        "quote_count": 1,
+        "reply_count": 15,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "The English said the exact same about the newly popular Holland which was suddenly the richest country in Europe in 1650:\n\nFake country: \"Holland barely counts as a country\" (Andrew Marvell, 1653)  New money: \"They went from broke beggars to arrogant show-offs\" (London pamphlet, 1652)  No culture: \"It's just undigested puke the sea threw up\" (Andrew Marvell, 1653)  Location sucks: \"It's the ass of the world\" (Owen Felltham, 1652)  It took 20 years for the English to finally turn around and admit they were just jealous:\n\n\"Everyone today is jealous of how rich the Dutch got\" (Josiah Child, 1668) \nAnd 30 years later England copied the Dutch financial system, the Dutch seafaring around the world and imported the Dutch king and that was the start of the British Empire\n\nSo hating the new, rich and popular place is a 400 year old tradition and very normal",
+      "text_zh": "The English said the exact same about the newly popular Holland which was suddenly the richest country in Europe in 1650:\n\nFake country: \"Holland barely counts as a country\" (Andrew Marvell, 1653)  New money: \"They went from broke beggars to arrogant show-offs\" (London pamphlet, 1652)  No culture: \"It's just undigested puke the sea threw up\" (Andrew Marvell, 1653)  Location sucks: \"It's the ass of the world\" (Owen Felltham, 1652)  It took 20 years for the English to finally turn around and admit they were just jealous:\n\n\"Everyone today is jealous of how rich the Dutch got\" (Josiah Child, 1668) \nAnd 30 years later England copied the Dutch financial system, the Dutch seafaring around the world and imported the Dutch king and that was the start of the British Empire\n\nSo hating the new, rich and popular place is a 400 year old tradition and very normal",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129508014139035691",
+          "user": "",
+          "text": "@levelsio It is a fake country, no history, no culture, all built around Arab money, las Vegas for criminals. Weather sucks.",
+          "text_zh": "@levelsio It is a fake country, no history, no culture, all built around Arab money, las Vegas for criminals. Weather sucks."
+        }
+      ]
+    },
+    {
+      "id": "2129805518600540189",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129805518600540189",
+      "created_at": "2026-12-07T05:09:40.000Z",
+      "created_at_bj": "2026-12-07 13:09",
+      "views": 21795,
+      "rate_per_hour": 8774,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17564,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 21795,
+        "like_count": 246,
+        "quote_count": 2,
+        "reply_count": 55,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+      "text_zh": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129781860830192055",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129781860830192055",
+      "created_at": "2026-12-07T03:35:39.000Z",
+      "created_at_bj": "2026-12-07 11:35",
+      "views": 5235,
+      "rate_per_hour": 502,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4993,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 5235,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Thank you @RazerAI for hosting us again\n\nA very cool hardware company that seems well positioned for post-AGI https://t.co/GXOyIR4seG",
+      "text_zh": "Thank you @RazerAI for hosting us again\n\nA very cool hardware company that seems well positioned for post-AGI https://t.co/GXOyIR4seG",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129780652711034882",
+          "user": "",
+          "text": "Curious. Unstable. Ambitious.\n\nThat's how @levelsio summed up his Global Coworking Day in Singapore, hosted at Razer SEA HQ.\n\nAt Razer AI, we're here to give builders the opportunities to keep making things. \n\nBuilding in SG? Follow us. 🐍 https://t.co/x2fxnN2oGV",
+          "text_zh": "Curious. Unstable. Ambitious.\n\nThat's how @levelsio summed up his Global Coworking Day in Singapore, hosted at Razer SEA HQ.\n\nAt Razer AI, we're here to give builders the opportunities to keep making things. \n\nBuilding in SG? Follow us. 🐍 https://t.co/x2fxnN2oGV"
+        }
+      ]
+    },
+    {
+      "id": "2129675586968924518",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129675586968924518",
+      "created_at": "2026-12-06T20:33:22.000Z",
+      "created_at_bj": "2026-12-07 04:33",
+      "views": 71097,
+      "rate_per_hour": 3202,
+      "basis": "snapshot",
+      "prev": {
+        "views": 69553,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1680,
+        "impression_count": 71097,
+        "like_count": 902,
+        "quote_count": 14,
+        "reply_count": 112,
+        "retweet_count": 55
+      },
+      "already_pushed": true,
+      "text": "It's never been easier to apply for a job, and never been harder to get one  \n\nBut a small group of people are using AI/open source to get hired anyway!\n\nThey use GitHub repos like career-ops to find real jobs/ tailor their CV, and treg to email the person who runs the team. https://t.co/dGWtaLLvBL",
+      "text_zh": "It's never been easier to apply for a job, and never been harder to get one  \n\nBut a small group of people are using AI/open source to get hired anyway!\n\nThey use GitHub repos like career-ops to find real jobs/ tailor their CV, and treg to email the person who runs the team. https://t.co/dGWtaLLvBL",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129682345905279285",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129682345905279285",
+      "created_at": "2026-12-06T21:00:13.000Z",
+      "created_at_bj": "2026-12-07 05:00",
+      "views": 3048,
+      "rate_per_hour": 129,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2986,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 3048,
+        "like_count": 86,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 8
+      },
+      "already_pushed": false,
+      "text": "Some victories mean more than others\n\nMax Verstappen did it again. A record sixth victory in Abu Dhabi but this one was for Johan. https://t.co/WfrhHuYY1O",
+      "text_zh": "Some victories mean more than others\n\nMax Verstappen did it again. A record sixth victory in Abu Dhabi but this one was for Johan. https://t.co/WfrhHuYY1O",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129659428110495834",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129659428110495834",
+      "created_at": "2026-12-06T19:29:09.000Z",
+      "created_at_bj": "2026-12-07 03:29",
+      "views": 3496,
+      "rate_per_hour": 114,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3441,
+        "checked_at": "2026-12-07T14:37:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 3496,
+        "like_count": 111,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 8
+      },
+      "already_pushed": false,
+      "text": "Gullwing above the rim https://t.co/HHsX8Qy06H https://t.co/rC62B27MQT",
+      "text_zh": "Gullwing above the rim https://t.co/HHsX8Qy06H https://t.co/rC62B27MQT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129517958942658942",
+          "user": "egeberkina",
+          "text": "Rose tinted lens https://t.co/HO8h2lzJkg",
+          "text_zh": "Rose tinted lens https://t.co/HO8h2lzJkg"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 9,
+    "new_hits": 0,
+    "snapshots_before": 9,
+    "snapshots_after": 9,
+    "pushed_before": 358,
+    "pushed_after": 358,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-07T07:06:14.290Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 6,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
