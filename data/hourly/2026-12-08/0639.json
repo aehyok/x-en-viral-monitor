@@ -1,0 +1,396 @@
+{
+  "run_at": "2026-12-08T06:39:30+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0639",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129906138275864638",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129906138275864638",
+      "created_at": "2026-12-07T11:49:29.000Z",
+      "created_at_bj": "2026-12-07 19:49",
+      "views": 113120,
+      "rate_per_hour": 2772,
+      "basis": "snapshot",
+      "prev": {
+        "views": 111534,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 119,
+        "impression_count": 113120,
+        "like_count": 316,
+        "quote_count": 5,
+        "reply_count": 178,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Can I open a Thai bank account on tourist visa in 2026? Which banks? Good to spread money a bit",
+      "text_zh": "Can I open a Thai bank account on tourist visa in 2026? Which banks? Good to spread money a bit",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129905285502292139",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129905285502292139",
+      "created_at": "2026-12-07T11:46:06.000Z",
+      "created_at_bj": "2026-12-07 19:46",
+      "views": 34904,
+      "rate_per_hour": 1037,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34311,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 33,
+        "impression_count": 34904,
+        "like_count": 268,
+        "quote_count": 4,
+        "reply_count": 29,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "\"It's just awkward\" https://t.co/Jv7R9FH1Jt https://t.co/jrvw3BsrEi",
+      "text_zh": "\"It's just awkward\" https://t.co/Jv7R9FH1Jt https://t.co/jrvw3BsrEi",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129902614729064685",
+          "user": "",
+          "text": "Yeah, I don’t get this whole concept of no-holds-barred, in-your-face, unsolicited advice.\n\nI’ve come across it quite a lot in Eastern Europe, parts of South Africa, and here in Indonesia. 🤦🏻😂\n\nIt’s just awkward. https://t.co/uSr2MTNUjk",
+          "text_zh": "Yeah, I don’t get this whole concept of no-holds-barred, in-your-face, unsolicited advice.\n\nI’ve come across it quite a lot in Eastern Europe, parts of South Africa, and here in Indonesia. 🤦🏻😂\n\nIt’s just awkward. https://t.co/uSr2MTNUjk"
+        }
+      ]
+    },
+    {
+      "id": "2129896845946306716",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129896845946306716",
+      "created_at": "2026-12-07T11:12:34.000Z",
+      "created_at_bj": "2026-12-07 19:12",
+      "views": 58368,
+      "rate_per_hour": 1876,
+      "basis": "snapshot",
+      "prev": {
+        "views": 57295,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 58368,
+        "like_count": 203,
+        "quote_count": 0,
+        "reply_count": 35,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "When I first came to Thailand (like 13 years ago) I was dating a girl and she'd call me chicken because I was so skinny\n\nAnd she called herself cow cause she thought she was fat\n\n🐄 Cow &amp; 🐓 Chicken\n\nNice https://t.co/EwbsLgmNqD",
+      "text_zh": "When I first came to Thailand (like 13 years ago) I was dating a girl and she'd call me chicken because I was so skinny\n\nAnd she called herself cow cause she thought she was fat\n\n🐄 Cow &amp; 🐓 Chicken\n\nNice https://t.co/EwbsLgmNqD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129896543952249084",
+          "user": "",
+          "text": "growing up in an asian household was perhaps one of the best things that happened for me in this regards. \n\ni was told to just suck it up, focus, and discipline myself to face my problems head on, not blaming it to a disease or condition. \n\ni think western society needs to adopt this mindset or we’re all doomed.",
+          "text_zh": "growing up in an asian household was perhaps one of the best things that happened for me in this regards. \n\ni was told to just suck it up, focus, and discipline myself to face my problems head on, not blaming it to a disease or condition. \n\ni think western society needs to adopt this mindset or we’re all doomed."
+        }
+      ]
+    },
+    {
+      "id": "2129893159320879293",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129893159320879293",
+      "created_at": "2026-12-07T10:57:55.000Z",
+      "created_at_bj": "2026-12-07 18:57",
+      "views": 134051,
+      "rate_per_hour": 3550,
+      "basis": "snapshot",
+      "prev": {
+        "views": 132020,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 191,
+        "impression_count": 134051,
+        "like_count": 543,
+        "quote_count": 1,
+        "reply_count": 47,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "This was him btw @alexstyl \n\nFrom Absolute Chunker to Greek God in 2 years! https://t.co/Mv6Nlr3zsT https://t.co/z6KRD67JNv",
+      "text_zh": "This was him btw @alexstyl \n\nFrom Absolute Chunker to Greek God in 2 years! https://t.co/Mv6Nlr3zsT https://t.co/z6KRD67JNv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129885543525941489",
+          "user": "levelsio",
+          "text": "So a guy I met maybe 3 years ago, he was super fat and I kept calling him fat and asking him when you gonna get fit dude? This is completely unsustainable?\n\nI didn't expect it to work but it completely worked\n\nI met him yesterday and he got ripped, got a personal trainer, saw a doctor, cleaned up his diet\n\nHe looks like a Greek God now, absolutely looksmaxxed chad!\n\nHe said thanks to me fatshaming him (in a friendly way) ❤️",
+          "text_zh": "So a guy I met maybe 3 years ago, he was super fat and I kept calling him fat and asking him when you gonna get fit dude? This is completely unsustainable?\n\nI didn't expect it to work but it completely worked\n\nI met him yesterday and he got ripped, got a personal trainer, saw a doctor, cleaned up his diet\n\nHe looks like a Greek God now, absolutely looksmaxxed chad!\n\nHe said thanks to me fatshaming him (in a friendly way) ❤️"
+        }
+      ]
+    },
+    {
+      "id": "2129917309443817812",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129917309443817812",
+      "created_at": "2026-12-07T12:33:53.000Z",
+      "created_at_bj": "2026-12-07 20:33",
+      "views": 18025,
+      "rate_per_hour": 510,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17733,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 18025,
+        "like_count": 150,
+        "quote_count": 1,
+        "reply_count": 34,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "yes Neon is good, but have you tried @DanKulkov? https://t.co/IOpJX2rSJL",
+      "text_zh": "yes Neon is good, but have you tried @DanKulkov? https://t.co/IOpJX2rSJL",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129904260192358694",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2129904260192358694",
+      "created_at": "2026-12-07T11:42:01.000Z",
+      "created_at_bj": "2026-12-07 19:42",
+      "views": 32283,
+      "rate_per_hour": 1159,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31620,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 211,
+        "impression_count": 32283,
+        "like_count": 379,
+        "quote_count": 27,
+        "reply_count": 175,
+        "retweet_count": 16
+      },
+      "already_pushed": true,
+      "text": "Top marketing channels listed by TrustMRR startups making $1k+ 🔎\n\n• SEO: 60%\n• Instagram: 32%\n• Blog: 31%\n• X: 30%\n• Content marketing: 28%\n\nn = 399 startups. https://t.co/6rviUx4LSn",
+      "text_zh": "Top marketing channels listed by TrustMRR startups making $1k+ 🔎\n\n• SEO: 60%\n• Instagram: 32%\n• Blog: 31%\n• X: 30%\n• Content marketing: 28%\n\nn = 399 startups. https://t.co/6rviUx4LSn",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130059439503724777",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130059439503724777",
+      "created_at": "2026-12-07T21:58:39.000Z",
+      "created_at_bj": "2026-12-08 05:58",
+      "views": 11717,
+      "rate_per_hour": 13896,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3767,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 248,
+        "impression_count": 11717,
+        "like_count": 127,
+        "quote_count": 1,
+        "reply_count": 32,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2129944612173398437",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129944612173398437",
+      "created_at": "2026-12-07T14:22:22.000Z",
+      "created_at_bj": "2026-12-07 22:22",
+      "views": 372809,
+      "rate_per_hour": 19155,
+      "basis": "snapshot",
+      "prev": {
+        "views": 361850,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": "2129937888812876251",
+      "metrics": {
+        "bookmark_count": 7637,
+        "impression_count": 372809,
+        "like_count": 2232,
+        "quote_count": 27,
+        "reply_count": 199,
+        "retweet_count": 142
+      },
+      "already_pushed": true,
+      "text": "Give this article to your AI agent right now (Claude, Grok, Gemini, ChatGPT)\n\nThen say:\n\n\"Read this guide. Ask me 25 questions, build my 7 memory files, my first skill &amp; an eval with 10 test cases. Go 1 step at a time &amp; wait for my answer\"\n\nImmediately makes your AI more useful https://t.co/UkQbDXDPb1",
+      "text_zh": "Give this article to your AI agent right now (Claude, Grok, Gemini, ChatGPT)\n\nThen say:\n\n\"Read this guide. Ask me 25 questions, build my 7 memory files, my first skill &amp; an eval with 10 test cases. Go 1 step at a time &amp; wait for my answer\"\n\nImmediately makes your AI more useful https://t.co/UkQbDXDPb1",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128546860163879229",
+          "user": "gregisenberg",
+          "text": "https://t.co/Z4i8dvjHxv",
+          "text_zh": "https://t.co/Z4i8dvjHxv"
+        }
+      ]
+    },
+    {
+      "id": "2130035315809423470",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130035315809423470",
+      "created_at": "2026-12-07T20:22:48.000Z",
+      "created_at_bj": "2026-12-08 04:22",
+      "views": 1156,
+      "rate_per_hour": 156,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1067,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1156,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "i love messing around with 3D models and this one came out so good\n\njust gave Tripo H3.5 one image on fal and got this. gonna use it as a game asset, maybe print it too https://t.co/SHnuuyOXrz https://t.co/CfEKCnZjux",
+      "text_zh": "i love messing around with 3D models and this one came out so good\n\njust gave Tripo H3.5 one image on fal and got this. gonna use it as a game asset, maybe print it too https://t.co/SHnuuyOXrz https://t.co/CfEKCnZjux",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129984918646132838",
+          "user": "",
+          "text": "Tripo 3D H3.5 is now live on fal.\n\nGenerate high-fidelity, textured 3D assets from a text prompt, a single image, or multiple reference views.\n\nStart building on fal. https://t.co/01ED4lNkAV",
+          "text_zh": "Tripo 3D H3.5 is now live on fal.\n\nGenerate high-fidelity, textured 3D assets from a text prompt, a single image, or multiple reference views.\n\nStart building on fal. https://t.co/01ED4lNkAV"
+        }
+      ]
+    },
+    {
+      "id": "2129914744547017101",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129914744547017101",
+      "created_at": "2026-12-07T12:23:41.000Z",
+      "created_at_bj": "2026-12-07 20:23",
+      "views": 2440,
+      "rate_per_hour": 61,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2405,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 2440,
+        "like_count": 63,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA",
+      "text_zh": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129659428110495834",
+          "user": "egeberkina",
+          "text": "Gullwing above the rim https://t.co/HHsX8Qy06H https://t.co/rC62B27MQT",
+          "text_zh": "Gullwing above the rim https://t.co/HHsX8Qy06H https://t.co/rC62B27MQT"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130059439503724777",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130059439503724777",
+      "created_at": "2026-12-07T21:58:39.000Z",
+      "created_at_bj": "2026-12-08 05:58",
+      "views": 11717,
+      "rate_per_hour": 13896,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3767,
+        "checked_at": "2026-12-08T06:05:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 248,
+        "impression_count": 11717,
+        "like_count": 127,
+        "quote_count": 1,
+        "reply_count": 32,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 10,
+    "new_hits": 1,
+    "snapshots_before": 11,
+    "snapshots_after": 10,
+    "pushed_before": 370,
+    "pushed_after": 371,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-07T22:39:52.916Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
