@@ -1,0 +1,171 @@
+{
+  "run_at": "2026-12-07T12:41:42+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1241",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2129781860830192055",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2129781860830192055",
+      "created_at": "2026-12-07T03:35:39.000Z",
+      "created_at_bj": "2026-12-07 11:35",
+      "views": 3637,
+      "rate_per_hour": 1227,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3020,
+        "checked_at": "2026-12-07T12:11:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3637,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Thank you @RazerAI for hosting us again\n\nA very cool hardware company that seems well positioned for post-AGI https://t.co/GXOyIR4seG",
+      "text_zh": "Thank you @RazerAI for hosting us again\n\nA very cool hardware company that seems well positioned for post-AGI https://t.co/GXOyIR4seG",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129780652711034882",
+          "user": "",
+          "text": "Curious. Unstable. Ambitious.\n\nThat's how @levelsio summed up his Global Coworking Day in Singapore, hosted at Razer SEA HQ.\n\nAt Razer AI, we're here to give builders the opportunities to keep making things. \n\nBuilding in SG? Follow us. 🐍 https://t.co/x2fxnN2oGV",
+          "text_zh": "Curious. Unstable. Ambitious.\n\nThat's how @levelsio summed up his Global Coworking Day in Singapore, hosted at Razer SEA HQ.\n\nAt Razer AI, we're here to give builders the opportunities to keep making things. \n\nBuilding in SG? Follow us. 🐍 https://t.co/x2fxnN2oGV"
+        }
+      ]
+    },
+    {
+      "id": "2129675586968924518",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2129675586968924518",
+      "created_at": "2026-12-06T20:33:22.000Z",
+      "created_at_bj": "2026-12-07 04:33",
+      "views": 61938,
+      "rate_per_hour": 3544,
+      "basis": "snapshot",
+      "prev": {
+        "views": 60156,
+        "checked_at": "2026-12-07T12:11:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1453,
+        "impression_count": 61938,
+        "like_count": 766,
+        "quote_count": 11,
+        "reply_count": 95,
+        "retweet_count": 46
+      },
+      "already_pushed": true,
+      "text": "It's never been easier to apply for a job, and never been harder to get one  \n\nBut a small group of people are using AI/open source to get hired anyway!\n\nThey use GitHub repos like career-ops to find real jobs/ tailor their CV, and treg to email the person who runs the team. https://t.co/dGWtaLLvBL",
+      "text_zh": "It's never been easier to apply for a job, and never been harder to get one  \n\nBut a small group of people are using AI/open source to get hired anyway!\n\nThey use GitHub repos like career-ops to find real jobs/ tailor their CV, and treg to email the person who runs the team. https://t.co/dGWtaLLvBL",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129682345905279285",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129682345905279285",
+      "created_at": "2026-12-06T21:00:13.000Z",
+      "created_at_bj": "2026-12-07 05:00",
+      "views": 2735,
+      "rate_per_hour": 72,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2699,
+        "checked_at": "2026-12-07T12:11:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 2735,
+        "like_count": 81,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 8
+      },
+      "already_pushed": false,
+      "text": "Some victories mean more than others\n\nMax Verstappen did it again. A record sixth victory in Abu Dhabi but this one was for Johan. https://t.co/WfrhHuYY1O",
+      "text_zh": "Some victories mean more than others\n\nMax Verstappen did it again. A record sixth victory in Abu Dhabi but this one was for Johan. https://t.co/WfrhHuYY1O",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2129659428110495834",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2129659428110495834",
+      "created_at": "2026-12-06T19:29:09.000Z",
+      "created_at_bj": "2026-12-07 03:29",
+      "views": 3170,
+      "rate_per_hour": 111,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3114,
+        "checked_at": "2026-12-07T12:11:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 3170,
+        "like_count": 101,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "Gullwing above the rim https://t.co/HHsX8Qy06H https://t.co/rC62B27MQT",
+      "text_zh": "Gullwing above the rim https://t.co/HHsX8Qy06H https://t.co/rC62B27MQT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129517958942658942",
+          "user": "egeberkina",
+          "text": "Rose tinted lens https://t.co/HO8h2lzJkg",
+          "text_zh": "Rose tinted lens https://t.co/HO8h2lzJkg"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 4,
+    "snapshots_after": 4,
+    "pushed_before": 353,
+    "pushed_after": 353,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-07T04:42:04.971Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
