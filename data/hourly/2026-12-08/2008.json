@@ -1,0 +1,293 @@
+{
+  "run_at": "2026-12-08T20:08:21+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2008",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130268415512514890",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130268415512514890",
+      "created_at": "2026-12-08T11:49:03.000Z",
+      "created_at_bj": "2026-12-08 19:49",
+      "views": 7315,
+      "rate_per_hour": 22740,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7315,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "text_zh": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2129813318240231707",
+          "user": "levelsio",
+          "text": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh",
+          "text_zh": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh"
+        }
+      ]
+    },
+    {
+      "id": "2130211500979863915",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130211500979863915",
+      "created_at": "2026-12-08T08:02:53.000Z",
+      "created_at_bj": "2026-12-08 16:02",
+      "views": 29328,
+      "rate_per_hour": 4330,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27217,
+        "checked_at": "2026-12-08T19:39:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 29328,
+        "like_count": 264,
+        "quote_count": 1,
+        "reply_count": 90,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129805518600540189",
+          "user": "levelsio",
+          "text": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+          "text_zh": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ"
+        }
+      ]
+    },
+    {
+      "id": "2130190761153225138",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130190761153225138",
+      "created_at": "2026-12-08T06:40:29.000Z",
+      "created_at_bj": "2026-12-08 14:40",
+      "views": 62544,
+      "rate_per_hour": 9733,
+      "basis": "snapshot",
+      "prev": {
+        "views": 57799,
+        "checked_at": "2026-12-08T19:39:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 122,
+        "impression_count": 62544,
+        "like_count": 437,
+        "quote_count": 3,
+        "reply_count": 34,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "text_zh": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129959160859001294",
+          "user": "",
+          "text": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b",
+          "text_zh": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b"
+        }
+      ]
+    },
+    {
+      "id": "2130267149017178324",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130267149017178324",
+      "created_at": "2026-12-08T11:44:01.000Z",
+      "created_at_bj": "2026-12-08 19:44",
+      "views": 4103,
+      "rate_per_hour": 10117,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 4103,
+        "like_count": 46,
+        "quote_count": 3,
+        "reply_count": 27,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+      "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130106566263406805",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130106566263406805",
+      "created_at": "2026-12-08T01:05:55.000Z",
+      "created_at_bj": "2026-12-08 09:05",
+      "views": 34594,
+      "rate_per_hour": 1612,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33808,
+        "checked_at": "2026-12-08T19:39:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 687,
+        "impression_count": 34594,
+        "like_count": 343,
+        "quote_count": 2,
+        "reply_count": 71,
+        "retweet_count": 28
+      },
+      "already_pushed": true,
+      "text": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "text_zh": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130059439503724777",
+          "user": "gregisenberg",
+          "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+          "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc"
+        }
+      ]
+    },
+    {
+      "id": "2130244464174321923",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130244464174321923",
+      "created_at": "2026-12-08T10:13:52.000Z",
+      "created_at_bj": "2026-12-08 18:13",
+      "views": 880,
+      "rate_per_hour": 269,
+      "basis": "snapshot",
+      "prev": {
+        "views": 749,
+        "checked_at": "2026-12-08T19:39:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 880,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Fluid https://t.co/utINJi0GRm",
+      "text_zh": "Fluid https://t.co/utINJi0GRm",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130268415512514890",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130268415512514890",
+      "created_at": "2026-12-08T11:49:03.000Z",
+      "created_at_bj": "2026-12-08 19:49",
+      "views": 7315,
+      "rate_per_hour": 22740,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7315,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "text_zh": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2129813318240231707",
+          "user": "levelsio",
+          "text": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh",
+          "text_zh": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh"
+        }
+      ]
+    },
+    {
+      "id": "2130267149017178324",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130267149017178324",
+      "created_at": "2026-12-08T11:44:01.000Z",
+      "created_at_bj": "2026-12-08 19:44",
+      "views": 4103,
+      "rate_per_hour": 10117,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 4103,
+        "like_count": 46,
+        "quote_count": 3,
+        "reply_count": 27,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+      "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 6,
+    "new_hits": 2,
+    "snapshots_before": 4,
+    "snapshots_after": 6,
+    "pushed_before": 374,
+    "pushed_after": 376,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-08T12:08:53.125Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
