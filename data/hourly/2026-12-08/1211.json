@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-08T12:11:43+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1211",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130106566263406805",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130106566263406805",
+      "created_at": "2026-12-08T01:05:55.000Z",
+      "created_at_bj": "2026-12-08 09:05",
+      "views": 20737,
+      "rate_per_hour": 2605,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19420,
+        "checked_at": "2026-12-08T11:41:23+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 382,
+        "impression_count": 20737,
+        "like_count": 185,
+        "quote_count": 2,
+        "reply_count": 44,
+        "retweet_count": 16
+      },
+      "already_pushed": true,
+      "text": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "text_zh": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130059439503724777",
+          "user": "gregisenberg",
+          "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+          "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc"
+        }
+      ]
+    },
+    {
+      "id": "2130059439503724777",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130059439503724777",
+      "created_at": "2026-12-07T21:58:39.000Z",
+      "created_at_bj": "2026-12-08 05:58",
+      "views": 66618,
+      "rate_per_hour": 7781,
+      "basis": "snapshot",
+      "prev": {
+        "views": 62684,
+        "checked_at": "2026-12-08T11:41:23+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1327,
+        "impression_count": 66618,
+        "like_count": 671,
+        "quote_count": 7,
+        "reply_count": 82,
+        "retweet_count": 42
+      },
+      "already_pushed": true,
+      "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130035315809423470",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130035315809423470",
+      "created_at": "2026-12-07T20:22:48.000Z",
+      "created_at_bj": "2026-12-08 04:22",
+      "views": 1654,
+      "rate_per_hour": 123,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1592,
+        "checked_at": "2026-12-08T11:41:23+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1654,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "i love messing around with 3D models and this one came out so good\n\njust gave Tripo H3.5 one image on fal and got this. gonna use it as a game asset, maybe print it too https://t.co/SHnuuyOXrz https://t.co/CfEKCnZjux",
+      "text_zh": "i love messing around with 3D models and this one came out so good\n\njust gave Tripo H3.5 one image on fal and got this. gonna use it as a game asset, maybe print it too https://t.co/SHnuuyOXrz https://t.co/CfEKCnZjux",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129984918646132838",
+          "user": "",
+          "text": "Tripo 3D H3.5 is now live on fal.\n\nGenerate high-fidelity, textured 3D assets from a text prompt, a single image, or multiple reference views.\n\nStart building on fal. https://t.co/01ED4lNkAV",
+          "text_zh": "Tripo 3D H3.5 is now live on fal.\n\nGenerate high-fidelity, textured 3D assets from a text prompt, a single image, or multiple reference views.\n\nStart building on fal. https://t.co/01ED4lNkAV"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 372,
+    "pushed_after": 372,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-08T04:12:03.611Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
