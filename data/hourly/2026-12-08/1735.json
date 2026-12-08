@@ -1,0 +1,178 @@
+{
+  "run_at": "2026-12-08T17:35:41+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1735",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130211500979863915",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130211500979863915",
+      "created_at": "2026-12-08T08:02:53.000Z",
+      "created_at_bj": "2026-12-08 16:02",
+      "views": 17261,
+      "rate_per_hour": 6223,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14450,
+        "checked_at": "2026-12-08T17:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 17261,
+        "like_count": 138,
+        "quote_count": 1,
+        "reply_count": 61,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129805518600540189",
+          "user": "levelsio",
+          "text": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+          "text_zh": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ"
+        }
+      ]
+    },
+    {
+      "id": "2130190761153225138",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130190761153225138",
+      "created_at": "2026-12-08T06:40:29.000Z",
+      "created_at_bj": "2026-12-08 14:40",
+      "views": 42378,
+      "rate_per_hour": 7062,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39188,
+        "checked_at": "2026-12-08T17:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 86,
+        "impression_count": 42378,
+        "like_count": 300,
+        "quote_count": 2,
+        "reply_count": 28,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "text_zh": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129959160859001294",
+          "user": "",
+          "text": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b",
+          "text_zh": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b"
+        }
+      ]
+    },
+    {
+      "id": "2130106566263406805",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130106566263406805",
+      "created_at": "2026-12-08T01:05:55.000Z",
+      "created_at_bj": "2026-12-08 09:05",
+      "views": 30843,
+      "rate_per_hour": 1532,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30151,
+        "checked_at": "2026-12-08T17:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 600,
+        "impression_count": 30843,
+        "like_count": 287,
+        "quote_count": 2,
+        "reply_count": 62,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "text_zh": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130059439503724777",
+          "user": "gregisenberg",
+          "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+          "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc"
+        }
+      ]
+    },
+    {
+      "id": "2130059439503724777",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130059439503724777",
+      "created_at": "2026-12-07T21:58:39.000Z",
+      "created_at_bj": "2026-12-08 05:58",
+      "views": 106804,
+      "rate_per_hour": 5888,
+      "basis": "snapshot",
+      "prev": {
+        "views": 104144,
+        "checked_at": "2026-12-08T17:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2284,
+        "impression_count": 106804,
+        "like_count": 1132,
+        "quote_count": 9,
+        "reply_count": 107,
+        "retweet_count": 78
+      },
+      "already_pushed": true,
+      "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 4,
+    "snapshots_after": 4,
+    "pushed_before": 374,
+    "pushed_after": 374,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-08T09:36:03.083Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
