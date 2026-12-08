@@ -1,0 +1,470 @@
+{
+  "run_at": "2026-12-08T21:43:59+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2143",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130293235734257769",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130293235734257769",
+      "created_at": "2026-12-08T13:27:40.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 6420,
+      "rate_per_hour": 23584,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 6420,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 26,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "text_zh": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130285782573490644",
+          "user": "",
+          "text": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people. https://t.co/OjpkfO06HW",
+          "text_zh": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people. https://t.co/OjpkfO06HW"
+        }
+      ]
+    },
+    {
+      "id": "2130268415512514890",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130268415512514890",
+      "created_at": "2026-12-08T11:49:03.000Z",
+      "created_at_bj": "2026-12-08 19:49",
+      "views": 14495,
+      "rate_per_hour": 2845,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12739,
+        "checked_at": "2026-12-08T21:06:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 14495,
+        "like_count": 134,
+        "quote_count": 0,
+        "reply_count": 67,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "text_zh": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129813318240231707",
+          "user": "levelsio",
+          "text": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh",
+          "text_zh": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh"
+        }
+      ]
+    },
+    {
+      "id": "2130211500979863915",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130211500979863915",
+      "created_at": "2026-12-08T08:02:53.000Z",
+      "created_at_bj": "2026-12-08 16:02",
+      "views": 35037,
+      "rate_per_hour": 3469,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32896,
+        "checked_at": "2026-12-08T21:06:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 35037,
+        "like_count": 304,
+        "quote_count": 2,
+        "reply_count": 103,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129805518600540189",
+          "user": "levelsio",
+          "text": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+          "text_zh": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ"
+        }
+      ]
+    },
+    {
+      "id": "2130190761153225138",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130190761153225138",
+      "created_at": "2026-12-08T06:40:29.000Z",
+      "created_at_bj": "2026-12-08 14:40",
+      "views": 76107,
+      "rate_per_hour": 8623,
+      "basis": "snapshot",
+      "prev": {
+        "views": 70785,
+        "checked_at": "2026-12-08T21:06:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 145,
+        "impression_count": 76107,
+        "like_count": 553,
+        "quote_count": 3,
+        "reply_count": 39,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "text_zh": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129959160859001294",
+          "user": "",
+          "text": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b",
+          "text_zh": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b"
+        }
+      ]
+    },
+    {
+      "id": "2130289044403921024",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130289044403921024",
+      "created_at": "2026-12-08T13:11:01.000Z",
+      "created_at_bj": "2026-12-08 21:11",
+      "views": 5428,
+      "rate_per_hour": 9874,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 5428,
+        "like_count": 56,
+        "quote_count": 0,
+        "reply_count": 34,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "text_zh": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130267149017178324",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130267149017178324",
+      "created_at": "2026-12-08T11:44:01.000Z",
+      "created_at_bj": "2026-12-08 19:44",
+      "views": 16356,
+      "rate_per_hour": 7430,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11770,
+        "checked_at": "2026-12-08T21:06:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 16356,
+        "like_count": 128,
+        "quote_count": 15,
+        "reply_count": 70,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+      "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130296613776048313",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130296613776048313",
+      "created_at": "2026-12-08T13:41:06.000Z",
+      "created_at_bj": "2026-12-08 21:41",
+      "views": 2850,
+      "rate_per_hour": 58967,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 2850,
+        "like_count": 10,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+      "text_zh": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130049568788427189",
+          "user": "",
+          "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!",
+          "text_zh": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!"
+        }
+      ]
+    },
+    {
+      "id": "2130293289752342911",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130293289752342911",
+      "created_at": "2026-12-08T13:27:53.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 7844,
+      "rate_per_hour": 29202,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 45,
+        "impression_count": 7844,
+        "like_count": 144,
+        "quote_count": 2,
+        "reply_count": 49,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "text_zh": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130283179768484211",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130283179768484211",
+      "created_at": "2026-12-08T12:47:43.000Z",
+      "created_at_bj": "2026-12-08 20:47",
+      "views": 768,
+      "rate_per_hour": 437,
+      "basis": "snapshot",
+      "prev": {
+        "views": 498,
+        "checked_at": "2026-12-08T21:06:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 768,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "It starts with a trumpet https://t.co/zHNunicc0e https://t.co/CmqBGXHxcv",
+      "text_zh": "It starts with a trumpet https://t.co/zHNunicc0e https://t.co/CmqBGXHxcv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129914744547017101",
+          "user": "egeberkina",
+          "text": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA",
+          "text_zh": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA"
+        }
+      ]
+    },
+    {
+      "id": "2130244464174321923",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130244464174321923",
+      "created_at": "2026-12-08T10:13:52.000Z",
+      "created_at_bj": "2026-12-08 18:13",
+      "views": 1226,
+      "rate_per_hour": 203,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1101,
+        "checked_at": "2026-12-08T21:06:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1226,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Fluid https://t.co/utINJi0GRm",
+      "text_zh": "Fluid https://t.co/utINJi0GRm",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130293235734257769",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130293235734257769",
+      "created_at": "2026-12-08T13:27:40.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 6420,
+      "rate_per_hour": 23584,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 6420,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 26,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "text_zh": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130285782573490644",
+          "user": "",
+          "text": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people. https://t.co/OjpkfO06HW",
+          "text_zh": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people. https://t.co/OjpkfO06HW"
+        }
+      ]
+    },
+    {
+      "id": "2130289044403921024",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130289044403921024",
+      "created_at": "2026-12-08T13:11:01.000Z",
+      "created_at_bj": "2026-12-08 21:11",
+      "views": 5428,
+      "rate_per_hour": 9874,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 5428,
+        "like_count": 56,
+        "quote_count": 0,
+        "reply_count": 34,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "text_zh": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130296613776048313",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130296613776048313",
+      "created_at": "2026-12-08T13:41:06.000Z",
+      "created_at_bj": "2026-12-08 21:41",
+      "views": 2850,
+      "rate_per_hour": 58967,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 2850,
+        "like_count": 10,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+      "text_zh": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130049568788427189",
+          "user": "",
+          "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!",
+          "text_zh": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!"
+        }
+      ]
+    },
+    {
+      "id": "2130293289752342911",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130293289752342911",
+      "created_at": "2026-12-08T13:27:53.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 7844,
+      "rate_per_hour": 29202,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 45,
+        "impression_count": 7844,
+        "like_count": 144,
+        "quote_count": 2,
+        "reply_count": 49,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "text_zh": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 10,
+    "new_hits": 4,
+    "snapshots_before": 6,
+    "snapshots_after": 10,
+    "pushed_before": 376,
+    "pushed_after": 380,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-08T13:44:25.459Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
