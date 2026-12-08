@@ -1,0 +1,175 @@
+{
+  "run_at": "2026-12-08T18:43:03+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1843",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130211500979863915",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130211500979863915",
+      "created_at": "2026-12-08T08:02:53.000Z",
+      "created_at_bj": "2026-12-08 16:02",
+      "views": 23055,
+      "rate_per_hour": 5056,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20248,
+        "checked_at": "2026-12-08T18:09:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 23055,
+        "like_count": 196,
+        "quote_count": 1,
+        "reply_count": 76,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129805518600540189",
+          "user": "levelsio",
+          "text": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+          "text_zh": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ"
+        }
+      ]
+    },
+    {
+      "id": "2130190761153225138",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130190761153225138",
+      "created_at": "2026-12-08T06:40:29.000Z",
+      "created_at_bj": "2026-12-08 14:40",
+      "views": 50608,
+      "rate_per_hour": 7194,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46614,
+        "checked_at": "2026-12-08T18:09:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 97,
+        "impression_count": 50608,
+        "like_count": 350,
+        "quote_count": 2,
+        "reply_count": 29,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "text_zh": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129959160859001294",
+          "user": "",
+          "text": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b",
+          "text_zh": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b"
+        }
+      ]
+    },
+    {
+      "id": "2130106566263406805",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130106566263406805",
+      "created_at": "2026-12-08T01:05:55.000Z",
+      "created_at_bj": "2026-12-08 09:05",
+      "views": 32446,
+      "rate_per_hour": 1398,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31670,
+        "checked_at": "2026-12-08T18:09:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 642,
+        "impression_count": 32446,
+        "like_count": 314,
+        "quote_count": 2,
+        "reply_count": 66,
+        "retweet_count": 27
+      },
+      "already_pushed": true,
+      "text": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "text_zh": "How to use Claude/AI as your video editor (best practices, md files, workflow) from a guy who has gotten 2B+ organic views https://t.co/Peogrc3Wwq https://t.co/5eBvpNhifl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130059439503724777",
+          "user": "gregisenberg",
+          "text": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
+          "text_zh": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc"
+        }
+      ]
+    },
+    {
+      "id": "2130244464174321923",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130244464174321923",
+      "created_at": "2026-12-08T10:13:52.000Z",
+      "created_at_bj": "2026-12-08 18:13",
+      "views": 456,
+      "rate_per_hour": 937,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 456,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Fluid https://t.co/utINJi0GRm",
+      "text_zh": "Fluid https://t.co/utINJi0GRm",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 4,
+    "pushed_before": 374,
+    "pushed_after": 374,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-08T10:43:27.954Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
