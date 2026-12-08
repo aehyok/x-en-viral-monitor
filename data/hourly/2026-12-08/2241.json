@@ -1,0 +1,502 @@
+{
+  "run_at": "2026-12-08T22:41:44+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2241",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130305854050349109",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130305854050349109",
+      "created_at": "2026-12-08T14:17:49.000Z",
+      "created_at_bj": "2026-12-08 22:17",
+      "views": 9842,
+      "rate_per_hour": 24675,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 9842,
+        "like_count": 85,
+        "quote_count": 0,
+        "reply_count": 24,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+      "text_zh": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130298867232960712",
+          "user": "levelsio",
+          "text": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+          "text_zh": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service"
+        }
+      ]
+    },
+    {
+      "id": "2130300663494250558",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130300663494250558",
+      "created_at": "2026-12-08T13:57:11.000Z",
+      "created_at_bj": "2026-12-08 21:57",
+      "views": 9103,
+      "rate_per_hour": 6879,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6019,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9103,
+        "like_count": 58,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Almost 500 RSVPs for the Bangkok coworking meetup tomorrow! \n\nVery excited to meet everyone 😊\n\nOur venue again isn't big enough for 500, so I could only approve the first 200 or so\n\nAlso some people RSVP and stay away, so I think it'll be a bit less than that\n\nI guess next venue needs to be some conference space? Maybe we can try do the Guinness World Records for biggest coworking one day? @GWR",
+      "text_zh": "🇹🇭 Almost 500 RSVPs for the Bangkok coworking meetup tomorrow! \n\nVery excited to meet everyone 😊\n\nOur venue again isn't big enough for 500, so I could only approve the first 200 or so\n\nAlso some people RSVP and stay away, so I think it'll be a bit less than that\n\nI guess next venue needs to be some conference space? Maybe we can try do the Guinness World Records for biggest coworking one day? @GWR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126968889397661999",
+          "user": "levelsio",
+          "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+          "text_zh": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!"
+        }
+      ]
+    },
+    {
+      "id": "2130298867232960712",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130298867232960712",
+      "created_at": "2026-12-08T13:50:03.000Z",
+      "created_at_bj": "2026-12-08 21:50",
+      "views": 27882,
+      "rate_per_hour": 36807,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11381,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 27,
+        "impression_count": 27882,
+        "like_count": 157,
+        "quote_count": 4,
+        "reply_count": 49,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+      "text_zh": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127757137992659397",
+          "user": "levelsio",
+          "text": "Where is service good and life cheap in 2026? https://t.co/6niKPK7bey",
+          "text_zh": "Where is service good and life cheap in 2026? https://t.co/6niKPK7bey"
+        }
+      ]
+    },
+    {
+      "id": "2130293235734257769",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130293235734257769",
+      "created_at": "2026-12-08T13:27:40.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 15764,
+      "rate_per_hour": 8438,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11981,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 35,
+        "impression_count": 15764,
+        "like_count": 158,
+        "quote_count": 2,
+        "reply_count": 64,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "text_zh": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130285782573490644",
+          "user": "",
+          "text": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people.",
+          "text_zh": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people."
+        }
+      ]
+    },
+    {
+      "id": "2130268415512514890",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130268415512514890",
+      "created_at": "2026-12-08T11:49:03.000Z",
+      "created_at_bj": "2026-12-08 19:49",
+      "views": 16341,
+      "rate_per_hour": 1637,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15607,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 16341,
+        "like_count": 145,
+        "quote_count": 1,
+        "reply_count": 74,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "text_zh": "X should also auto detect if a video already has captions like here to then not show double captions\n\nAlso X shows captions on non-English videos making no sense of the language and the captions are gibberish, so language detection would be nice too https://t.co/7ilgNQj2kg https://t.co/ZFrfGVEaK6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129813318240231707",
+          "user": "levelsio",
+          "text": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh",
+          "text_zh": "X should auto enable captions when detecting your phone's volume is off or low\n\nI always forget auto captions exist but you have to enable them https://t.co/te7BuMbOBh"
+        }
+      ]
+    },
+    {
+      "id": "2130211500979863915",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130211500979863915",
+      "created_at": "2026-12-08T08:02:53.000Z",
+      "created_at_bj": "2026-12-08 16:02",
+      "views": 37599,
+      "rate_per_hour": 2427,
+      "basis": "snapshot",
+      "prev": {
+        "views": 36511,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 37599,
+        "like_count": 324,
+        "quote_count": 2,
+        "reply_count": 108,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129805518600540189",
+          "user": "levelsio",
+          "text": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ",
+          "text_zh": "My morning commute 🇹🇭 🪖 https://t.co/HWrDAWtNiZ"
+        }
+      ]
+    },
+    {
+      "id": "2130190761153225138",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130190761153225138",
+      "created_at": "2026-12-08T06:40:29.000Z",
+      "created_at_bj": "2026-12-08 14:40",
+      "views": 82758,
+      "rate_per_hour": 5940,
+      "basis": "snapshot",
+      "prev": {
+        "views": 80095,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 158,
+        "impression_count": 82758,
+        "like_count": 608,
+        "quote_count": 3,
+        "reply_count": 41,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "text_zh": "Yep, scented products, sprays, perfumes are all hormone disruptors https://t.co/53Qtdet8gs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129959160859001294",
+          "user": "",
+          "text": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b",
+          "text_zh": "The age when girls hit puberty has been falling at an alarming rate for decades, and scientists have struggled to explain why. A new study suggests a compound used in personal care products may affect an area of the brain that triggers hormone production.  https://t.co/253pC6uc0b"
+        }
+      ]
+    },
+    {
+      "id": "2130289044403921024",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130289044403921024",
+      "created_at": "2026-12-08T13:11:01.000Z",
+      "created_at_bj": "2026-12-08 21:11",
+      "views": 16963,
+      "rate_per_hour": 12215,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11487,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 104,
+        "impression_count": 16963,
+        "like_count": 196,
+        "quote_count": 2,
+        "reply_count": 60,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "text_zh": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130267149017178324",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130267149017178324",
+      "created_at": "2026-12-08T11:44:01.000Z",
+      "created_at_bj": "2026-12-08 19:44",
+      "views": 26107,
+      "rate_per_hour": 9948,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21647,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 59,
+        "impression_count": 26107,
+        "like_count": 160,
+        "quote_count": 18,
+        "reply_count": 87,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous lol\n\n→ https://t.co/lZUe71oAFc",
+      "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous lol\n\n→ https://t.co/lZUe71oAFc",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130296613776048313",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130296613776048313",
+      "created_at": "2026-12-08T13:41:06.000Z",
+      "created_at_bj": "2026-12-08 21:41",
+      "views": 17874,
+      "rate_per_hour": 15893,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10749,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 289,
+        "impression_count": 17874,
+        "like_count": 199,
+        "quote_count": 3,
+        "reply_count": 47,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your https://t.co/aV12vF7rkt",
+      "text_zh": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your https://t.co/aV12vF7rkt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130049568788427189",
+          "user": "",
+          "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip https://t.co/Wc8ZIQvkFy https://t.co/v3Trqm3PSa",
+          "text_zh": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip https://t.co/Wc8ZIQvkFy https://t.co/v3Trqm3PSa"
+        }
+      ]
+    },
+    {
+      "id": "2130293289752342911",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130293289752342911",
+      "created_at": "2026-12-08T13:27:53.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 26407,
+      "rate_per_hour": 19761,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17548,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 243,
+        "impression_count": 26407,
+        "like_count": 595,
+        "quote_count": 10,
+        "reply_count": 140,
+        "retweet_count": 33
+      },
+      "already_pushed": true,
+      "text": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "text_zh": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130283179768484211",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130283179768484211",
+      "created_at": "2026-12-08T12:47:43.000Z",
+      "created_at_bj": "2026-12-08 20:47",
+      "views": 1212,
+      "rate_per_hour": 558,
+      "basis": "snapshot",
+      "prev": {
+        "views": 962,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1212,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "It starts with a trumpet https://t.co/zHNunicc0e https://t.co/CmqBGXHxcv",
+      "text_zh": "It starts with a trumpet https://t.co/zHNunicc0e https://t.co/CmqBGXHxcv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129914744547017101",
+          "user": "egeberkina",
+          "text": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA",
+          "text_zh": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA"
+        }
+      ]
+    },
+    {
+      "id": "2130244464174321923",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130244464174321923",
+      "created_at": "2026-12-08T10:13:52.000Z",
+      "created_at_bj": "2026-12-08 18:13",
+      "views": 1417,
+      "rate_per_hour": 176,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1338,
+        "checked_at": "2026-12-08T22:14:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1417,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Fluid https://t.co/utINJi0GRm",
+      "text_zh": "Fluid https://t.co/utINJi0GRm",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130305854050349109",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130305854050349109",
+      "created_at": "2026-12-08T14:17:49.000Z",
+      "created_at_bj": "2026-12-08 22:17",
+      "views": 9842,
+      "rate_per_hour": 24675,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 9842,
+        "like_count": 85,
+        "quote_count": 0,
+        "reply_count": 24,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+      "text_zh": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130298867232960712",
+          "user": "levelsio",
+          "text": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+          "text_zh": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 13,
+    "new_hits": 1,
+    "snapshots_before": 12,
+    "snapshots_after": 13,
+    "pushed_before": 382,
+    "pushed_after": 383,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-08T14:42:12.289Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
