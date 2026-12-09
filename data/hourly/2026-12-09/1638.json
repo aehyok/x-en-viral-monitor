@@ -1,0 +1,236 @@
+{
+  "run_at": "2026-12-09T16:38:06+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1638",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130535941236515160",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "created_at": "2026-12-09T05:32:06.000Z",
+      "created_at_bj": "2026-12-09 13:32",
+      "views": 67945,
+      "rate_per_hour": 20275,
+      "basis": "snapshot",
+      "prev": {
+        "views": 59691,
+        "checked_at": "2026-12-09T16:13:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 80,
+        "impression_count": 67945,
+        "like_count": 284,
+        "quote_count": 8,
+        "reply_count": 95,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "text_zh": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130400786631066040",
+          "user": "",
+          "text": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ",
+          "text_zh": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ"
+        }
+      ]
+    },
+    {
+      "id": "2130521584725320163",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130521584725320163",
+      "created_at": "2026-12-09T04:35:03.000Z",
+      "created_at_bj": "2026-12-09 12:35",
+      "views": 28042,
+      "rate_per_hour": 5421,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25835,
+        "checked_at": "2026-12-09T16:13:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 28042,
+        "like_count": 250,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "text_zh": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130256575067812345",
+          "user": "",
+          "text": "man they look a lot older than they are https://t.co/iNuEqbG6XW",
+          "text_zh": "man they look a lot older than they are https://t.co/iNuEqbG6XW"
+        }
+      ]
+    },
+    {
+      "id": "2130518509088309475",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130518509088309475",
+      "created_at": "2026-12-09T04:22:50.000Z",
+      "created_at_bj": "2026-12-09 12:22",
+      "views": 23785,
+      "rate_per_hour": 3237,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22467,
+        "checked_at": "2026-12-09T16:13:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 58,
+        "impression_count": 23785,
+        "like_count": 238,
+        "quote_count": 0,
+        "reply_count": 23,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "text_zh": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130350268910850398",
+          "user": "",
+          "text": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr",
+          "text_zh": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr"
+        }
+      ]
+    },
+    {
+      "id": "2130581267808653647",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130581267808653647",
+      "created_at": "2026-12-09T08:32:13.000Z",
+      "created_at_bj": "2026-12-09 16:32",
+      "views": 1752,
+      "rate_per_hour": 17837,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1752,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "text_zh": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130407077747302564",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130407077747302564",
+      "created_at": "2026-12-08T21:00:03.000Z",
+      "created_at_bj": "2026-12-09 05:00",
+      "views": 5862,
+      "rate_per_hour": 201,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5780,
+        "checked_at": "2026-12-09T16:13:41+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 5862,
+        "like_count": 91,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130367462692512030",
+          "user": "",
+          "text": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, refine, and fine-tune every detail without starting from scratch.",
+          "text_zh": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, refine, and fine-tune every detail without starting from scratch."
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130581267808653647",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130581267808653647",
+      "created_at": "2026-12-09T08:32:13.000Z",
+      "created_at_bj": "2026-12-09 16:32",
+      "views": 1752,
+      "rate_per_hour": 17837,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1752,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "text_zh": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 5,
+    "new_hits": 1,
+    "snapshots_before": 4,
+    "snapshots_after": 5,
+    "pushed_before": 386,
+    "pushed_after": 387,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T08:38:16.035Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
