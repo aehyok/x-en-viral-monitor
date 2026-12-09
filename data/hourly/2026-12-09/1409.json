@@ -1,0 +1,220 @@
+{
+  "run_at": "2026-12-09T14:09:04+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1409",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130535941236515160",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "created_at": "2026-12-09T05:32:06.000Z",
+      "created_at_bj": "2026-12-09 13:32",
+      "views": 13639,
+      "rate_per_hour": 18347,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6120,
+        "checked_at": "2026-12-09T13:44:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 13639,
+        "like_count": 60,
+        "quote_count": 2,
+        "reply_count": 31,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "text_zh": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130400786631066040",
+          "user": "",
+          "text": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ",
+          "text_zh": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ"
+        }
+      ]
+    },
+    {
+      "id": "2130521584725320163",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130521584725320163",
+      "created_at": "2026-12-09T04:35:03.000Z",
+      "created_at_bj": "2026-12-09 12:35",
+      "views": 14843,
+      "rate_per_hour": 7015,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11968,
+        "checked_at": "2026-12-09T13:44:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 14843,
+        "like_count": 125,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "text_zh": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130256575067812345",
+          "user": "",
+          "text": "man they look a lot older than they are https://t.co/iNuEqbG6XW",
+          "text_zh": "man they look a lot older than they are https://t.co/iNuEqbG6XW"
+        }
+      ]
+    },
+    {
+      "id": "2130518509088309475",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130518509088309475",
+      "created_at": "2026-12-09T04:22:50.000Z",
+      "created_at_bj": "2026-12-09 12:22",
+      "views": 14856,
+      "rate_per_hour": 4426,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13042,
+        "checked_at": "2026-12-09T13:44:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 37,
+        "impression_count": 14856,
+        "like_count": 145,
+        "quote_count": 0,
+        "reply_count": 20,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "text_zh": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130350268910850398",
+          "user": "",
+          "text": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr",
+          "text_zh": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr"
+        }
+      ]
+    },
+    {
+      "id": "2130407077747302564",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130407077747302564",
+      "created_at": "2026-12-08T21:00:03.000Z",
+      "created_at_bj": "2026-12-09 05:00",
+      "views": 5368,
+      "rate_per_hour": 173,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5297,
+        "checked_at": "2026-12-09T13:44:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 5368,
+        "like_count": 84,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130367462692512030",
+          "user": "",
+          "text": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, refine, and fine-tune every detail without starting from scratch.",
+          "text_zh": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, refine, and fine-tune every detail without starting from scratch."
+        }
+      ]
+    },
+    {
+      "id": "2130376169963094084",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130376169963094084",
+      "created_at": "2026-12-08T18:57:14.000Z",
+      "created_at_bj": "2026-12-09 02:57",
+      "views": 1895,
+      "rate_per_hour": 51,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1874,
+        "checked_at": "2026-12-09T13:44:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1895,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "i made up an artist called VESPER and gave Cora the whole album rollout\n\nall it got was a 9 page brief and 14 images. about 10 min later i had covers, vinyl, cassettes, a CD booklet, posters, 5 video loops and a website\n\nat one point it put the wrong photos on two of the loops, noticed and redid them before i said anything\n\nkinda mad this album isn't real",
+      "text_zh": "i made up an artist called VESPER and gave Cora the whole album rollout\n\nall it got was a 9 page brief and 14 images. about 10 min later i had covers, vinyl, cassettes, a CD booklet, posters, 5 video loops and a website\n\nat one point it put the wrong photos on two of the loops, noticed and redid them before i said anything\n\nkinda mad this album isn't real",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130361856879624651",
+          "user": "",
+          "text": "Meet Cora. The most powerful creative assistant we’ve ever built 🚀\n\nTurn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and matches your brand from the start.\n\nYou’ve never seen Canva like this before 👇",
+          "text_zh": "Meet Cora. The most powerful creative assistant we’ve ever built 🚀\n\nTurn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and matches your brand from the start.\n\nYou’ve never seen Canva like this before 👇"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 386,
+    "pushed_after": 386,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T06:09:14.532Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
