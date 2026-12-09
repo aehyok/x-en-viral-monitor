@@ -1,0 +1,406 @@
+{
+  "run_at": "2026-12-09T22:41:36+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2241",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130535941236515160",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "created_at": "2026-12-09T05:32:06.000Z",
+      "created_at_bj": "2026-12-09 13:32",
+      "views": 154703,
+      "rate_per_hour": 13159,
+      "basis": "snapshot",
+      "prev": {
+        "views": 141458,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 194,
+        "impression_count": 154703,
+        "like_count": 577,
+        "quote_count": 16,
+        "reply_count": 167,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "text_zh": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130400786631066040",
+          "user": "",
+          "text": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ",
+          "text_zh": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ"
+        }
+      ]
+    },
+    {
+      "id": "2130521584725320163",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130521584725320163",
+      "created_at": "2026-12-09T04:35:03.000Z",
+      "created_at_bj": "2026-12-09 12:35",
+      "views": 50047,
+      "rate_per_hour": 3060,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46967,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 50047,
+        "like_count": 457,
+        "quote_count": 0,
+        "reply_count": 31,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "text_zh": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130256575067812345",
+          "user": "",
+          "text": "man they look a lot older than they are https://t.co/iNuEqbG6XW",
+          "text_zh": "man they look a lot older than they are https://t.co/iNuEqbG6XW"
+        }
+      ]
+    },
+    {
+      "id": "2130518509088309475",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130518509088309475",
+      "created_at": "2026-12-09T04:22:50.000Z",
+      "created_at_bj": "2026-12-09 12:22",
+      "views": 40993,
+      "rate_per_hour": 2555,
+      "basis": "snapshot",
+      "prev": {
+        "views": 38421,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 104,
+        "impression_count": 40993,
+        "like_count": 405,
+        "quote_count": 0,
+        "reply_count": 27,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "text_zh": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130350268910850398",
+          "user": "",
+          "text": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr",
+          "text_zh": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr"
+        }
+      ]
+    },
+    {
+      "id": "2130654843262083470",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130654843262083470",
+      "created_at": "2026-12-09T13:24:34.000Z",
+      "created_at_bj": "2026-12-09 21:24",
+      "views": 10629,
+      "rate_per_hour": 6587,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3999,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 10629,
+        "like_count": 154,
+        "quote_count": 4,
+        "reply_count": 30,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "text_zh": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130353194639491152",
+          "user": "",
+          "text": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur",
+          "text_zh": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur"
+        }
+      ]
+    },
+    {
+      "id": "2130651433628524742",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130651433628524742",
+      "created_at": "2026-12-09T13:11:02.000Z",
+      "created_at_bj": "2026-12-09 21:11",
+      "views": 7881,
+      "rate_per_hour": 3455,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4403,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 7881,
+        "like_count": 63,
+        "quote_count": 1,
+        "reply_count": 36,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings https://t.co/YAcIHgJOhk",
+      "text_zh": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings https://t.co/YAcIHgJOhk",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130628783405437023",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130628783405437023",
+      "created_at": "2026-12-09T11:41:01.000Z",
+      "created_at_bj": "2026-12-09 19:41",
+      "views": 16572,
+      "rate_per_hour": 3673,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12875,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 16572,
+        "like_count": 177,
+        "quote_count": 9,
+        "reply_count": 86,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Startups making $10k+ in the last 30 days, by country 🌍\n\n🇺🇸 US: 107\n🇫🇷 France: 19\n🇬🇧 UK: 13\n🇨🇦 Canada: 9\n🇮🇳 India: 6\n\nn = 8,183 https://t.co/QSgOKowOOG",
+      "text_zh": "Startups making $10k+ in the last 30 days, by country 🌍\n\n🇺🇸 US: 107\n🇫🇷 France: 19\n🇬🇧 UK: 13\n🇨🇦 Canada: 9\n🇮🇳 India: 6\n\nn = 8,183 https://t.co/QSgOKowOOG",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130604654719561924",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130604654719561924",
+      "created_at": "2026-12-09T10:05:09.000Z",
+      "created_at_bj": "2026-12-09 18:05",
+      "views": 46735,
+      "rate_per_hour": 7827,
+      "basis": "snapshot",
+      "prev": {
+        "views": 38857,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 806,
+        "impression_count": 46735,
+        "like_count": 456,
+        "quote_count": 6,
+        "reply_count": 76,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "This guy explains how @joshiii999 made $100,000 in 3 weeks with 86 followers. \n\nVery interesting! \n\nAnd a great reminder that now indie hacking is indie marketing https://t.co/l8xRsSDIY2",
+      "text_zh": "This guy explains how @joshiii999 made $100,000 in 3 weeks with 86 followers. \n\nVery interesting! \n\nAnd a great reminder that now indie hacking is indie marketing https://t.co/l8xRsSDIY2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130474040078844332",
+          "user": "",
+          "text": "Joshua, the #1 of the hackathon, has ~610 Meta ads\n\nI found his exact project site\n\nA few more things I found:\nPersonalized AI Christmas movies sold as a gift\nOne-time payments, no subscription, ~$70 per order\n~160 ads live now, most launched Dec 5. Then revenue went vertical\nAd https://t.co/73AnYbNcSs",
+          "text_zh": "Joshua, the #1 of the hackathon, has ~610 Meta ads\n\nI found his exact project site\n\nA few more things I found:\nPersonalized AI Christmas movies sold as a gift\nOne-time payments, no subscription, ~$70 per order\n~160 ads live now, most launched Dec 5. Then revenue went vertical\nAd https://t.co/73AnYbNcSs"
+        }
+      ]
+    },
+    {
+      "id": "2130603198054326552",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130603198054326552",
+      "created_at": "2026-12-09T09:59:21.000Z",
+      "created_at_bj": "2026-12-09 17:59",
+      "views": 12080,
+      "rate_per_hour": 1657,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10412,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 12080,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Boil everything but the eggs https://t.co/T9gYRiTd1w https://t.co/HI01aLovYh",
+      "text_zh": "Boil everything but the eggs https://t.co/T9gYRiTd1w https://t.co/HI01aLovYh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127730188205306164",
+          "user": "marclou",
+          "text": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two https://t.co/K1DQgDiK45",
+          "text_zh": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two https://t.co/K1DQgDiK45"
+        }
+      ]
+    },
+    {
+      "id": "2130581267808653647",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130581267808653647",
+      "created_at": "2026-12-09T08:32:13.000Z",
+      "created_at_bj": "2026-12-09 16:32",
+      "views": 14155,
+      "rate_per_hour": 1078,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13070,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 14155,
+        "like_count": 165,
+        "quote_count": 1,
+        "reply_count": 30,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "text_zh": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130662224435847533",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130662224435847533",
+      "created_at": "2026-12-09T13:53:54.000Z",
+      "created_at_bj": "2026-12-09 21:53",
+      "views": 654,
+      "rate_per_hour": 823,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 654,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Finally got to test what HappyWan can do, and man, I love this model. Up to 45 seconds in a single generation. \n\nGonna keep experimenting and sharing what I make. https://t.co/SqtyofvE6G https://t.co/NkTtlBLjea",
+      "text_zh": "Finally got to test what HappyWan can do, and man, I love this model. Up to 45 seconds in a single generation. \n\nGonna keep experimenting and sharing what I make. https://t.co/SqtyofvE6G https://t.co/NkTtlBLjea",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129968023486304466",
+          "user": "",
+          "text": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week of launch.",
+          "text_zh": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week of launch."
+        }
+      ]
+    },
+    {
+      "id": "2130610035050901701",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130610035050901701",
+      "created_at": "2026-12-09T10:26:31.000Z",
+      "created_at_bj": "2026-12-09 18:26",
+      "views": 2487,
+      "rate_per_hour": 327,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2158,
+        "checked_at": "2026-12-09T21:41:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 34,
+        "impression_count": 2487,
+        "like_count": 47,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Three decades of PlayStation in crystal clear\n\nNano Banana 3 Prompt 👇\n\n{\n  \"task\": \"ultra_minimal_glass_object_photography\",\n  \"object\": \"[OBJECT]\",\n  \"output\": {\n    \"type\": \"single_image\",\n    \"resolution\": \"ultra_high_resolution_8k\",\n    \"realism\": \"extreme_photorealism\",\n    \"quality\": \"museum_grade_product_photography\",\n    \"retouching\": {\n      \"preserve_material_truth\": true,\n      \"no_artificial_glow\": true,\n      \"no_stylization\": true\n    }\n  },\n  \"subject\": {\n    \"identity\": \"exclusively the object specified in the top-level object field\",\n    \"material\": \"fully transparent clear optical glass\",\n    \"design\": {\n      \"style\": \"minimalist\",\n      \"construction\": \"faithful glass reproduction of the specified object\",\n      \"edges\": \"precisely formed, smooth, polished\",\n      \"imperfections\": \"subtle hand-formed glass thickness variation only\"\n    },\n    \"form\": {\n      \"geometry\": \"preserve the exact recognizable geometry of the specified object\",\n      \"silhouette\": \"faithful to the original object\",\n      \"proportions\": \"accurate original proportions\",\n      \"components\": \"all characteristic physical components recreated entirely in transparent optical glass\",\n      \"details\": \"preserve all distinctive structural and functional design features\",\n      \"material_consistency\": \"every visible element is made exclusively of clear colorless optical glass\"\n    }\n  },\n  \"composition\": {\n    \"shot_type\": \"full_object\",\n    \"orientation\": \"natural orientation of the specified object\",\n    \"view\": \"straight-on\",\n    \"framing\": \"perfectly centered\",\n    \"negative_space\": \"large amount of clean negative space\",\n    \"object_scale\": \"longest dimension occupies exactly 70 percent of the corresponding image dimension\",\n    \"crop\": \"entire object visible\",\n    \"consistency\": \"identical framing and visual balance across all generations\"\n  },\n  \"camera\": {\n    \"lens\": \"85mm\",\n    \"perspective\": \"neutral\",\n    \"distortion\": \"none\",\n    \"focus\": \"edge-to-edge sharpness\",\n    \"aperture\": \"f/11\",\n    \"iso\": 100,\n    \"shutter_speed\": \"1/125\",\n    \"white_balance\": \"fixed 5500K\",\n    \"exposure\": \"fixed manual exposure\",\n    \"automatic_adjustments\": false\n  },\n  \"lighting\": {\n    \"setup\": \"fixed soft controlled studio lighting\",\n    \"key_light\": \"diffused frontal light\",\n    \"fill_light\": \"subtle side light to define glass contours\",\n    \"rim_light\": \"very faint edge highlight for silhouette separation\",\n    \"color_temperature\": \"5500K neutral daylight\",\n    \"intensity\": \"fixed and consistent across all generations\",\n    \"reflections\": \"minimal and intentional\",\n    \"adapt_to_subject\": false,\n    \"shadows\": {\n      \"type\": \"very soft floating shadow\",\n      \"intensity\": \"extremely subtle\",\n      \"position\": \"slightly below object\",\n      \"color\": \"neutral grey\",\n      \"spread\": \"soft and localized\"\n    }\n  },\n  \"environment\": {\n    \"background\": {\n      \"color\": \"#E5E5E5\",\n      \"rgb\": [229, 229, 229],\n      \"color_space\": \"sRGB\",\n      \"texture\": \"perfectly smooth matte\",\n      \"gradient\": \"none\",\n      \"uniformity\": \"perfectly uniform solid background color across the entire image, except for the localized floating shadow\",\n      \"color_consistency\": \"strictly maintain the exact same neutral grey background across all generations\",\n      \"lighting_independence\": \"background color remains unaffected by object geometry, reflections, refraction, lighting and exposure\",\n      \"vignette\": \"none\",\n      \"color_temperature\": \"strictly neutral\",\n      \"ambient_color_cast\": \"none\"\n    },\n    \"surface\": \"none (object suspended in air)\"\n  },\n  \"physics\": {\n    \"floating_state\": {\n      \"gravity\": \"disabled\",\n      \"support\": \"no visible wires or stands\"\n    },\n    \"glass_behavior\": {\n      \"refraction\": \"physically accurate\",\n      \"reflection\": \"clean optical reflections\",\n      \"light_bending\": \"clearly visible through the object's geometry and structural details\",\n      \"transparency\": \"exceptionally clear colorless optical glass\",\n      \"material_density\": \"realistic solid optical glass\",\n      \"color_absorption\": \"none\",\n      \"color_tint\": \"none\"\n    }\n  },\n  \"series_consistency\": {\n    \"instruction\": \"Every generated image must appear to belong to the exact same photographic product collection, captured in the same studio with the same camera, lighting and background.\",\n    \"variable_elements\": [\n      \"object identity\",\n      \"object geometry\",\n      \"object-specific structural details\"\n    ],\n    \"locked_elements\": [\n      \"background color #E5E5E5\",\n      \"lighting setup\",\n      \"lighting intensity\",\n      \"exposure\",\n      \"white balance\",\n      \"camera lens\",\n      \"camera perspective\",\n      \"glass material\",\n      \"shadow softness\",\n      \"color palette\",\n      \"composition\",\n      \"photographic aesthetic\"\n    ],\n    \"priority\": \"only the object changes, everything else remains visually identical\"\n  },\n  \"negative_prompt\": [\n    \"incorrect object\",\n    \"unrelated objects\",\n    \"altered object geometry\",\n    \"metal\",\n    \"plastic\",\n    \"rubber\",\n    \"opaque materials\",\n    \"color tint\",\n    \"frosted glass\",\n    \"logos\",\n    \"branding\",\n    \"text\",\n    \"hands\",\n    \"stands\",\n    \"wires\",\n    \"dramatic shadows\",\n    \"busy reflections\",\n    \"background props\",\n    \"background color variation\",\n    \"background gradients\",\n    \"uneven background illumination\",\n    \"background texture\",\n    \"vignetting\",\n    \"warm color cast\",\n    \"cool color cast\",\n    \"green color cast\",\n    \"blue color cast\",\n    \"automatic exposure adjustment\",\n    \"automatic white balance\",\n    \"adaptive lighting\",\n    \"color grading\",\n    \"artificial glow\",\n    \"illustration\",\n    \"cgi look\",\n    \"concept art\"\n  ]\n}",
+      "text_zh": "Three decades of PlayStation in crystal clear\n\nNano Banana 3 Prompt 👇\n\n{\n  \"task\": \"ultra_minimal_glass_object_photography\",\n  \"object\": \"[OBJECT]\",\n  \"output\": {\n    \"type\": \"single_image\",\n    \"resolution\": \"ultra_high_resolution_8k\",\n    \"realism\": \"extreme_photorealism\",\n    \"quality\": \"museum_grade_product_photography\",\n    \"retouching\": {\n      \"preserve_material_truth\": true,\n      \"no_artificial_glow\": true,\n      \"no_stylization\": true\n    }\n  },\n  \"subject\": {\n    \"identity\": \"exclusively the object specified in the top-level object field\",\n    \"material\": \"fully transparent clear optical glass\",\n    \"design\": {\n      \"style\": \"minimalist\",\n      \"construction\": \"faithful glass reproduction of the specified object\",\n      \"edges\": \"precisely formed, smooth, polished\",\n      \"imperfections\": \"subtle hand-formed glass thickness variation only\"\n    },\n    \"form\": {\n      \"geometry\": \"preserve the exact recognizable geometry of the specified object\",\n      \"silhouette\": \"faithful to the original object\",\n      \"proportions\": \"accurate original proportions\",\n      \"components\": \"all characteristic physical components recreated entirely in transparent optical glass\",\n      \"details\": \"preserve all distinctive structural and functional design features\",\n      \"material_consistency\": \"every visible element is made exclusively of clear colorless optical glass\"\n    }\n  },\n  \"composition\": {\n    \"shot_type\": \"full_object\",\n    \"orientation\": \"natural orientation of the specified object\",\n    \"view\": \"straight-on\",\n    \"framing\": \"perfectly centered\",\n    \"negative_space\": \"large amount of clean negative space\",\n    \"object_scale\": \"longest dimension occupies exactly 70 percent of the corresponding image dimension\",\n    \"crop\": \"entire object visible\",\n    \"consistency\": \"identical framing and visual balance across all generations\"\n  },\n  \"camera\": {\n    \"lens\": \"85mm\",\n    \"perspective\": \"neutral\",\n    \"distortion\": \"none\",\n    \"focus\": \"edge-to-edge sharpness\",\n    \"aperture\": \"f/11\",\n    \"iso\": 100,\n    \"shutter_speed\": \"1/125\",\n    \"white_balance\": \"fixed 5500K\",\n    \"exposure\": \"fixed manual exposure\",\n    \"automatic_adjustments\": false\n  },\n  \"lighting\": {\n    \"setup\": \"fixed soft controlled studio lighting\",\n    \"key_light\": \"diffused frontal light\",\n    \"fill_light\": \"subtle side light to define glass contours\",\n    \"rim_light\": \"very faint edge highlight for silhouette separation\",\n    \"color_temperature\": \"5500K neutral daylight\",\n    \"intensity\": \"fixed and consistent across all generations\",\n    \"reflections\": \"minimal and intentional\",\n    \"adapt_to_subject\": false,\n    \"shadows\": {\n      \"type\": \"very soft floating shadow\",\n      \"intensity\": \"extremely subtle\",\n      \"position\": \"slightly below object\",\n      \"color\": \"neutral grey\",\n      \"spread\": \"soft and localized\"\n    }\n  },\n  \"environment\": {\n    \"background\": {\n      \"color\": \"#E5E5E5\",\n      \"rgb\": [229, 229, 229],\n      \"color_space\": \"sRGB\",\n      \"texture\": \"perfectly smooth matte\",\n      \"gradient\": \"none\",\n      \"uniformity\": \"perfectly uniform solid background color across the entire image, except for the localized floating shadow\",\n      \"color_consistency\": \"strictly maintain the exact same neutral grey background across all generations\",\n      \"lighting_independence\": \"background color remains unaffected by object geometry, reflections, refraction, lighting and exposure\",\n      \"vignette\": \"none\",\n      \"color_temperature\": \"strictly neutral\",\n      \"ambient_color_cast\": \"none\"\n    },\n    \"surface\": \"none (object suspended in air)\"\n  },\n  \"physics\": {\n    \"floating_state\": {\n      \"gravity\": \"disabled\",\n      \"support\": \"no visible wires or stands\"\n    },\n    \"glass_behavior\": {\n      \"refraction\": \"physically accurate\",\n      \"reflection\": \"clean optical reflections\",\n      \"light_bending\": \"clearly visible through the object's geometry and structural details\",\n      \"transparency\": \"exceptionally clear colorless optical glass\",\n      \"material_density\": \"realistic solid optical glass\",\n      \"color_absorption\": \"none\",\n      \"color_tint\": \"none\"\n    }\n  },\n  \"series_consistency\": {\n    \"instruction\": \"Every generated image must appear to belong to the exact same photographic product collection, captured in the same studio with the same camera, lighting and background.\",\n    \"variable_elements\": [\n      \"object identity\",\n      \"object geometry\",\n      \"object-specific structural details\"\n    ],\n    \"locked_elements\": [\n      \"background color #E5E5E5\",\n      \"lighting setup\",\n      \"lighting intensity\",\n      \"exposure\",\n      \"white balance\",\n      \"camera lens\",\n      \"camera perspective\",\n      \"glass material\",\n      \"shadow softness\",\n      \"color palette\",\n      \"composition\",\n      \"photographic aesthetic\"\n    ],\n    \"priority\": \"only the object changes, everything else remains visually identical\"\n  },\n  \"negative_prompt\": [\n    \"incorrect object\",\n    \"unrelated objects\",\n    \"altered object geometry\",\n    \"metal\",\n    \"plastic\",\n    \"rubber\",\n    \"opaque materials\",\n    \"color tint\",\n    \"frosted glass\",\n    \"logos\",\n    \"branding\",\n    \"text\",\n    \"hands\",\n    \"stands\",\n    \"wires\",\n    \"dramatic shadows\",\n    \"busy reflections\",\n    \"background props\",\n    \"background color variation\",\n    \"background gradients\",\n    \"uneven background illumination\",\n    \"background texture\",\n    \"vignetting\",\n    \"warm color cast\",\n    \"cool color cast\",\n    \"green color cast\",\n    \"blue color cast\",\n    \"automatic exposure adjustment\",\n    \"automatic white balance\",\n    \"adaptive lighting\",\n    \"color grading\",\n    \"artificial glow\",\n    \"illustration\",\n    \"cgi look\",\n    \"concept art\"\n  ]\n}",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130407077747302564",
+          "user": "egeberkina",
+          "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+          "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 11,
+    "new_hits": 0,
+    "snapshots_before": 10,
+    "snapshots_after": 11,
+    "pushed_before": 392,
+    "pushed_after": 392,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T14:41:45.868Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 6,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
