@@ -1,0 +1,185 @@
+{
+  "run_at": "2026-12-09T10:13:32+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1013",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130338901030224083",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130338901030224083",
+      "created_at": "2026-12-08T16:29:08.000Z",
+      "created_at_bj": "2026-12-09 00:29",
+      "views": 6432,
+      "rate_per_hour": 212,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6324,
+        "checked_at": "2026-12-09T09:43:00+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6432,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Valid counterpoint https://t.co/zIaVKr52ES",
+      "text_zh": "Valid counterpoint https://t.co/zIaVKr52ES",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130333233804189756",
+          "user": "",
+          "text": "@levelsio @BangkokHospital You know an xray is virtually useless for the lumbar spine don’t you?",
+          "text_zh": "@levelsio @BangkokHospital You know an xray is virtually useless for the lumbar spine don’t you?"
+        }
+      ]
+    },
+    {
+      "id": "2130305854050349109",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130305854050349109",
+      "created_at": "2026-12-08T14:17:49.000Z",
+      "created_at_bj": "2026-12-08 22:17",
+      "views": 164519,
+      "rate_per_hour": 4030,
+      "basis": "snapshot",
+      "prev": {
+        "views": 162467,
+        "checked_at": "2026-12-09T09:43:00+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 301,
+        "impression_count": 164519,
+        "like_count": 1380,
+        "quote_count": 16,
+        "reply_count": 189,
+        "retweet_count": 26
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is https://t.co/rKXOKBHVWa https://t.co/Mmh08pJEPi",
+      "text_zh": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is https://t.co/rKXOKBHVWa https://t.co/Mmh08pJEPi",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130298867232960712",
+          "user": "levelsio",
+          "text": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an https://t.co/fcBbBfuiyq https://t.co/kz6VPYg0oe",
+          "text_zh": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an https://t.co/fcBbBfuiyq https://t.co/kz6VPYg0oe"
+        }
+      ]
+    },
+    {
+      "id": "2130407077747302564",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130407077747302564",
+      "created_at": "2026-12-08T21:00:03.000Z",
+      "created_at_bj": "2026-12-09 05:00",
+      "views": 4444,
+      "rate_per_hour": 249,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4317,
+        "checked_at": "2026-12-09T09:43:00+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 4444,
+        "like_count": 67,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130367462692512030",
+          "user": "",
+          "text": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, https://t.co/NssbFZGJg9",
+          "text_zh": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, https://t.co/NssbFZGJg9"
+        }
+      ]
+    },
+    {
+      "id": "2130376169963094084",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130376169963094084",
+      "created_at": "2026-12-08T18:57:14.000Z",
+      "created_at_bj": "2026-12-09 02:57",
+      "views": 1609,
+      "rate_per_hour": 59,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1579,
+        "checked_at": "2026-12-09T09:43:00+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1609,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "i made up an artist called VESPER and gave Cora the whole album rollout\n\nall it got was a 9 page brief and 14 images. about 10 min later i had covers, vinyl, cassettes, a CD booklet, posters, 5 video loops and a website\n\nat one point it put the wrong photos on two of the loops, https://t.co/8Lnul6qI7S https://t.co/oACbAfT7RB",
+      "text_zh": "i made up an artist called VESPER and gave Cora the whole album rollout\n\nall it got was a 9 page brief and 14 images. about 10 min later i had covers, vinyl, cassettes, a CD booklet, posters, 5 video loops and a website\n\nat one point it put the wrong photos on two of the loops, https://t.co/8Lnul6qI7S https://t.co/oACbAfT7RB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130361856879624651",
+          "user": "",
+          "text": "Meet Cora. The most powerful creative assistant we’ve ever built 🚀\n\nTurn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and https://t.co/Oghmw5bcDT",
+          "text_zh": "Meet Cora. The most powerful creative assistant we’ve ever built 🚀\n\nTurn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and https://t.co/Oghmw5bcDT"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 4,
+    "pushed_before": 383,
+    "pushed_after": 383,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T02:13:50.310Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
