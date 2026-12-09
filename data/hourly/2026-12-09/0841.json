@@ -1,0 +1,416 @@
+{
+  "run_at": "2026-12-09T08:41:34+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0841",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130338901030224083",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130338901030224083",
+      "created_at": "2026-12-08T16:29:08.000Z",
+      "created_at_bj": "2026-12-09 00:29",
+      "views": 6116,
+      "rate_per_hour": 239,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5861,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6116,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Valid counterpoint https://t.co/zIaVKr52ES",
+      "text_zh": "Valid counterpoint https://t.co/zIaVKr52ES",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130333233804189756",
+          "user": "",
+          "text": "@levelsio @BangkokHospital You know an xray is virtually useless for the lumbar spine don’t you?",
+          "text_zh": "@levelsio @BangkokHospital You know an xray is virtually useless for the lumbar spine don’t you?"
+        }
+      ]
+    },
+    {
+      "id": "2130305854050349109",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130305854050349109",
+      "created_at": "2026-12-08T14:17:49.000Z",
+      "created_at_bj": "2026-12-08 22:17",
+      "views": 157872,
+      "rate_per_hour": 4930,
+      "basis": "snapshot",
+      "prev": {
+        "views": 152602,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 277,
+        "impression_count": 157872,
+        "like_count": 1331,
+        "quote_count": 16,
+        "reply_count": 181,
+        "retweet_count": 25
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+      "text_zh": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130298867232960712",
+          "user": "levelsio",
+          "text": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+          "text_zh": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service"
+        }
+      ]
+    },
+    {
+      "id": "2130300663494250558",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130300663494250558",
+      "created_at": "2026-12-08T13:57:11.000Z",
+      "created_at_bj": "2026-12-08 21:57",
+      "views": 22591,
+      "rate_per_hour": 484,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22074,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 22591,
+        "like_count": 136,
+        "quote_count": 1,
+        "reply_count": 42,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Almost 500 RSVPs for the Bangkok coworking meetup tomorrow! \n\nVery excited to meet everyone 😊\n\nOur venue again isn't big enough for 500, so I could only approve the first 200 or so\n\nAlso some people RSVP and stay away, so I think it'll be a bit less than that\n\nI guess next venue needs to be some conference space? Maybe we can try do the Guinness World Records for biggest coworking one day? @GWR",
+      "text_zh": "🇹🇭 Almost 500 RSVPs for the Bangkok coworking meetup tomorrow! \n\nVery excited to meet everyone 😊\n\nOur venue again isn't big enough for 500, so I could only approve the first 200 or so\n\nAlso some people RSVP and stay away, so I think it'll be a bit less than that\n\nI guess next venue needs to be some conference space? Maybe we can try do the Guinness World Records for biggest coworking one day? @GWR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2126968889397661999",
+          "user": "levelsio",
+          "text": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!",
+          "text_zh": "🌏 The 2nd global coworking day in 🇹🇭 Bangkok is on!\n\nWednesday 9  December we'll meet to cowork, laptop, drink ☕️ coffee and talk life and AGI!\n\nIf you want to come please register on Luma below, and add your X username so I know who's coming!\n\nhttps://t.co/pa59ScwGdm\n\n👋 See you all there!\n\nP.S. I'm looking for sponsors for the venue so if you're company wants to sponsor let me know!"
+        }
+      ]
+    },
+    {
+      "id": "2130298867232960712",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130298867232960712",
+      "created_at": "2026-12-08T13:50:03.000Z",
+      "created_at_bj": "2026-12-08 21:50",
+      "views": 298275,
+      "rate_per_hour": 40094,
+      "basis": "snapshot",
+      "prev": {
+        "views": 255418,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 104,
+        "impression_count": 298275,
+        "like_count": 484,
+        "quote_count": 13,
+        "reply_count": 144,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+      "text_zh": "My clanker just emailed my apartment hotel in Bangkok if we could borrow a frying pan and 2 plates\n\nI kid you not, 4 minutes after the email, the doorbell rings, and there's a guy with a frying pan and 2 plates 😍\n\nBangkok service and speed is insane\n\nAnd this isn't even an expensive place, it's really affordable\n\nActually if it was a \"luxury\" place ironically it probably would be slow or impossible from my experience, better to stay in the $100-$200/night range to get the best service",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127757137992659397",
+          "user": "levelsio",
+          "text": "Where is service good and life cheap in 2026? https://t.co/6niKPK7bey",
+          "text_zh": "Where is service good and life cheap in 2026? https://t.co/6niKPK7bey"
+        }
+      ]
+    },
+    {
+      "id": "2130293235734257769",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130293235734257769",
+      "created_at": "2026-12-08T13:27:40.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 49624,
+      "rate_per_hour": 1361,
+      "basis": "snapshot",
+      "prev": {
+        "views": 48169,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 147,
+        "impression_count": 49624,
+        "like_count": 591,
+        "quote_count": 12,
+        "reply_count": 128,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "text_zh": "Amazing video that makes the point well\n\nSocial networks will die if the majority of users become AI bots\n\nPeople will just leave\n\nI'm very pro AI which is why I think it's great we can use AI to fight this actually, they're equally matched! https://t.co/SWGLu7eWwh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130285782573490644",
+          "user": "",
+          "text": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people.",
+          "text_zh": "🚨 Breaking: AI Comments Destroy X\n\nHow would you feel if someone talked to you like that in person?\n\nWhat makes you think someone will respect you when you leave an obviously AI-generated comment on their post?\n\nI can't understand people."
+        }
+      ]
+    },
+    {
+      "id": "2130289044403921024",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130289044403921024",
+      "created_at": "2026-12-08T13:11:01.000Z",
+      "created_at_bj": "2026-12-08 21:11",
+      "views": 91134,
+      "rate_per_hour": 2742,
+      "basis": "snapshot",
+      "prev": {
+        "views": 88203,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 463,
+        "impression_count": 91134,
+        "like_count": 750,
+        "quote_count": 11,
+        "reply_count": 136,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "text_zh": "MailCheap has sent over 1,000,000 emails today 🎉\n\nIt made $7,773 in 2 months and costs ~$100/mo to run. The biggest expense is the email infra (PostShiba by @jessethanley, super cheap at $49/mo).\n\n94% profit (after Stripe cut) and still 83% cheaper than beehiiv. 🤗 https://t.co/huuVP0KhCM",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130296613776048313",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130296613776048313",
+      "created_at": "2026-12-08T13:41:06.000Z",
+      "created_at_bj": "2026-12-08 21:41",
+      "views": 72428,
+      "rate_per_hour": 2168,
+      "basis": "snapshot",
+      "prev": {
+        "views": 70111,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1650,
+        "impression_count": 72428,
+        "like_count": 985,
+        "quote_count": 11,
+        "reply_count": 116,
+        "retweet_count": 65
+      },
+      "already_pushed": true,
+      "text": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+      "text_zh": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130049568788427189",
+          "user": "",
+          "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!",
+          "text_zh": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!"
+        }
+      ]
+    },
+    {
+      "id": "2130293289752342911",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130293289752342911",
+      "created_at": "2026-12-08T13:27:53.000Z",
+      "created_at_bj": "2026-12-08 21:27",
+      "views": 135360,
+      "rate_per_hour": 5547,
+      "basis": "snapshot",
+      "prev": {
+        "views": 129431,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1667,
+        "impression_count": 135360,
+        "like_count": 3494,
+        "quote_count": 46,
+        "reply_count": 351,
+        "retweet_count": 215
+      },
+      "already_pushed": true,
+      "text": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "text_zh": "Do yourself a favor and learn how to use GitHub, even if you aren't technical at all.\n\nIt used to be a place for engineers, and now it's where you find the free tools and skills that supercharge your AI agents.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130407077747302564",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130407077747302564",
+      "created_at": "2026-12-08T21:00:03.000Z",
+      "created_at_bj": "2026-12-09 05:00",
+      "views": 3918,
+      "rate_per_hour": 578,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3300,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 3918,
+        "like_count": 65,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130367462692512030",
+          "user": "",
+          "text": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, https://t.co/NssbFZGJg9",
+          "text_zh": "Nano Banana 3 is now live on fal.\n\nIt introduces a new level of creative control for image generation and editing.\n\n– Editable layers via SVG\n– Transparent background support\n– Consistent multi-turn editing\n– Precise color and font control\n– Adaptive scene effects\n\nGenerate, https://t.co/NssbFZGJg9"
+        }
+      ]
+    },
+    {
+      "id": "2130376169963094084",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130376169963094084",
+      "created_at": "2026-12-08T18:57:14.000Z",
+      "created_at_bj": "2026-12-09 02:57",
+      "views": 1527,
+      "rate_per_hour": 80,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1441,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1527,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "i made up an artist called VESPER and gave Cora the whole album rollout\n\nall it got was a 9 page brief and 14 images. about 10 min later i had covers, vinyl, cassettes, a CD booklet, posters, 5 video loops and a website\n\nat one point it put the wrong photos on two of the loops, https://t.co/8Lnul6qI7S https://t.co/oACbAfT7RB",
+      "text_zh": "i made up an artist called VESPER and gave Cora the whole album rollout\n\nall it got was a 9 page brief and 14 images. about 10 min later i had covers, vinyl, cassettes, a CD booklet, posters, 5 video loops and a website\n\nat one point it put the wrong photos on two of the loops, https://t.co/8Lnul6qI7S https://t.co/oACbAfT7RB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130361856879624651",
+          "user": "",
+          "text": "Meet Cora. The most powerful creative assistant we’ve ever built 🚀\n\nTurn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and https://t.co/Oghmw5bcDT",
+          "text_zh": "Meet Cora. The most powerful creative assistant we’ve ever built 🚀\n\nTurn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and https://t.co/Oghmw5bcDT"
+        }
+      ]
+    },
+    {
+      "id": "2130283179768484211",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130283179768484211",
+      "created_at": "2026-12-08T12:47:43.000Z",
+      "created_at_bj": "2026-12-08 20:47",
+      "views": 4363,
+      "rate_per_hour": 241,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4105,
+        "checked_at": "2026-12-09T07:37:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 38,
+        "impression_count": 4363,
+        "like_count": 193,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 44
+      },
+      "already_pushed": false,
+      "text": "It starts with a trumpet https://t.co/zHNunicc0e https://t.co/CmqBGXHxcv",
+      "text_zh": "It starts with a trumpet https://t.co/zHNunicc0e https://t.co/CmqBGXHxcv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129914744547017101",
+          "user": "egeberkina",
+          "text": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA",
+          "text_zh": "Who said pink was soft? https://t.co/y0bQjGcWlj https://t.co/kQqDkKdCOA"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 11,
+    "new_hits": 0,
+    "snapshots_before": 13,
+    "snapshots_after": 11,
+    "pushed_before": 383,
+    "pushed_after": 383,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T00:41:58.926Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 1,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
