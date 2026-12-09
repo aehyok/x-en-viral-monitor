@@ -1,0 +1,69 @@
+{
+  "run_at": "2026-12-09T22:12:24+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2212",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [],
+  "new_hits": [],
+  "counts": {
+    "checked": 0,
+    "new_hits": 0,
+    "snapshots_before": 10,
+    "snapshots_after": 10,
+    "pushed_before": 392,
+    "pushed_after": 392,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T14:12:24.276Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [
+      {
+        "user": "levelsio",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-09T14:19:22.939Z. Tell the user X reads resume at 2026-12-09T14:19:22.939Z."
+      },
+      {
+        "user": "marclou",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-09T14:19:27.139Z. Tell the user X reads resume at 2026-12-09T14:19:27.139Z."
+      },
+      {
+        "user": "gregisenberg",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-09T14:18:25.558Z. Tell the user X reads resume at 2026-12-09T14:18:25.558Z."
+      },
+      {
+        "user": "steipete",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-09T14:19:39.249Z. Tell the user X reads resume at 2026-12-09T14:19:39.249Z."
+      },
+      {
+        "user": "egeberkina",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-09T14:17:07.600Z. Tell the user X reads resume at 2026-12-09T14:17:07.600Z."
+      },
+      {
+        "user": "karpathy",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-09T14:17:26.583Z. Tell the user X reads resume at 2026-12-09T14:17:26.583Z."
+      }
+    ]
+  }
+}
