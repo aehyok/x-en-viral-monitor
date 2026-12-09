@@ -1,0 +1,178 @@
+{
+  "run_at": "2026-12-09T17:05:08+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1705",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130535941236515160",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "created_at": "2026-12-09T05:32:06.000Z",
+      "created_at_bj": "2026-12-09 13:32",
+      "views": 75049,
+      "rate_per_hour": 15765,
+      "basis": "snapshot",
+      "prev": {
+        "views": 67945,
+        "checked_at": "2026-12-09T16:38:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 96,
+        "impression_count": 75049,
+        "like_count": 307,
+        "quote_count": 8,
+        "reply_count": 104,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana 3 doesn't have that noise, it's clear\n\nThe only thing I still see that's AI is slightly rubbery plastic skin",
+      "text_zh": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana 3 doesn't have that noise, it's clear\n\nThe only thing I still see that's AI is slightly rubbery plastic skin",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130400786631066040",
+          "user": "",
+          "text": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ",
+          "text_zh": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ"
+        }
+      ]
+    },
+    {
+      "id": "2130521584725320163",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130521584725320163",
+      "created_at": "2026-12-09T04:35:03.000Z",
+      "created_at_bj": "2026-12-09 12:35",
+      "views": 29948,
+      "rate_per_hour": 4230,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28042,
+        "checked_at": "2026-12-09T16:38:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 29948,
+        "like_count": 266,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "text_zh": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130256575067812345",
+          "user": "",
+          "text": "man they look a lot older than they are https://t.co/iNuEqbG6XW",
+          "text_zh": "man they look a lot older than they are https://t.co/iNuEqbG6XW"
+        }
+      ]
+    },
+    {
+      "id": "2130518509088309475",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130518509088309475",
+      "created_at": "2026-12-09T04:22:50.000Z",
+      "created_at_bj": "2026-12-09 12:22",
+      "views": 25183,
+      "rate_per_hour": 3102,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23785,
+        "checked_at": "2026-12-09T16:38:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 61,
+        "impression_count": 25183,
+        "like_count": 252,
+        "quote_count": 0,
+        "reply_count": 24,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "text_zh": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130350268910850398",
+          "user": "",
+          "text": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr",
+          "text_zh": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr"
+        }
+      ]
+    },
+    {
+      "id": "2130581267808653647",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130581267808653647",
+      "created_at": "2026-12-09T08:32:13.000Z",
+      "created_at_bj": "2026-12-09 16:32",
+      "views": 4192,
+      "rate_per_hour": 5415,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1752,
+        "checked_at": "2026-12-09T16:38:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 4192,
+        "like_count": 45,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one metric was enough.\n\nJk jk 😂\n\nIt’s crazy how many smart people I keep meeting in this little town in Cyprus.",
+      "text_zh": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one metric was enough.\n\nJk jk 😂\n\nIt’s crazy how many smart people I keep meeting in this little town in Cyprus.",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 387,
+    "pushed_after": 387,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T09:05:17.623Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
