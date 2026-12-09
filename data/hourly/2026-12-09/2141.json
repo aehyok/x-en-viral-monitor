@@ -1,0 +1,426 @@
+{
+  "run_at": "2026-12-09T21:41:13+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2141",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130535941236515160",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "created_at": "2026-12-09T05:32:06.000Z",
+      "created_at_bj": "2026-12-09 13:32",
+      "views": 141458,
+      "rate_per_hour": 13275,
+      "basis": "snapshot",
+      "prev": {
+        "views": 134383,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 180,
+        "impression_count": 141458,
+        "like_count": 540,
+        "quote_count": 12,
+        "reply_count": 160,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "text_zh": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130400786631066040",
+          "user": "",
+          "text": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ",
+          "text_zh": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ"
+        }
+      ]
+    },
+    {
+      "id": "2130521584725320163",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130521584725320163",
+      "created_at": "2026-12-09T04:35:03.000Z",
+      "created_at_bj": "2026-12-09 12:35",
+      "views": 46967,
+      "rate_per_hour": 3329,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45193,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 46967,
+        "like_count": 430,
+        "quote_count": 0,
+        "reply_count": 27,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "text_zh": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130256575067812345",
+          "user": "",
+          "text": "man they look a lot older than they are https://t.co/iNuEqbG6XW",
+          "text_zh": "man they look a lot older than they are https://t.co/iNuEqbG6XW"
+        }
+      ]
+    },
+    {
+      "id": "2130518509088309475",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130518509088309475",
+      "created_at": "2026-12-09T04:22:50.000Z",
+      "created_at_bj": "2026-12-09 12:22",
+      "views": 38421,
+      "rate_per_hour": 2987,
+      "basis": "snapshot",
+      "prev": {
+        "views": 36829,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 97,
+        "impression_count": 38421,
+        "like_count": 377,
+        "quote_count": 0,
+        "reply_count": 27,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "text_zh": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130350268910850398",
+          "user": "",
+          "text": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr",
+          "text_zh": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr"
+        }
+      ]
+    },
+    {
+      "id": "2130654843262083470",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130654843262083470",
+      "created_at": "2026-12-09T13:24:34.000Z",
+      "created_at_bj": "2026-12-09 21:24",
+      "views": 3999,
+      "rate_per_hour": 14402,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 3999,
+        "like_count": 58,
+        "quote_count": 1,
+        "reply_count": 18,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "text_zh": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130353194639491152",
+          "user": "",
+          "text": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur",
+          "text_zh": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur"
+        }
+      ]
+    },
+    {
+      "id": "2130651433628524742",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130651433628524742",
+      "created_at": "2026-12-09T13:11:02.000Z",
+      "created_at_bj": "2026-12-09 21:11",
+      "views": 4403,
+      "rate_per_hour": 8750,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 4403,
+        "like_count": 35,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings advertisers 1 click per ~$1 spent.\n\nThe churn for high-converting products is low. Some advertisers like @romanbuildsaas have sponsored the site since launch ($20K spent 🫶).\n\nI will double down on TrustMRR starting next year because I think it's my only AI-resistant asset.\n\nI might remove the advertising platform completely to focus on the startup acquisition marketplace. Until then, I want to thank my two new sponsors for the MRR spike today 🤗\n\n- @eptastudios GTM for startups\n- @EggAPI: make AI images and videos with one API key",
+      "text_zh": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings advertisers 1 click per ~$1 spent.\n\nThe churn for high-converting products is low. Some advertisers like @romanbuildsaas have sponsored the site since launch ($20K spent 🫶).\n\nI will double down on TrustMRR starting next year because I think it's my only AI-resistant asset.\n\nI might remove the advertising platform completely to focus on the startup acquisition marketplace. Until then, I want to thank my two new sponsors for the MRR spike today 🤗\n\n- @eptastudios GTM for startups\n- @EggAPI: make AI images and videos with one API key",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130628783405437023",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130628783405437023",
+      "created_at": "2026-12-09T11:41:01.000Z",
+      "created_at_bj": "2026-12-09 19:41",
+      "views": 12875,
+      "rate_per_hour": 4254,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10608,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 12875,
+        "like_count": 140,
+        "quote_count": 4,
+        "reply_count": 79,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Startups making $10k+ in the last 30 days, by country 🌍\n\n🇺🇸 US: 107\n🇫🇷 France: 19\n🇬🇧 UK: 13\n🇨🇦 Canada: 9\n🇮🇳 India: 6\n\nn = 8,183 https://t.co/QSgOKowOOG",
+      "text_zh": "Startups making $10k+ in the last 30 days, by country 🌍\n\n🇺🇸 US: 107\n🇫🇷 France: 19\n🇬🇧 UK: 13\n🇨🇦 Canada: 9\n🇮🇳 India: 6\n\nn = 8,183 https://t.co/QSgOKowOOG",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130604654719561924",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130604654719561924",
+      "created_at": "2026-12-09T10:05:09.000Z",
+      "created_at_bj": "2026-12-09 18:05",
+      "views": 38857,
+      "rate_per_hour": 7275,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34980,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 669,
+        "impression_count": 38857,
+        "like_count": 382,
+        "quote_count": 6,
+        "reply_count": 72,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "This guy explains how @joshiii999 made $100,000 in 3 weeks with 86 followers. \n\nVery interesting! \n\nAnd a great reminder that now indie hacking is indie marketing https://t.co/l8xRsSDIY2",
+      "text_zh": "This guy explains how @joshiii999 made $100,000 in 3 weeks with 86 followers. \n\nVery interesting! \n\nAnd a great reminder that now indie hacking is indie marketing https://t.co/l8xRsSDIY2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130474040078844332",
+          "user": "",
+          "text": "Joshua, the #1 of the hackathon, has ~610 Meta ads\n\nI found his exact project site\n\nA few more things I found:\nPersonalized AI Christmas movies sold as a gift\nOne-time payments, no subscription, ~$70 per order\n~160 ads live now, most launched Dec 5. Then revenue went vertical\nAd hook: see your movie poster for free\nPrices like €54.90 \"instead of €109.90\"\nEnglish version of the site launched Dec 6\n\nEverything is explained in the video\n\nmy day 23 of hackathon organized by @marclou, @jackfriks, and @higgsfield_ai",
+          "text_zh": "Joshua, the #1 of the hackathon, has ~610 Meta ads\n\nI found his exact project site\n\nA few more things I found:\nPersonalized AI Christmas movies sold as a gift\nOne-time payments, no subscription, ~$70 per order\n~160 ads live now, most launched Dec 5. Then revenue went vertical\nAd hook: see your movie poster for free\nPrices like €54.90 \"instead of €109.90\"\nEnglish version of the site launched Dec 6\n\nEverything is explained in the video\n\nmy day 23 of hackathon organized by @marclou, @jackfriks, and @higgsfield_ai"
+        }
+      ]
+    },
+    {
+      "id": "2130603198054326552",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130603198054326552",
+      "created_at": "2026-12-09T09:59:21.000Z",
+      "created_at_bj": "2026-12-09 17:59",
+      "views": 10412,
+      "rate_per_hour": 1593,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9563,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 10412,
+        "like_count": 54,
+        "quote_count": 0,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Boil everything but the eggs https://t.co/T9gYRiTd1w https://t.co/HI01aLovYh",
+      "text_zh": "Boil everything but the eggs https://t.co/T9gYRiTd1w https://t.co/HI01aLovYh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127730188205306164",
+          "user": "marclou",
+          "text": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two reasons:\n\n1. Longevity benefits: clearing microplastics, helping muscle recovery, etc.\n2. It forces me to meditate: 20 minutes without my phone, just looking at the trees in front.\n\nIt’s a two-person sauna and it cost ~$8,000. My biggest purchase ever!",
+          "text_zh": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two reasons:\n\n1. Longevity benefits: clearing microplastics, helping muscle recovery, etc.\n2. It forces me to meditate: 20 minutes without my phone, just looking at the trees in front.\n\nIt’s a two-person sauna and it cost ~$8,000. My biggest purchase ever!"
+        }
+      ]
+    },
+    {
+      "id": "2130581267808653647",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130581267808653647",
+      "created_at": "2026-12-09T08:32:13.000Z",
+      "created_at_bj": "2026-12-09 16:32",
+      "views": 13070,
+      "rate_per_hour": 1176,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12443,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 13070,
+        "like_count": 154,
+        "quote_count": 1,
+        "reply_count": 29,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one metric was enough.\n\nJk jk 😂\n\nIt’s crazy how many smart people I keep meeting in this little town in Cyprus.",
+      "text_zh": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one metric was enough.\n\nJk jk 😂\n\nIt’s crazy how many smart people I keep meeting in this little town in Cyprus.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130610035050901701",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130610035050901701",
+      "created_at": "2026-12-09T10:26:31.000Z",
+      "created_at_bj": "2026-12-09 18:26",
+      "views": 2158,
+      "rate_per_hour": 278,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2010,
+        "checked_at": "2026-12-09T21:09:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 2158,
+        "like_count": 39,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Three decades of PlayStation in crystal clear\n\nNano Banana 3 Prompt 👇\n\n{\n  \"task\": \"ultra_minimal_glass_object_photography\",\n  \"object\": \"[OBJECT]\",\n  \"output\": {\n    \"type\": \"single_image\",\n    \"resolution\": \"ultra_high_resolution_8k\",\n    \"realism\": \"extreme_photorealism\", https://t.co/7i5WbBGBvA https://t.co/lO8BuM2knA",
+      "text_zh": "Three decades of PlayStation in crystal clear\n\nNano Banana 3 Prompt 👇\n\n{\n  \"task\": \"ultra_minimal_glass_object_photography\",\n  \"object\": \"[OBJECT]\",\n  \"output\": {\n    \"type\": \"single_image\",\n    \"resolution\": \"ultra_high_resolution_8k\",\n    \"realism\": \"extreme_photorealism\", https://t.co/7i5WbBGBvA https://t.co/lO8BuM2knA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130407077747302564",
+          "user": "egeberkina",
+          "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+          "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130654843262083470",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130654843262083470",
+      "created_at": "2026-12-09T13:24:34.000Z",
+      "created_at_bj": "2026-12-09 21:24",
+      "views": 3999,
+      "rate_per_hour": 14402,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 3999,
+        "like_count": 58,
+        "quote_count": 1,
+        "reply_count": 18,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "text_zh": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130353194639491152",
+          "user": "",
+          "text": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur",
+          "text_zh": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur"
+        }
+      ]
+    },
+    {
+      "id": "2130651433628524742",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130651433628524742",
+      "created_at": "2026-12-09T13:11:02.000Z",
+      "created_at_bj": "2026-12-09 21:11",
+      "views": 4403,
+      "rate_per_hour": 8750,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 4403,
+        "like_count": 35,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings advertisers 1 click per ~$1 spent.\n\nThe churn for high-converting products is low. Some advertisers like @romanbuildsaas have sponsored the site since launch ($20K spent 🫶).\n\nI will double down on TrustMRR starting next year because I think it's my only AI-resistant asset.\n\nI might remove the advertising platform completely to focus on the startup acquisition marketplace. Until then, I want to thank my two new sponsors for the MRR spike today 🤗\n\n- @eptastudios GTM for startups\n- @EggAPI: make AI images and videos with one API key",
+      "text_zh": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings advertisers 1 click per ~$1 spent.\n\nThe churn for high-converting products is low. Some advertisers like @romanbuildsaas have sponsored the site since launch ($20K spent 🫶).\n\nI will double down on TrustMRR starting next year because I think it's my only AI-resistant asset.\n\nI might remove the advertising platform completely to focus on the startup acquisition marketplace. Until then, I want to thank my two new sponsors for the MRR spike today 🤗\n\n- @eptastudios GTM for startups\n- @EggAPI: make AI images and videos with one API key",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 10,
+    "new_hits": 2,
+    "snapshots_before": 8,
+    "snapshots_after": 10,
+    "pushed_before": 390,
+    "pushed_after": 392,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T13:41:25.941Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 6,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
