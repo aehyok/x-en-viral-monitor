@@ -1,0 +1,474 @@
+{
+  "run_at": "2026-12-09T23:12:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2312",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130535941236515160",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "created_at": "2026-12-09T05:32:06.000Z",
+      "created_at_bj": "2026-12-09 13:32",
+      "views": 160079,
+      "rate_per_hour": 10329,
+      "basis": "snapshot",
+      "prev": {
+        "views": 154703,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 199,
+        "impression_count": 160079,
+        "like_count": 589,
+        "quote_count": 17,
+        "reply_count": 172,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "text_zh": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI photos enough you start recognizing it, it's like not a clear photo\n\nNano Banana https://t.co/YjiOWub2gd https://t.co/66LpkKoAPa",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130400786631066040",
+          "user": "",
+          "text": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ",
+          "text_zh": "Nano Banana 3 vs GPT-image 2.6\n\nSame prompt btw. https://t.co/i7E73eVHWJ"
+        }
+      ]
+    },
+    {
+      "id": "2130521584725320163",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130521584725320163",
+      "created_at": "2026-12-09T04:35:03.000Z",
+      "created_at_bj": "2026-12-09 12:35",
+      "views": 51517,
+      "rate_per_hour": 2824,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50047,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 51517,
+        "like_count": 469,
+        "quote_count": 0,
+        "reply_count": 31,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "text_zh": "Feels good to be a natty https://t.co/kwN443DbHt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130256575067812345",
+          "user": "",
+          "text": "man they look a lot older than they are https://t.co/iNuEqbG6XW",
+          "text_zh": "man they look a lot older than they are https://t.co/iNuEqbG6XW"
+        }
+      ]
+    },
+    {
+      "id": "2130518509088309475",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130518509088309475",
+      "created_at": "2026-12-09T04:22:50.000Z",
+      "created_at_bj": "2026-12-09 12:22",
+      "views": 41961,
+      "rate_per_hour": 1860,
+      "basis": "snapshot",
+      "prev": {
+        "views": 40993,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 108,
+        "impression_count": 41961,
+        "like_count": 414,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "text_zh": "Crazy good, great work Google 🙏 https://t.co/IEnMduhC8H",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130350268910850398",
+          "user": "",
+          "text": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr",
+          "text_zh": "Wow, Nano Banana 3 with upscaling up to 8k AND moving elements https://t.co/eGyLT2FH9I https://t.co/lzxZuEIpYr"
+        }
+      ]
+    },
+    {
+      "id": "2130681625792938227",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130681625792938227",
+      "created_at": "2026-12-09T15:11:00.000Z",
+      "created_at_bj": "2026-12-09 23:11",
+      "views": 1280,
+      "rate_per_hour": 41977,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1280,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "And... he did it! \n\n@joshiii999 did 6 figures in revenue for the $150,000 Hackathon by @higgsfield_ai 🤑\n\nHe's selling video gifts for Christmas and his marketing is Meta ads. He reported 55% profits after refunds/fees/adspent.\n\nWe'll clarify all this at the end of the contest on https://t.co/zJLoe3yoOD https://t.co/AimRAT6slm",
+      "text_zh": "And... he did it! \n\n@joshiii999 did 6 figures in revenue for the $150,000 Hackathon by @higgsfield_ai 🤑\n\nHe's selling video gifts for Christmas and his marketing is Meta ads. He reported 55% profits after refunds/fees/adspent.\n\nWe'll clarify all this at the end of the contest on https://t.co/zJLoe3yoOD https://t.co/AimRAT6slm",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130267149017178324",
+          "user": "marclou",
+          "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+          "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8"
+        }
+      ]
+    },
+    {
+      "id": "2130654843262083470",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130654843262083470",
+      "created_at": "2026-12-09T13:24:34.000Z",
+      "created_at_bj": "2026-12-09 21:24",
+      "views": 12453,
+      "rate_per_hour": 3504,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10629,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 12453,
+        "like_count": 184,
+        "quote_count": 6,
+        "reply_count": 33,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "text_zh": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130353194639491152",
+          "user": "",
+          "text": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur",
+          "text_zh": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur"
+        }
+      ]
+    },
+    {
+      "id": "2130651433628524742",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130651433628524742",
+      "created_at": "2026-12-09T13:11:02.000Z",
+      "created_at_bj": "2026-12-09 21:11",
+      "views": 8851,
+      "rate_per_hour": 1864,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7881,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 8851,
+        "like_count": 71,
+        "quote_count": 1,
+        "reply_count": 37,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings https://t.co/YAcIHgJOhk",
+      "text_zh": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings https://t.co/YAcIHgJOhk",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130628783405437023",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130628783405437023",
+      "created_at": "2026-12-09T11:41:01.000Z",
+      "created_at_bj": "2026-12-09 19:41",
+      "views": 18122,
+      "rate_per_hour": 2978,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16572,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 18122,
+        "like_count": 192,
+        "quote_count": 8,
+        "reply_count": 89,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Startups making $10k+ in the last 30 days, by country 🌍\n\n🇺🇸 US: 107\n🇫🇷 France: 19\n🇬🇧 UK: 13\n🇨🇦 Canada: 9\n🇮🇳 India: 6\n\nn = 8,183 https://t.co/QSgOKowOOG",
+      "text_zh": "Startups making $10k+ in the last 30 days, by country 🌍\n\n🇺🇸 US: 107\n🇫🇷 France: 19\n🇬🇧 UK: 13\n🇨🇦 Canada: 9\n🇮🇳 India: 6\n\nn = 8,183 https://t.co/QSgOKowOOG",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130604654719561924",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130604654719561924",
+      "created_at": "2026-12-09T10:05:09.000Z",
+      "created_at_bj": "2026-12-09 18:05",
+      "views": 50631,
+      "rate_per_hour": 7485,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46735,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 881,
+        "impression_count": 50631,
+        "like_count": 493,
+        "quote_count": 6,
+        "reply_count": 77,
+        "retweet_count": 25
+      },
+      "already_pushed": true,
+      "text": "This guy explains how @joshiii999 made $100,000 in 3 weeks with 86 followers. \n\nVery interesting! \n\nAnd a great reminder that now indie hacking is indie marketing https://t.co/l8xRsSDIY2",
+      "text_zh": "This guy explains how @joshiii999 made $100,000 in 3 weeks with 86 followers. \n\nVery interesting! \n\nAnd a great reminder that now indie hacking is indie marketing https://t.co/l8xRsSDIY2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130474040078844332",
+          "user": "",
+          "text": "Joshua, the #1 of the hackathon, has ~610 Meta ads\n\nI found his exact project site\n\nA few more things I found:\nPersonalized AI Christmas movies sold as a gift\nOne-time payments, no subscription, ~$70 per order\n~160 ads live now, most launched Dec 5. Then revenue went vertical\nAd https://t.co/73AnYbNcSs",
+          "text_zh": "Joshua, the #1 of the hackathon, has ~610 Meta ads\n\nI found his exact project site\n\nA few more things I found:\nPersonalized AI Christmas movies sold as a gift\nOne-time payments, no subscription, ~$70 per order\n~160 ads live now, most launched Dec 5. Then revenue went vertical\nAd https://t.co/73AnYbNcSs"
+        }
+      ]
+    },
+    {
+      "id": "2130603198054326552",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130603198054326552",
+      "created_at": "2026-12-09T09:59:21.000Z",
+      "created_at_bj": "2026-12-09 17:59",
+      "views": 12985,
+      "rate_per_hour": 1739,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12080,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 12985,
+        "like_count": 62,
+        "quote_count": 0,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Boil everything but the eggs https://t.co/T9gYRiTd1w https://t.co/HI01aLovYh",
+      "text_zh": "Boil everything but the eggs https://t.co/T9gYRiTd1w https://t.co/HI01aLovYh",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2127730188205306164",
+          "user": "marclou",
+          "text": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two https://t.co/K1DQgDiK45",
+          "text_zh": "I got a sauna!\n\nFor the past 3 years I was traveling the world in search of a new home, so everything I owned fit in a luggage.\n\nSince I found my happy place in Cyprus in February 2026, I can start upgrading my life :)\n\nAfter getting a mini home gym, I wanted a sauna for two https://t.co/K1DQgDiK45"
+        }
+      ]
+    },
+    {
+      "id": "2130581267808653647",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130581267808653647",
+      "created_at": "2026-12-09T08:32:13.000Z",
+      "created_at_bj": "2026-12-09 16:32",
+      "views": 14663,
+      "rate_per_hour": 976,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14155,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 14663,
+        "like_count": 171,
+        "quote_count": 1,
+        "reply_count": 30,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "text_zh": "PostHog 🤝 DataFast\n\nI met @veryayskiy 3 days ago while running in Pafos (Cyprus). He’s a PE at the hog and a digital nomad since 2011!\n\nHe’s a good runner and has done an Ironman, so I brought him to my local gym for a HYROX workout.\n\nHe wanted to track every rep. I told him one https://t.co/5BXkRAaDf0",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130662224435847533",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130662224435847533",
+      "created_at": "2026-12-09T13:53:54.000Z",
+      "created_at_bj": "2026-12-09 21:53",
+      "views": 795,
+      "rate_per_hour": 271,
+      "basis": "snapshot",
+      "prev": {
+        "views": 654,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 795,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Finally got to test what HappyWan can do, and man, I love this model. Up to 45 seconds in a single generation. \n\nGonna keep experimenting and sharing what I make. https://t.co/SqtyofvE6G https://t.co/NkTtlBLjea",
+      "text_zh": "Finally got to test what HappyWan can do, and man, I love this model. Up to 45 seconds in a single generation. \n\nGonna keep experimenting and sharing what I make. https://t.co/SqtyofvE6G https://t.co/NkTtlBLjea",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129968023486304466",
+          "user": "",
+          "text": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week https://t.co/oGdNLe9e1W",
+          "text_zh": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week https://t.co/oGdNLe9e1W"
+        }
+      ]
+    },
+    {
+      "id": "2130610035050901701",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130610035050901701",
+      "created_at": "2026-12-09T10:26:31.000Z",
+      "created_at_bj": "2026-12-09 18:26",
+      "views": 2727,
+      "rate_per_hour": 461,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2487,
+        "checked_at": "2026-12-09T22:41:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 2727,
+        "like_count": 53,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Three decades of PlayStation in crystal clear\n\nNano Banana 3 Prompt 👇\n\n{\n  \"task\": \"ultra_minimal_glass_object_photography\",\n  \"object\": \"[OBJECT]\",\n  \"output\": {\n    \"type\": \"single_image\",\n    \"resolution\": \"ultra_high_resolution_8k\",\n    \"realism\": \"extreme_photorealism\", https://t.co/7i5WbBGBvA https://t.co/lO8BuM2knA",
+      "text_zh": "Three decades of PlayStation in crystal clear\n\nNano Banana 3 Prompt 👇\n\n{\n  \"task\": \"ultra_minimal_glass_object_photography\",\n  \"object\": \"[OBJECT]\",\n  \"output\": {\n    \"type\": \"single_image\",\n    \"resolution\": \"ultra_high_resolution_8k\",\n    \"realism\": \"extreme_photorealism\", https://t.co/7i5WbBGBvA https://t.co/lO8BuM2knA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130407077747302564",
+          "user": "egeberkina",
+          "text": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T",
+          "text_zh": "Nano Banana 3 edits are insane!\n\nThere's no more resolution loss. I change what I want and everything else stays put. \n\nBest image model right now! https://t.co/PCJbdBUWTL https://t.co/SfXol6U28T"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130681625792938227",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130681625792938227",
+      "created_at": "2026-12-09T15:11:00.000Z",
+      "created_at_bj": "2026-12-09 23:11",
+      "views": 1280,
+      "rate_per_hour": 41977,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1280,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "And... he did it! \n\n@joshiii999 did 6 figures in revenue for the $150,000 Hackathon by @higgsfield_ai 🤑\n\nHe's selling video gifts for Christmas and his marketing is Meta ads. He reported 55% profits after refunds/fees/adspent.\n\nWe'll clarify all this at the end of the contest on https://t.co/zJLoe3yoOD https://t.co/AimRAT6slm",
+      "text_zh": "And... he did it! \n\n@joshiii999 did 6 figures in revenue for the $150,000 Hackathon by @higgsfield_ai 🤑\n\nHe's selling video gifts for Christmas and his marketing is Meta ads. He reported 55% profits after refunds/fees/adspent.\n\nWe'll clarify all this at the end of the contest on https://t.co/zJLoe3yoOD https://t.co/AimRAT6slm",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2130267149017178324",
+          "user": "marclou",
+          "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+          "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 12,
+    "new_hits": 1,
+    "snapshots_before": 11,
+    "snapshots_after": 12,
+    "pushed_before": 392,
+    "pushed_after": 393,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-09T15:13:03.723Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 7,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
