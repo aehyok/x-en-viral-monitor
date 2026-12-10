@@ -1,0 +1,269 @@
+{
+  "run_at": "2026-12-10T19:12:01+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1912",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130905144342761584",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "created_at": "2026-12-10T05:59:11.000Z",
+      "created_at_bj": "2026-12-10 13:59",
+      "views": 61135,
+      "rate_per_hour": 8030,
+      "basis": "snapshot",
+      "prev": {
+        "views": 56190,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 143,
+        "impression_count": 61135,
+        "like_count": 935,
+        "quote_count": 12,
+        "reply_count": 107,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "text_zh": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130800136943243621",
+          "user": "",
+          "text": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took far too long to realise AI was going to be existential to their entire business, then both did layoffs that were not large enough.\n\nIn Canva's case they only laid off 22% of staff. That's no where near high enough. They could have easily cut 70%.\n\nEven if you look at Mel's launch post about Canva's new AI Assistant they've developed, the first thing she says is not about the launch, it's about how hard the year has been. It's not until the 2nd paragraph she even mentions the launch.\n\nI fully understand the desire to be empathetic, however if you are in a battle for survival, you must be utterly ruthless. If you're on the battlefield crying about something that's already happened which you can't do anything about, you lack focus. \n\nIt doesn't exactly inspire confidence either if you lamend about layoffs. Firing people is a necessary part of being a CEO/founder, yet it seems this is antithetical to the culture (soft) Canva has developed. That's a bad culture in the age of AI when everyone's trying to eat your lunch.\n\nI have also heard they believe they can offer a better product experience within their app than via MCP tools. Strategically this is wrong. No one cares about your app, they will want to use their AI Agent to get stuff done.\n\nThey seem to be woefully unprepared to pivot.\n\nI imagine many LPs must be sweating profusely about all this given much of their money is still locked up.\n\nIt's a shame Canva didn't get to IPO in time, but my prediction is they will now instead be purchased by Bending Spoons at a heavy, heavy discount in 2029. I hope I am wrong.",
+          "text_zh": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took far too long to realise AI was going to be existential to their entire business, then both did layoffs that were not large enough.\n\nIn Canva's case they only laid off 22% of staff. That's no where near high enough. They could have easily cut 70%.\n\nEven if you look at Mel's launch post about Canva's new AI Assistant they've developed, the first thing she says is not about the launch, it's about how hard the year has been. It's not until the 2nd paragraph she even mentions the launch.\n\nI fully understand the desire to be empathetic, however if you are in a battle for survival, you must be utterly ruthless. If you're on the battlefield crying about something that's already happened which you can't do anything about, you lack focus. \n\nIt doesn't exactly inspire confidence either if you lamend about layoffs. Firing people is a necessary part of being a CEO/founder, yet it seems this is antithetical to the culture (soft) Canva has developed. That's a bad culture in the age of AI when everyone's trying to eat your lunch.\n\nI have also heard they believe they can offer a better product experience within their app than via MCP tools. Strategically this is wrong. No one cares about your app, they will want to use their AI Agent to get stuff done.\n\nThey seem to be woefully unprepared to pivot.\n\nI imagine many LPs must be sweating profusely about all this given much of their money is still locked up.\n\nIt's a shame Canva didn't get to IPO in time, but my prediction is they will now instead be purchased by Bending Spoons at a heavy, heavy discount in 2029. I hope I am wrong."
+        }
+      ]
+    },
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 76813,
+      "rate_per_hour": 6920,
+      "basis": "snapshot",
+      "prev": {
+        "views": 72552,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 76813,
+        "like_count": 521,
+        "quote_count": 6,
+        "reply_count": 183,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130930898665091171",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130930898665091171",
+      "created_at": "2026-12-10T07:41:31.000Z",
+      "created_at_bj": "2026-12-10 15:41",
+      "views": 14836,
+      "rate_per_hour": 3003,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12987,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 14836,
+        "like_count": 150,
+        "quote_count": 0,
+        "reply_count": 46,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "text_zh": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130819494444679182",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130819494444679182",
+      "created_at": "2026-12-10T00:18:50.000Z",
+      "created_at_bj": "2026-12-10 08:18",
+      "views": 123109,
+      "rate_per_hour": 5455,
+      "basis": "snapshot",
+      "prev": {
+        "views": 119750,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2067,
+        "impression_count": 123109,
+        "like_count": 1045,
+        "quote_count": 22,
+        "reply_count": 172,
+        "retweet_count": 65
+      },
+      "already_pushed": true,
+      "text": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "text_zh": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130804769379995941",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130804769379995941",
+      "created_at": "2026-12-09T23:20:20.000Z",
+      "created_at_bj": "2026-12-10 07:20",
+      "views": 43888,
+      "rate_per_hour": 1185,
+      "basis": "snapshot",
+      "prev": {
+        "views": 43158,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 118,
+        "impression_count": 43888,
+        "like_count": 435,
+        "quote_count": 13,
+        "reply_count": 65,
+        "retweet_count": 25
+      },
+      "already_pushed": true,
+      "text": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "text_zh": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130777672460505514",
+          "user": "",
+          "text": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J",
+          "text_zh": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J"
+        }
+      ]
+    },
+    {
+      "id": "2130803316179484681",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "created_at": "2026-12-09T23:14:33.000Z",
+      "created_at_bj": "2026-12-10 07:14",
+      "views": 56477,
+      "rate_per_hour": 1665,
+      "basis": "snapshot",
+      "prev": {
+        "views": 55452,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 120,
+        "impression_count": 56477,
+        "like_count": 1307,
+        "quote_count": 6,
+        "reply_count": 63,
+        "retweet_count": 48
+      },
+      "already_pushed": true,
+      "text": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "text_zh": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130793311766233305",
+          "user": "",
+          "text": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi",
+          "text_zh": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi"
+        }
+      ]
+    },
+    {
+      "id": "2130973362952286335",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130973362952286335",
+      "created_at": "2026-12-10T10:30:15.000Z",
+      "created_at_bj": "2026-12-10 18:30",
+      "views": 763,
+      "rate_per_hour": 801,
+      "basis": "snapshot",
+      "prev": {
+        "views": 270,
+        "checked_at": "2026-12-10T18:35:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 763,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "text_zh": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130769934313836589",
+          "user": "egeberkina",
+          "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+          "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 400,
+    "pushed_after": 400,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T11:12:08.998Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 2,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
