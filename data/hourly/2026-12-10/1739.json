@@ -1,0 +1,234 @@
+{
+  "run_at": "2026-12-10T17:39:15+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1739",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130905144342761584",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "created_at": "2026-12-10T05:59:11.000Z",
+      "created_at_bj": "2026-12-10 13:59",
+      "views": 49176,
+      "rate_per_hour": 9912,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44366,
+        "checked_at": "2026-12-10T17:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 110,
+        "impression_count": 49176,
+        "like_count": 761,
+        "quote_count": 11,
+        "reply_count": 90,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "text_zh": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130800136943243621",
+          "user": "",
+          "text": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld",
+          "text_zh": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld"
+        }
+      ]
+    },
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 66059,
+      "rate_per_hour": 7672,
+      "basis": "snapshot",
+      "prev": {
+        "views": 62336,
+        "checked_at": "2026-12-10T17:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 38,
+        "impression_count": 66059,
+        "like_count": 438,
+        "quote_count": 5,
+        "reply_count": 162,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130930898665091171",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130930898665091171",
+      "created_at": "2026-12-10T07:41:31.000Z",
+      "created_at_bj": "2026-12-10 15:41",
+      "views": 10096,
+      "rate_per_hour": 4076,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8118,
+        "checked_at": "2026-12-10T17:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 10096,
+        "like_count": 99,
+        "quote_count": 0,
+        "reply_count": 34,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "text_zh": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130819494444679182",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130819494444679182",
+      "created_at": "2026-12-10T00:18:50.000Z",
+      "created_at_bj": "2026-12-10 08:18",
+      "views": 113904,
+      "rate_per_hour": 8204,
+      "basis": "snapshot",
+      "prev": {
+        "views": 109923,
+        "checked_at": "2026-12-10T17:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1909,
+        "impression_count": 113904,
+        "like_count": 955,
+        "quote_count": 20,
+        "reply_count": 146,
+        "retweet_count": 63
+      },
+      "already_pushed": true,
+      "text": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "text_zh": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130804769379995941",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130804769379995941",
+      "created_at": "2026-12-09T23:20:20.000Z",
+      "created_at_bj": "2026-12-10 07:20",
+      "views": 41787,
+      "rate_per_hour": 1313,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41150,
+        "checked_at": "2026-12-10T17:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 112,
+        "impression_count": 41787,
+        "like_count": 412,
+        "quote_count": 13,
+        "reply_count": 62,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "text_zh": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130777672460505514",
+          "user": "",
+          "text": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J",
+          "text_zh": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J"
+        }
+      ]
+    },
+    {
+      "id": "2130803316179484681",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "created_at": "2026-12-09T23:14:33.000Z",
+      "created_at_bj": "2026-12-10 07:14",
+      "views": 53775,
+      "rate_per_hour": 1886,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52860,
+        "checked_at": "2026-12-10T17:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 112,
+        "impression_count": 53775,
+        "like_count": 1252,
+        "quote_count": 5,
+        "reply_count": 59,
+        "retweet_count": 48
+      },
+      "already_pushed": true,
+      "text": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "text_zh": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130793311766233305",
+          "user": "",
+          "text": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi",
+          "text_zh": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 400,
+    "pushed_after": 400,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T09:39:35.694Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 2,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
