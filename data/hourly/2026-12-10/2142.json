@@ -1,0 +1,199 @@
+{
+  "run_at": "2026-12-10T21:42:30+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2142",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130905144342761584",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "created_at": "2026-12-10T05:59:11.000Z",
+      "created_at_bj": "2026-12-10 13:59",
+      "views": 83394,
+      "rate_per_hour": 8415,
+      "basis": "snapshot",
+      "prev": {
+        "views": 78856,
+        "checked_at": "2026-12-10T21:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 185,
+        "impression_count": 83394,
+        "like_count": 1259,
+        "quote_count": 14,
+        "reply_count": 134,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "text_zh": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130800136943243621",
+          "user": "",
+          "text": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld",
+          "text_zh": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld"
+        }
+      ]
+    },
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 96067,
+      "rate_per_hour": 8918,
+      "basis": "snapshot",
+      "prev": {
+        "views": 91258,
+        "checked_at": "2026-12-10T21:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 55,
+        "impression_count": 96067,
+        "like_count": 669,
+        "quote_count": 6,
+        "reply_count": 218,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130991417241764032",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130991417241764032",
+      "created_at": "2026-12-10T11:42:00.000Z",
+      "created_at_bj": "2026-12-10 19:42",
+      "views": 58679,
+      "rate_per_hour": 30630,
+      "basis": "snapshot",
+      "prev": {
+        "views": 42161,
+        "checked_at": "2026-12-10T21:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 915,
+        "impression_count": 58679,
+        "like_count": 1324,
+        "quote_count": 48,
+        "reply_count": 198,
+        "retweet_count": 73
+      },
+      "already_pushed": true,
+      "text": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22 startups, 49,579 posts\n6. Jack Friks @jackfriks: 23 startups, 49,333 posts\n7. John Rush @johnrush: 24 startups, 42,156 posts\n8. Rob Hallam @robj3d3: 11 startups, 36,344 posts\n9. Jon Yongfook @yongfook: 25 startups, 32,787 posts\n10. Danny Postma @dannypostma: 19 startups, 29,696 posts\n11. Tony Dinh @tdinh_me: 14 startups, 28,466 posts\n\nThe median indie hacker who made it has built 21 startups (pre-AI) and has 58,539 posts on X.\n\nIt's discipline, not luck.",
+      "text_zh": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22 startups, 49,579 posts\n6. Jack Friks @jackfriks: 23 startups, 49,333 posts\n7. John Rush @johnrush: 24 startups, 42,156 posts\n8. Rob Hallam @robj3d3: 11 startups, 36,344 posts\n9. Jon Yongfook @yongfook: 25 startups, 32,787 posts\n10. Danny Postma @dannypostma: 19 startups, 29,696 posts\n11. Tony Dinh @tdinh_me: 14 startups, 28,466 posts\n\nThe median indie hacker who made it has built 21 startups (pre-AI) and has 58,539 posts on X.\n\nIt's discipline, not luck.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130930898665091171",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130930898665091171",
+      "created_at": "2026-12-10T07:41:31.000Z",
+      "created_at_bj": "2026-12-10 15:41",
+      "views": 21342,
+      "rate_per_hour": 2591,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19945,
+        "checked_at": "2026-12-10T21:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 21342,
+        "like_count": 204,
+        "quote_count": 0,
+        "reply_count": 56,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "text_zh": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130973362952286335",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130973362952286335",
+      "created_at": "2026-12-10T10:30:15.000Z",
+      "created_at_bj": "2026-12-10 18:30",
+      "views": 1722,
+      "rate_per_hour": 189,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1620,
+        "checked_at": "2026-12-10T21:10:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1722,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "text_zh": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130769934313836589",
+          "user": "egeberkina",
+          "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+          "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 401,
+    "pushed_after": 401,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T13:42:41.795Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
