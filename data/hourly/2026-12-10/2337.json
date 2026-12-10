@@ -1,0 +1,402 @@
+{
+  "run_at": "2026-12-10T23:37:41+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2337",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131048571365712022",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131048571365712022",
+      "created_at": "2026-12-10T15:29:07.000Z",
+      "created_at_bj": "2026-12-10 23:29",
+      "views": 4378,
+      "rate_per_hour": 30604,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 4378,
+        "like_count": 43,
+        "quote_count": 1,
+        "reply_count": 19,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest https://t.co/RhLOQ7IPTs https://t.co/pVfGCJRkxr",
+      "text_zh": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest https://t.co/RhLOQ7IPTs https://t.co/pVfGCJRkxr",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131046859292701009",
+          "user": "",
+          "text": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do",
+          "text_zh": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do"
+        }
+      ]
+    },
+    {
+      "id": "2131046128653390260",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131046128653390260",
+      "created_at": "2026-12-10T15:19:24.000Z",
+      "created_at_bj": "2026-12-10 23:19",
+      "views": 13191,
+      "rate_per_hour": 43249,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 13191,
+        "like_count": 309,
+        "quote_count": 4,
+        "reply_count": 83,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+      "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2131028206920835542",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131028206920835542",
+      "created_at": "2026-12-10T14:08:11.000Z",
+      "created_at_bj": "2026-12-10 22:08",
+      "views": 33078,
+      "rate_per_hour": 14711,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27308,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 34,
+        "impression_count": 33078,
+        "like_count": 143,
+        "quote_count": 1,
+        "reply_count": 65,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "☕️ A little hack to save money in Thailand\n\nYou can get good coffee at any 7/11 or Lawson's from about 30 THB or $0.89\n\nIced Americano is $1\n\nIt's good coffee, not excellent coffee, but good enough, slightly burnt beans taste but not so bad\n\nIf you go to the actual coffee cafe https://t.co/WHX2LBA4t9 https://t.co/M7nrt3b2C7",
+      "text_zh": "☕️ A little hack to save money in Thailand\n\nYou can get good coffee at any 7/11 or Lawson's from about 30 THB or $0.89\n\nIced Americano is $1\n\nIt's good coffee, not excellent coffee, but good enough, slightly burnt beans taste but not so bad\n\nIf you go to the actual coffee cafe https://t.co/WHX2LBA4t9 https://t.co/M7nrt3b2C7",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130211500979863915",
+          "user": "levelsio",
+          "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+          "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9"
+        }
+      ]
+    },
+    {
+      "id": "2130905144342761584",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "created_at": "2026-12-10T05:59:11.000Z",
+      "created_at_bj": "2026-12-10 13:59",
+      "views": 96636,
+      "rate_per_hour": 6524,
+      "basis": "snapshot",
+      "prev": {
+        "views": 94077,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 204,
+        "impression_count": 96636,
+        "like_count": 1433,
+        "quote_count": 16,
+        "reply_count": 147,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "text_zh": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130800136943243621",
+          "user": "",
+          "text": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld",
+          "text_zh": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld"
+        }
+      ]
+    },
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 111893,
+      "rate_per_hour": 7371,
+      "basis": "snapshot",
+      "prev": {
+        "views": 109002,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 63,
+        "impression_count": 111893,
+        "like_count": 780,
+        "quote_count": 8,
+        "reply_count": 243,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130991417241764032",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130991417241764032",
+      "created_at": "2026-12-10T11:42:00.000Z",
+      "created_at_bj": "2026-12-10 19:42",
+      "views": 100852,
+      "rate_per_hour": 21901,
+      "basis": "snapshot",
+      "prev": {
+        "views": 92262,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1429,
+        "impression_count": 100852,
+        "like_count": 1992,
+        "quote_count": 72,
+        "reply_count": 276,
+        "retweet_count": 121
+      },
+      "already_pushed": true,
+      "text": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22 startups, 49,579 posts\n6. Jack Friks @jackfriks: 23 startups, 49,333 posts\n7. John Rush @johnrush: 24 startups, 42,156 posts\n8. Rob Hallam @robj3d3: 11 startups, 36,344 posts\n9. Jon Yongfook @yongfook: 25 startups, 32,787 posts\n10. Danny Postma @dannypostma: 19 startups, 29,696 posts\n11. Tony Dinh @tdinh_me: 14 startups, 28,466 posts\n\nThe median indie hacker who made it has built 21 startups (pre-AI) and has 58,539 posts on X.\n\nIt's discipline, not luck.",
+      "text_zh": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22 startups, 49,579 posts\n6. Jack Friks @jackfriks: 23 startups, 49,333 posts\n7. John Rush @johnrush: 24 startups, 42,156 posts\n8. Rob Hallam @robj3d3: 11 startups, 36,344 posts\n9. Jon Yongfook @yongfook: 25 startups, 32,787 posts\n10. Danny Postma @dannypostma: 19 startups, 29,696 posts\n11. Tony Dinh @tdinh_me: 14 startups, 28,466 posts\n\nThe median indie hacker who made it has built 21 startups (pre-AI) and has 58,539 posts on X.\n\nIt's discipline, not luck.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130930898665091171",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130930898665091171",
+      "created_at": "2026-12-10T07:41:31.000Z",
+      "created_at_bj": "2026-12-10 15:41",
+      "views": 25075,
+      "rate_per_hour": 1762,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24384,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 25075,
+        "like_count": 226,
+        "quote_count": 0,
+        "reply_count": 62,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "text_zh": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131049777466843541",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131049777466843541",
+      "created_at": "2026-12-10T15:33:54.000Z",
+      "created_at_bj": "2026-12-10 23:33",
+      "views": 268,
+      "rate_per_hour": 4232,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 268,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}",
+      "text_zh": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131033413599600944",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131033413599600944",
+      "created_at": "2026-12-10T14:28:53.000Z",
+      "created_at_bj": "2026-12-10 22:28",
+      "views": 937,
+      "rate_per_hour": 339,
+      "basis": "snapshot",
+      "prev": {
+        "views": 804,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 937,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with complementary capabilities for different projects and budgets.\n\nHere's where to start ↓\n\n#DreaminaAI\n\nhttps://t.co/LeDSqkl3ek",
+      "text_zh": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with complementary capabilities for different projects and budgets.\n\nHere's where to start ↓\n\n#DreaminaAI\n\nhttps://t.co/LeDSqkl3ek",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130973362952286335",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130973362952286335",
+      "created_at": "2026-12-10T10:30:15.000Z",
+      "created_at_bj": "2026-12-10 18:30",
+      "views": 2059,
+      "rate_per_hour": 156,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1998,
+        "checked_at": "2026-12-10T23:14:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2059,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "text_zh": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130769934313836589",
+          "user": "egeberkina",
+          "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+          "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2131048571365712022",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131048571365712022",
+      "created_at": "2026-12-10T15:29:07.000Z",
+      "created_at_bj": "2026-12-10 23:29",
+      "views": 4378,
+      "rate_per_hour": 30604,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 4378,
+        "like_count": 43,
+        "quote_count": 1,
+        "reply_count": 19,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest https://t.co/RhLOQ7IPTs https://t.co/pVfGCJRkxr",
+      "text_zh": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest https://t.co/RhLOQ7IPTs https://t.co/pVfGCJRkxr",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131046859292701009",
+          "user": "",
+          "text": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do",
+          "text_zh": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do"
+        }
+      ]
+    },
+    {
+      "id": "2131046128653390260",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131046128653390260",
+      "created_at": "2026-12-10T15:19:24.000Z",
+      "created_at_bj": "2026-12-10 23:19",
+      "views": 13191,
+      "rate_per_hour": 43249,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 13191,
+        "like_count": 309,
+        "quote_count": 4,
+        "reply_count": 83,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+      "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 10,
+    "new_hits": 2,
+    "snapshots_before": 7,
+    "snapshots_after": 10,
+    "pushed_before": 402,
+    "pushed_after": 404,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T15:37:49.572Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
