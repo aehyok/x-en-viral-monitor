@@ -1,0 +1,521 @@
+{
+  "run_at": "2026-12-10T08:05:06+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0805",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130712325841990040",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130712325841990040",
+      "created_at": "2026-12-09T17:12:59.000Z",
+      "created_at_bj": "2026-12-10 01:12",
+      "views": 19225,
+      "rate_per_hour": 834,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18861,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 19225,
+        "like_count": 67,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Met the famous @jamiepine today!!! https://t.co/0UboMDJPbJ",
+      "text_zh": "Met the famous @jamiepine today!!! https://t.co/0UboMDJPbJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130685606795895288",
+          "user": "",
+          "text": "Had such an amazing time with @levelsio and over 200 entrepreneurs and developers in Bangkok today. If you were there and we didn’t get a chance to meet, reach out!\n\nFeeling so energized and grateful to have found a community of passionate and talented builders 🥹 https://t.co/rZ67kmYdEF",
+          "text_zh": "Had such an amazing time with @levelsio and over 200 entrepreneurs and developers in Bangkok today. If you were there and we didn’t get a chance to meet, reach out!\n\nFeeling so energized and grateful to have found a community of passionate and talented builders 🥹 https://t.co/rZ67kmYdEF"
+        }
+      ]
+    },
+    {
+      "id": "2130714210544038280",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130714210544038280",
+      "created_at": "2026-12-09T17:20:29.000Z",
+      "created_at_bj": "2026-12-10 01:20",
+      "views": 25499,
+      "rate_per_hour": 1798,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24714,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 83,
+        "impression_count": 25499,
+        "like_count": 114,
+        "quote_count": 0,
+        "reply_count": 25,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "J'ai tout connecté!\n\n- Stripe \n- GitHub\n- Escrow\n- IBKR\n- newsletter\n- tweets\n- YouTube\n- location\n- Sleep &amp; fitness data (WHOOP)\n\nMême ma femme en sait pas autant! https://t.co/hi6OBebc9F",
+      "text_zh": "J'ai tout connecté!\n\n- Stripe \n- GitHub\n- Escrow\n- IBKR\n- newsletter\n- tweets\n- YouTube\n- location\n- Sleep &amp; fitness data (WHOOP)\n\nMême ma femme en sait pas autant! https://t.co/hi6OBebc9F",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130513938186133570",
+          "user": "",
+          "text": "J’ai moitié envie que mon BUILD IN PUBLIC devienne comme celui de @marclou avec son compte X et https://t.co/ElDChmX4ty\n\nJe vais juste pas donner l’URL de tous mes sites d’affiliation comme il le fait  \nMais 100% transparent sur le reste, revenu, trafic, nbr de site, de page",
+          "text_zh": "J’ai moitié envie que mon BUILD IN PUBLIC devienne comme celui de @marclou avec son compte X et https://t.co/ElDChmX4ty\n\nJe vais juste pas donner l’URL de tous mes sites d’affiliation comme il le fait  \nMais 100% transparent sur le reste, revenu, trafic, nbr de site, de page"
+        }
+      ]
+    },
+    {
+      "id": "2130681625792938227",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130681625792938227",
+      "created_at": "2026-12-09T15:11:00.000Z",
+      "created_at_bj": "2026-12-09 23:11",
+      "views": 53745,
+      "rate_per_hour": 9091,
+      "basis": "snapshot",
+      "prev": {
+        "views": 49775,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 178,
+        "impression_count": 53745,
+        "like_count": 321,
+        "quote_count": 20,
+        "reply_count": 81,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "And... he did it! \n\n@joshiii999 did 6 figures in revenue for the $150,000 Hackathon by @higgsfield_ai 🤑\n\nHe's selling video gifts for Christmas and his marketing is Meta ads. He reported 55% profits after refunds/fees/adspent.\n\nWe'll clarify all this at the end of the contest on https://t.co/zJLoe3yoOD https://t.co/AimRAT6slm",
+      "text_zh": "And... he did it! \n\n@joshiii999 did 6 figures in revenue for the $150,000 Hackathon by @higgsfield_ai 🤑\n\nHe's selling video gifts for Christmas and his marketing is Meta ads. He reported 55% profits after refunds/fees/adspent.\n\nWe'll clarify all this at the end of the contest on https://t.co/zJLoe3yoOD https://t.co/AimRAT6slm",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130267149017178324",
+          "user": "marclou",
+          "text": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8",
+          "text_zh": "The hackathon leaderboard is on fire 🥵\n\n5 builders over $10K in revenue:\n\n🥇 @joshiii999 — $72K\n🥈 @ErnestoSOFTWARE — $34K\n🥉 @indexsy — $21K\n4. @nishanttiwaari — $17.9K\n5. @keywordian — $15.9K\n\n250+ builders have already made over $250K in revenue.\n\nthis is getting ridiculous https://t.co/cXtLlO4QJ8"
+        }
+      ]
+    },
+    {
+      "id": "2130654843262083470",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130654843262083470",
+      "created_at": "2026-12-09T13:24:34.000Z",
+      "created_at_bj": "2026-12-09 21:24",
+      "views": 25843,
+      "rate_per_hour": 671,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25550,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 60,
+        "impression_count": 25843,
+        "like_count": 370,
+        "quote_count": 7,
+        "reply_count": 52,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "text_zh": "Funny how being rich today means living like our ancestors did for thousands of years https://t.co/oCrwmwjIR2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130353194639491152",
+          "user": "",
+          "text": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur",
+          "text_zh": "Wealth is not 0% tax or marble mansions\n\nIt's:\n- Breathing clean air\n- Eating non toxic food\n- No noise pollution\n- Areas of natural beauty\n\nUnfortunately, these often come with quite high taxes (europe). https://t.co/nalS68wRur"
+        }
+      ]
+    },
+    {
+      "id": "2130651433628524742",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130651433628524742",
+      "created_at": "2026-12-09T13:11:02.000Z",
+      "created_at_bj": "2026-12-09 21:11",
+      "views": 16972,
+      "rate_per_hour": 392,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16801,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 16972,
+        "like_count": 114,
+        "quote_count": 2,
+        "reply_count": 57,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings https://t.co/YAcIHgJOhk",
+      "text_zh": "TrustMRR's MRR exclusively comes from ad placements.\n\nWhen I launched the site last year, some people said the MRR wouldn't last.\n\nI had no idea what to expect, but funny enough, a year later, the MRR is still there! It's highly correlated with 250k monthly traffic, which brings https://t.co/YAcIHgJOhk",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130751219031564391",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130751219031564391",
+      "created_at": "2026-12-09T19:47:32.000Z",
+      "created_at_bj": "2026-12-10 03:47",
+      "views": 202141,
+      "rate_per_hour": 29247,
+      "basis": "snapshot",
+      "prev": {
+        "views": 189369,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": "2130751153608556621",
+      "metrics": {
+        "bookmark_count": 3212,
+        "impression_count": 202141,
+        "like_count": 2630,
+        "quote_count": 22,
+        "reply_count": 166,
+        "retweet_count": 131
+      },
+      "already_pushed": true,
+      "text": "If you're reading this, you're early.\n\nClaude just launched something called Explore, and I think it's the start of a new type of app store. \n\nYou find a small app someone made, press \"make your own\" and ask Claude to change it.\n\nEvery company on a Team or Enterprise plan gets its own private version. One of them, Klaviyo, made more than 7,000 of these apps this year.\n\nThat tells me the demand is already there, and what's missing is good apps to copy.\n\nYou can't sell apps on it yet, so I think the money is in services.\n\nPick one industry, build the 20 apps every company in it needs, and charge to set them up, keep them updated, make them better.\n\nThe other idea would be to use it to test demand. If a small app gets copied a lot, that's a pretty good sign people would pay for a bigger version.\n\nMy head is spinning because a new app store doesn't open very often, and when one does, the people who show up first tend to do well.\n\nGood news is if you're reading this you're early.",
+      "text_zh": "If you're reading this, you're early.\n\nClaude just launched something called Explore, and I think it's the start of a new type of app store. \n\nYou find a small app someone made, press \"make your own\" and ask Claude to change it.\n\nEvery company on a Team or Enterprise plan gets its own private version. One of them, Klaviyo, made more than 7,000 of these apps this year.\n\nThat tells me the demand is already there, and what's missing is good apps to copy.\n\nYou can't sell apps on it yet, so I think the money is in services.\n\nPick one industry, build the 20 apps every company in it needs, and charge to set them up, keep them updated, make them better.\n\nThe other idea would be to use it to test demand. If a small app gets copied a lot, that's a pretty good sign people would pay for a bigger version.\n\nMy head is spinning because a new app store doesn't open very often, and when one does, the people who show up first tend to do well.\n\nGood news is if you're reading this you're early.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130738235211129256",
+          "user": "",
+          "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5",
+          "text_zh": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5"
+        }
+      ]
+    },
+    {
+      "id": "2130744514817966342",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130744514817966342",
+      "created_at": "2026-12-09T19:20:54.000Z",
+      "created_at_bj": "2026-12-10 03:20",
+      "views": 24595,
+      "rate_per_hour": 2139,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23661,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 197,
+        "impression_count": 24595,
+        "like_count": 449,
+        "quote_count": 8,
+        "reply_count": 87,
+        "retweet_count": 28
+      },
+      "already_pushed": false,
+      "text": "I think the highest leverage thing you can do is reach out to someone you'd love to work with and show them how you can help\n\nA DM can literally change your life (it did for me)\n\nIt takes like 10 mins, it's free and can lead to a job, a partnership or a lifelong friend! https://t.co/cXZ2OgBCVs",
+      "text_zh": "I think the highest leverage thing you can do is reach out to someone you'd love to work with and show them how you can help\n\nA DM can literally change your life (it did for me)\n\nIt takes like 10 mins, it's free and can lead to a job, a partnership or a lifelong friend! https://t.co/cXZ2OgBCVs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130804769379995941",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130804769379995941",
+      "created_at": "2026-12-09T23:20:20.000Z",
+      "created_at_bj": "2026-12-10 07:20",
+      "views": 10472,
+      "rate_per_hour": 9121,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6489,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 10472,
+        "like_count": 78,
+        "quote_count": 2,
+        "reply_count": 16,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "text_zh": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130777672460505514",
+          "user": "",
+          "text": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J",
+          "text_zh": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J"
+        }
+      ]
+    },
+    {
+      "id": "2130803316179484681",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "created_at": "2026-12-09T23:14:33.000Z",
+      "created_at_bj": "2026-12-10 07:14",
+      "views": 19809,
+      "rate_per_hour": 13623,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13860,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 19809,
+        "like_count": 346,
+        "quote_count": 3,
+        "reply_count": 24,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "text_zh": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130793311766233305",
+          "user": "",
+          "text": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi",
+          "text_zh": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi"
+        }
+      ]
+    },
+    {
+      "id": "2130723997281403093",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130723997281403093",
+      "created_at": "2026-12-09T17:59:22.000Z",
+      "created_at_bj": "2026-12-10 01:59",
+      "views": 45383,
+      "rate_per_hour": 2386,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44341,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 65,
+        "impression_count": 45383,
+        "like_count": 441,
+        "quote_count": 1,
+        "reply_count": 64,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ",
+      "text_zh": "My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130644943219696071",
+          "user": "",
+          "text": "Amazon blocks Muse and Claude, and serves them a special page with internal comments Amazon probably intended to hide.\n\nIt calls this a shadow ban. \nIt suggests Muse was blocked first and then Claude.\nIt is a legal decision with legal-approved language (generic \"unauthorized AI https://t.co/bcwmSGCDKf",
+          "text_zh": "Amazon blocks Muse and Claude, and serves them a special page with internal comments Amazon probably intended to hide.\n\nIt calls this a shadow ban. \nIt suggests Muse was blocked first and then Claude.\nIt is a legal decision with legal-approved language (generic \"unauthorized AI https://t.co/bcwmSGCDKf"
+        }
+      ]
+    },
+    {
+      "id": "2130769934313836589",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130769934313836589",
+      "created_at": "2026-12-09T21:01:54.000Z",
+      "created_at_bj": "2026-12-10 05:01",
+      "views": 2386,
+      "rate_per_hour": 185,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2305,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 2386,
+        "like_count": 57,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+      "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130759354194518145",
+          "user": "",
+          "text": "Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e",
+          "text_zh": "Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e"
+        }
+      ]
+    },
+    {
+      "id": "2130718753352728690",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130718753352728690",
+      "created_at": "2026-12-09T17:38:32.000Z",
+      "created_at_bj": "2026-12-10 01:38",
+      "views": 1143,
+      "rate_per_hour": 64,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1115,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1143,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Orbit is live in ElevenCreative, creators you got to go try this https://t.co/pwvPlI5XWx",
+      "text_zh": "Orbit is live in ElevenCreative, creators you got to go try this https://t.co/pwvPlI5XWx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130695659779158217",
+          "user": "",
+          "text": "What if your first take already had every angle you could need?\n\nWith Orbit it does.\n\nWatch the character, the environment, and the action stay consistent in every new angle. The only thing that changes is the camera.\n\nTry it now in ElevenCreative. https://t.co/yld0gVEq8b https://t.co/HRJsCn8LUQ",
+          "text_zh": "What if your first take already had every angle you could need?\n\nWith Orbit it does.\n\nWatch the character, the environment, and the action stay consistent in every new angle. The only thing that changes is the camera.\n\nTry it now in ElevenCreative. https://t.co/yld0gVEq8b https://t.co/HRJsCn8LUQ"
+        }
+      ]
+    },
+    {
+      "id": "2130686860368150661",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130686860368150661",
+      "created_at": "2026-12-09T15:31:48.000Z",
+      "created_at_bj": "2026-12-09 23:31",
+      "views": 2596,
+      "rate_per_hour": 55,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2572,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 2596,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "March 2025: GPT-4o is literally cooking\nDecember 2026: Nano Banana 3 said hold my pasta\n\nSame prompt, 20 months later. \n\nPrompt in ALT https://t.co/6tNtuXsJA7 https://t.co/FQoy15iJ6b",
+      "text_zh": "March 2025: GPT-4o is literally cooking\nDecember 2026: Nano Banana 3 said hold my pasta\n\nSame prompt, 20 months later. \n\nPrompt in ALT https://t.co/6tNtuXsJA7 https://t.co/FQoy15iJ6b",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "1906088423988875617",
+          "user": "egeberkina",
+          "text": "GPT4o is literally cooked 🔥👨‍🍳\n\nVisual recipes are here and they’re actually kinda genius!\n\nPrompt in ALT https://t.co/f0v7IwXJfJ",
+          "text_zh": "GPT4o is literally cooked 🔥👨‍🍳\n\nVisual recipes are here and they’re actually kinda genius!\n\nPrompt in ALT https://t.co/f0v7IwXJfJ"
+        }
+      ]
+    },
+    {
+      "id": "2130662224435847533",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130662224435847533",
+      "created_at": "2026-12-09T13:53:54.000Z",
+      "created_at_bj": "2026-12-09 21:53",
+      "views": 1691,
+      "rate_per_hour": 50,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1669,
+        "checked_at": "2026-12-10T07:38:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1691,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Finally got to test what HappyWan can do, and man, I love this model. Up to 45 seconds in a single generation. \n\nGonna keep experimenting and sharing what I make. https://t.co/SqtyofvE6G https://t.co/NkTtlBLjea",
+      "text_zh": "Finally got to test what HappyWan can do, and man, I love this model. Up to 45 seconds in a single generation. \n\nGonna keep experimenting and sharing what I make. https://t.co/SqtyofvE6G https://t.co/NkTtlBLjea",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2129968023486304466",
+          "user": "",
+          "text": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week of launch.",
+          "text_zh": "HappyWan is now live on fal.\n\nIt sets a new standard for cinematic video generation.\n\nGenerate visually consistent 45-second videos with remarkable cinematic realism, lifelike motion, and support for up to 70 references.\n\nHappyWan is 50% off for all fal users for the first week of launch."
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 14,
+    "new_hits": 0,
+    "snapshots_before": 15,
+    "snapshots_after": 14,
+    "pushed_before": 396,
+    "pushed_after": 396,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T00:05:12.830Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 4,
+      "gregisenberg": 2,
+      "steipete": 3,
+      "egeberkina": 4,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
