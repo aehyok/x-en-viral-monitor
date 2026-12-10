@@ -1,0 +1,250 @@
+{
+  "run_at": "2026-12-10T20:10:46+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2010",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130905144342761584",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "created_at": "2026-12-10T05:59:11.000Z",
+      "created_at_bj": "2026-12-10 13:59",
+      "views": 70175,
+      "rate_per_hour": 9597,
+      "basis": "snapshot",
+      "prev": {
+        "views": 65236,
+        "checked_at": "2026-12-10T19:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 158,
+        "impression_count": 70175,
+        "like_count": 1080,
+        "quote_count": 13,
+        "reply_count": 122,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "text_zh": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130800136943243621",
+          "user": "",
+          "text": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took far too long to realise AI was going to be existential to their entire business, then both did layoffs that were not large enough.\n\nIn Canva's case they only laid off 22% of staff. That's no where near high enough. They could have easily cut 70%.\n\nEven if you look at Mel's launch post about Canva's new AI Assistant they've developed, the first thing she says is not about the launch, it's about how hard the year has been. It's not until the 2nd paragraph she even mentions the launch.\n\nI fully understand the desire to be empathetic, however if you are in a battle for survival, you must be utterly ruthless. If you're on the battlefield crying about something that's already happened which you can't do anything about, you lack focus. \n\nIt doesn't exactly inspire confidence either if you lamend about layoffs. Firing people is a necessary part of being a CEO/founder, yet it seems this is antithetical to the culture (soft) Canva has developed. That's a bad culture in the age of AI when everyone's trying to eat your lunch.\n\nI have also heard they believe they can offer a better product experience within their app than via MCP tools. Strategically this is wrong. No one cares about your app, they will want to use their AI Agent to get stuff done.\n\nThey seem to be woefully unprepared to pivot.\n\nI imagine many LPs must be sweating profusely about all this given much of their money is still locked up.\n\nIt's a shame Canva didn't get to IPO in time, but my prediction is they will now instead be purchased by Bending Spoons at a heavy, heavy discount in 2029. I hope I am wrong.",
+          "text_zh": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took far too long to realise AI was going to be existential to their entire business, then both did layoffs that were not large enough.\n\nIn Canva's case they only laid off 22% of staff. That's no where near high enough. They could have easily cut 70%.\n\nEven if you look at Mel's launch post about Canva's new AI Assistant they've developed, the first thing she says is not about the launch, it's about how hard the year has been. It's not until the 2nd paragraph she even mentions the launch.\n\nI fully understand the desire to be empathetic, however if you are in a battle for survival, you must be utterly ruthless. If you're on the battlefield crying about something that's already happened which you can't do anything about, you lack focus. \n\nIt doesn't exactly inspire confidence either if you lamend about layoffs. Firing people is a necessary part of being a CEO/founder, yet it seems this is antithetical to the culture (soft) Canva has developed. That's a bad culture in the age of AI when everyone's trying to eat your lunch.\n\nI have also heard they believe they can offer a better product experience within their app than via MCP tools. Strategically this is wrong. No one cares about your app, they will want to use their AI Agent to get stuff done.\n\nThey seem to be woefully unprepared to pivot.\n\nI imagine many LPs must be sweating profusely about all this given much of their money is still locked up.\n\nIt's a shame Canva didn't get to IPO in time, but my prediction is they will now instead be purchased by Bending Spoons at a heavy, heavy discount in 2029. I hope I am wrong."
+        }
+      ]
+    },
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 83450,
+      "rate_per_hour": 7139,
+      "basis": "snapshot",
+      "prev": {
+        "views": 79776,
+        "checked_at": "2026-12-10T19:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 49,
+        "impression_count": 83450,
+        "like_count": 581,
+        "quote_count": 6,
+        "reply_count": 195,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130991417241764032",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130991417241764032",
+      "created_at": "2026-12-10T11:42:00.000Z",
+      "created_at_bj": "2026-12-10 19:42",
+      "views": 9535,
+      "rate_per_hour": 19878,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 164,
+        "impression_count": 9535,
+        "like_count": 260,
+        "quote_count": 8,
+        "reply_count": 70,
+        "retweet_count": 14
+      },
+      "already_pushed": false,
+      "text": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22",
+      "text_zh": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130930898665091171",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130930898665091171",
+      "created_at": "2026-12-10T07:41:31.000Z",
+      "created_at_bj": "2026-12-10 15:41",
+      "views": 17514,
+      "rate_per_hour": 2668,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16141,
+        "checked_at": "2026-12-10T19:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 17514,
+        "like_count": 175,
+        "quote_count": 0,
+        "reply_count": 49,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "text_zh": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130819494444679182",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130819494444679182",
+      "created_at": "2026-12-10T00:18:50.000Z",
+      "created_at_bj": "2026-12-10 08:18",
+      "views": 129259,
+      "rate_per_hour": 6635,
+      "basis": "snapshot",
+      "prev": {
+        "views": 125844,
+        "checked_at": "2026-12-10T19:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2170,
+        "impression_count": 129259,
+        "like_count": 1105,
+        "quote_count": 27,
+        "reply_count": 177,
+        "retweet_count": 68
+      },
+      "already_pushed": true,
+      "text": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "text_zh": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130973362952286335",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130973362952286335",
+      "created_at": "2026-12-10T10:30:15.000Z",
+      "created_at_bj": "2026-12-10 18:30",
+      "views": 1308,
+      "rate_per_hour": 505,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1048,
+        "checked_at": "2026-12-10T19:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1308,
+        "like_count": 23,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "text_zh": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130769934313836589",
+          "user": "egeberkina",
+          "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+          "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130991417241764032",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130991417241764032",
+      "created_at": "2026-12-10T11:42:00.000Z",
+      "created_at_bj": "2026-12-10 19:42",
+      "views": 9535,
+      "rate_per_hour": 19878,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 164,
+        "impression_count": 9535,
+        "like_count": 260,
+        "quote_count": 8,
+        "reply_count": 70,
+        "retweet_count": 14
+      },
+      "already_pushed": false,
+      "text": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22",
+      "text_zh": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 400,
+    "pushed_after": 401,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T12:10:53.175Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
