@@ -1,0 +1,262 @@
+{
+  "run_at": "2026-12-10T23:14:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2314",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131028206920835542",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131028206920835542",
+      "created_at": "2026-12-10T14:08:11.000Z",
+      "created_at_bj": "2026-12-10 22:08",
+      "views": 27308,
+      "rate_per_hour": 19153,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17556,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 27308,
+        "like_count": 128,
+        "quote_count": 1,
+        "reply_count": 56,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "☕️ A little hack to save money in Thailand\n\nYou can get good coffee at any 7/11 or Lawson's from about 30 THB or $0.89\n\nIced Americano is $1\n\nIt's good coffee, not excellent coffee, but good enough, slightly burnt beans taste but not so bad\n\nIf you go to the actual coffee cafe https://t.co/WHX2LBA4t9 https://t.co/M7nrt3b2C7",
+      "text_zh": "☕️ A little hack to save money in Thailand\n\nYou can get good coffee at any 7/11 or Lawson's from about 30 THB or $0.89\n\nIced Americano is $1\n\nIt's good coffee, not excellent coffee, but good enough, slightly burnt beans taste but not so bad\n\nIf you go to the actual coffee cafe https://t.co/WHX2LBA4t9 https://t.co/M7nrt3b2C7",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130211500979863915",
+          "user": "levelsio",
+          "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+          "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9"
+        }
+      ]
+    },
+    {
+      "id": "2130905144342761584",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "created_at": "2026-12-10T05:59:11.000Z",
+      "created_at_bj": "2026-12-10 13:59",
+      "views": 94077,
+      "rate_per_hour": 6406,
+      "basis": "snapshot",
+      "prev": {
+        "views": 90815,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 203,
+        "impression_count": 94077,
+        "like_count": 1411,
+        "quote_count": 16,
+        "reply_count": 146,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "text_zh": "Canva and Adobe will be Bending Spoons property by 2030 https://t.co/4idSejS1eI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130800136943243621",
+          "user": "",
+          "text": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld",
+          "text_zh": "I am extremely bearish Canva.\n\nBrings me no pleasure in saying it, as they have been one of Australia's greatest startup success stories.\n\nBut the entire product is now a commodity  replaced by AI, and design taste is not a moat.\n\nThey remind me of Webflow. Both companies took https://t.co/jtDQ2Re1ld"
+        }
+      ]
+    },
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 109002,
+      "rate_per_hour": 7905,
+      "basis": "snapshot",
+      "prev": {
+        "views": 104977,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 61,
+        "impression_count": 109002,
+        "like_count": 755,
+        "quote_count": 7,
+        "reply_count": 238,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130991417241764032",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130991417241764032",
+      "created_at": "2026-12-10T11:42:00.000Z",
+      "created_at_bj": "2026-12-10 19:42",
+      "views": 92262,
+      "rate_per_hour": 20792,
+      "basis": "snapshot",
+      "prev": {
+        "views": 81675,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1336,
+        "impression_count": 92262,
+        "like_count": 1869,
+        "quote_count": 68,
+        "reply_count": 258,
+        "retweet_count": 116
+      },
+      "already_pushed": true,
+      "text": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22 startups, 49,579 posts\n6. Jack Friks @jackfriks: 23 startups, 49,333 posts\n7. John Rush @johnrush: 24 startups, 42,156 posts\n8. Rob Hallam @robj3d3: 11 startups, 36,344 posts\n9. Jon Yongfook @yongfook: 25 startups, 32,787 posts\n10. Danny Postma @dannypostma: 19 startups, 29,696 posts\n11. Tony Dinh @tdinh_me: 14 startups, 28,466 posts\n\nThe median indie hacker who made it has built 21 startups (pre-AI) and has 58,539 posts on X.\n\nIt's discipline, not luck.",
+      "text_zh": "It's discipline, not luck.\n\n1. Pieter Levels @levelsio: 114 startups, 182,299 posts\n2. Arvid Kahl @arvidkahl: 11 startups, 86,861 posts\n3. Josh Pigford @Shpigford: 60 startups, 66,807 posts\n4. Marc Köhlbrugge @marckohlbrugge: 52 startups, 50,270 posts\n5. Tibo @tibo_maker: 22 startups, 49,579 posts\n6. Jack Friks @jackfriks: 23 startups, 49,333 posts\n7. John Rush @johnrush: 24 startups, 42,156 posts\n8. Rob Hallam @robj3d3: 11 startups, 36,344 posts\n9. Jon Yongfook @yongfook: 25 startups, 32,787 posts\n10. Danny Postma @dannypostma: 19 startups, 29,696 posts\n11. Tony Dinh @tdinh_me: 14 startups, 28,466 posts\n\nThe median indie hacker who made it has built 21 startups (pre-AI) and has 58,539 posts on X.\n\nIt's discipline, not luck.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130930898665091171",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130930898665091171",
+      "created_at": "2026-12-10T07:41:31.000Z",
+      "created_at_bj": "2026-12-10 15:41",
+      "views": 24384,
+      "rate_per_hour": 1754,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23491,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 24384,
+        "like_count": 221,
+        "quote_count": 0,
+        "reply_count": 61,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "text_zh": "Now doing 4x5 at 104kg.\n\nThat’s 4% better than last month.\n\nI’ll try adding 2-4kg per month https://t.co/MhT5wjlTyY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131033413599600944",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131033413599600944",
+      "created_at": "2026-12-10T14:28:53.000Z",
+      "created_at_bj": "2026-12-10 22:28",
+      "views": 804,
+      "rate_per_hour": 552,
+      "basis": "snapshot",
+      "prev": {
+        "views": 523,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 804,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with https://t.co/SdmECL02Fe",
+      "text_zh": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with https://t.co/SdmECL02Fe",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130973362952286335",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130973362952286335",
+      "created_at": "2026-12-10T10:30:15.000Z",
+      "created_at_bj": "2026-12-10 18:30",
+      "views": 1998,
+      "rate_per_hour": 110,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1942,
+        "checked_at": "2026-12-10T22:43:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1998,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "text_zh": "Basketball meets the cosmos\n\nTesting Midjourney V9 in 4K https://t.co/yCM23gmRJo https://t.co/58coFzwOCF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130769934313836589",
+          "user": "egeberkina",
+          "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+          "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 402,
+    "pushed_after": 402,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T15:14:19.558Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
