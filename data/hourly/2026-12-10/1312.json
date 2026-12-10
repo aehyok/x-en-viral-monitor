@@ -1,0 +1,432 @@
+{
+  "run_at": "2026-12-10T13:12:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1312",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 4350,
+      "rate_per_hour": 35317,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4350,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 18,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2130712325841990040",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130712325841990040",
+      "created_at": "2026-12-09T17:12:59.000Z",
+      "created_at_bj": "2026-12-10 01:12",
+      "views": 22278,
+      "rate_per_hour": 654,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21956,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 22278,
+        "like_count": 79,
+        "quote_count": 0,
+        "reply_count": 16,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Met the famous @jamiepine today!!! https://t.co/0UboMDJPbJ",
+      "text_zh": "Met the famous @jamiepine today!!! https://t.co/0UboMDJPbJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130685606795895288",
+          "user": "",
+          "text": "Had such an amazing time with @levelsio and over 200 entrepreneurs and developers in Bangkok today. If you were there and we didn’t get a chance to meet, reach out!\n\nFeeling so energized and grateful to have found a community of passionate and talented builders 🥹 https://t.co/rZ67kmYdEF",
+          "text_zh": "Had such an amazing time with @levelsio and over 200 entrepreneurs and developers in Bangkok today. If you were there and we didn’t get a chance to meet, reach out!\n\nFeeling so energized and grateful to have found a community of passionate and talented builders 🥹 https://t.co/rZ67kmYdEF"
+        }
+      ]
+    },
+    {
+      "id": "2130714210544038280",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2130714210544038280",
+      "created_at": "2026-12-09T17:20:29.000Z",
+      "created_at_bj": "2026-12-10 01:20",
+      "views": 31785,
+      "rate_per_hour": 971,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31307,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 109,
+        "impression_count": 31785,
+        "like_count": 147,
+        "quote_count": 1,
+        "reply_count": 34,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "J'ai tout connecté!\n\n- Stripe \n- GitHub\n- Escrow\n- IBKR\n- newsletter\n- tweets\n- YouTube\n- location\n- Sleep &amp; fitness data (WHOOP)\n\nMême ma femme en sait pas autant! https://t.co/hi6OBebc9F",
+      "text_zh": "J'ai tout connecté!\n\n- Stripe \n- GitHub\n- Escrow\n- IBKR\n- newsletter\n- tweets\n- YouTube\n- location\n- Sleep &amp; fitness data (WHOOP)\n\nMême ma femme en sait pas autant! https://t.co/hi6OBebc9F",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130513938186133570",
+          "user": "",
+          "text": "J’ai moitié envie que mon BUILD IN PUBLIC devienne comme celui de @marclou avec son compte X et https://t.co/ZjK5ElR3pK\n\nJe vais juste pas donner l’URL de tous mes sites d’affiliation comme il le fait  \nMais 100% transparent sur le reste, revenu, trafic, nbr de site, de page etc… et mis à jour régulièrement sur mon site perso",
+          "text_zh": "J’ai moitié envie que mon BUILD IN PUBLIC devienne comme celui de @marclou avec son compte X et https://t.co/ZjK5ElR3pK\n\nJe vais juste pas donner l’URL de tous mes sites d’affiliation comme il le fait  \nMais 100% transparent sur le reste, revenu, trafic, nbr de site, de page etc… et mis à jour régulièrement sur mon site perso"
+        }
+      ]
+    },
+    {
+      "id": "2130819494444679182",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130819494444679182",
+      "created_at": "2026-12-10T00:18:50.000Z",
+      "created_at_bj": "2026-12-10 08:18",
+      "views": 77503,
+      "rate_per_hour": 9347,
+      "basis": "snapshot",
+      "prev": {
+        "views": 72901,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1230,
+        "impression_count": 77503,
+        "like_count": 636,
+        "quote_count": 15,
+        "reply_count": 98,
+        "retweet_count": 42
+      },
+      "already_pushed": true,
+      "text": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "text_zh": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130751219031564391",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130751219031564391",
+      "created_at": "2026-12-09T19:47:32.000Z",
+      "created_at_bj": "2026-12-10 03:47",
+      "views": 341820,
+      "rate_per_hour": 19324,
+      "basis": "snapshot",
+      "prev": {
+        "views": 332306,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": "2130751153608556621",
+      "metrics": {
+        "bookmark_count": 5075,
+        "impression_count": 341820,
+        "like_count": 4325,
+        "quote_count": 31,
+        "reply_count": 221,
+        "retweet_count": 200
+      },
+      "already_pushed": true,
+      "text": "If you're reading this, you're early.\n\nClaude just launched something called Explore, and I think it's the start of a new type of app store. \n\nYou find a small app someone made, press \"make your own\" and ask Claude to change it.\n\nEvery company on a Team or Enterprise plan gets its own private version. One of them, Klaviyo, made more than 7,000 of these apps this year.\n\nThat tells me the demand is already there, and what's missing is good apps to copy.\n\nYou can't sell apps on it yet, so I think the money is in services.\n\nPick one industry, build the 20 apps every company in it needs, and charge to set them up, keep them updated, make them better.\n\nThe other idea would be to use it to test demand. If a small app gets copied a lot, that's a pretty good sign people would pay for a bigger version.\n\nMy head is spinning because a new app store doesn't open very often, and when one does, the people who show up first tend to do well.\n\nGood news is if you're reading this you're early.",
+      "text_zh": "If you're reading this, you're early.\n\nClaude just launched something called Explore, and I think it's the start of a new type of app store. \n\nYou find a small app someone made, press \"make your own\" and ask Claude to change it.\n\nEvery company on a Team or Enterprise plan gets its own private version. One of them, Klaviyo, made more than 7,000 of these apps this year.\n\nThat tells me the demand is already there, and what's missing is good apps to copy.\n\nYou can't sell apps on it yet, so I think the money is in services.\n\nPick one industry, build the 20 apps every company in it needs, and charge to set them up, keep them updated, make them better.\n\nThe other idea would be to use it to test demand. If a small app gets copied a lot, that's a pretty good sign people would pay for a bigger version.\n\nMy head is spinning because a new app store doesn't open very often, and when one does, the people who show up first tend to do well.\n\nGood news is if you're reading this you're early.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130738235211129256",
+          "user": "",
+          "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5",
+          "text_zh": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5"
+        }
+      ]
+    },
+    {
+      "id": "2130744514817966342",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2130744514817966342",
+      "created_at": "2026-12-09T19:20:54.000Z",
+      "created_at_bj": "2026-12-10 03:20",
+      "views": 31606,
+      "rate_per_hour": 882,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31172,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 257,
+        "impression_count": 31606,
+        "like_count": 573,
+        "quote_count": 13,
+        "reply_count": 101,
+        "retweet_count": 34
+      },
+      "already_pushed": false,
+      "text": "I think the highest leverage thing you can do is reach out to someone you'd love to work with and show them how you can help\n\nA DM can literally change your life (it did for me)\n\nIt takes like 10 mins, it's free and can lead to a job, a partnership or a lifelong friend! https://t.co/cXZ2OgBCVs",
+      "text_zh": "I think the highest leverage thing you can do is reach out to someone you'd love to work with and show them how you can help\n\nA DM can literally change your life (it did for me)\n\nIt takes like 10 mins, it's free and can lead to a job, a partnership or a lifelong friend! https://t.co/cXZ2OgBCVs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2130804769379995941",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130804769379995941",
+      "created_at": "2026-12-09T23:20:20.000Z",
+      "created_at_bj": "2026-12-10 07:20",
+      "views": 31667,
+      "rate_per_hour": 2238,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30565,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 85,
+        "impression_count": 31667,
+        "like_count": 299,
+        "quote_count": 9,
+        "reply_count": 45,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "text_zh": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130777672460505514",
+          "user": "",
+          "text": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J",
+          "text_zh": "And there it is. Less than 24 hours after Microsoft’s post, a bipartisan bill for putting KYC for open-weights models is published in Congress. https://t.co/Py7S8kHet9 https://t.co/aiJ26IUH6J"
+        }
+      ]
+    },
+    {
+      "id": "2130803316179484681",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "created_at": "2026-12-09T23:14:33.000Z",
+      "created_at_bj": "2026-12-10 07:14",
+      "views": 42604,
+      "rate_per_hour": 2961,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41146,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 91,
+        "impression_count": 42604,
+        "like_count": 975,
+        "quote_count": 4,
+        "reply_count": 46,
+        "retweet_count": 42
+      },
+      "already_pushed": true,
+      "text": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "text_zh": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130793311766233305",
+          "user": "",
+          "text": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi",
+          "text_zh": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi"
+        }
+      ]
+    },
+    {
+      "id": "2130723997281403093",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2130723997281403093",
+      "created_at": "2026-12-09T17:59:22.000Z",
+      "created_at_bj": "2026-12-10 01:59",
+      "views": 52015,
+      "rate_per_hour": 1036,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51505,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 75,
+        "impression_count": 52015,
+        "like_count": 491,
+        "quote_count": 1,
+        "reply_count": 73,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ",
+      "text_zh": "My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130644943219696071",
+          "user": "",
+          "text": "Amazon blocks Muse and Claude, and serves them a special page with internal comments Amazon probably intended to hide.\n\nIt calls this a shadow ban. \nIt suggests Muse was blocked first and then Claude.\nIt is a legal decision with legal-approved language (generic \"unauthorized AI https://t.co/bcwmSGCDKf",
+          "text_zh": "Amazon blocks Muse and Claude, and serves them a special page with internal comments Amazon probably intended to hide.\n\nIt calls this a shadow ban. \nIt suggests Muse was blocked first and then Claude.\nIt is a legal decision with legal-approved language (generic \"unauthorized AI https://t.co/bcwmSGCDKf"
+        }
+      ]
+    },
+    {
+      "id": "2130769934313836589",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130769934313836589",
+      "created_at": "2026-12-09T21:01:54.000Z",
+      "created_at_bj": "2026-12-10 05:01",
+      "views": 2966,
+      "rate_per_hour": 87,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2923,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 2966,
+        "like_count": 66,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+      "text_zh": "Midjourney just raised the bar again. V9 is an absolute beast! https://t.co/v03DFfxUPG https://t.co/ATplC1cMMn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130759354194518145",
+          "user": "",
+          "text": "Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e",
+          "text_zh": "Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e"
+        }
+      ]
+    },
+    {
+      "id": "2130718753352728690",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2130718753352728690",
+      "created_at": "2026-12-09T17:38:32.000Z",
+      "created_at_bj": "2026-12-10 01:38",
+      "views": 1347,
+      "rate_per_hour": 35,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1330,
+        "checked_at": "2026-12-10T12:42:28+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1347,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Orbit is live in ElevenCreative, creators you got to go try this https://t.co/pwvPlI5XWx",
+      "text_zh": "Orbit is live in ElevenCreative, creators you got to go try this https://t.co/pwvPlI5XWx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130695659779158217",
+          "user": "",
+          "text": "What if your first take already had every angle you could need?\n\nWith Orbit it does.\n\nWatch the character, the environment, and the action stay consistent in every new angle. The only thing that changes is the camera.\n\nTry it now in ElevenCreative. https://t.co/yld0gVEq8b https://t.co/HRJsCn8LUQ",
+          "text_zh": "What if your first take already had every angle you could need?\n\nWith Orbit it does.\n\nWatch the character, the environment, and the action stay consistent in every new angle. The only thing that changes is the camera.\n\nTry it now in ElevenCreative. https://t.co/yld0gVEq8b https://t.co/HRJsCn8LUQ"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2130891414217371797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2130891414217371797",
+      "created_at": "2026-12-10T05:04:37.000Z",
+      "created_at_bj": "2026-12-10 13:04",
+      "views": 4350,
+      "rate_per_hour": 35317,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4350,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 18,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "text_zh": "Any way I can use Claude Duet? Crazy they have a waitlist when Grok Bot and Dot and Muse and all are already available",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 11,
+    "new_hits": 1,
+    "snapshots_before": 10,
+    "snapshots_after": 11,
+    "pushed_before": 397,
+    "pushed_after": 398,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-10T05:12:10.968Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 3,
+      "steipete": 3,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
