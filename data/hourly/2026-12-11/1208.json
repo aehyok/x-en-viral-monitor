@@ -1,0 +1,255 @@
+{
+  "run_at": "2026-12-11T12:08:08+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1208",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131091147082915923",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131091147082915923",
+      "created_at": "2026-12-10T18:18:17.000Z",
+      "created_at_bj": "2026-12-11 02:18",
+      "views": 83371,
+      "rate_per_hour": 4153,
+      "basis": "snapshot",
+      "prev": {
+        "views": 81236,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 360,
+        "impression_count": 83371,
+        "like_count": 1708,
+        "quote_count": 2,
+        "reply_count": 120,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "text_zh": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131077945620086944",
+          "user": "",
+          "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF",
+          "text_zh": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF"
+        }
+      ]
+    },
+    {
+      "id": "2131064397376508222",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131064397376508222",
+      "created_at": "2026-12-10T16:32:00.000Z",
+      "created_at_bj": "2026-12-11 00:32",
+      "views": 17410,
+      "rate_per_hour": 414,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17197,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 17410,
+        "like_count": 262,
+        "quote_count": 1,
+        "reply_count": 72,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "text_zh": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131058849079545907",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131058849079545907",
+      "created_at": "2026-12-10T16:09:57.000Z",
+      "created_at_bj": "2026-12-11 00:09",
+      "views": 21895,
+      "rate_per_hour": 823,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21472,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 50,
+        "impression_count": 21895,
+        "like_count": 129,
+        "quote_count": 1,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, and it has a safe amount of heavy metals 🤗\n\nOf course I didn’t manually email them, I asked my agent to come back with either a safe lab report or an alternative cocoa brand.\n\nIf you’re in Cyprus, the brand is called Agia Skepi and they have a good amount of organic products",
+      "text_zh": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, and it has a safe amount of heavy metals 🤗\n\nOf course I didn’t manually email them, I asked my agent to come back with either a safe lab report or an alternative cocoa brand.\n\nIf you’re in Cyprus, the brand is called Agia Skepi and they have a good amount of organic products",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131082761897119926",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131082761897119926",
+      "created_at": "2026-12-10T17:44:58.000Z",
+      "created_at_bj": "2026-12-11 01:44",
+      "views": 52118,
+      "rate_per_hour": 3390,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50375,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": "2131082686697722232",
+      "metrics": {
+        "bookmark_count": 1477,
+        "impression_count": 52118,
+        "like_count": 757,
+        "quote_count": 10,
+        "reply_count": 143,
+        "retweet_count": 45
+      },
+      "already_pushed": false,
+      "text": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "text_zh": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 16153,
+      "rate_per_hour": 7445,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12325,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 16153,
+        "like_count": 70,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 1349,
+      "rate_per_hour": 253,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1219,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1349,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1503,
+      "rate_per_hour": 68,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1468,
+        "checked_at": "2026-12-11T11:37:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1503,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 7,
+    "pushed_before": 407,
+    "pushed_after": 407,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T04:08:18.564Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
