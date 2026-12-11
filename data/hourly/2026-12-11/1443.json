@@ -1,0 +1,164 @@
+{
+  "run_at": "2026-12-11T14:43:59+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1443",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131267530110984579",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131267530110984579",
+      "created_at": "2026-12-11T05:59:10.000Z",
+      "created_at_bj": "2026-12-11 13:59",
+      "views": 5802,
+      "rate_per_hour": 6061,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2018,
+        "checked_at": "2026-12-11T14:06:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5802,
+        "like_count": 36,
+        "quote_count": 2,
+        "reply_count": 24,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 26424,
+      "rate_per_hour": 3530,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24220,
+        "checked_at": "2026-12-11T14:06:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 27,
+        "impression_count": 26424,
+        "like_count": 116,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 1797,
+      "rate_per_hour": 170,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1691,
+        "checked_at": "2026-12-11T14:06:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1797,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1704,
+      "rate_per_hour": 59,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1667,
+        "checked_at": "2026-12-11T14:06:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1704,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 408,
+    "pushed_after": 408,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T06:44:09.397Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
