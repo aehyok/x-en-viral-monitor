@@ -1,0 +1,222 @@
+{
+  "run_at": "2026-12-11T14:06:32+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1406",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131091147082915923",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131091147082915923",
+      "created_at": "2026-12-10T18:18:17.000Z",
+      "created_at_bj": "2026-12-11 02:18",
+      "views": 91983,
+      "rate_per_hour": 4532,
+      "basis": "snapshot",
+      "prev": {
+        "views": 89962,
+        "checked_at": "2026-12-11T13:39:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 404,
+        "impression_count": 91983,
+        "like_count": 1869,
+        "quote_count": 2,
+        "reply_count": 129,
+        "retweet_count": 32
+      },
+      "already_pushed": true,
+      "text": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "text_zh": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131077945620086944",
+          "user": "",
+          "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF",
+          "text_zh": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF"
+        }
+      ]
+    },
+    {
+      "id": "2131267530110984579",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131267530110984579",
+      "created_at": "2026-12-11T05:59:10.000Z",
+      "created_at_bj": "2026-12-11 13:59",
+      "views": 2018,
+      "rate_per_hour": 16420,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2018,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 24220,
+      "rate_per_hour": 3473,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22671,
+        "checked_at": "2026-12-11T13:39:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 24220,
+        "like_count": 106,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 1691,
+      "rate_per_hour": 229,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1589,
+        "checked_at": "2026-12-11T13:39:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1691,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1667,
+      "rate_per_hour": 94,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1625,
+        "checked_at": "2026-12-11T13:39:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1667,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the https://t.co/EvW0h2ixHL",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the https://t.co/EvW0h2ixHL",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2131267530110984579",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131267530110984579",
+      "created_at": "2026-12-11T05:59:10.000Z",
+      "created_at_bj": "2026-12-11 13:59",
+      "views": 2018,
+      "rate_per_hour": 16420,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2018,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 5,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 407,
+    "pushed_after": 408,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T06:06:40.685Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
