@@ -1,0 +1,409 @@
+{
+  "run_at": "2026-12-11T08:05:48+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0805",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131091147082915923",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131091147082915923",
+      "created_at": "2026-12-10T18:18:17.000Z",
+      "created_at_bj": "2026-12-11 02:18",
+      "views": 65638,
+      "rate_per_hour": 5809,
+      "basis": "snapshot",
+      "prev": {
+        "views": 63407,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 283,
+        "impression_count": 65638,
+        "like_count": 1333,
+        "quote_count": 2,
+        "reply_count": 101,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "text_zh": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131077945620086944",
+          "user": "",
+          "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini Transcribe 1 handles up to 8 hours of audio with word-level timestamps and both models allow developers to provide up to 1,000 custom terms to handle niche terminology and complex jargon.",
+          "text_zh": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini Transcribe 1 handles up to 8 hours of audio with word-level timestamps and both models allow developers to provide up to 1,000 custom terms to handle niche terminology and complex jargon."
+        }
+      ]
+    },
+    {
+      "id": "2131056881653387642",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131056881653387642",
+      "created_at": "2026-12-10T16:02:08.000Z",
+      "created_at_bj": "2026-12-11 00:02",
+      "views": 94620,
+      "rate_per_hour": 5655,
+      "basis": "snapshot",
+      "prev": {
+        "views": 92448,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 325,
+        "impression_count": 94620,
+        "like_count": 814,
+        "quote_count": 15,
+        "reply_count": 153,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "In late 2022, I asked ChatGPT 3.5 what I should do with AGI coming up\n\nIt told me programming would very soon be fully automated, as would the building part of indie hacking and that I should focus on distribution instead, building a bigger audience, essentially getting famous\n\nI didn't do much different after that, but I did lean a bit more into posting on here, seeing how important it would be to have a big audience with AGI coming up\n\nThe last few months ChatGPT's predictions seems to have really become true, we've entered the singularity and software has been fully solved by AI\n\nNow everyone's jumping to hacking distribution which luckily I have a bit now because I worked hard on it the last 4 yers\n\nSo thank you ChatGPT 3.5 for telling me this in 2022!",
+      "text_zh": "In late 2022, I asked ChatGPT 3.5 what I should do with AGI coming up\n\nIt told me programming would very soon be fully automated, as would the building part of indie hacking and that I should focus on distribution instead, building a bigger audience, essentially getting famous\n\nI didn't do much different after that, but I did lean a bit more into posting on here, seeing how important it would be to have a big audience with AGI coming up\n\nThe last few months ChatGPT's predictions seems to have really become true, we've entered the singularity and software has been fully solved by AI\n\nNow everyone's jumping to hacking distribution which luckily I have a bit now because I worked hard on it the last 4 yers\n\nSo thank you ChatGPT 3.5 for telling me this in 2022!",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131046128653390260",
+          "user": "levelsio",
+          "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️",
+          "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️"
+        }
+      ]
+    },
+    {
+      "id": "2131048571365712022",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131048571365712022",
+      "created_at": "2026-12-10T15:29:07.000Z",
+      "created_at_bj": "2026-12-10 23:29",
+      "views": 108312,
+      "rate_per_hour": 5098,
+      "basis": "snapshot",
+      "prev": {
+        "views": 106354,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1078,
+        "impression_count": 108312,
+        "like_count": 1893,
+        "quote_count": 58,
+        "reply_count": 234,
+        "retweet_count": 66
+      },
+      "already_pushed": true,
+      "text": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest you get a dedicated curve of people who really like you and a similar amount who really dislike you. The people who like you will follow you, and the people who dislike you will talk about you\n\nThat's highly preferably to the normal distribution you get if you withhold your real opinion and post milquetoast bland things\n\nThe normal distribution sucks because it means indifference: you have people who don't like you but also don't dislike you, essentially they just don't care about you at all, it's the \"meh curve\" and those are also not going to follow you, why would they?\n\nSo yes TL;DR post on here what you'd say to your friends at 3am in radical honesty",
+      "text_zh": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest you get a dedicated curve of people who really like you and a similar amount who really dislike you. The people who like you will follow you, and the people who dislike you will talk about you\n\nThat's highly preferably to the normal distribution you get if you withhold your real opinion and post milquetoast bland things\n\nThe normal distribution sucks because it means indifference: you have people who don't like you but also don't dislike you, essentially they just don't care about you at all, it's the \"meh curve\" and those are also not going to follow you, why would they?\n\nSo yes TL;DR post on here what you'd say to your friends at 3am in radical honesty",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131046859292701009",
+          "user": "",
+          "text": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do",
+          "text_zh": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do"
+        }
+      ]
+    },
+    {
+      "id": "2131046128653390260",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131046128653390260",
+      "created_at": "2026-12-10T15:19:24.000Z",
+      "created_at_bj": "2026-12-10 23:19",
+      "views": 235248,
+      "rate_per_hour": 12250,
+      "basis": "snapshot",
+      "prev": {
+        "views": 230543,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 309,
+        "impression_count": 235248,
+        "like_count": 3264,
+        "quote_count": 56,
+        "reply_count": 593,
+        "retweet_count": 50
+      },
+      "already_pushed": true,
+      "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️",
+      "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131028206920835542",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131028206920835542",
+      "created_at": "2026-12-10T14:08:11.000Z",
+      "created_at_bj": "2026-12-10 22:08",
+      "views": 75143,
+      "rate_per_hour": 3213,
+      "basis": "snapshot",
+      "prev": {
+        "views": 73909,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 71,
+        "impression_count": 75143,
+        "like_count": 270,
+        "quote_count": 6,
+        "reply_count": 105,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "☕️ A little hack to save money in Thailand\n\nYou can get good coffee at any 7/11 or Lawson's from about 30 THB or $0.89\n\nIced Americano is $1\n\nIt's good coffee, not excellent coffee, but good enough, slightly burnt beans taste but not so bad\n\nIf you go to the actual coffee cafe next door it'll be 65 THB or $1.90 and if you choose Brazil beans it goes up to 90 THB or $2.66, this one tastes more pure and smooth\n\nNow if you go to a fancy hipster specialty place you go to the real high end like 130 THB or $3.84, now you get real top of the line coffee, pure and smooth and beautiful taste\n\nApparently you can go cheaper buying coffee from street carts for 10 THB or $0.30 but I think that might just be Nescafe instant",
+      "text_zh": "☕️ A little hack to save money in Thailand\n\nYou can get good coffee at any 7/11 or Lawson's from about 30 THB or $0.89\n\nIced Americano is $1\n\nIt's good coffee, not excellent coffee, but good enough, slightly burnt beans taste but not so bad\n\nIf you go to the actual coffee cafe next door it'll be 65 THB or $1.90 and if you choose Brazil beans it goes up to 90 THB or $2.66, this one tastes more pure and smooth\n\nNow if you go to a fancy hipster specialty place you go to the real high end like 130 THB or $3.84, now you get real top of the line coffee, pure and smooth and beautiful taste\n\nApparently you can go cheaper buying coffee from street carts for 10 THB or $0.30 but I think that might just be Nescafe instant",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130211500979863915",
+          "user": "levelsio",
+          "text": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9",
+          "text_zh": "🇹🇭 Bangkok's hospitals (and Bangkok Hospital) are just excellent\n\nBut even better they have robots driving all around the hospital to transport stuff from room to room\n\nActually useful! https://t.co/eFDv3joqxr https://t.co/jsn9tW14N9"
+        }
+      ]
+    },
+    {
+      "id": "2131064397376508222",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131064397376508222",
+      "created_at": "2026-12-10T16:32:00.000Z",
+      "created_at_bj": "2026-12-11 00:32",
+      "views": 15646,
+      "rate_per_hour": 568,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15428,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 33,
+        "impression_count": 15646,
+        "like_count": 229,
+        "quote_count": 1,
+        "reply_count": 70,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "text_zh": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131058849079545907",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131058849079545907",
+      "created_at": "2026-12-10T16:09:57.000Z",
+      "created_at_bj": "2026-12-11 00:09",
+      "views": 18851,
+      "rate_per_hour": 943,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18489,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 41,
+        "impression_count": 18851,
+        "like_count": 113,
+        "quote_count": 0,
+        "reply_count": 32,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, and it has a safe amount of heavy metals 🤗\n\nOf course I didn’t manually email them, I asked my agent to come back with either a safe lab report or an alternative cocoa brand.\n\nIf you’re in Cyprus, the brand is called Agia Skepi and they have a good amount of organic products",
+      "text_zh": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, and it has a safe amount of heavy metals 🤗\n\nOf course I didn’t manually email them, I asked my agent to come back with either a safe lab report or an alternative cocoa brand.\n\nIf you’re in Cyprus, the brand is called Agia Skepi and they have a good amount of organic products",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131082761897119926",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131082761897119926",
+      "created_at": "2026-12-10T17:44:58.000Z",
+      "created_at_bj": "2026-12-11 01:44",
+      "views": 41265,
+      "rate_per_hour": 2687,
+      "basis": "snapshot",
+      "prev": {
+        "views": 40233,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": "2131082686697722232",
+      "metrics": {
+        "bookmark_count": 1121,
+        "impression_count": 41265,
+        "like_count": 585,
+        "quote_count": 8,
+        "reply_count": 129,
+        "retweet_count": 34
+      },
+      "already_pushed": false,
+      "text": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "text_zh": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 792,
+      "rate_per_hour": 161,
+      "basis": "snapshot",
+      "prev": {
+        "views": 730,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 792,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1170,
+      "rate_per_hour": 143,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1115,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1170,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131049777466843541",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131049777466843541",
+      "created_at": "2026-12-10T15:33:54.000Z",
+      "created_at_bj": "2026-12-10 23:33",
+      "views": 3146,
+      "rate_per_hour": 109,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3104,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 3146,
+        "like_count": 56,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}",
+      "text_zh": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131033413599600944",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131033413599600944",
+      "created_at": "2026-12-10T14:28:53.000Z",
+      "created_at_bj": "2026-12-10 22:28",
+      "views": 1720,
+      "rate_per_hour": 76,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1691,
+        "checked_at": "2026-12-11T07:42:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1720,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with complementary capabilities for different projects and budgets.\n\nHere's where to start ↓\n\n#DreaminaAI\n\nhttps://t.co/LeDSqkl3ek",
+      "text_zh": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with complementary capabilities for different projects and budgets.\n\nHere's where to start ↓\n\n#DreaminaAI\n\nhttps://t.co/LeDSqkl3ek",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 12,
+    "new_hits": 0,
+    "snapshots_before": 12,
+    "snapshots_after": 12,
+    "pushed_before": 406,
+    "pushed_after": 406,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T00:05:57.125Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 4,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
