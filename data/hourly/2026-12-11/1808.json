@@ -1,0 +1,206 @@
+{
+  "run_at": "2026-12-11T18:08:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1808",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131310811645977070",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131310811645977070",
+      "created_at": "2026-12-11T08:51:09.000Z",
+      "created_at_bj": "2026-12-11 16:51",
+      "views": 45298,
+      "rate_per_hour": 42989,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21712,
+        "checked_at": "2026-12-11T17:35:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 687,
+        "impression_count": 45298,
+        "like_count": 624,
+        "quote_count": 15,
+        "reply_count": 108,
+        "retweet_count": 16
+      },
+      "already_pushed": true,
+      "text": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/NJ3yhKPgHY with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my https://t.co/Tcj13p5BY3 https://t.co/zXpvyO0h81",
+      "text_zh": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/NJ3yhKPgHY with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my https://t.co/Tcj13p5BY3 https://t.co/zXpvyO0h81",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131267530110984579",
+          "user": "",
+          "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+          "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz"
+        }
+      ]
+    },
+    {
+      "id": "2131300199369003091",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131300199369003091",
+      "created_at": "2026-12-11T08:08:59.000Z",
+      "created_at_bj": "2026-12-11 16:08",
+      "views": 15571,
+      "rate_per_hour": 3864,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13451,
+        "checked_at": "2026-12-11T17:35:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 15571,
+        "like_count": 168,
+        "quote_count": 5,
+        "reply_count": 50,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Yes great point actually\n\nIt's disputable if the US stays pro-open weight models because there's so much pressure against them from entrenched interests (the Democrats, effective altruists, AI labs etc)\n\nIt's only thanks to Trump they got Jensen back for example, who was pushing https://t.co/UUbkNlzge0",
+      "text_zh": "Yes great point actually\n\nIt's disputable if the US stays pro-open weight models because there's so much pressure against them from entrenched interests (the Democrats, effective altruists, AI labs etc)\n\nIt's only thanks to Trump they got Jensen back for example, who was pushing https://t.co/UUbkNlzge0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131294130487603487",
+          "user": "",
+          "text": "Well, this presents an unforeseen opportunity for Europe.\nWhile being completely left out of the frontier labs race, it could embrace open weight AI becoming a paladin open innovation, regaining  a status of tech hub once those models become self improving\n\n@levelsio thoughts? https://t.co/bAmlIOTtzl",
+          "text_zh": "Well, this presents an unforeseen opportunity for Europe.\nWhile being completely left out of the frontier labs race, it could embrace open weight AI becoming a paladin open innovation, regaining  a status of tech hub once those models become self improving\n\n@levelsio thoughts? https://t.co/bAmlIOTtzl"
+        }
+      ]
+    },
+    {
+      "id": "2131267530110984579",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131267530110984579",
+      "created_at": "2026-12-11T05:59:10.000Z",
+      "created_at_bj": "2026-12-11 13:59",
+      "views": 66853,
+      "rate_per_hour": 45805,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41722,
+        "checked_at": "2026-12-11T17:35:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 66853,
+        "like_count": 146,
+        "quote_count": 11,
+        "reply_count": 103,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 34437,
+      "rate_per_hour": 1509,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33609,
+        "checked_at": "2026-12-11T17:35:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 33,
+        "impression_count": 34437,
+        "like_count": 144,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 2220,
+      "rate_per_hour": 86,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2173,
+        "checked_at": "2026-12-11T17:35:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 2220,
+        "like_count": 23,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 410,
+    "pushed_after": 410,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T10:08:19.876Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
