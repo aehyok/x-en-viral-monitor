@@ -1,0 +1,598 @@
+{
+  "run_at": "2026-12-12T07:40:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0740",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131471380210450634",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131471380210450634",
+      "created_at": "2026-12-11T19:29:12.000Z",
+      "created_at_bj": "2026-12-12 03:29",
+      "views": 17044,
+      "rate_per_hour": 1068,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16541,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 17044,
+        "like_count": 137,
+        "quote_count": 2,
+        "reply_count": 42,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "&gt; when the environment changes this drastically, it makes sense that totally different species will end up thriving\n\nThis is exactly what will happen with software, you'll need a completely different skillset to thrive in a post-AGI era https://t.co/AGNFESKXwB",
+      "text_zh": "> 当环境发生如此剧烈的变化时，最终繁荣起来的会是完全不同的物种，这很合理\n\n软件也会正是如此：在后 AGI 时代要想立足，你需要一套完全不同的技能 https://t.co/AGNFESKXwB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131160532132794506",
+          "user": "Lay_Bacc",
+          "text": "@signulll when the environment changes this drastically, it makes sense that totally different species will end up thriving\n\nthere are opportunities from below. but it'll be challenging too",
+          "text_zh": "@signulll 当环境发生如此剧烈的变化时，最终繁荣起来的会是完全不同的物种，这很合理\n\n来自底层的机会是有的，但也会很有挑战"
+        }
+      ]
+    },
+    {
+      "id": "2131468312416796897",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131468312416796897",
+      "created_at": "2026-12-11T19:17:01.000Z",
+      "created_at_bj": "2026-12-12 03:17",
+      "views": 53263,
+      "rate_per_hour": 6074,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50401,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 59,
+        "impression_count": 53263,
+        "like_count": 288,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Founder of https://t.co/DrcipjdA4W!\n\nMy 7 year gym journey is complete 🥹 😭 💪 https://t.co/VRslLHfzoR",
+      "text_zh": "https://t.co/DrcipjdA4W 的创始人！\n\n我为期 7 年的健身旅程完成了 🥹 😭 💪 https://t.co/VRslLHfzoR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131463240148554221",
+          "user": "VR",
+          "text": "@levelsio Stud!",
+          "text_zh": "@levelsio 猛男！"
+        }
+      ]
+    },
+    {
+      "id": "2131466592458588554",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131466592458588554",
+      "created_at": "2026-12-11T19:10:11.000Z",
+      "created_at_bj": "2026-12-12 03:10",
+      "views": 16468,
+      "rate_per_hour": 1210,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15898,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 16468,
+        "like_count": 182,
+        "quote_count": 5,
+        "reply_count": 40,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "New post template to get 1 million views https://t.co/yJ2c44596Q",
+      "text_zh": "能拿到 100 万浏览的新发帖模板 https://t.co/yJ2c44596Q",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131416149757702236",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131416149757702236",
+      "created_at": "2026-12-11T15:49:44.000Z",
+      "created_at_bj": "2026-12-11 23:49",
+      "views": 152176,
+      "rate_per_hour": 7655,
+      "basis": "snapshot",
+      "prev": {
+        "views": 148569,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 257,
+        "impression_count": 152176,
+        "like_count": 779,
+        "quote_count": 16,
+        "reply_count": 187,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Here is my current status after going from 50kg skinny a decade ago (left pic)\n\nTo 80kg this year @ 40 years old\n\nBut I've been cutting the last few months with 500 cal deficit to get to lower fat %, so now I'm 70kg (right pic)\n\nI am pretty happy!\n\nClaude says:\n- need more shoulders\n- need more arms \n- legs defined but slim\n- midsection little bit too soft in lower abs\n\nSo I will try work on that next\n\nI did realize that I've been doing mostly functional strength (barbell squats, deadlifts, bench) for years, and that gives you a strong body, but it doesn't necessarily look aesthetically big\n\nMy personal trainer said you kinda need to choose what you want: look big or be strong, because they're very different things, I wanna be both though? :D\n\nIf you want to look big, you need a bit more hypertrophy and different exercises so I've been doing that more\n\n(Also I think my t-shirt supplier @sonofatailor got rekt, their new t-shirts make everyone look skinny and shapeless with oddly long sleeves removing any definition, I need to find a new custom t-shirt maker)",
+      "text_zh": "这是我目前的状态：十年前我还是 50 公斤的瘦子（左图）\n\n到今年 40 岁时涨到了 80 公斤\n\n不过最近几个月我一直在按每天 500 大卡的热量缺口减脂，想把体脂率降下来，所以现在是 70 公斤（右图）\n\n我挺满意的！\n\nClaude 说：\n- 肩膀还要再练\n- 手臂还要再练\n- 腿部线条清晰，但偏细\n- 下腹部还有点软\n\n所以接下来我会针对这些去练\n\n我也意识到，多年来我主要做的是功能性力量训练（杠铃深蹲、硬拉、卧推），这能让身体变强壮，但不一定会让外形显得很壮\n\n我的私人教练说，你差不多得选定自己想要什么：看起来壮，或者真的有力量，因为这是两件很不一样的事。可我想两个都要？ :D\n\n如果想看起来壮，就需要更多肌肥大训练和不同的动作，所以我最近更多地在练这些\n\n（另外我觉得我的 T 恤供应商 @sonofatailor 完了，他们的新 T 恤让每个人看起来都又瘦又没型，袖子还长得奇怪，把线条全遮掉了。我得找一家新的定制 T 恤商家）",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131263816239555039",
+          "user": "wojwealth",
+          "text": "@rayjbjang @levelsio Why is @levelsio still so small if he lifts all the time? Should eat more brother",
+          "text_zh": "@rayjbjang @levelsio 为什么 @levelsio 一直举铁，身材还是这么小？兄弟，该多吃点"
+        }
+      ]
+    },
+    {
+      "id": "2131404401730601040",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131404401730601040",
+      "created_at": "2026-12-11T15:03:03.000Z",
+      "created_at_bj": "2026-12-11 23:03",
+      "views": 181867,
+      "rate_per_hour": 6392,
+      "basis": "snapshot",
+      "prev": {
+        "views": 178855,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 238,
+        "impression_count": 181867,
+        "like_count": 4355,
+        "quote_count": 18,
+        "reply_count": 192,
+        "retweet_count": 131
+      },
+      "already_pushed": true,
+      "text": "452 million Europeans spending hours every week separating trash and trying to reduce plastics\n\n4.8 billion Asians packaging cucumber slices like this\n\n😄 https://t.co/NKCRqgwdnr",
+      "text_zh": "4.52 亿欧洲人每周花好几个小时分类垃圾，还努力减少塑料使用\n\n48 亿亚洲人却像这样包装黄瓜片\n\n😄 https://t.co/NKCRqgwdnr",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131375307081093519",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131375307081093519",
+      "created_at": "2026-12-11T13:07:26.000Z",
+      "created_at_bj": "2026-12-11 21:07",
+      "views": 92135,
+      "rate_per_hour": 3933,
+      "basis": "snapshot",
+      "prev": {
+        "views": 90282,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1864,
+        "impression_count": 92135,
+        "like_count": 1607,
+        "quote_count": 40,
+        "reply_count": 81,
+        "retweet_count": 126
+      },
+      "already_pushed": true,
+      "text": "We are in the Attention Age\n\nBy @nick_alexander \n\nhttps://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
+      "text_zh": "我们正处在注意力时代\n\n作者 @nick_alexander\n\nhttps://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131366997003014478",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131366997003014478",
+      "created_at": "2026-12-11T12:34:25.000Z",
+      "created_at_bj": "2026-12-11 20:34",
+      "views": 27104,
+      "rate_per_hour": 446,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26894,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 27104,
+        "like_count": 164,
+        "quote_count": 2,
+        "reply_count": 47,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "The main negative of Bangkok became visible within 7 days of being back here 😭 😷 https://t.co/TT161GnuPI",
+      "text_zh": "回到这里才 7 天，曼谷最大的缺点就暴露出来了 😭 😷 https://t.co/TT161GnuPI",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131181176488624238",
+          "user": "RichardBarrow",
+          "text": "🔴😷 Air pollution is high across Greater Bangkok this morning. The AQI is presently 160. At our school, the red pollution flag is now flying in the playground. We’ve cancelled morning assembly and all outdoor activities.\n\nWe’ve had worse days than this in previous years, sometimes much earlier in the season. I’d been hoping we’d get through December without having to put up the red flag. Hopefully the air clears soon and the children can get back outside.\n\n👉 Air Quality Station at our school in Samut Prakan: https://t.co/8Fg7DErnQO\n\n#AirPollution #PM25 #Bangkok #SamutPrakan #Thailand",
+          "text_zh": "🔴😷 今天早上大曼谷地区的空气污染很严重。目前 AQI 为 160。在我们学校，操场上已经升起了红色污染旗。我们取消了早会和所有户外活动。\n\n往年我们也遇到过比这更糟的日子，有时还早在这个季节之前。我本来希望今年能撑过 12 月都不用升红旗。希望空气尽快转好，孩子们能重新到户外活动。\n\n👉 我们学校位于北榄府（Samut Prakan）的空气质量监测站： https://t.co/8Fg7DErnQO\n\n#AirPollution #PM25 #Bangkok #SamutPrakan #Thailand"
+        }
+      ]
+    },
+    {
+      "id": "2131353912150245850",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131353912150245850",
+      "created_at": "2026-12-11T11:42:25.000Z",
+      "created_at_bj": "2026-12-11 19:42",
+      "views": 28512,
+      "rate_per_hour": 535,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28260,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 116,
+        "impression_count": 28512,
+        "like_count": 197,
+        "quote_count": 0,
+        "reply_count": 42,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "💯 https://t.co/XGA2SNFWBX",
+      "text_zh": "💯 https://t.co/XGA2SNFWBX",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131050077481287864",
+          "user": "okaythenfuture",
+          "text": "Having an audience is now more important than having an actual business.\n\nWe are witnessing the emergence of an entirely new economic class: creators as distribution enterprises.\n\nAll of these agentic workflows this girl describes below will become exponentially more important as we enter an era of increasingly autonomous AI companies that can build products, manage operations and iterate at unprecedented speeds, but still desperately need access to human attention.\n\nWhen the cost of building a business approaches zero, the scarcity shifts to distribution.\n\nYou could have thousands of autonomous companies competing to sell to the same audience that one individual has spent years cultivating.\n\nThe irony of the AI economy may be that owning distribution becomes considerably more valuable than owning the businesses competing to access it.",
+          "text_zh": "现在，拥有受众比拥有一门真正的生意更重要。\n\n我们正在见证一个全新经济阶层的出现：创作者本身成为分发型企业。\n\n下面这位女孩描述的这些 agentic 工作流，会变得指数级地更重要，因为我们正在进入一个日益自主的 AI 公司时代：它们能以前所未有的速度打造产品、管理运营并持续迭代，但仍然迫切需要获得人类的注意力。\n\n当创办一家公司的成本趋近于零时，稀缺性就会转移到分发上。\n\n你可能会看到成千上万家自主公司，争着向同一个受众销售，而这个受众是某一个人花了多年才培养起来的。\n\nAI 经济的讽刺之处或许在于：拥有分发渠道，会比拥有那些争着接触这些渠道的公司，变得更加有价值。"
+        }
+      ]
+    },
+    {
+      "id": "2131395330486988999",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131395330486988999",
+      "created_at": "2026-12-11T14:27:00.000Z",
+      "created_at_bj": "2026-12-11 22:27",
+      "views": 31685,
+      "rate_per_hour": 2216,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30641,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 40,
+        "impression_count": 31685,
+        "like_count": 245,
+        "quote_count": 2,
+        "reply_count": 72,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "yOu CaNt vIBe CoDE ouR InDusTrY-LeaDinG SaaS https://t.co/yuxBvwsT4p",
+      "text_zh": "你 不 可 能 用 氛 围 编 程 做 出 我 们 行 业 领 先 的 SaaS https://t.co/yuxBvwsT4p",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131355067571945926",
+          "user": "marclou",
+          "text": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents https://t.co/pXnHNsDBd6",
+          "text_zh": "beehiiv：\n\n- 15 个月从 0 做到 $5K MRR\n- 融资 $2.6M\n- 3 人团队\n\nMailCheap：\n\n- 2 个月从 0 做到 $5K MRR\n- 自筹资金\n- 我和我的 agents https://t.co/pXnHNsDBd6"
+        }
+      ]
+    },
+    {
+      "id": "2131376459281543524",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131376459281543524",
+      "created_at": "2026-12-11T13:12:01.000Z",
+      "created_at_bj": "2026-12-11 21:12",
+      "views": 33905,
+      "rate_per_hour": 3041,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32472,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 86,
+        "impression_count": 33905,
+        "like_count": 330,
+        "quote_count": 14,
+        "reply_count": 95,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "The (likely) winner of the $150K Hackathon has made $165K in 4 weeks.\n\n@joshiii999 started as a nobody with 86 followers on X, and has 2,590 followers now.\n\nIt's a great reminder that:\n\n1. To build an audience you need to win first.\n2. You don't need an audience to build a successful business (but it helps, of course)",
+      "text_zh": "这场 $150K 黑客松的（很可能的）获胜者，4 周内已经赚了 $165K。\n\n@joshiii999 起步时只是个无名小卒，在 X 上只有 86 个粉丝，现在已经有 2,590 个粉丝。\n\n这很好地提醒我们：\n\n1. 要建立受众，你得先赢一次。\n2. 做成一门成功的生意并不需要先有受众（当然，有受众会有帮助）",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131355067571945926",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131355067571945926",
+      "created_at": "2026-12-11T11:47:01.000Z",
+      "created_at_bj": "2026-12-11 19:47",
+      "views": 70552,
+      "rate_per_hour": 3478,
+      "basis": "snapshot",
+      "prev": {
+        "views": 68913,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 84,
+        "impression_count": 70552,
+        "like_count": 378,
+        "quote_count": 16,
+        "reply_count": 150,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents https://t.co/pXnHNsDBd6",
+      "text_zh": "beehiiv：\n\n- 15 个月从 0 做到 $5K MRR\n- 融资 $2.6M\n- 3 人团队\n\nMailCheap：\n\n- 2 个月从 0 做到 $5K MRR\n- 自筹资金\n- 我和我的 agents https://t.co/pXnHNsDBd6",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131501087408407006",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131501087408407006",
+      "created_at": "2026-12-11T21:27:15.000Z",
+      "created_at_bj": "2026-12-12 05:27",
+      "views": 41012,
+      "rate_per_hour": 12203,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35262,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 329,
+        "impression_count": 41012,
+        "like_count": 290,
+        "quote_count": 8,
+        "reply_count": 54,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist.\n\nit sketched a soda can, designed the packaging, built a store, wrote this tweet and made 108 ads in 3 languages\n\nat 0:26 it catches a mistake on its own site and fixes it. https://t.co/XBjKqLYDyC https://t.co/4GMoAtDmIl",
+      "text_zh": "我让 GPT 6.3 Astra 构思一个年经常性收入 $10M 的生意，并在一个并不存在的产品上做演示。\n\n它画了一只汽水罐草图，设计了包装，搭了一个商店，写了这条推文，还用 3 种语言做了 108 条广告\n\n在 0:26 它自己发现网站上的一个错误并修好了。 https://t.co/XBjKqLYDyC https://t.co/4GMoAtDmIl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131466959531442389",
+          "user": "OpenAI",
+          "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://t.co/hnpAM1PBeR",
+          "text_zh": "GPT-6.3 Astra 能够端到端地做出以前任何模型都做不到的东西。\n\n包括这段视频。\n\n它在编程、视觉设计和专业工作上树立了新的前沿，而且在协作过程中也是更好的合作者。\n\n今天开始推出，同一套餐下，Plus、Pro 和 Business 的用量是 GPT-6.2 Astra 的 3 倍。\n\nhttps://t.co/hnpAM1PBeR"
+        }
+      ]
+    },
+    {
+      "id": "2131439065803444528",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131439065803444528",
+      "created_at": "2026-12-11T17:20:48.000Z",
+      "created_at_bj": "2026-12-12 01:20",
+      "views": 16726,
+      "rate_per_hour": 840,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16330,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": "2131438967337992606",
+      "metrics": {
+        "bookmark_count": 144,
+        "impression_count": 16726,
+        "like_count": 142,
+        "quote_count": 8,
+        "reply_count": 100,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "Details of $80M run rate mobile app startup that ONLY has 3 employees + a bunch of AI agents\n\nThey spend $1700/day to run the AI agent fleet (GPT/Astra, Neon/Argon, Opus 5.5/Fable): https://t.co/xJCkA8lwcn https://t.co/QfJH10Nfsb",
+      "text_zh": "一家年化收入 $80M 的移动应用创业公司的细节：团队只有 3 名员工 + 一大群 AI agents\n\n他们每天花 $1700 来运行这支 AI agent 舰队（GPT/Astra、Neon/Argon、Opus 5.5/Fable）： https://t.co/xJCkA8lwcn https://t.co/QfJH10Nfsb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130819494444679182",
+          "user": "gregisenberg",
+          "text": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc): https://t.co/AYTTOBPShF",
+          "text_zh": "有一家创业公司在 7 个月内从 $0 做到了 $80M 的年化收入，团队只有 3 个人，外加一堆由 AI agents 组成的部门\n\n这是最疯狂的故事之一！\n\n下面是你也可以拥有类似 AI agent 配置的方法（舰队、记忆、技能、自我改进循环等等）： https://t.co/AYTTOBPShF"
+        }
+      ]
+    },
+    {
+      "id": "2131510053069087090",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131510053069087090",
+      "created_at": "2026-12-11T22:02:52.000Z",
+      "created_at_bj": "2026-12-12 06:02",
+      "views": 35644,
+      "rate_per_hour": 19393,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26506,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 86,
+        "impression_count": 35644,
+        "like_count": 353,
+        "quote_count": 5,
+        "reply_count": 28,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+      "text_zh": "persistent reasoning 比 /goal 好太多了 https://t.co/0QJFL2oLM5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131480908494741941",
+          "user": "badlogicgames",
+          "text": "omg they did it. the mad people at oai managed to add another thinking level AND it's nothing like what we had before. them mad gals and lads and inbetweens over there.\n\nhttps://t.co/7BAOOAYLte",
+          "text_zh": "天哪，他们做到了。oai 那帮疯子居然又加了一档思考等级，而且和我们以前见过的完全不一样。那边那些疯狂的家伙们。\n\nhttps://t.co/7BAOOAYLte"
+        }
+      ]
+    },
+    {
+      "id": "2131492260529266722",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131492260529266722",
+      "created_at": "2026-12-11T20:52:10.000Z",
+      "created_at_bj": "2026-12-12 04:52",
+      "views": 1587,
+      "rate_per_hour": 348,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1423,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 1587,
+        "like_count": 35,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Apple if you're reading this.. just ship it. https://t.co/ruIhrrU7lq https://t.co/K0W5FbjIaJ",
+      "text_zh": "Apple 如果你看到这条……直接发布吧。 https://t.co/ruIhrrU7lq https://t.co/K0W5FbjIaJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131049777466843541",
+          "user": "egeberkina",
+          "text": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}",
+          "text_zh": "用 Nano Banana 3 把你的 logo 重新做成液态铬材质\n\n提示词 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}"
+        }
+      ]
+    },
+    {
+      "id": "2131423357283205214",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131423357283205214",
+      "created_at": "2026-12-11T16:18:22.000Z",
+      "created_at_bj": "2026-12-12 00:18",
+      "views": 3303,
+      "rate_per_hour": 503,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3066,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 3303,
+        "like_count": 109,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "Somewhere in Argentina https://t.co/7OG7XlJg1W https://t.co/zTsyF3mGDD",
+      "text_zh": "阿根廷某处 https://t.co/7OG7XlJg1W https://t.co/zTsyF3mGDD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131372537414103549",
+          "user": "egeberkina",
+          "text": "Touch grass, they said https://t.co/D0bNUwS3XP",
+          "text_zh": "他们说，去接触一下草地吧 https://t.co/D0bNUwS3XP"
+        }
+      ]
+    },
+    {
+      "id": "2131372537414103549",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131372537414103549",
+      "created_at": "2026-12-11T12:56:26.000Z",
+      "created_at_bj": "2026-12-11 20:56",
+      "views": 12049,
+      "rate_per_hour": 743,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11699,
+        "checked_at": "2026-12-12T07:12:33+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 85,
+        "impression_count": 12049,
+        "like_count": 265,
+        "quote_count": 3,
+        "reply_count": 3,
+        "retweet_count": 16
+      },
+      "already_pushed": false,
+      "text": "Touch grass, they said https://t.co/D0bNUwS3XP",
+      "text_zh": "他们说，去接触一下草地吧 https://t.co/D0bNUwS3XP",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 17,
+    "new_hits": 0,
+    "snapshots_before": 18,
+    "snapshots_after": 17,
+    "pushed_before": 423,
+    "pushed_after": 423,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T23:41:05.354Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 8,
+      "marclou": 3,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
