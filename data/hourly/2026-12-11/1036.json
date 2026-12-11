@@ -1,0 +1,346 @@
+{
+  "run_at": "2026-12-11T10:36:52+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1036",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131091147082915923",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131091147082915923",
+      "created_at": "2026-12-10T18:18:17.000Z",
+      "created_at_bj": "2026-12-11 02:18",
+      "views": 77313,
+      "rate_per_hour": 4341,
+      "basis": "snapshot",
+      "prev": {
+        "views": 75595,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 328,
+        "impression_count": 77313,
+        "like_count": 1549,
+        "quote_count": 2,
+        "reply_count": 111,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "text_zh": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131077945620086944",
+          "user": "",
+          "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini Transcribe 1 handles up to 8 hours of audio with word-level timestamps and both models allow developers to provide up to 1,000 custom terms to handle niche terminology and complex jargon.",
+          "text_zh": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini Transcribe 1 handles up to 8 hours of audio with word-level timestamps and both models allow developers to provide up to 1,000 custom terms to handle niche terminology and complex jargon."
+        }
+      ]
+    },
+    {
+      "id": "2131056881653387642",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131056881653387642",
+      "created_at": "2026-12-10T16:02:08.000Z",
+      "created_at_bj": "2026-12-11 00:02",
+      "views": 104935,
+      "rate_per_hour": 3868,
+      "basis": "snapshot",
+      "prev": {
+        "views": 103404,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 358,
+        "impression_count": 104935,
+        "like_count": 898,
+        "quote_count": 15,
+        "reply_count": 164,
+        "retweet_count": 21
+      },
+      "already_pushed": true,
+      "text": "In late 2022, I asked ChatGPT 3.5 what I should do with AGI coming up\n\nIt told me programming would very soon be fully automated, as would the building part of indie hacking and that I should focus on distribution instead, building a bigger audience, essentially getting famous\n\nI didn't do much different after that, but I did lean a bit more into posting on here, seeing how important it would be to have a big audience with AGI coming up\n\nThe last few months ChatGPT's predictions seems to have really become true, we've entered the singularity and software has been fully solved by AI\n\nNow everyone's jumping to hacking distribution which luckily I have a bit now because I worked hard on it the last 4 yers\n\nSo thank you ChatGPT 3.5 for telling me this in 2022!",
+      "text_zh": "In late 2022, I asked ChatGPT 3.5 what I should do with AGI coming up\n\nIt told me programming would very soon be fully automated, as would the building part of indie hacking and that I should focus on distribution instead, building a bigger audience, essentially getting famous\n\nI didn't do much different after that, but I did lean a bit more into posting on here, seeing how important it would be to have a big audience with AGI coming up\n\nThe last few months ChatGPT's predictions seems to have really become true, we've entered the singularity and software has been fully solved by AI\n\nNow everyone's jumping to hacking distribution which luckily I have a bit now because I worked hard on it the last 4 yers\n\nSo thank you ChatGPT 3.5 for telling me this in 2022!",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131046128653390260",
+          "user": "levelsio",
+          "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️",
+          "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️"
+        }
+      ]
+    },
+    {
+      "id": "2131048571365712022",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131048571365712022",
+      "created_at": "2026-12-10T15:29:07.000Z",
+      "created_at_bj": "2026-12-10 23:29",
+      "views": 118242,
+      "rate_per_hour": 3375,
+      "basis": "snapshot",
+      "prev": {
+        "views": 116906,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1169,
+        "impression_count": 118242,
+        "like_count": 2009,
+        "quote_count": 64,
+        "reply_count": 250,
+        "retweet_count": 68
+      },
+      "already_pushed": true,
+      "text": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest you get a dedicated curve of people who really like you and a similar amount who really dislike you. The people who like you will follow you, and the people who dislike you will talk about you\n\nThat's highly preferably to the normal distribution you get if you withhold your real opinion and post milquetoast bland things\n\nThe normal distribution sucks because it means indifference: you have people who don't like you but also don't dislike you, essentially they just don't care about you at all, it's the \"meh curve\" and those are also not going to follow you, why would they?\n\nSo yes TL;DR post on here what you'd say to your friends at 3am in radical honesty",
+      "text_zh": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest you get a dedicated curve of people who really like you and a similar amount who really dislike you. The people who like you will follow you, and the people who dislike you will talk about you\n\nThat's highly preferably to the normal distribution you get if you withhold your real opinion and post milquetoast bland things\n\nThe normal distribution sucks because it means indifference: you have people who don't like you but also don't dislike you, essentially they just don't care about you at all, it's the \"meh curve\" and those are also not going to follow you, why would they?\n\nSo yes TL;DR post on here what you'd say to your friends at 3am in radical honesty",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131046859292701009",
+          "user": "",
+          "text": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do",
+          "text_zh": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do"
+        }
+      ]
+    },
+    {
+      "id": "2131046128653390260",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131046128653390260",
+      "created_at": "2026-12-10T15:19:24.000Z",
+      "created_at_bj": "2026-12-10 23:19",
+      "views": 258126,
+      "rate_per_hour": 8120,
+      "basis": "snapshot",
+      "prev": {
+        "views": 254912,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 339,
+        "impression_count": 258126,
+        "like_count": 3484,
+        "quote_count": 61,
+        "reply_count": 625,
+        "retweet_count": 53
+      },
+      "already_pushed": true,
+      "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️",
+      "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started showing up on Hacker News and then around June 2013 I opened up a Twitter account to just post my blogs on here with a link\n\nWhen @X removed the character limit on tweets I started writing more long form posts on here too\n\nOne time in Bali in 2017 I remember an American marketing girl saw my X and said \"oh my gawdddd what's your social media strategyyyyyy\" and I almost blue screened of death like \"I just write what's on my mind? What else would you do?\"\n\nI've always just written what's on my mind and as you can see there's a lot of different things on my mind. And I've always tried to write without any filter, being as radically honest as possible. Of course the issue there is, if I'm one of the few doing that, it looks like I have crazy opinions or that I'm engagement baiting. And the more followers you have the more chance there is that some % of them will really don't like what you said\n\nBut I really believe most things that I write on here\n\nAnd that's why you see people who get famous get bland milquetoast opinions very fast. It's an easier life for me them to post whatever is acceptable and go with the trending opinion. If you don't you're going to have haters for sure, and in their cases often they don't get gigs like movies anymore if they don't!\n\nBut I prefer just being me and writing what I want write about and being as radically honest as possible, as I was with 1,000 followers, but that takes a thick elephant skin which luckily I got after so many years on here\n\nAnd that's actually a skill I got in real life from X too, it's pretty hard to offend me or wind me up, I've heard every insult already on a daily basis, yes I got eyes on the side of my head and look like a hammerhead shark I know 😂\n\nTwitter, now @X, has obviously been life changing for me. I've met most of my current friends through here, and via those friends I met my beautiful girlfriend @theannalux who got me this amazing cake as a surprise 😍\n\nActually she got this cake last week in Dubai when the AI spammers started buying fake followers on my account so suddenly it started growing from 995K to 999K and she scrambled to get a cake 😂 but X quickly suspended those fake followers, so we had the cake a bit early 😂\n\nEssentially all my startups some way or another got their start on @X too. My first successful project Nomad List (now Nomads) got its start on here as a spreadsheet with 3 retweets in 2014 (which was viral for my standards then) and then @emieljanson hunted it on @ProductHunt (which was also highly tied into Twitter then) which got me my start, and most first users of my startups came from here\n\nI've always liked to share every part of my startups from building them to launching them and growing and also seeing them shrink (it's the natural cycle!), and also the results, using the money I made to invest but of course also spend on nice hotels or buying a house, or being depressed and anxious in 2016 because I was skinny and didn't work out to going from 50kg/110lbs to 80kg/175lbs by eating better and lifting weights\n\nThis is really like a personal diary for me that somehow ends up being able to be read by the entire world who can then criticize it or learn from it or get inspired by it, it gives me feedback and helps other people by looking into my brain\n\nI've never been an Instagram guy, it felt like fake impressing people, it's not radically honest, which is why I like X so much!\n\nAll I can say is please just post what you really think as honest as possible, because people are most interesting if they open up about the good and the bad in their lifes\n\nIn a world full of fake, people are dying for for some reality!\n\nThanks everyone! ❤️",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131064397376508222",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131064397376508222",
+      "created_at": "2026-12-10T16:32:00.000Z",
+      "created_at_bj": "2026-12-11 00:32",
+      "views": 16815,
+      "rate_per_hour": 407,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16654,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 37,
+        "impression_count": 16815,
+        "like_count": 254,
+        "quote_count": 1,
+        "reply_count": 71,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "text_zh": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131058849079545907",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131058849079545907",
+      "created_at": "2026-12-10T16:09:57.000Z",
+      "created_at_bj": "2026-12-11 00:09",
+      "views": 20781,
+      "rate_per_hour": 622,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20535,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 20781,
+        "like_count": 123,
+        "quote_count": 0,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, and it has a safe amount of heavy metals 🤗\n\nOf course I didn’t manually email them, I asked my agent to come back with either a safe lab report or an alternative cocoa brand.\n\nIf you’re in Cyprus, the brand is called Agia Skepi and they have a good amount of organic products",
+      "text_zh": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, and it has a safe amount of heavy metals 🤗\n\nOf course I didn’t manually email them, I asked my agent to come back with either a safe lab report or an alternative cocoa brand.\n\nIf you’re in Cyprus, the brand is called Agia Skepi and they have a good amount of organic products",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131082761897119926",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131082761897119926",
+      "created_at": "2026-12-10T17:44:58.000Z",
+      "created_at_bj": "2026-12-11 01:44",
+      "views": 47456,
+      "rate_per_hour": 2683,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46394,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": "2131082686697722232",
+      "metrics": {
+        "bookmark_count": 1309,
+        "impression_count": 47456,
+        "like_count": 677,
+        "quote_count": 10,
+        "reply_count": 138,
+        "retweet_count": 38
+      },
+      "already_pushed": false,
+      "text": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "text_zh": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 1065,
+      "rate_per_hour": 56,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1043,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1065,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1385,
+      "rate_per_hour": 76,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1355,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1385,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the https://t.co/EvW0h2ixHL",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the https://t.co/EvW0h2ixHL",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131049777466843541",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131049777466843541",
+      "created_at": "2026-12-10T15:33:54.000Z",
+      "created_at_bj": "2026-12-10 23:33",
+      "views": 3302,
+      "rate_per_hour": 33,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3289,
+        "checked_at": "2026-12-11T10:13:08+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 44,
+        "impression_count": 3302,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\", https://t.co/np5IOEXBRS",
+      "text_zh": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\", https://t.co/np5IOEXBRS",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 10,
+    "new_hits": 0,
+    "snapshots_before": 11,
+    "snapshots_after": 10,
+    "pushed_before": 406,
+    "pushed_after": 406,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T02:36:58.068Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
