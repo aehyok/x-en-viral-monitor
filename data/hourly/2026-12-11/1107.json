@@ -1,0 +1,411 @@
+{
+  "run_at": "2026-12-11T11:07:14+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1107",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131091147082915923",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131091147082915923",
+      "created_at": "2026-12-10T18:18:17.000Z",
+      "created_at_bj": "2026-12-11 02:18",
+      "views": 79191,
+      "rate_per_hour": 3710,
+      "basis": "snapshot",
+      "prev": {
+        "views": 77313,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 338,
+        "impression_count": 79191,
+        "like_count": 1602,
+        "quote_count": 2,
+        "reply_count": 114,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "text_zh": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131077945620086944",
+          "user": "",
+          "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF",
+          "text_zh": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF"
+        }
+      ]
+    },
+    {
+      "id": "2131056881653387642",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131056881653387642",
+      "created_at": "2026-12-10T16:02:08.000Z",
+      "created_at_bj": "2026-12-11 00:02",
+      "views": 106734,
+      "rate_per_hour": 3554,
+      "basis": "snapshot",
+      "prev": {
+        "views": 104935,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 366,
+        "impression_count": 106734,
+        "like_count": 912,
+        "quote_count": 16,
+        "reply_count": 165,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "In late 2022, I asked ChatGPT 3.5 what I should do with AGI coming up\n\nIt told me programming would very soon be fully automated, as would the building part of indie hacking and that I should focus on distribution instead, building a bigger audience, essentially getting famous\n\nI https://t.co/webpNwVEcM https://t.co/tfvpEbd1nV",
+      "text_zh": "In late 2022, I asked ChatGPT 3.5 what I should do with AGI coming up\n\nIt told me programming would very soon be fully automated, as would the building part of indie hacking and that I should focus on distribution instead, building a bigger audience, essentially getting famous\n\nI https://t.co/webpNwVEcM https://t.co/tfvpEbd1nV",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131046128653390260",
+          "user": "levelsio",
+          "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+          "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g"
+        }
+      ]
+    },
+    {
+      "id": "2131048571365712022",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131048571365712022",
+      "created_at": "2026-12-10T15:29:07.000Z",
+      "created_at_bj": "2026-12-10 23:29",
+      "views": 120008,
+      "rate_per_hour": 3488,
+      "basis": "snapshot",
+      "prev": {
+        "views": 118242,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1180,
+        "impression_count": 120008,
+        "like_count": 2031,
+        "quote_count": 64,
+        "reply_count": 251,
+        "retweet_count": 68
+      },
+      "already_pushed": true,
+      "text": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest https://t.co/RhLOQ7IPTs https://t.co/pVfGCJRkxr",
+      "text_zh": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner\n\nThe reason is this distribution\n\nIf you're honest https://t.co/RhLOQ7IPTs https://t.co/pVfGCJRkxr",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131046859292701009",
+          "user": "",
+          "text": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do",
+          "text_zh": "@levelsio Congrats, man. You're a true inspiration for me\n\nAny word of advice? I've been stagnating lately and don't really know what to do"
+        }
+      ]
+    },
+    {
+      "id": "2131046128653390260",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131046128653390260",
+      "created_at": "2026-12-10T15:19:24.000Z",
+      "created_at_bj": "2026-12-10 23:19",
+      "views": 261960,
+      "rate_per_hour": 7573,
+      "basis": "snapshot",
+      "prev": {
+        "views": 258126,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 345,
+        "impression_count": 261960,
+        "like_count": 3525,
+        "quote_count": 62,
+        "reply_count": 630,
+        "retweet_count": 53
+      },
+      "already_pushed": true,
+      "text": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+      "text_zh": "🍰 1 million followers 🥹\n\nIt took me 13 years and posting 184,494 tweets!!\n\nIt was never my intention to get so many followers on here 🫪\n\nI originally started writing online to keep my mom updated on my travels in Asia, and I'd write some tech posts in between, those started https://t.co/7Ebf5P0T0g",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131064397376508222",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131064397376508222",
+      "created_at": "2026-12-10T16:32:00.000Z",
+      "created_at_bj": "2026-12-11 00:32",
+      "views": 16999,
+      "rate_per_hour": 363,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16815,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 38,
+        "impression_count": 16999,
+        "like_count": 255,
+        "quote_count": 1,
+        "reply_count": 71,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "text_zh": "3 levels of entrepreneurship:\n\n1. Shipping fast \n2. Shipping fast + making money \n3. Shipping fast + making money + winning disputes https://t.co/gp2xaoJ6IX",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131058849079545907",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131058849079545907",
+      "created_at": "2026-12-10T16:09:57.000Z",
+      "created_at_bj": "2026-12-11 00:09",
+      "views": 21137,
+      "rate_per_hour": 703,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20781,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 21137,
+        "like_count": 126,
+        "quote_count": 0,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, https://t.co/GYvsmVDNFJ",
+      "text_zh": "I eat 10g of raw cocoa powder daily because it’s delicious and great for longevity (contains flavanols)\n\nBut it could also contain lots of heavy metals which is real bad for health, so I emailed the supplier and… they replied! \n\nThey send me a full lab test report for the batch, https://t.co/GYvsmVDNFJ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131082761897119926",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131082761897119926",
+      "created_at": "2026-12-10T17:44:58.000Z",
+      "created_at_bj": "2026-12-11 01:44",
+      "views": 48825,
+      "rate_per_hour": 2704,
+      "basis": "snapshot",
+      "prev": {
+        "views": 47456,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": "2131082686697722232",
+      "metrics": {
+        "bookmark_count": 1362,
+        "impression_count": 48825,
+        "like_count": 696,
+        "quote_count": 10,
+        "reply_count": 139,
+        "retweet_count": 40
+      },
+      "already_pushed": false,
+      "text": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "text_zh": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 6007,
+      "rate_per_hour": 25789,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 6007,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 1108,
+      "rate_per_hour": 85,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1065,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1108,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1419,
+      "rate_per_hour": 67,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1385,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1419,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the https://t.co/EvW0h2ixHL",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the https://t.co/EvW0h2ixHL",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131049777466843541",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131049777466843541",
+      "created_at": "2026-12-10T15:33:54.000Z",
+      "created_at_bj": "2026-12-10 23:33",
+      "views": 3327,
+      "rate_per_hour": 49,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3302,
+        "checked_at": "2026-12-11T10:36:52+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 44,
+        "impression_count": 3327,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\", https://t.co/np5IOEXBRS",
+      "text_zh": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\", https://t.co/np5IOEXBRS",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 6007,
+      "rate_per_hour": 25789,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 6007,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 11,
+    "new_hits": 1,
+    "snapshots_before": 10,
+    "snapshots_after": 11,
+    "pushed_before": 406,
+    "pushed_after": 407,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T03:07:21.304Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
