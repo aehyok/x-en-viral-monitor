@@ -1,0 +1,203 @@
+{
+  "run_at": "2026-12-11T18:40:38+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1840",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131310811645977070",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131310811645977070",
+      "created_at": "2026-12-11T08:51:09.000Z",
+      "created_at_bj": "2026-12-11 16:51",
+      "views": 69707,
+      "rate_per_hour": 45092,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45298,
+        "checked_at": "2026-12-11T18:08:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1029,
+        "impression_count": 69707,
+        "like_count": 937,
+        "quote_count": 23,
+        "reply_count": 142,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/r1jMt3Vg3x with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my WHOOP strap, then I asked Claude to make a robot that auto POSTs it to my situation monitor app on my VPS which also tracks my revenue, uptime and lots of other stuff\n\nMaybe I'm not the audience for it but paying $29/mo for a fitness band when competitors like Apple Watch, Garmin, Polar and Amazfit have no subscription at all feels steep, then the endless buggy and tedious iOS interface started getting on my nerves\n\nIf their API would then be open and great but it also isn't\n\nI also think they made a big mistake not partnering with influencers like @marclou. Instead they went for super big athletes like Cristiano Ronaldo and other big traditional celebrities which is nice but they feel much further away from real people I think",
+      "text_zh": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/r1jMt3Vg3x with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my WHOOP strap, then I asked Claude to make a robot that auto POSTs it to my situation monitor app on my VPS which also tracks my revenue, uptime and lots of other stuff\n\nMaybe I'm not the audience for it but paying $29/mo for a fitness band when competitors like Apple Watch, Garmin, Polar and Amazfit have no subscription at all feels steep, then the endless buggy and tedious iOS interface started getting on my nerves\n\nIf their API would then be open and great but it also isn't\n\nI also think they made a big mistake not partnering with influencers like @marclou. Instead they went for super big athletes like Cristiano Ronaldo and other big traditional celebrities which is nice but they feel much further away from real people I think",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131267530110984579",
+          "user": "",
+          "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+          "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz"
+        }
+      ]
+    },
+    {
+      "id": "2131300199369003091",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131300199369003091",
+      "created_at": "2026-12-11T08:08:59.000Z",
+      "created_at_bj": "2026-12-11 16:08",
+      "views": 17387,
+      "rate_per_hour": 3355,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15571,
+        "checked_at": "2026-12-11T18:08:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 17387,
+        "like_count": 185,
+        "quote_count": 5,
+        "reply_count": 52,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Yes great point actually\n\nIt's disputable if the US stays pro-open weight models because there's so much pressure against them from entrenched interests (the Democrats, effective altruists, AI labs etc)\n\nIt's only thanks to Trump they got Jensen back for example, who was pushing for open weight models, and which @amasad seems to have helped with\n\nIn 2 years are the next presidential elections and if the Democrats win, it's over for open weight models in US\n\nEurope could position itself as the place for freedom keeping open weight models legal and building the infrastructure for them (GPUs that host those models)",
+      "text_zh": "Yes great point actually\n\nIt's disputable if the US stays pro-open weight models because there's so much pressure against them from entrenched interests (the Democrats, effective altruists, AI labs etc)\n\nIt's only thanks to Trump they got Jensen back for example, who was pushing for open weight models, and which @amasad seems to have helped with\n\nIn 2 years are the next presidential elections and if the Democrats win, it's over for open weight models in US\n\nEurope could position itself as the place for freedom keeping open weight models legal and building the infrastructure for them (GPUs that host those models)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131294130487603487",
+          "user": "",
+          "text": "Well, this presents an unforeseen opportunity for Europe.\nWhile being completely left out of the frontier labs race, it could embrace open weight AI becoming a paladin open innovation, regaining  a status of tech hub once those models become self improving\n\n@levelsio thoughts? https://t.co/bAmlIOTtzl",
+          "text_zh": "Well, this presents an unforeseen opportunity for Europe.\nWhile being completely left out of the frontier labs race, it could embrace open weight AI becoming a paladin open innovation, regaining  a status of tech hub once those models become self improving\n\n@levelsio thoughts? https://t.co/bAmlIOTtzl"
+        }
+      ]
+    },
+    {
+      "id": "2131267530110984579",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131267530110984579",
+      "created_at": "2026-12-11T05:59:10.000Z",
+      "created_at_bj": "2026-12-11 13:59",
+      "views": 92582,
+      "rate_per_hour": 47530,
+      "basis": "snapshot",
+      "prev": {
+        "views": 66853,
+        "checked_at": "2026-12-11T18:08:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 92582,
+        "like_count": 160,
+        "quote_count": 12,
+        "reply_count": 111,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 35317,
+      "rate_per_hour": 1626,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34437,
+        "checked_at": "2026-12-11T18:08:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 33,
+        "impression_count": 35317,
+        "like_count": 145,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131336382652256618",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131336382652256618",
+      "created_at": "2026-12-11T10:32:46.000Z",
+      "created_at_bj": "2026-12-11 18:32",
+      "views": 307,
+      "rate_per_hour": 2338,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 307,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "In blue https://t.co/UCC34to12b",
+      "text_zh": "In blue https://t.co/UCC34to12b",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 410,
+    "pushed_after": 410,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T10:40:47.718Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
