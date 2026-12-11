@@ -1,0 +1,199 @@
+{
+  "run_at": "2026-12-11T13:13:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1313",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131091147082915923",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131091147082915923",
+      "created_at": "2026-12-10T18:18:17.000Z",
+      "created_at_bj": "2026-12-11 02:18",
+      "views": 88077,
+      "rate_per_hour": 4122,
+      "basis": "snapshot",
+      "prev": {
+        "views": 85461,
+        "checked_at": "2026-12-11T12:35:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 385,
+        "impression_count": 88077,
+        "like_count": 1800,
+        "quote_count": 2,
+        "reply_count": 124,
+        "retweet_count": 28
+      },
+      "already_pushed": true,
+      "text": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "text_zh": "Google keeps coming out with great new models that mog existing startups out of existence\n\nI'm a happy investor and all I want is buy more Google stock because I think none of this is priced in yet because normie investors can't see this is happening https://t.co/dccjslAILv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131077945620086944",
+          "user": "",
+          "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF",
+          "text_zh": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini https://t.co/oEo6WXkOqF"
+        }
+      ]
+    },
+    {
+      "id": "2131082761897119926",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131082761897119926",
+      "created_at": "2026-12-10T17:44:58.000Z",
+      "created_at_bj": "2026-12-11 01:44",
+      "views": 54530,
+      "rate_per_hour": 1888,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53332,
+        "checked_at": "2026-12-11T12:35:45+08:00"
+      },
+      "edit_of": "2131082686697722232",
+      "metrics": {
+        "bookmark_count": 1546,
+        "impression_count": 54530,
+        "like_count": 798,
+        "quote_count": 10,
+        "reply_count": 147,
+        "retweet_count": 48
+      },
+      "already_pushed": false,
+      "text": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "text_zh": "You can usually tell an app was designed with AI within a couple seconds of looking at it.\n\nI found this free skill for Claude Code, Google Antigravity or Codex called Unslop that fixes that, and it's one command to install from GitHub.\n\nIt's an unslop machine! https://t.co/rMKcUi5diS",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 21071,
+      "rate_per_hour": 4294,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18346,
+        "checked_at": "2026-12-11T12:35:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 21071,
+        "like_count": 99,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131153805710393448",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131153805710393448",
+      "created_at": "2026-12-10T22:27:16.000Z",
+      "created_at_bj": "2026-12-11 06:27",
+      "views": 1534,
+      "rate_per_hour": 112,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1463,
+        "checked_at": "2026-12-11T12:35:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1534,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "text_zh": "Night night\n\nMidjourney V9 x NB 3 https://t.co/6cAH64rZ2w",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131128151900365017",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131128151900365017",
+      "created_at": "2026-12-10T20:45:20.000Z",
+      "created_at_bj": "2026-12-11 04:45",
+      "views": 1593,
+      "rate_per_hour": 88,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1537,
+        "checked_at": "2026-12-11T12:35:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1593,
+        "like_count": 13,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "text_zh": "I've always been bad at After Effects.\n\nNow with @floraai's new Ivy, I chatted with it and it laid out the production work inside my own Photoshop and After Effects. I got back a fully layered PSD, an After Effects project where every keyframe is still mine to tweak and all the files to keep building on.\n\nI stayed in charge of the direction, it handled the parts I'm slow at. \n\nFull process in the video 👇",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 407,
+    "pushed_after": 407,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T05:13:57.647Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
