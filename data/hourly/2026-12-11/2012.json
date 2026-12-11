@@ -1,0 +1,406 @@
+{
+  "run_at": "2026-12-11T20:12:19+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2012",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131353912150245850",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131353912150245850",
+      "created_at": "2026-12-11T11:42:25.000Z",
+      "created_at_bj": "2026-12-11 19:42",
+      "views": 9251,
+      "rate_per_hour": 18562,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 9251,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 16,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "💯 https://t.co/XGA2SNFWBX",
+      "text_zh": "💯 https://t.co/XGA2SNFWBX",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131050077481287864",
+          "user": "",
+          "text": "Having an audience is now more important than having an actual business.\n\nWe are witnessing the emergence of an entirely new economic class: creators as distribution enterprises.\n\nAll of these agentic workflows this girl describes below will become exponentially more important as https://t.co/yexCssV1TU",
+          "text_zh": "Having an audience is now more important than having an actual business.\n\nWe are witnessing the emergence of an entirely new economic class: creators as distribution enterprises.\n\nAll of these agentic workflows this girl describes below will become exponentially more important as https://t.co/yexCssV1TU"
+        }
+      ]
+    },
+    {
+      "id": "2131353311613952167",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131353311613952167",
+      "created_at": "2026-12-11T11:40:02.000Z",
+      "created_at_bj": "2026-12-11 19:40",
+      "views": 10046,
+      "rate_per_hour": 18669,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 10046,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "A very very nice portable coffee grinder I found on Amazon Singapore\n\nUSB-C chargeable and can set your grind size\n\nIt's 10x slower than my Fellow Ode at home but good for traveling\n\nAnd it's like $20!\n\nOnly bad thing is you can't grind while you're charging https://t.co/lZ47wU2SkO",
+      "text_zh": "A very very nice portable coffee grinder I found on Amazon Singapore\n\nUSB-C chargeable and can set your grind size\n\nIt's 10x slower than my Fellow Ode at home but good for traveling\n\nAnd it's like $20!\n\nOnly bad thing is you can't grind while you're charging https://t.co/lZ47wU2SkO",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2131343173100458421",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131343173100458421",
+      "created_at": "2026-12-11T10:59:45.000Z",
+      "created_at_bj": "2026-12-11 18:59",
+      "views": 17891,
+      "rate_per_hour": 11686,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10895,
+        "checked_at": "2026-12-11T19:36:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 112,
+        "impression_count": 17891,
+        "like_count": 155,
+        "quote_count": 2,
+        "reply_count": 62,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Switch to Cloudflare (+ Hetzner)\n\nIt's free or almost free! https://t.co/z7KuNJkb4G",
+      "text_zh": "Switch to Cloudflare (+ Hetzner)\n\nIt's free or almost free! https://t.co/z7KuNJkb4G",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130992486130790494",
+          "user": "",
+          "text": "It’s blowing up, 250k unique users in the last 30 days, but also my vercel bill\nIs going nuts,\n\nWhere should I switch?\n\nCuz paying $1000 for hosting feels way too much\n\n(It’s nextjs / react) https://t.co/jiu6HPUd2m",
+          "text_zh": "It’s blowing up, 250k unique users in the last 30 days, but also my vercel bill\nIs going nuts,\n\nWhere should I switch?\n\nCuz paying $1000 for hosting feels way too much\n\n(It’s nextjs / react) https://t.co/jiu6HPUd2m"
+        }
+      ]
+    },
+    {
+      "id": "2131310811645977070",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131310811645977070",
+      "created_at": "2026-12-11T08:51:09.000Z",
+      "created_at_bj": "2026-12-11 16:51",
+      "views": 120956,
+      "rate_per_hour": 31048,
+      "basis": "snapshot",
+      "prev": {
+        "views": 102369,
+        "checked_at": "2026-12-11T19:36:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1678,
+        "impression_count": 120956,
+        "like_count": 1538,
+        "quote_count": 36,
+        "reply_count": 192,
+        "retweet_count": 36
+      },
+      "already_pushed": true,
+      "text": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/NJ3yhKPgHY with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my https://t.co/Tcj13p5BY3 https://t.co/zXpvyO0h81",
+      "text_zh": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/NJ3yhKPgHY with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API which is super limited and annoying to use\n\nNOOP runs on my laptop, syncs with my https://t.co/Tcj13p5BY3 https://t.co/zXpvyO0h81",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131267530110984579",
+          "user": "",
+          "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+          "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz"
+        }
+      ]
+    },
+    {
+      "id": "2131300199369003091",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131300199369003091",
+      "created_at": "2026-12-11T08:08:59.000Z",
+      "created_at_bj": "2026-12-11 16:08",
+      "views": 21478,
+      "rate_per_hour": 2427,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20025,
+        "checked_at": "2026-12-11T19:36:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 37,
+        "impression_count": 21478,
+        "like_count": 226,
+        "quote_count": 5,
+        "reply_count": 59,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Yes great point actually\n\nIt's disputable if the US stays pro-open weight models because there's so much pressure against them from entrenched interests (the Democrats, effective altruists, AI labs etc)\n\nIt's only thanks to Trump they got Jensen back for example, who was pushing https://t.co/UUbkNlzge0",
+      "text_zh": "Yes great point actually\n\nIt's disputable if the US stays pro-open weight models because there's so much pressure against them from entrenched interests (the Democrats, effective altruists, AI labs etc)\n\nIt's only thanks to Trump they got Jensen back for example, who was pushing https://t.co/UUbkNlzge0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131294130487603487",
+          "user": "",
+          "text": "Well, this presents an unforeseen opportunity for Europe.\nWhile being completely left out of the frontier labs race, it could embrace open weight AI becoming a paladin open innovation, regaining  a status of tech hub once those models become self improving\n\n@levelsio thoughts? https://t.co/bAmlIOTtzl",
+          "text_zh": "Well, this presents an unforeseen opportunity for Europe.\nWhile being completely left out of the frontier labs race, it could embrace open weight AI becoming a paladin open innovation, regaining  a status of tech hub once those models become self improving\n\n@levelsio thoughts? https://t.co/bAmlIOTtzl"
+        }
+      ]
+    },
+    {
+      "id": "2131355067571945926",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131355067571945926",
+      "created_at": "2026-12-11T11:47:01.000Z",
+      "created_at_bj": "2026-12-11 19:47",
+      "views": 5499,
+      "rate_per_hour": 13040,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 5499,
+        "like_count": 64,
+        "quote_count": 2,
+        "reply_count": 42,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents https://t.co/pXnHNsDBd6",
+      "text_zh": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents https://t.co/pXnHNsDBd6",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2131267530110984579",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131267530110984579",
+      "created_at": "2026-12-11T05:59:10.000Z",
+      "created_at_bj": "2026-12-11 13:59",
+      "views": 142747,
+      "rate_per_hour": 28664,
+      "basis": "snapshot",
+      "prev": {
+        "views": 125587,
+        "checked_at": "2026-12-11T19:36:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 142747,
+        "like_count": 195,
+        "quote_count": 14,
+        "reply_count": 126,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "text_zh": ".@WHOOP one year later:\n\n- randomly stops tracking in the middle of the night \n- battery dead in 24 hrs instead of 7 days (my wife, not mine)\n- thinks I’m doing zone 5 cardio during my zone 2 runs\n\nI’m starting to question my $30/mo membership https://t.co/zONGG6QPmz",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131220746634695036",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131220746634695036",
+      "created_at": "2026-12-11T02:53:16.000Z",
+      "created_at_bj": "2026-12-11 10:53",
+      "views": 37904,
+      "rate_per_hour": 1692,
+      "basis": "snapshot",
+      "prev": {
+        "views": 36891,
+        "checked_at": "2026-12-11T19:36:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 35,
+        "impression_count": 37904,
+        "like_count": 155,
+        "quote_count": 0,
+        "reply_count": 32,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "text_zh": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131043132112331096",
+          "user": "",
+          "text": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ",
+          "text_zh": "@Keleesssss 🤷‍♂️ https://t.co/qlCBcgWPSJ"
+        }
+      ]
+    },
+    {
+      "id": "2131336382652256618",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131336382652256618",
+      "created_at": "2026-12-11T10:32:46.000Z",
+      "created_at_bj": "2026-12-11 18:32",
+      "views": 1309,
+      "rate_per_hour": 638,
+      "basis": "snapshot",
+      "prev": {
+        "views": 927,
+        "checked_at": "2026-12-11T19:36:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1309,
+        "like_count": 33,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "In blue https://t.co/UCC34to12b",
+      "text_zh": "In blue https://t.co/UCC34to12b",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2131353912150245850",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131353912150245850",
+      "created_at": "2026-12-11T11:42:25.000Z",
+      "created_at_bj": "2026-12-11 19:42",
+      "views": 9251,
+      "rate_per_hour": 18562,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 9251,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 16,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "💯 https://t.co/XGA2SNFWBX",
+      "text_zh": "💯 https://t.co/XGA2SNFWBX",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131050077481287864",
+          "user": "",
+          "text": "Having an audience is now more important than having an actual business.\n\nWe are witnessing the emergence of an entirely new economic class: creators as distribution enterprises.\n\nAll of these agentic workflows this girl describes below will become exponentially more important as https://t.co/yexCssV1TU",
+          "text_zh": "Having an audience is now more important than having an actual business.\n\nWe are witnessing the emergence of an entirely new economic class: creators as distribution enterprises.\n\nAll of these agentic workflows this girl describes below will become exponentially more important as https://t.co/yexCssV1TU"
+        }
+      ]
+    },
+    {
+      "id": "2131353311613952167",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131353311613952167",
+      "created_at": "2026-12-11T11:40:02.000Z",
+      "created_at_bj": "2026-12-11 19:40",
+      "views": 10046,
+      "rate_per_hour": 18669,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 10046,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "A very very nice portable coffee grinder I found on Amazon Singapore\n\nUSB-C chargeable and can set your grind size\n\nIt's 10x slower than my Fellow Ode at home but good for traveling\n\nAnd it's like $20!\n\nOnly bad thing is you can't grind while you're charging https://t.co/lZ47wU2SkO",
+      "text_zh": "A very very nice portable coffee grinder I found on Amazon Singapore\n\nUSB-C chargeable and can set your grind size\n\nIt's 10x slower than my Fellow Ode at home but good for traveling\n\nAnd it's like $20!\n\nOnly bad thing is you can't grind while you're charging https://t.co/lZ47wU2SkO",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2131355067571945926",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131355067571945926",
+      "created_at": "2026-12-11T11:47:01.000Z",
+      "created_at_bj": "2026-12-11 19:47",
+      "views": 5499,
+      "rate_per_hour": 13040,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 5499,
+        "like_count": 64,
+        "quote_count": 2,
+        "reply_count": 42,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents https://t.co/pXnHNsDBd6",
+      "text_zh": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents https://t.co/pXnHNsDBd6",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 9,
+    "new_hits": 3,
+    "snapshots_before": 6,
+    "snapshots_after": 9,
+    "pushed_before": 411,
+    "pushed_after": 414,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-11T12:12:28.736Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
