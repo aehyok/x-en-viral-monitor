@@ -1,0 +1,283 @@
+{
+  "run_at": "2026-12-12T17:05:35+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1705",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131648727651905949",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131648727651905949",
+      "created_at": "2026-12-12T07:13:55.000Z",
+      "created_at_bj": "2026-12-12 15:13",
+      "views": 5633,
+      "rate_per_hour": 1885,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4882,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 5633,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Via https://t.co/dNZbxE51w4",
+      "text_zh": "Via https://t.co/dNZbxE51w4",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131642803658838485",
+          "user": "Helene_G_du_P_M",
+          "text": "@levelsio You can give it direct access to the Blender app running on your computer, which is what actually makes the videos.",
+          "text_zh": "@levelsio You can give it direct access to the Blender app running on your computer, which is what actually makes the videos."
+        }
+      ]
+    },
+    {
+      "id": "2131645948422238217",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131645948422238217",
+      "created_at": "2026-12-12T07:02:52.000Z",
+      "created_at_bj": "2026-12-12 15:02",
+      "views": 32629,
+      "rate_per_hour": 10793,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28330,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 100,
+        "impression_count": 32629,
+        "like_count": 498,
+        "quote_count": 5,
+        "reply_count": 71,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane https://t.co/AEJ4AsTjf5",
+      "text_zh": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane https://t.co/AEJ4AsTjf5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131642097451282885",
+          "user": "levelsio",
+          "text": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+          "text_zh": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0"
+        }
+      ]
+    },
+    {
+      "id": "2131642097451282885",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131642097451282885",
+      "created_at": "2026-12-12T06:47:34.000Z",
+      "created_at_bj": "2026-12-12 14:47",
+      "views": 90511,
+      "rate_per_hour": 37412,
+      "basis": "snapshot",
+      "prev": {
+        "views": 75609,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 155,
+        "impression_count": 90511,
+        "like_count": 353,
+        "quote_count": 4,
+        "reply_count": 66,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+      "text_zh": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131614872106610947",
+          "user": "creatine_cycle",
+          "text": "seeing as i can't do it in real life i used 6.3 astra to simulate benching 315lbs for reps inside of a commercial gym in blender https://t.co/sRKthuQmfg https://t.co/giRhcIXQw2",
+          "text_zh": "seeing as i can't do it in real life i used 6.3 astra to simulate benching 315lbs for reps inside of a commercial gym in blender https://t.co/sRKthuQmfg https://t.co/giRhcIXQw2"
+        }
+      ]
+    },
+    {
+      "id": "2131641895575269755",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131641895575269755",
+      "created_at": "2026-12-12T06:46:46.000Z",
+      "created_at_bj": "2026-12-12 14:46",
+      "views": 21550,
+      "rate_per_hour": 8636,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18110,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 35,
+        "impression_count": 21550,
+        "like_count": 128,
+        "quote_count": 2,
+        "reply_count": 26,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "In my experience hotels in the cheaper <$500/night range are consistently better than the more expensive >$500/night range\n\nAnd I've experienced this all over the world, from US to EU to Middle East and Asia to South America\n\nThere's some economics to this I think, more expensive hotels are usually targeted to boomers, so they're old \"heritage\" buildings, which means old and weak AC, old plumbing, old bathroom/shower, old gyms with just treadmills (for boomers), no soundproofing and usually very bad WiFi, so they're measurably worse hotels than the cheaper new ones\n\nExpensive >$500/night hotels also have less competitive or review pressure, they get bookings because of their fancy brand, loyalty programs, and they sell volume deals to companies for employees to stay there, who are not price or review sensitive at all, so there's no feedback loop or incentive at all to improve, guests will show up anyway!\n\nCheaper <$500/night hotels have to fight for good reviews every day, or they go under, so they fix what guests complain about fast. Also because the service is simpler, there's less stuff at every part of the experience to break down. You check in fast, you get a card, you enter the room, you connect to WiFi, you hit the gym, you sleep, that's it\n\nCheck ins at expensive hotels are so cumbersome and slow, you get offered cheap champagne, asked about your day by a person making $7/hour who's absolutely not interested but trained to ask \"oh I'm glad you had a wonderful day sir\", old booking systems of course and no incentive to speed it up\n\nThen there's baggage helpers (who often don't show up cause staff shortages these days worldwide), turndown service, staff at the gym, etc, all those things make the service higher odds to break. In an ideal world all those people would make the experience superior but nowadays staff shortages and churn means it's all underpaid staff worked to death with fake smiles. So the average experience is like rubbing your eyes with sandpaper\n\nAnd it doesn't matter if you pay more, the $1500/night hotel is the same, the $3000/night hotel is the same, I've slept in all, it's been a bit of a shock to me thinking \"once I have money I will have a better experience\" but it's been absolutely worse\n\nThere's one single exceptions were it was consistenly better than a cheap hotel which was Four Seasons and it's because it is one of the few luxury hotels privately owned, the rest are mostly just chains\n\nSo yes book cheaper hotels, they're ironically better!",
+      "text_zh": "In my experience hotels in the cheaper <$500/night range are consistently better than the more expensive >$500/night range\n\nAnd I've experienced this all over the world, from US to EU to Middle East and Asia to South America\n\nThere's some economics to this I think, more expensive hotels are usually targeted to boomers, so they're old \"heritage\" buildings, which means old and weak AC, old plumbing, old bathroom/shower, old gyms with just treadmills (for boomers), no soundproofing and usually very bad WiFi, so they're measurably worse hotels than the cheaper new ones\n\nExpensive >$500/night hotels also have less competitive or review pressure, they get bookings because of their fancy brand, loyalty programs, and they sell volume deals to companies for employees to stay there, who are not price or review sensitive at all, so there's no feedback loop or incentive at all to improve, guests will show up anyway!\n\nCheaper <$500/night hotels have to fight for good reviews every day, or they go under, so they fix what guests complain about fast. Also because the service is simpler, there's less stuff at every part of the experience to break down. You check in fast, you get a card, you enter the room, you connect to WiFi, you hit the gym, you sleep, that's it\n\nCheck ins at expensive hotels are so cumbersome and slow, you get offered cheap champagne, asked about your day by a person making $7/hour who's absolutely not interested but trained to ask \"oh I'm glad you had a wonderful day sir\", old booking systems of course and no incentive to speed it up\n\nThen there's baggage helpers (who often don't show up cause staff shortages these days worldwide), turndown service, staff at the gym, etc, all those things make the service higher odds to break. In an ideal world all those people would make the experience superior but nowadays staff shortages and churn means it's all underpaid staff worked to death with fake smiles. So the average experience is like rubbing your eyes with sandpaper\n\nAnd it doesn't matter if you pay more, the $1500/night hotel is the same, the $3000/night hotel is the same, I've slept in all, it's been a bit of a shock to me thinking \"once I have money I will have a better experience\" but it's been absolutely worse\n\nThere's one single exceptions were it was consistenly better than a cheap hotel which was Four Seasons and it's because it is one of the few luxury hotels privately owned, the rest are mostly just chains\n\nSo yes book cheaper hotels, they're ironically better!",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131411450446880897",
+          "user": "tonyszko",
+          "text": "Sweet spot for stays are not 5-star hotels but small, 4 or so stars, family run or owned.\n\nThis is  repeated pattern I observe .: Australia, Italy or Switzerland right now - those places deliver.\n\nIt is refreshing to see someone give an f… about the whole experience from arrival to check-in or details like drink/snack at time you are getting back to hotel after skiing day. \n\nSuch places needs to be protected.\n\nI know that people will look for some fancy 5-star experiences but really it is hard to beat the well run place, run by someone who gives an f… \n\n/cc: @levelsio",
+          "text_zh": "Sweet spot for stays are not 5-star hotels but small, 4 or so stars, family run or owned.\n\nThis is  repeated pattern I observe .: Australia, Italy or Switzerland right now - those places deliver.\n\nIt is refreshing to see someone give an f… about the whole experience from arrival to check-in or details like drink/snack at time you are getting back to hotel after skiing day. \n\nSuch places needs to be protected.\n\nI know that people will look for some fancy 5-star experiences but really it is hard to beat the well run place, run by someone who gives an f… \n\n/cc: @levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2131628483495543071",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131628483495543071",
+      "created_at": "2026-12-12T05:53:28.000Z",
+      "created_at_bj": "2026-12-12 13:53",
+      "views": 14686,
+      "rate_per_hour": 2021,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13881,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 14686,
+        "like_count": 84,
+        "quote_count": 0,
+        "reply_count": 32,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Cooked steak, eggs and steamed broccoli from @PaleoRobbie in Thailand\n\nIt's like a delivery grocery store with healthy fresh whole foods, a lot of it imported and premium so more pricey but higher quality than you can find anywhere in Thailand\n\nI tried to do steak & eggs but the eggs got stuck so it became scrambled eggs",
+      "text_zh": "Cooked steak, eggs and steamed broccoli from @PaleoRobbie in Thailand\n\nIt's like a delivery grocery store with healthy fresh whole foods, a lot of it imported and premium so more pricey but higher quality than you can find anywhere in Thailand\n\nI tried to do steak & eggs but the eggs got stuck so it became scrambled eggs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131501087408407006",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131501087408407006",
+      "created_at": "2026-12-11T21:27:15.000Z",
+      "created_at_bj": "2026-12-12 05:27",
+      "views": 80840,
+      "rate_per_hour": 1905,
+      "basis": "snapshot",
+      "prev": {
+        "views": 80081,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 704,
+        "impression_count": 80840,
+        "like_count": 634,
+        "quote_count": 18,
+        "reply_count": 101,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist.\n\nit sketched a soda can, designed the packaging, built a store, wrote this tweet and made 108 ads in 3 languages\n\nat 0:26 it catches a mistake on its own site and fixes it. https://t.co/XBjKqLYDyC https://t.co/4GMoAtDmIl",
+      "text_zh": "我让 GPT 6.3 Astra 构思一个年经常性收入 $10M 的生意，并在一个并不存在的产品上做演示。\n\n它画了一只汽水罐草图，设计了包装，搭了一个商店，写了这条推文，还用 3 种语言做了 108 条广告\n\n在 0:26 它自己发现网站上的一个错误并修好了。 https://t.co/XBjKqLYDyC https://t.co/4GMoAtDmIl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131466959531442389",
+          "user": "OpenAI",
+          "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://t.co/hnpAM1PBeR",
+          "text_zh": "GPT-6.3 Astra 能够端到端地做出以前任何模型都做不到的东西。\n\n包括这段视频。\n\n它在编程、视觉设计和专业工作上树立了新的前沿，而且在协作过程中也是更好的合作者。\n\n今天开始推出，同一套餐下，Plus、Pro 和 Business 的用量是 GPT-6.2 Astra 的 3 倍。\n\nhttps://t.co/hnpAM1PBeR"
+        }
+      ]
+    },
+    {
+      "id": "2131510053069087090",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131510053069087090",
+      "created_at": "2026-12-11T22:02:52.000Z",
+      "created_at_bj": "2026-12-12 06:02",
+      "views": 133962,
+      "rate_per_hour": 6874,
+      "basis": "snapshot",
+      "prev": {
+        "views": 131224,
+        "checked_at": "2026-12-12T16:41:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 427,
+        "impression_count": 133962,
+        "like_count": 1346,
+        "quote_count": 10,
+        "reply_count": 74,
+        "retweet_count": 41
+      },
+      "already_pushed": true,
+      "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+      "text_zh": "persistent reasoning 比 /goal 好太多了 https://t.co/0QJFL2oLM5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131480908494741941",
+          "user": "badlogicgames",
+          "text": "omg they did it. the mad people at oai managed to add another thinking level AND it's nothing like what we had before. them mad gals and lads and inbetweens over there.\n\nhttps://t.co/7BAOOAYLte",
+          "text_zh": "天哪，他们做到了。oai 那帮疯子居然又加了一档思考等级，而且和我们以前见过的完全不一样。那边那些疯狂的家伙们。\n\nhttps://t.co/7BAOOAYLte"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 7,
+    "pushed_before": 429,
+    "pushed_after": 429,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-12T09:05:49.292Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
