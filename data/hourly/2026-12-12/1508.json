@@ -1,0 +1,469 @@
+{
+  "run_at": "2026-12-12T15:08:45+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1508",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131645948422238217",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131645948422238217",
+      "created_at": "2026-12-12T07:02:52.000Z",
+      "created_at_bj": "2026-12-12 15:02",
+      "views": 3513,
+      "rate_per_hour": 35759,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3513,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane https://t.co/AEJ4AsTjf5",
+      "text_zh": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane https://t.co/AEJ4AsTjf5",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131642097451282885",
+          "user": "levelsio",
+          "text": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+          "text_zh": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0"
+        }
+      ]
+    },
+    {
+      "id": "2131642097451282885",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131642097451282885",
+      "created_at": "2026-12-12T06:47:34.000Z",
+      "created_at_bj": "2026-12-12 14:47",
+      "views": 8082,
+      "rate_per_hour": 22880,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 8082,
+        "like_count": 37,
+        "quote_count": 1,
+        "reply_count": 19,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+      "text_zh": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131614872106610947",
+          "user": "creatine_cycle",
+          "text": "seeing as i can't do it in real life i used 6.3 astra to simulate benching 315lbs for reps inside of a commercial gym in blender https://t.co/sRKthuQmfg https://t.co/giRhcIXQw2",
+          "text_zh": "seeing as i can't do it in real life i used 6.3 astra to simulate benching 315lbs for reps inside of a commercial gym in blender https://t.co/sRKthuQmfg https://t.co/giRhcIXQw2"
+        }
+      ]
+    },
+    {
+      "id": "2131641895575269755",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131641895575269755",
+      "created_at": "2026-12-12T06:46:46.000Z",
+      "created_at_bj": "2026-12-12 14:46",
+      "views": 6735,
+      "rate_per_hour": 18373,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 6735,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "In my experience hotels in the cheaper <$500/night range are consistently better than the more expensive >$500/night range\n\nAnd I've experienced this all over the world, from US to EU to Middle East and Asia to South America\n\nThere's some economics to this I think, more expensive hotels are usually targeted to boomers, so they're old \"heritage\" buildings, which means old and weak AC, old plumbing, old bathroom/shower, old gyms with just treadmills (for boomers), no soundproofing and usually very bad WiFi, so they're measurably worse hotels than the cheaper new ones\n\nExpensive >$500/night hotels also have less competitive or review pressure, they get bookings because of their fancy brand, loyalty programs, and they sell volume deals to companies for employees to stay there, who are not price or review sensitive at all, so there's no feedback loop or incentive at all to improve, guests will show up anyway!\n\nCheaper <$500/night hotels have to fight for good reviews every day, or they go under, so they fix what guests complain about fast. Also because the service is simpler, there's less stuff at every part of the experience to break down. You check in fast, you get a card, you enter the room, you connect to WiFi, you hit the gym, you sleep, that's it\n\nCheck ins at expensive hotels are so cumbersome and slow, you get offered cheap champagne, asked about your day by a person making $7/hour who's absolutely not interested but trained to ask \"oh I'm glad you had a wonderful day sir\", old booking systems of course and no incentive to speed it up\n\nThen there's baggage helpers (who often don't show up cause staff shortages these days worldwide), turndown service, staff at the gym, etc, all those things make the service higher odds to break. In an ideal world all those people would make the experience superior but nowadays staff shortages and churn means it's all underpaid staff worked to death with fake smiles. So the average experience is like rubbing your eyes with sandpaper\n\nAnd it doesn't matter if you pay more, the $1500/night hotel is the same, the $3000/night hotel is the same, I've slept in all, it's been a bit of a shock to me thinking \"once I have money I will have a better experience\" but it's been absolutely worse\n\nThere's one single exceptions were it was consistenly better than a cheap hotel which was Four Seasons and it's because it is one of the few luxury hotels privately owned, the rest are mostly just chains\n\nSo yes book cheaper hotels, they're ironically better!",
+      "text_zh": "In my experience hotels in the cheaper <$500/night range are consistently better than the more expensive >$500/night range\n\nAnd I've experienced this all over the world, from US to EU to Middle East and Asia to South America\n\nThere's some economics to this I think, more expensive hotels are usually targeted to boomers, so they're old \"heritage\" buildings, which means old and weak AC, old plumbing, old bathroom/shower, old gyms with just treadmills (for boomers), no soundproofing and usually very bad WiFi, so they're measurably worse hotels than the cheaper new ones\n\nExpensive >$500/night hotels also have less competitive or review pressure, they get bookings because of their fancy brand, loyalty programs, and they sell volume deals to companies for employees to stay there, who are not price or review sensitive at all, so there's no feedback loop or incentive at all to improve, guests will show up anyway!\n\nCheaper <$500/night hotels have to fight for good reviews every day, or they go under, so they fix what guests complain about fast. Also because the service is simpler, there's less stuff at every part of the experience to break down. You check in fast, you get a card, you enter the room, you connect to WiFi, you hit the gym, you sleep, that's it\n\nCheck ins at expensive hotels are so cumbersome and slow, you get offered cheap champagne, asked about your day by a person making $7/hour who's absolutely not interested but trained to ask \"oh I'm glad you had a wonderful day sir\", old booking systems of course and no incentive to speed it up\n\nThen there's baggage helpers (who often don't show up cause staff shortages these days worldwide), turndown service, staff at the gym, etc, all those things make the service higher odds to break. In an ideal world all those people would make the experience superior but nowadays staff shortages and churn means it's all underpaid staff worked to death with fake smiles. So the average experience is like rubbing your eyes with sandpaper\n\nAnd it doesn't matter if you pay more, the $1500/night hotel is the same, the $3000/night hotel is the same, I've slept in all, it's been a bit of a shock to me thinking \"once I have money I will have a better experience\" but it's been absolutely worse\n\nThere's one single exceptions were it was consistenly better than a cheap hotel which was Four Seasons and it's because it is one of the few luxury hotels privately owned, the rest are mostly just chains\n\nSo yes book cheaper hotels, they're ironically better!",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131411450446880897",
+          "user": "tonyszko",
+          "text": "Sweet spot for stays are not 5-star hotels but small, 4 or so stars, family run or owned.\n\nThis is  repeated pattern I observe .: Australia, Italy or Switzerland right now - those places deliver.\n\nIt is refreshing to see someone give an f… about the whole experience from arrival to check-in or details like drink/snack at time you are getting back to hotel after skiing day. \n\nSuch places needs to be protected.\n\nI know that people will look for some fancy 5-star experiences but really it is hard to beat the well run place, run by someone who gives an f… \n\n/cc: @levelsio",
+          "text_zh": "Sweet spot for stays are not 5-star hotels but small, 4 or so stars, family run or owned.\n\nThis is  repeated pattern I observe .: Australia, Italy or Switzerland right now - those places deliver.\n\nIt is refreshing to see someone give an f… about the whole experience from arrival to check-in or details like drink/snack at time you are getting back to hotel after skiing day. \n\nSuch places needs to be protected.\n\nI know that people will look for some fancy 5-star experiences but really it is hard to beat the well run place, run by someone who gives an f… \n\n/cc: @levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2131628483495543071",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131628483495543071",
+      "created_at": "2026-12-12T05:53:28.000Z",
+      "created_at_bj": "2026-12-12 13:53",
+      "views": 10176,
+      "rate_per_hour": 3990,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8331,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 10176,
+        "like_count": 61,
+        "quote_count": 0,
+        "reply_count": 25,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Cooked steak, eggs and steamed broccoli from @PaleoRobbie in Thailand\n\nIt's like a delivery grocery store with healthy fresh whole foods, a lot of it imported and premium so more pricey but higher quality than you can find anywhere in Thailand\n\nI tried to do steak & eggs but the eggs got stuck so it became scrambled eggs",
+      "text_zh": "Cooked steak, eggs and steamed broccoli from @PaleoRobbie in Thailand\n\nIt's like a delivery grocery store with healthy fresh whole foods, a lot of it imported and premium so more pricey but higher quality than you can find anywhere in Thailand\n\nI tried to do steak & eggs but the eggs got stuck so it became scrambled eggs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131471380210450634",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131471380210450634",
+      "created_at": "2026-12-11T19:29:12.000Z",
+      "created_at_bj": "2026-12-12 03:29",
+      "views": 22724,
+      "rate_per_hour": 547,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22471,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 57,
+        "impression_count": 22724,
+        "like_count": 170,
+        "quote_count": 6,
+        "reply_count": 50,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "&gt; when the environment changes this drastically, it makes sense that totally different species will end up thriving\n\nThis is exactly what will happen with software, you'll need a completely different skillset to thrive in a post-AGI era https://t.co/AGNFESKXwB",
+      "text_zh": "> 当环境发生如此剧烈的变化时，最终繁荣起来的会是完全不同的物种，这很合理\n\n软件也会正是如此：在后 AGI 时代要想立足，你需要一套完全不同的技能 https://t.co/AGNFESKXwB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131160532132794506",
+          "user": "Lay_Bacc",
+          "text": "@signulll when the environment changes this drastically, it makes sense that totally different species will end up thriving\n\nthere are opportunities from below. but it'll be challenging too",
+          "text_zh": "@signulll 当环境发生如此剧烈的变化时，最终繁荣起来的会是完全不同的物种，这很合理\n\n来自底层的机会是有的，但也会很有挑战"
+        }
+      ]
+    },
+    {
+      "id": "2131468312416796897",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131468312416796897",
+      "created_at": "2026-12-11T19:17:01.000Z",
+      "created_at_bj": "2026-12-12 03:17",
+      "views": 78554,
+      "rate_per_hour": 2759,
+      "basis": "snapshot",
+      "prev": {
+        "views": 77278,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 84,
+        "impression_count": 78554,
+        "like_count": 390,
+        "quote_count": 1,
+        "reply_count": 18,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Founder of https://t.co/DrcipjdA4W!\n\nMy 7 year gym journey is complete 🥹 😭 💪 https://t.co/VRslLHfzoR",
+      "text_zh": "https://t.co/DrcipjdA4W 的创始人！\n\n我为期 7 年的健身旅程完成了 🥹 😭 💪 https://t.co/VRslLHfzoR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131463240148554221",
+          "user": "VR",
+          "text": "@levelsio Stud!",
+          "text_zh": "@levelsio 猛男！"
+        }
+      ]
+    },
+    {
+      "id": "2131466592458588554",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131466592458588554",
+      "created_at": "2026-12-11T19:10:11.000Z",
+      "created_at_bj": "2026-12-12 03:10",
+      "views": 21913,
+      "rate_per_hour": 1073,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21417,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 21913,
+        "like_count": 244,
+        "quote_count": 5,
+        "reply_count": 51,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "New post template to get 1 million views https://t.co/yJ2c44596Q",
+      "text_zh": "能拿到 100 万浏览的新发帖模板 https://t.co/yJ2c44596Q",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131501087408407006",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131501087408407006",
+      "created_at": "2026-12-11T21:27:15.000Z",
+      "created_at_bj": "2026-12-12 05:27",
+      "views": 76254,
+      "rate_per_hour": 2506,
+      "basis": "snapshot",
+      "prev": {
+        "views": 75095,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 664,
+        "impression_count": 76254,
+        "like_count": 598,
+        "quote_count": 18,
+        "reply_count": 93,
+        "retweet_count": 21
+      },
+      "already_pushed": true,
+      "text": "i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist.\n\nit sketched a soda can, designed the packaging, built a store, wrote this tweet and made 108 ads in 3 languages\n\nat 0:26 it catches a mistake on its own site and fixes it. https://t.co/XBjKqLYDyC https://t.co/4GMoAtDmIl",
+      "text_zh": "我让 GPT 6.3 Astra 构思一个年经常性收入 $10M 的生意，并在一个并不存在的产品上做演示。\n\n它画了一只汽水罐草图，设计了包装，搭了一个商店，写了这条推文，还用 3 种语言做了 108 条广告\n\n在 0:26 它自己发现网站上的一个错误并修好了。 https://t.co/XBjKqLYDyC https://t.co/4GMoAtDmIl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131466959531442389",
+          "user": "OpenAI",
+          "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://t.co/hnpAM1PBeR",
+          "text_zh": "GPT-6.3 Astra 能够端到端地做出以前任何模型都做不到的东西。\n\n包括这段视频。\n\n它在编程、视觉设计和专业工作上树立了新的前沿，而且在协作过程中也是更好的合作者。\n\n今天开始推出，同一套餐下，Plus、Pro 和 Business 的用量是 GPT-6.2 Astra 的 3 倍。\n\nhttps://t.co/hnpAM1PBeR"
+        }
+      ]
+    },
+    {
+      "id": "2131510053069087090",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2131510053069087090",
+      "created_at": "2026-12-11T22:02:52.000Z",
+      "created_at_bj": "2026-12-12 06:02",
+      "views": 119692,
+      "rate_per_hour": 6745,
+      "basis": "snapshot",
+      "prev": {
+        "views": 116573,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 392,
+        "impression_count": 119692,
+        "like_count": 1227,
+        "quote_count": 8,
+        "reply_count": 70,
+        "retweet_count": 38
+      },
+      "already_pushed": true,
+      "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+      "text_zh": "persistent reasoning 比 /goal 好太多了 https://t.co/0QJFL2oLM5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131480908494741941",
+          "user": "badlogicgames",
+          "text": "omg they did it. the mad people at oai managed to add another thinking level AND it's nothing like what we had before. them mad gals and lads and inbetweens over there.\n\nhttps://t.co/7BAOOAYLte",
+          "text_zh": "天哪，他们做到了。oai 那帮疯子居然又加了一档思考等级，而且和我们以前见过的完全不一样。那边那些疯狂的家伙们。\n\nhttps://t.co/7BAOOAYLte"
+        }
+      ]
+    },
+    {
+      "id": "2131492260529266722",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131492260529266722",
+      "created_at": "2026-12-11T20:52:10.000Z",
+      "created_at_bj": "2026-12-12 04:52",
+      "views": 3071,
+      "rate_per_hour": 190,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2983,
+        "checked_at": "2026-12-12T14:41:01+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 3071,
+        "like_count": 62,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Apple if you're reading this.. just ship it. https://t.co/ruIhrrU7lq https://t.co/K0W5FbjIaJ",
+      "text_zh": "Apple 如果你看到这条……直接发布吧。 https://t.co/ruIhrrU7lq https://t.co/K0W5FbjIaJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131049777466843541",
+          "user": "egeberkina",
+          "text": "Retexture your logos into liquid chrome with Nano Banana 3\n\nPrompt 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}",
+          "text_zh": "用 Nano Banana 3 把你的 logo 重新做成液态铬材质\n\n提示词 👇\n\n{\n  \"task\": \"reference_object_material_transformation\",\n  \"reference_image\": {\n    \"source\": \"uploaded reference image\",\n    \"role\": \"sole source of object identity, geometry and proportions\",\n    \"preserve_original_silhouette\": true,\n    \"preserve_original_geometry\": true,\n    \"preserve_original_proportions\": true,\n    \"preserve_structural_details\": true,\n    \"preserve_recognizability\": true\n  },\n  \"creative_direction\": {\n    \"style\": \"Iridescent Liquid Chrome\",\n    \"aesthetic\": \"luxury futuristic collectible, sculptural industrial design, experimental optical material, premium editorial product photography\",\n    \"objective\": \"Transform the exact object depicted in the uploaded reference image into a highly polished iridescent chrome sculpture with dichroic optical properties, without redesigning or altering its original form.\"\n  },\n  \"material\": {\n    \"primary\": \"mirror-polished iridescent liquid chrome\",\n    \"secondary\": \"dichroic optical glass-like metallic coating\",\n    \"surface_finish\": \"extremely smooth, flawless, high-gloss reflective surface\",\n    \"reflectivity\": \"intense mirror-like specular reflections\",\n    \"base_tone\": \"deep midnight blue and near-black chrome\",\n    \"optical_properties\": {\n      \"thin_film_interference\": true,\n      \"angle_dependent_color_shifting\": true,\n      \"chromatic_reflections\": true,\n      \"subtle_optical_depth\": true,\n      \"smooth_spectral_transitions\": true,\n      \"metallic_opacity\": true\n    },\n    \"color_palette\": {\n      \"dominant\": [\n        \"deep midnight blue\",\n        \"obsidian black\",\n        \"electric cyan\",\n        \"rich cobalt blue\"\n      ],\n      \"accent\": [\n        \"saturated amber yellow\",\n        \"molten orange\",\n        \"vivid magenta\",\n        \"deep violet\"\n      ],\n      \"highlights\": \"crisp silver-white reflections\"\n    },\n    \"color_distribution\": \"Broad, fluid, organically shaped chromatic reflections flowing across the object's surfaces. Concentrated amber, orange and magenta reflections surrounded by deep blue, cyan and near-black metallic regions. Colors emerge naturally through optical interference and environmental reflections rather than painted gradients.\"\n  },\n  \"geometry_treatment\": {\n    \"shape\": \"exactly follow the uploaded object's original geometry\",\n    \"edges\": \"precisely defined with subtle polished bevels where appropriate\",\n    \"surface_continuity\": \"seamless reflective material across all visible components\",\n    \"details\": \"retain all recognizable structural elements, openings, joints and contours\",\n    \"transformation_scope\": \"material and surface appearance only\",\n    \"no_structural_redesign\": true,\n    \"no_melting_or_deformation\": true\n  },\n  \"lighting\": {\n    \"setup\": \"controlled high-end studio product photography\",\n    \"key_light\": \"large neutral white studio softbox\",\n    \"fill_light\": \"subtle cool-toned reflected illumination\",\n    \"reflection_environment\": \"strategically positioned white, black and saturated colored reflection panels\",\n    \"specular_highlights\": \"bold, crisp, elongated white highlights tracing the object's contours\",\n    \"contrast\": \"extreme contrast between dark reflective regions and luminous chromatic highlights\",\n    \"light_behavior\": \"physically plausible metallic reflections\",\n    \"emissive_lighting\": false,\n    \"neon_lighting\": false,\n    \"bloom\": false\n  },\n  \"composition\": {\n    \"subject_count\": 1,\n    \"placement\": \"perfectly centered\",\n    \"camera_angle\": \"straight-on frontal view\",\n    \"perspective\": \"minimal perspective distortion, near-orthographic\",\n    \"framing\": \"entire object fully visible with balanced negative space\",\n    \"orientation\": \"natural upright orientation appropriate to the referenced object\",\n    \"background\": {\n      \"type\": \"seamless solid white\",\n      \"color\": \"#FFFFFF\",\n      \"gradient\": false,\n      \"texture\": false,\n      \"visible_horizon\": false\n    },\n    \"ground_shadow\": \"none\",\n    \"additional_elements\": false\n  },\n  \"rendering\": {\n    \"quality\": \"ultra-high-resolution photorealistic product rendering\",\n    \"material_accuracy\": \"physically based rendering\",\n    \"ray_traced_reflections\": true,\n    \"surface_detail\": \"pristine polished optical surfaces\",\n    \"dynamic_range\": \"high\",\n    \"sharpness\": \"exceptionally crisp object contours\",\n    \"depth_of_field\": \"entire object in sharp focus\",\n    \"post_processing\": \"minimal, clean commercial finish\"\n  },\n  \"negative_constraints\": [\n    \"Do not replace the referenced object with another object\",\n    \"Do not alter the object's original proportions\",\n    \"No isometric perspective\",\n    \"No three-quarter camera angle\",\n    \"No matte surfaces\",\n    \"No brushed metal\",\n    \"No ordinary silver chrome\",\n    \"No plastic appearance\",\n    \"No transparent see-through body\",\n    \"No glitter or metallic flakes\",\n    \"No oil spill textures\",\n    \"No uniform rainbow gradients\",\n    \"No pastel holographic colors\",\n    \"No painted color blocks\",\n    \"No emissive surfaces\",\n    \"No neon lights\",\n    \"No artificial glow\",\n    \"No scratches or fingerprints\",\n    \"No background reflections outside the object\",\n    \"No decorative elements\",\n    \"No additional text or typography\",\n    \"No watermark\"\n  ],\n  \"final_instruction\": \"Recreate the exact object from the uploaded reference image as a premium iridescent liquid-chrome collectible. Preserve its identity and geometry while replacing its original material with intensely reflective midnight-blue chrome, dichroic cyan highlights, molten amber reflections and rich magenta spectral accents. Present it as an isolated, perfectly centered sculptural object against a pure white background.\"\n}"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2131645948422238217",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131645948422238217",
+      "created_at": "2026-12-12T07:02:52.000Z",
+      "created_at_bj": "2026-12-12 15:02",
+      "views": 3513,
+      "rate_per_hour": 35759,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3513,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane https://t.co/AEJ4AsTjf5",
+      "text_zh": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane https://t.co/AEJ4AsTjf5",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131642097451282885",
+          "user": "levelsio",
+          "text": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+          "text_zh": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0"
+        }
+      ]
+    },
+    {
+      "id": "2131642097451282885",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131642097451282885",
+      "created_at": "2026-12-12T06:47:34.000Z",
+      "created_at_bj": "2026-12-12 14:47",
+      "views": 8082,
+      "rate_per_hour": 22880,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 8082,
+        "like_count": 37,
+        "quote_count": 1,
+        "reply_count": 19,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+      "text_zh": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models? https://t.co/PIAcfM1Jw0",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131614872106610947",
+          "user": "creatine_cycle",
+          "text": "seeing as i can't do it in real life i used 6.3 astra to simulate benching 315lbs for reps inside of a commercial gym in blender https://t.co/sRKthuQmfg https://t.co/giRhcIXQw2",
+          "text_zh": "seeing as i can't do it in real life i used 6.3 astra to simulate benching 315lbs for reps inside of a commercial gym in blender https://t.co/sRKthuQmfg https://t.co/giRhcIXQw2"
+        }
+      ]
+    },
+    {
+      "id": "2131641895575269755",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131641895575269755",
+      "created_at": "2026-12-12T06:46:46.000Z",
+      "created_at_bj": "2026-12-12 14:46",
+      "views": 6735,
+      "rate_per_hour": 18373,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 6735,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "In my experience hotels in the cheaper <$500/night range are consistently better than the more expensive >$500/night range\n\nAnd I've experienced this all over the world, from US to EU to Middle East and Asia to South America\n\nThere's some economics to this I think, more expensive hotels are usually targeted to boomers, so they're old \"heritage\" buildings, which means old and weak AC, old plumbing, old bathroom/shower, old gyms with just treadmills (for boomers), no soundproofing and usually very bad WiFi, so they're measurably worse hotels than the cheaper new ones\n\nExpensive >$500/night hotels also have less competitive or review pressure, they get bookings because of their fancy brand, loyalty programs, and they sell volume deals to companies for employees to stay there, who are not price or review sensitive at all, so there's no feedback loop or incentive at all to improve, guests will show up anyway!\n\nCheaper <$500/night hotels have to fight for good reviews every day, or they go under, so they fix what guests complain about fast. Also because the service is simpler, there's less stuff at every part of the experience to break down. You check in fast, you get a card, you enter the room, you connect to WiFi, you hit the gym, you sleep, that's it\n\nCheck ins at expensive hotels are so cumbersome and slow, you get offered cheap champagne, asked about your day by a person making $7/hour who's absolutely not interested but trained to ask \"oh I'm glad you had a wonderful day sir\", old booking systems of course and no incentive to speed it up\n\nThen there's baggage helpers (who often don't show up cause staff shortages these days worldwide), turndown service, staff at the gym, etc, all those things make the service higher odds to break. In an ideal world all those people would make the experience superior but nowadays staff shortages and churn means it's all underpaid staff worked to death with fake smiles. So the average experience is like rubbing your eyes with sandpaper\n\nAnd it doesn't matter if you pay more, the $1500/night hotel is the same, the $3000/night hotel is the same, I've slept in all, it's been a bit of a shock to me thinking \"once I have money I will have a better experience\" but it's been absolutely worse\n\nThere's one single exceptions were it was consistenly better than a cheap hotel which was Four Seasons and it's because it is one of the few luxury hotels privately owned, the rest are mostly just chains\n\nSo yes book cheaper hotels, they're ironically better!",
+      "text_zh": "In my experience hotels in the cheaper <$500/night range are consistently better than the more expensive >$500/night range\n\nAnd I've experienced this all over the world, from US to EU to Middle East and Asia to South America\n\nThere's some economics to this I think, more expensive hotels are usually targeted to boomers, so they're old \"heritage\" buildings, which means old and weak AC, old plumbing, old bathroom/shower, old gyms with just treadmills (for boomers), no soundproofing and usually very bad WiFi, so they're measurably worse hotels than the cheaper new ones\n\nExpensive >$500/night hotels also have less competitive or review pressure, they get bookings because of their fancy brand, loyalty programs, and they sell volume deals to companies for employees to stay there, who are not price or review sensitive at all, so there's no feedback loop or incentive at all to improve, guests will show up anyway!\n\nCheaper <$500/night hotels have to fight for good reviews every day, or they go under, so they fix what guests complain about fast. Also because the service is simpler, there's less stuff at every part of the experience to break down. You check in fast, you get a card, you enter the room, you connect to WiFi, you hit the gym, you sleep, that's it\n\nCheck ins at expensive hotels are so cumbersome and slow, you get offered cheap champagne, asked about your day by a person making $7/hour who's absolutely not interested but trained to ask \"oh I'm glad you had a wonderful day sir\", old booking systems of course and no incentive to speed it up\n\nThen there's baggage helpers (who often don't show up cause staff shortages these days worldwide), turndown service, staff at the gym, etc, all those things make the service higher odds to break. In an ideal world all those people would make the experience superior but nowadays staff shortages and churn means it's all underpaid staff worked to death with fake smiles. So the average experience is like rubbing your eyes with sandpaper\n\nAnd it doesn't matter if you pay more, the $1500/night hotel is the same, the $3000/night hotel is the same, I've slept in all, it's been a bit of a shock to me thinking \"once I have money I will have a better experience\" but it's been absolutely worse\n\nThere's one single exceptions were it was consistenly better than a cheap hotel which was Four Seasons and it's because it is one of the few luxury hotels privately owned, the rest are mostly just chains\n\nSo yes book cheaper hotels, they're ironically better!",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131411450446880897",
+          "user": "tonyszko",
+          "text": "Sweet spot for stays are not 5-star hotels but small, 4 or so stars, family run or owned.\n\nThis is  repeated pattern I observe .: Australia, Italy or Switzerland right now - those places deliver.\n\nIt is refreshing to see someone give an f… about the whole experience from arrival to check-in or details like drink/snack at time you are getting back to hotel after skiing day. \n\nSuch places needs to be protected.\n\nI know that people will look for some fancy 5-star experiences but really it is hard to beat the well run place, run by someone who gives an f… \n\n/cc: @levelsio",
+          "text_zh": "Sweet spot for stays are not 5-star hotels but small, 4 or so stars, family run or owned.\n\nThis is  repeated pattern I observe .: Australia, Italy or Switzerland right now - those places deliver.\n\nIt is refreshing to see someone give an f… about the whole experience from arrival to check-in or details like drink/snack at time you are getting back to hotel after skiing day. \n\nSuch places needs to be protected.\n\nI know that people will look for some fancy 5-star experiences but really it is hard to beat the well run place, run by someone who gives an f… \n\n/cc: @levelsio"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 10,
+    "new_hits": 3,
+    "snapshots_before": 8,
+    "snapshots_after": 10,
+    "pushed_before": 426,
+    "pushed_after": 429,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-12T07:08:59.737Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
