@@ -1,0 +1,290 @@
+{
+  "run_at": "2026-12-13T07:42:16+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0742",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131769549263692009",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131769549263692009",
+      "created_at": "2026-12-12T15:14:01.000Z",
+      "created_at_bj": "2026-12-12 23:14",
+      "views": 21122,
+      "rate_per_hour": 1342,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20382,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 37,
+        "impression_count": 21122,
+        "like_count": 156,
+        "quote_count": 8,
+        "reply_count": 59,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "26 days later...\n\n💰 $538,751 in total revenue\n🤯 @joshiii999 alone is at $259K\n🌍 284 builders made money across 61 countries\n💵 100 made $100+\n🚀 36 made $1,000+\n🔥 11 made $10,000+\n🏆 1 made $100,000+\n\n4 days left.\n\nThanks @higgsfield_ai for making this happen, it's insane 😭 https://t.co/NiH3G3ddzk https://t.co/Z4Bm1EAnc8",
+      "text_zh": "26 days later...\n\n💰 $538,751 in total revenue\n🤯 @joshiii999 alone is at $259K\n🌍 284 builders made money across 61 countries\n💵 100 made $100+\n🚀 36 made $1,000+\n🔥 11 made $10,000+\n🏆 1 made $100,000+\n\n4 days left.\n\nThanks @higgsfield_ai for making this happen, it's insane 😭 https://t.co/NiH3G3ddzk https://t.co/Z4Bm1EAnc8",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2120155404957311464",
+          "user": "marclou",
+          "text": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡",
+          "text_zh": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡"
+        }
+      ]
+    },
+    {
+      "id": "2131751713929384190",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131751713929384190",
+      "created_at": "2026-12-12T14:03:09.000Z",
+      "created_at_bj": "2026-12-12 22:03",
+      "views": 72182,
+      "rate_per_hour": 2726,
+      "basis": "snapshot",
+      "prev": {
+        "views": 70679,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1109,
+        "impression_count": 72182,
+        "like_count": 1546,
+        "quote_count": 8,
+        "reply_count": 103,
+        "retweet_count": 42
+      },
+      "already_pushed": true,
+      "text": "I do this every day:\n\n- smile\n- 7.5g creatine \n- 1 hour of fitness\n- 2-4 hours of deep work\n- share my raw thoughts online\n- 2 hours of no-phone time with wife\n- positive thinking\n- 150g of protein\n- tons of vegetables \n- 1 hour relax before bed\n- 10 pm bedtime\n- no drugs\n\nThese little things got me where I am today, after a few years of compounding effect.\n\nFinancially free, decent physics, happily married.",
+      "text_zh": "I do this every day:\n\n- smile\n- 7.5g creatine \n- 1 hour of fitness\n- 2-4 hours of deep work\n- share my raw thoughts online\n- 2 hours of no-phone time with wife\n- positive thinking\n- 150g of protein\n- tons of vegetables \n- 1 hour relax before bed\n- 10 pm bedtime\n- no drugs\n\nThese little things got me where I am today, after a few years of compounding effect.\n\nFinancially free, decent physics, happily married.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130774147995435332",
+          "user": "dangaron",
+          "text": "uncomfortable truth: life is mostly about momentum. your loser lethargic fat friend spends 10x the mental willpower to go to the gym than you do showing up one extra day. your popular friend gets invited to way more parties than you and meets more people who invite them to even more events. ivy leaguers are seen as brilliant until proven otherwise, so better doors open for them, making them even more attractive. money works this way too, with wealth accruing mostly to the people who have enough to invest in assets that can go up in value. when you are rich, dumb shit you say sounds prophetic, vs when you are poor, the same comments reminds everyone why you are poor\n\nthis pattern is appears everywhere if you look for it, including in your own biology, where getting a good night of sleep is not only the result of months of establishing your circadian rhythm, but also years of having the self confidence that you *will* be able to sleep. there is a whole line of cognitive behavioral therapy where people need to be convinced they can sleep\n\nthere are outliers to this pattern. sometimes people get lucky and good shit drops from the sky. but life is less a casino than you might think. often the people who get lucky actually had real momentum, like the people who go viral on x and then you later learn were actually friends with dozens of influencers who boosted them from zero. the \"overnight success\" stories that we later find were years in the making. justin bieber was a musical prodigy who was winning local talent competitions before becoming youtube's favorite twink\n\nso actually, the better way to say it is that life *is* a casino, and the people who bet on randomness giving them success usually lose. it's better to bet on momentum and consistency, whatever that means to you\n\nas you look back at this year, and take stock of all of the things you fucked up, ask how the results would have been different if you had created momentum behind your goals. momentum must necessarily start small, then accelerate later\n\nand as importantly, ask yourself what momentum you have now that you must not squander. friendships, family relationships, habits, skills, mindsets, whatever else. you will be stunned how quickly these things atrophy once you stop",
+          "text_zh": "uncomfortable truth: life is mostly about momentum. your loser lethargic fat friend spends 10x the mental willpower to go to the gym than you do showing up one extra day. your popular friend gets invited to way more parties than you and meets more people who invite them to even more events. ivy leaguers are seen as brilliant until proven otherwise, so better doors open for them, making them even more attractive. money works this way too, with wealth accruing mostly to the people who have enough to invest in assets that can go up in value. when you are rich, dumb shit you say sounds prophetic, vs when you are poor, the same comments reminds everyone why you are poor\n\nthis pattern is appears everywhere if you look for it, including in your own biology, where getting a good night of sleep is not only the result of months of establishing your circadian rhythm, but also years of having the self confidence that you *will* be able to sleep. there is a whole line of cognitive behavioral therapy where people need to be convinced they can sleep\n\nthere are outliers to this pattern. sometimes people get lucky and good shit drops from the sky. but life is less a casino than you might think. often the people who get lucky actually had real momentum, like the people who go viral on x and then you later learn were actually friends with dozens of influencers who boosted them from zero. the \"overnight success\" stories that we later find were years in the making. justin bieber was a musical prodigy who was winning local talent competitions before becoming youtube's favorite twink\n\nso actually, the better way to say it is that life *is* a casino, and the people who bet on randomness giving them success usually lose. it's better to bet on momentum and consistency, whatever that means to you\n\nas you look back at this year, and take stock of all of the things you fucked up, ask how the results would have been different if you had created momentum behind your goals. momentum must necessarily start small, then accelerate later\n\nand as importantly, ask yourself what momentum you have now that you must not squander. friendships, family relationships, habits, skills, mindsets, whatever else. you will be stunned how quickly these things atrophy once you stop"
+        }
+      ]
+    },
+    {
+      "id": "2131717954501005542",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131717954501005542",
+      "created_at": "2026-12-12T11:49:00.000Z",
+      "created_at_bj": "2026-12-12 19:49",
+      "views": 51552,
+      "rate_per_hour": 1117,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50936,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 339,
+        "impression_count": 51552,
+        "like_count": 1003,
+        "quote_count": 7,
+        "reply_count": 104,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "One thing that’s served me really well in life is the ability to radically change my identity at any time.\n\nIn my 20s, I had been smoking for 7 years.\n\nI tried to quit dozens of times. Smoking fewer and fewer cigarettes, replacing cigarettes with nicotine gum.\n\nNone of it ever worked.\n\nThen one night, I got frustrated with my own image of a smoker who parties a lot and eats unhealthy food.\n\nI looked at myself in the mirror and said, “I’m a healthy person. And a healthy person doesn’t smoke.”\n\nI didn’t just say it. I believed it, even though nothing about my lifestyle reflected it at the time.\n\nI even told my girlfriend that night. I made my new identity public.\n\nThe next morning, I threw away my cigarettes.\n\nThat was 10 years ago. I haven’t smoked since.\n\nThere’s something incredibly powerful about believing you’re already the person you want to become.",
+      "text_zh": "One thing that’s served me really well in life is the ability to radically change my identity at any time.\n\nIn my 20s, I had been smoking for 7 years.\n\nI tried to quit dozens of times. Smoking fewer and fewer cigarettes, replacing cigarettes with nicotine gum.\n\nNone of it ever worked.\n\nThen one night, I got frustrated with my own image of a smoker who parties a lot and eats unhealthy food.\n\nI looked at myself in the mirror and said, “I’m a healthy person. And a healthy person doesn’t smoke.”\n\nI didn’t just say it. I believed it, even though nothing about my lifestyle reflected it at the time.\n\nI even told my girlfriend that night. I made my new identity public.\n\nThe next morning, I threw away my cigarettes.\n\nThat was 10 years ago. I haven’t smoked since.\n\nThere’s something incredibly powerful about believing you’re already the person you want to become.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131802227652341854",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131802227652341854",
+      "created_at": "2026-12-12T17:23:52.000Z",
+      "created_at_bj": "2026-12-13 01:23",
+      "views": 48684,
+      "rate_per_hour": 3727,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46629,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 223,
+        "impression_count": 48684,
+        "like_count": 467,
+        "quote_count": 3,
+        "reply_count": 82,
+        "retweet_count": 22
+      },
+      "already_pushed": false,
+      "text": "I asked GPT 6.3 Astra:\n\n\"What is the meaning of life?\"\n\nAnd it made this 1080p video answering the question: https://t.co/FL9P1eU6vs",
+      "text_zh": "I asked GPT 6.3 Astra:\n\n\"What is the meaning of life?\"\n\nAnd it made this 1080p video answering the question: https://t.co/FL9P1eU6vs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131718236643143837",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131718236643143837",
+      "created_at": "2026-12-12T11:50:07.000Z",
+      "created_at_bj": "2026-12-12 19:50",
+      "views": 53937,
+      "rate_per_hour": 1882,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52899,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 457,
+        "impression_count": 53937,
+        "like_count": 614,
+        "quote_count": 9,
+        "reply_count": 96,
+        "retweet_count": 41
+      },
+      "already_pushed": true,
+      "text": "GPT 6.3 is probably the most creative model to ever exist\n\nMy first impressions: https://t.co/sdH8s899uA",
+      "text_zh": "GPT 6.3 is probably the most creative model to ever exist\n\nMy first impressions: https://t.co/sdH8s899uA",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131874251443671532",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131874251443671532",
+      "created_at": "2026-12-12T22:10:04.000Z",
+      "created_at_bj": "2026-12-13 06:10",
+      "views": 1130,
+      "rate_per_hour": 578,
+      "basis": "snapshot",
+      "prev": {
+        "views": 811,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1130,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "A touch of blue https://t.co/ozZW8B4wuY",
+      "text_zh": "A touch of blue https://t.co/ozZW8B4wuY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131800211534368807",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131800211534368807",
+      "created_at": "2026-12-12T17:15:52.000Z",
+      "created_at_bj": "2026-12-13 01:15",
+      "views": 2173,
+      "rate_per_hour": 122,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2106,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2173,
+        "like_count": 23,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Breaking Bad got a new episode https://t.co/6QUo11NIw5",
+      "text_zh": "Breaking Bad got a new episode https://t.co/6QUo11NIw5",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131730449043243063",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131730449043243063",
+      "created_at": "2026-12-12T12:38:39.000Z",
+      "created_at_bj": "2026-12-12 20:38",
+      "views": 22893,
+      "rate_per_hour": 3174,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21143,
+        "checked_at": "2026-12-13T07:09:11+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 147,
+        "impression_count": 22893,
+        "like_count": 587,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 15
+      },
+      "already_pushed": false,
+      "text": "Season's open https://t.co/82O8RXk2MK https://t.co/t17HwsdkLL",
+      "text_zh": "Season's open https://t.co/82O8RXk2MK https://t.co/t17HwsdkLL",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131423357283205214",
+          "user": "egeberkina",
+          "text": "Somewhere in Argentina https://t.co/7OG7XlJg1W https://t.co/zTsyF3mGDD",
+          "text_zh": "阿根廷某处 https://t.co/7OG7XlJg1W https://t.co/zTsyF3mGDD"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 8,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 8,
+    "pushed_before": 438,
+    "pushed_after": 438,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-12T23:42:36.346Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 3,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
