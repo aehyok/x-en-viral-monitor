@@ -1,0 +1,231 @@
+{
+  "run_at": "2026-12-13T23:11:15+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2311",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132115251818828015",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132115251818828015",
+      "created_at": "2026-12-13T14:07:43.000Z",
+      "created_at_bj": "2026-12-13 22:07",
+      "views": 19791,
+      "rate_per_hour": 13605,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12692,
+        "checked_at": "2026-12-13T22:39:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 19791,
+        "like_count": 138,
+        "quote_count": 3,
+        "reply_count": 44,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Finally a big brand is pushing for lifting weights 💪 \n\nNot running gear for the 100th time again\n\nBut actually building strength and preserving and improving your muscles and bone density with strength training\n\nI think they even sell weights now!\n\n@adidas https://t.co/sKolVYzqe4",
+      "text_zh": "Finally a big brand is pushing for lifting weights 💪 \n\nNot running gear for the 100th time again\n\nBut actually building strength and preserving and improving your muscles and bone density with strength training\n\nI think they even sell weights now!\n\n@adidas https://t.co/sKolVYzqe4",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131972972210798980",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131972972210798980",
+      "created_at": "2026-12-13T04:42:21.000Z",
+      "created_at_bj": "2026-12-13 12:42",
+      "views": 212373,
+      "rate_per_hour": 15817,
+      "basis": "snapshot",
+      "prev": {
+        "views": 204120,
+        "checked_at": "2026-12-13T22:39:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 940,
+        "impression_count": 212373,
+        "like_count": 3114,
+        "quote_count": 7,
+        "reply_count": 88,
+        "retweet_count": 83
+      },
+      "already_pushed": true,
+      "text": "What the https://t.co/xMW1xqAxYK",
+      "text_zh": "What the https://t.co/xMW1xqAxYK",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131877531280347304",
+          "user": "krishnerkar",
+          "text": "i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse of the 144 year long construction of the famous Sagrada Familia.\n\nover the course of 20 hours it found historical archives/images/blueprints/satellite imagery to construct the entire model in 3D to an excruciating detail inside blender.\n\nits truly the first model where you can be extremely ambitious and unrealistic with your prompts and actually see it come to life.",
+          "text_zh": "i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse of the 144 year long construction of the famous Sagrada Familia.\n\nover the course of 20 hours it found historical archives/images/blueprints/satellite imagery to construct the entire model in 3D to an excruciating detail inside blender.\n\nits truly the first model where you can be extremely ambitious and unrealistic with your prompts and actually see it come to life."
+        }
+      ]
+    },
+    {
+      "id": "2132100978430345664",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132100978430345664",
+      "created_at": "2026-12-13T13:11:00.000Z",
+      "created_at_bj": "2026-12-13 21:11",
+      "views": 15015,
+      "rate_per_hour": 6204,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11778,
+        "checked_at": "2026-12-13T22:39:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 15015,
+        "like_count": 331,
+        "quote_count": 6,
+        "reply_count": 101,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "There's nothing I want that I don't already have.\n\nEverything else is a bonus.\n\nI'm at peace.",
+      "text_zh": "There's nothing I want that I don't already have.\n\nEverything else is a bonus.\n\nI'm at peace.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132079844431405340",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132079844431405340",
+      "created_at": "2026-12-13T11:47:01.000Z",
+      "created_at_bj": "2026-12-13 19:47",
+      "views": 24155,
+      "rate_per_hour": 6554,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20735,
+        "checked_at": "2026-12-13T22:39:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 156,
+        "impression_count": 24155,
+        "like_count": 199,
+        "quote_count": 5,
+        "reply_count": 63,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy",
+      "text_zh": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132125943863132579",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132125943863132579",
+      "created_at": "2026-12-13T14:50:12.000Z",
+      "created_at_bj": "2026-12-13 22:50",
+      "views": 681,
+      "rate_per_hour": 1940,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 681,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf",
+      "text_zh": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131874251443671532",
+          "user": "egeberkina",
+          "text": "A touch of blue https://t.co/ozZW8B4wuY",
+          "text_zh": "A touch of blue https://t.co/ozZW8B4wuY"
+        }
+      ]
+    },
+    {
+      "id": "2132057020077392032",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132057020077392032",
+      "created_at": "2026-12-13T10:16:19.000Z",
+      "created_at_bj": "2026-12-13 18:16",
+      "views": 5309,
+      "rate_per_hour": 849,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4866,
+        "checked_at": "2026-12-13T22:39:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 5309,
+        "like_count": 207,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 13
+      },
+      "already_pushed": false,
+      "text": "Living on the lift line https://t.co/scWH4h1Pby https://t.co/sR6J6HjIIx",
+      "text_zh": "Living on the lift line https://t.co/scWH4h1Pby https://t.co/sR6J6HjIIx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131730449043243063",
+          "user": "egeberkina",
+          "text": "Season's open https://t.co/82O8RXk2MK https://t.co/t17HwsdkLL",
+          "text_zh": "Season's open https://t.co/82O8RXk2MK https://t.co/t17HwsdkLL"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 442,
+    "pushed_after": 442,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-13T15:11:32.065Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
