@@ -1,0 +1,129 @@
+{
+  "run_at": "2026-12-13T12:07:45+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1207",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131802227652341854",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131802227652341854",
+      "created_at": "2026-12-12T17:23:52.000Z",
+      "created_at_bj": "2026-12-13 01:23",
+      "views": 62477,
+      "rate_per_hour": 2487,
+      "basis": "snapshot",
+      "prev": {
+        "views": 61292,
+        "checked_at": "2026-12-13T11:39:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 281,
+        "impression_count": 62477,
+        "like_count": 584,
+        "quote_count": 4,
+        "reply_count": 96,
+        "retweet_count": 25
+      },
+      "already_pushed": false,
+      "text": "I asked GPT 6.3 Astra:\n\n\"What is the meaning of life?\"\n\nAnd it made this 1080p video answering the question: https://t.co/FL9P1eU6vs",
+      "text_zh": "I asked GPT 6.3 Astra:\n\n\"What is the meaning of life?\"\n\nAnd it made this 1080p video answering the question: https://t.co/FL9P1eU6vs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131874251443671532",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131874251443671532",
+      "created_at": "2026-12-12T22:10:04.000Z",
+      "created_at_bj": "2026-12-13 06:10",
+      "views": 2511,
+      "rate_per_hour": 231,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2401,
+        "checked_at": "2026-12-13T11:39:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 2511,
+        "like_count": 69,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "A touch of blue https://t.co/ozZW8B4wuY",
+      "text_zh": "A touch of blue https://t.co/ozZW8B4wuY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131800211534368807",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131800211534368807",
+      "created_at": "2026-12-12T17:15:52.000Z",
+      "created_at_bj": "2026-12-13 01:15",
+      "views": 2469,
+      "rate_per_hour": 61,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2440,
+        "checked_at": "2026-12-13T11:39:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2469,
+        "like_count": 24,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Breaking Bad got a new episode https://t.co/6QUo11NIw5",
+      "text_zh": "Breaking Bad got a new episode https://t.co/6QUo11NIw5",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 438,
+    "pushed_after": 438,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-13T04:07:57.628Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
