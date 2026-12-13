@@ -1,0 +1,108 @@
+{
+  "run_at": "2026-12-13T16:12:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1612",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131972972210798980",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2131972972210798980",
+      "created_at": "2026-12-13T04:42:21.000Z",
+      "created_at_bj": "2026-12-13 12:42",
+      "views": 67834,
+      "rate_per_hour": 18750,
+      "basis": "snapshot",
+      "prev": {
+        "views": 56869,
+        "checked_at": "2026-12-13T15:37:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 349,
+        "impression_count": 67834,
+        "like_count": 1141,
+        "quote_count": 6,
+        "reply_count": 50,
+        "retweet_count": 31
+      },
+      "already_pushed": true,
+      "text": "What the https://t.co/xMW1xqAxYK",
+      "text_zh": "What the https://t.co/xMW1xqAxYK",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131877531280347304",
+          "user": "krishnerkar",
+          "text": "i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse of the 144 year long construction of the famous Sagrada Familia.\n\nover the course of 20 hours it found historical archives/images/blueprints/satellite imagery to construct the entire model in 3D to an excruciating detail inside blender.\n\nits truly the first model where you can be extremely ambitious and unrealistic with your prompts and actually see it come to life.",
+          "text_zh": "i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse of the 144 year long construction of the famous Sagrada Familia.\n\nover the course of 20 hours it found historical archives/images/blueprints/satellite imagery to construct the entire model in 3D to an excruciating detail inside blender.\n\nits truly the first model where you can be extremely ambitious and unrealistic with your prompts and actually see it come to life."
+        }
+      ]
+    },
+    {
+      "id": "2131874251443671532",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131874251443671532",
+      "created_at": "2026-12-12T22:10:04.000Z",
+      "created_at_bj": "2026-12-13 06:10",
+      "views": 3542,
+      "rate_per_hour": 265,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3387,
+        "checked_at": "2026-12-13T15:37:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 3542,
+        "like_count": 99,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 11
+      },
+      "already_pushed": false,
+      "text": "A touch of blue https://t.co/ozZW8B4wuY",
+      "text_zh": "A touch of blue https://t.co/ozZW8B4wuY",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 2,
+    "new_hits": 0,
+    "snapshots_before": 2,
+    "snapshots_after": 2,
+    "pushed_before": 439,
+    "pushed_after": 439,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-13T08:12:29.777Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
