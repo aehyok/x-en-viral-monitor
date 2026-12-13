@@ -1,0 +1,164 @@
+{
+  "run_at": "2026-12-13T10:05:28+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1005",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2131769549263692009",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2131769549263692009",
+      "created_at": "2026-12-12T15:14:01.000Z",
+      "created_at_bj": "2026-12-12 23:14",
+      "views": 24742,
+      "rate_per_hour": 1631,
+      "basis": "snapshot",
+      "prev": {
+        "views": 24124,
+        "checked_at": "2026-12-13T09:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 24742,
+        "like_count": 169,
+        "quote_count": 8,
+        "reply_count": 69,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "26 days later...\n\n💰 $538,751 in total revenue\n🤯 @joshiii999 alone is at $259K\n🌍 284 builders made money across 61 countries\n💵 100 made $100+\n🚀 36 made $1,000+\n🔥 11 made $10,000+\n🏆 1 made $100,000+\n\n4 days left.\n\nThanks @higgsfield_ai for making this happen, it's insane 😭 https://t.co/NiH3G3ddzk https://t.co/Z4Bm1EAnc8",
+      "text_zh": "26 days later...\n\n💰 $538,751 in total revenue\n🤯 @joshiii999 alone is at $259K\n🌍 284 builders made money across 61 countries\n💵 100 made $100+\n🚀 36 made $1,000+\n🔥 11 made $10,000+\n🏆 1 made $100,000+\n\n4 days left.\n\nThanks @higgsfield_ai for making this happen, it's insane 😭 https://t.co/NiH3G3ddzk https://t.co/Z4Bm1EAnc8",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2120155404957311464",
+          "user": "marclou",
+          "text": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡",
+          "text_zh": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡"
+        }
+      ]
+    },
+    {
+      "id": "2131802227652341854",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2131802227652341854",
+      "created_at": "2026-12-12T17:23:52.000Z",
+      "created_at_bj": "2026-12-13 01:23",
+      "views": 57179,
+      "rate_per_hour": 3341,
+      "basis": "snapshot",
+      "prev": {
+        "views": 55913,
+        "checked_at": "2026-12-13T09:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 263,
+        "impression_count": 57179,
+        "like_count": 544,
+        "quote_count": 3,
+        "reply_count": 87,
+        "retweet_count": 24
+      },
+      "already_pushed": false,
+      "text": "I asked GPT 6.3 Astra:\n\n\"What is the meaning of life?\"\n\nAnd it made this 1080p video answering the question: https://t.co/FL9P1eU6vs",
+      "text_zh": "I asked GPT 6.3 Astra:\n\n\"What is the meaning of life?\"\n\nAnd it made this 1080p video answering the question: https://t.co/FL9P1eU6vs",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131874251443671532",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131874251443671532",
+      "created_at": "2026-12-12T22:10:04.000Z",
+      "created_at_bj": "2026-12-13 06:10",
+      "views": 1984,
+      "rate_per_hour": 301,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1870,
+        "checked_at": "2026-12-13T09:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 1984,
+        "like_count": 55,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "A touch of blue https://t.co/ozZW8B4wuY",
+      "text_zh": "A touch of blue https://t.co/ozZW8B4wuY",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2131800211534368807",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2131800211534368807",
+      "created_at": "2026-12-12T17:15:52.000Z",
+      "created_at_bj": "2026-12-13 01:15",
+      "views": 2339,
+      "rate_per_hour": 29,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2328,
+        "checked_at": "2026-12-13T09:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2339,
+        "like_count": 23,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Breaking Bad got a new episode https://t.co/6QUo11NIw5",
+      "text_zh": "Breaking Bad got a new episode https://t.co/6QUo11NIw5",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 438,
+    "pushed_after": 438,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-13T02:05:45.519Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
