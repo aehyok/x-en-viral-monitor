@@ -1,0 +1,523 @@
+{
+  "run_at": "2026-12-14T23:13:20+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2313",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132480919718203496",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132480919718203496",
+      "created_at": "2026-12-14T14:20:45.000Z",
+      "created_at_bj": "2026-12-14 22:20",
+      "views": 11334,
+      "rate_per_hour": 7799,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6975,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 11334,
+        "like_count": 63,
+        "quote_count": 2,
+        "reply_count": 12,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Yep short terms lack direction\n\nWhich is also famously why China is winning, they plan 35 years ahead (not 100 to 1000 years as commonly stated that's debunked) https://t.co/ph6ktt19i3",
+      "text_zh": "Yep short terms lack direction\n\nWhich is also famously why China is winning, they plan 35 years ahead (not 100 to 1000 years as commonly stated that's debunked) https://t.co/ph6ktt19i3",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132468065426194576",
+          "user": "AbrisGains",
+          "text": "I like how they plan in decades instead of the standard European 4-5 year cycles \n\nCall this a hot take (I don’t think it is btw) but one of the downsides of “democracy” is that whatever projects one of the puppets start the other puppet can just undo and change direction so little room is left for longer term projects/visions and/or delayed gratification on top of that because you’ll “haff zu keep ze voterz” so everything you do in your current gov cycle has to come to fruition RIGHT NOW otherwise angry protesters will vote your ass out in favour of the other puppet and the cycle repeats \n\nA more stable monarchy/aristocratic republic-like system gets thrown shit at first being “too authoritarian” but leaves less room for this voter-chasing short-sightedness",
+          "text_zh": "I like how they plan in decades instead of the standard European 4-5 year cycles \n\nCall this a hot take (I don’t think it is btw) but one of the downsides of “democracy” is that whatever projects one of the puppets start the other puppet can just undo and change direction so little room is left for longer term projects/visions and/or delayed gratification on top of that because you’ll “haff zu keep ze voterz” so everything you do in your current gov cycle has to come to fruition RIGHT NOW otherwise angry protesters will vote your ass out in favour of the other puppet and the cycle repeats \n\nA more stable monarchy/aristocratic republic-like system gets thrown shit at first being “too authoritarian” but leaves less room for this voter-chasing short-sightedness"
+        }
+      ]
+    },
+    {
+      "id": "2132467553364746482",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132467553364746482",
+      "created_at": "2026-12-14T13:27:38.000Z",
+      "created_at_bj": "2026-12-14 21:27",
+      "views": 15743,
+      "rate_per_hour": 3799,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13620,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 15743,
+        "like_count": 116,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yeah there's oddly lots of incentives for a monarch or president to be benevolent\n\nUAE royal family for example gets richer by attracting more foreigners to their country and not messing it up because then they'll just fly out again taking their money https://t.co/VgmXMsdIc7",
+      "text_zh": "Yeah there's oddly lots of incentives for a monarch or president to be benevolent\n\nUAE royal family for example gets richer by attracting more foreigners to their country and not messing it up because then they'll just fly out again taking their money https://t.co/VgmXMsdIc7",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132466740084838852",
+          "user": "bitfalls",
+          "text": "Would much rather have a single rules-for-live family that is corrupt, than a cohort of 100 or so equally corrupt do-nothings (all EU countries). \n\nAt least a long term dictator/monarch will take care of his living surroundings, precisely because he has to stay there all his life and will want it nice.",
+          "text_zh": "Would much rather have a single rules-for-live family that is corrupt, than a cohort of 100 or so equally corrupt do-nothings (all EU countries). \n\nAt least a long term dictator/monarch will take care of his living surroundings, precisely because he has to stay there all his life and will want it nice."
+        }
+      ]
+    },
+    {
+      "id": "2132465932102742496",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132465932102742496",
+      "created_at": "2026-12-14T13:21:12.000Z",
+      "created_at_bj": "2026-12-14 21:21",
+      "views": 19801,
+      "rate_per_hour": 4770,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17135,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 19801,
+        "like_count": 131,
+        "quote_count": 1,
+        "reply_count": 22,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Yep, UAE and Qatar are ran by royal families who own a lot of the country and rule it in an intellectual but authoritarian way\n\n(They don't hide this btw) https://t.co/ctBB1mwCoM",
+      "text_zh": "Yep, UAE and Qatar are ran by royal families who own a lot of the country and rule it in an intellectual but authoritarian way\n\n(They don't hide this btw) https://t.co/ctBB1mwCoM",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132464757009473969",
+          "user": "shawn_oro",
+          "text": "@levelsio Doesn’t Dubai have something like this? I think at least a monarch intelligiently directing into the future",
+          "text_zh": "@levelsio Doesn’t Dubai have something like this? I think at least a monarch intelligiently directing into the future"
+        }
+      ]
+    },
+    {
+      "id": "2132457823770386761",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132457823770386761",
+      "created_at": "2026-12-14T12:48:58.000Z",
+      "created_at_bj": "2026-12-14 20:48",
+      "views": 51427,
+      "rate_per_hour": 22253,
+      "basis": "snapshot",
+      "prev": {
+        "views": 38990,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 109,
+        "impression_count": 51427,
+        "like_count": 489,
+        "quote_count": 16,
+        "reply_count": 197,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "My opinion on democracy has heavily changed too seeing the derelict state of most American and European downtown centers in the last 10 years (and of course Latin American too)\n\nThe democratic process is too slow and inefficient to deal with these kinda of things\n\nI think we should have a long term monarch, king or president, or some board of intellectuals that together has like a 15-25% vote to direct the country into a certain direction would help\n\nImagine the Dutch king could push through AI data centers, or the European president pushing through laws to make it a great place for AI companies\n\nA leader who makes unpopular decisions for the long term benefit of people without the populist democratic process getting in the way\n\nObviously you need a benevolent leader for this, then again if they only have 15-25% of power, there's not a huge risk to it",
+      "text_zh": "My opinion on democracy has heavily changed too seeing the derelict state of most American and European downtown centers in the last 10 years (and of course Latin American too)\n\nThe democratic process is too slow and inefficient to deal with these kinda of things\n\nI think we should have a long term monarch, king or president, or some board of intellectuals that together has like a 15-25% vote to direct the country into a certain direction would help\n\nImagine the Dutch king could push through AI data centers, or the European president pushing through laws to make it a great place for AI companies\n\nA leader who makes unpopular decisions for the long term benefit of people without the populist democratic process getting in the way\n\nObviously you need a benevolent leader for this, then again if they only have 15-25% of power, there's not a huge risk to it",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132450502872859073",
+          "user": "IterIntellectus",
+          "text": "growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviously you'll have to step over a couple of junkies on your way to dinner. you can't have it all\n\nwell, it was all a lie. i just spent a week in dubai and apparently you can actually have it all\n\nlike, what do you mean you can have safety, beauty and technological progress all in the same place AND on top of that it's full of some of the most incredible people i've ever met?! what the fuck?\n\nmaybe we should seriously reconsider this whole “democracy” thing\n\ni've seen the alternative and it's so much better",
+          "text_zh": "growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviously you'll have to step over a couple of junkies on your way to dinner. you can't have it all\n\nwell, it was all a lie. i just spent a week in dubai and apparently you can actually have it all\n\nlike, what do you mean you can have safety, beauty and technological progress all in the same place AND on top of that it's full of some of the most incredible people i've ever met?! what the fuck?\n\nmaybe we should seriously reconsider this whole “democracy” thing\n\ni've seen the alternative and it's so much better"
+        }
+      ]
+    },
+    {
+      "id": "2132444173613912387",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132444173613912387",
+      "created_at": "2026-12-14T11:54:44.000Z",
+      "created_at_bj": "2026-12-14 19:54",
+      "views": 28131,
+      "rate_per_hour": 4264,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25748,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 28131,
+        "like_count": 399,
+        "quote_count": 2,
+        "reply_count": 86,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "Remember the backlash to this project\n\nI got completely cancelled\n\nBut we persevered and now it helped @X to fix the AI reply spam\n\nThanks for everyone supporting me while I was getting cancelled for the list 💪 https://t.co/2x2F4WMIuF",
+      "text_zh": "Remember the backlash to this project\n\nI got completely cancelled\n\nBut we persevered and now it helped @X to fix the AI reply spam\n\nThanks for everyone supporting me while I was getting cancelled for the list 💪 https://t.co/2x2F4WMIuF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132443819346141230",
+          "user": "robj3d3",
+          "text": "For the first time ever @X is actually filtering AI replies correctly into \"probable spam\"\n\nThank you for your service @levelsio\n\nhttps://t.co/Vk5wsiuE9E saving the day https://t.co/n09yJXJd3m",
+          "text_zh": "For the first time ever @X is actually filtering AI replies correctly into \"probable spam\"\n\nThank you for your service @levelsio\n\nhttps://t.co/Vk5wsiuE9E saving the day https://t.co/n09yJXJd3m"
+        }
+      ]
+    },
+    {
+      "id": "2132427906769191276",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132427906769191276",
+      "created_at": "2026-12-14T10:50:06.000Z",
+      "created_at_bj": "2026-12-14 18:50",
+      "views": 37466,
+      "rate_per_hour": 4319,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35052,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 57,
+        "impression_count": 37466,
+        "like_count": 213,
+        "quote_count": 6,
+        "reply_count": 66,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "I think psychedelics and most drugs should only be used with a licensed doctor/practitioner/therapist who guides you through it and actively helps you explore yourself to find things in yourself to solve or relieve or improve\n\nDoing drugs with friends or random strangers is by far absolutely the worst way to use them\n\nThey're very powerful stuff and without professional guidance you end up frying your brain without realizing it\n\nNo your random druggie friend is not professional guidance nor is a random white guy who's now a shaman in Peru after a 6-day online course\n\nI have lots of friends who did cook their brain and became extremely egocentric, narcissistic and essentially unable to have a meaningful conversation",
+      "text_zh": "I think psychedelics and most drugs should only be used with a licensed doctor/practitioner/therapist who guides you through it and actively helps you explore yourself to find things in yourself to solve or relieve or improve\n\nDoing drugs with friends or random strangers is by far absolutely the worst way to use them\n\nThey're very powerful stuff and without professional guidance you end up frying your brain without realizing it\n\nNo your random druggie friend is not professional guidance nor is a random white guy who's now a shaman in Peru after a 6-day online course\n\nI have lots of friends who did cook their brain and became extremely egocentric, narcissistic and essentially unable to have a meaningful conversation",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132386244608872567",
+          "user": "justalexoki",
+          "text": "psychs are essentially mind viruses for 90% of the people who take them. it is by far the most ego inducing type of drug, actually worse than actively being on coke. 75% of the entire scene is just obnoxious assholes who can't hold a straight conversation and 90% of it is because they cant stop abusing psychedelics. its so annoying, because i think it actually ruins what could be the best therapeutic tool of all time",
+          "text_zh": "psychs are essentially mind viruses for 90% of the people who take them. it is by far the most ego inducing type of drug, actually worse than actively being on coke. 75% of the entire scene is just obnoxious assholes who can't hold a straight conversation and 90% of it is because they cant stop abusing psychedelics. its so annoying, because i think it actually ruins what could be the best therapeutic tool of all time"
+        }
+      ]
+    },
+    {
+      "id": "2132409130434670940",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132409130434670940",
+      "created_at": "2026-12-14T09:35:29.000Z",
+      "created_at_bj": "2026-12-14 17:35",
+      "views": 46777,
+      "rate_per_hour": 5904,
+      "basis": "snapshot",
+      "prev": {
+        "views": 43477,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 46777,
+        "like_count": 388,
+        "quote_count": 2,
+        "reply_count": 67,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "The realization that both Brazilians and Koreans constantly say \"opa\"",
+      "text_zh": "The realization that both Brazilians and Koreans constantly say \"opa\"",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132387454267384184",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132387454267384184",
+      "created_at": "2026-12-14T08:09:21.000Z",
+      "created_at_bj": "2026-12-14 16:09",
+      "views": 94010,
+      "rate_per_hour": 12573,
+      "basis": "snapshot",
+      "prev": {
+        "views": 86983,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 314,
+        "impression_count": 94010,
+        "like_count": 712,
+        "quote_count": 8,
+        "reply_count": 86,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Went to Bangkok's new onsen called Dip\n\nIt's following the trend of fancy wellness clubs that to me are a just an excellent replacement of night clubs\n\nThis one had an actual DJ (in swimsuit) playing, Vice City night club lights, hot baths, cold plunges, sauna, silent rooms, etc\n\nI highly prefer this over night clubs or festivals, just chill with your friends in hot water and chat and feel better and healthier after (instead of feeling worse with alcohol)",
+      "text_zh": "🇹🇭 Went to Bangkok's new onsen called Dip\n\nIt's following the trend of fancy wellness clubs that to me are a just an excellent replacement of night clubs\n\nThis one had an actual DJ (in swimsuit) playing, Vice City night club lights, hot baths, cold plunges, sauna, silent rooms, etc\n\nI highly prefer this over night clubs or festivals, just chill with your friends in hot water and chat and feel better and healthier after (instead of feeling worse with alcohol)",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132379876841984090",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132379876841984090",
+      "created_at": "2026-12-14T07:39:14.000Z",
+      "created_at_bj": "2026-12-14 15:39",
+      "views": 73558,
+      "rate_per_hour": 3788,
+      "basis": "snapshot",
+      "prev": {
+        "views": 71441,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 182,
+        "impression_count": 73558,
+        "like_count": 658,
+        "quote_count": 12,
+        "reply_count": 162,
+        "retweet_count": 43
+      },
+      "already_pushed": true,
+      "text": "Thailand has a really big opportunity in making incorporation easy and running a business easy\n\nThey can take a lot of Singapore's market if they do this well\n\nMost people register Singaporean company's not because of low tax, corporate tax is actually pretty moderate to high (17%) but the bookkeeping is easy and courts and governmeny are pro-business\n\nThailand could do this because they already have foreigners moving here for decades, but they're not capturing the business activity of foreigners, just their personal spending (and maybe personal income tax but not really because usually it's foreign income exempt)\n\nPortugal made the fatal mistake of receiving hundreds of thousands of high income high IQ high tech foreigners from 2020 and making it too difficult to move their company there, missing out on a lot of corporate tax income\n\nIf I would run a country, I'd copy the Singaporean company (Pte Ltd) model, and just copy their company legislation, and attract the best foreigners along with their international companies 👍",
+      "text_zh": "Thailand has a really big opportunity in making incorporation easy and running a business easy\n\nThey can take a lot of Singapore's market if they do this well\n\nMost people register Singaporean company's not because of low tax, corporate tax is actually pretty moderate to high (17%) but the bookkeeping is easy and courts and governmeny are pro-business\n\nThailand could do this because they already have foreigners moving here for decades, but they're not capturing the business activity of foreigners, just their personal spending (and maybe personal income tax but not really because usually it's foreign income exempt)\n\nPortugal made the fatal mistake of receiving hundreds of thousands of high income high IQ high tech foreigners from 2020 and making it too difficult to move their company there, missing out on a lot of corporate tax income\n\nIf I would run a country, I'd copy the Singaporean company (Pte Ltd) model, and just copy their company legislation, and attract the best foreigners along with their international companies 👍",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132260957602910717",
+          "user": "Sutach_Pennysia",
+          "text": "🇹🇭 My prediction: Thailand will become one of Asia’s leading technology hubs by 2030.\n\nSingapore has established itself as Southeast Asia’s financial and business hub.\n\nBut Thailand has a different competitive advantage: the freedom to build a business while actually enjoying life.\n\nYou can build a startup in Bangkok, work remotely from the mountains of Chiang Mai, spend your weekends on the beaches of Phuket, or connect with global entrepreneurs in Koh Samui.\n\nThe next generation of talent isn't just looking for higher salaries. They're looking for a better way to live.\n\nAnd the world is already paying attention.\n\nLook at what Thailand has attracted:\n\n→ @EFDevcon 2024 — 12,500 attendees from 135 countries.\n\n→ @binance Blockchain Week 2026, in partnership with @Binance_TH_ — 4,100+ attendees from 110 countries.\n\n→ @TMLthailand_ 2026 — 150,000 festival admissions sold out for Tomorrowland’s first full-scale Asian edition.\n\nBut it's not just about global events.\n\n→ @awscloud — Over $5 billion in planned investment.\n\n→ @GoogleCloud — $1 billion investment and a newly launched cloud region in Bangkok.\n\n→ $33 billion in digital-sector investment applications in H1 2026 alone.\n\n→ Nearly 33 million international tourist arrivals in 2025.\n\n→ Bangkok’s cost of living, including rent, is approximately 62% lower than Singapore’s, based on Numbeo’s 2025 index.\n\n→ A five-year Destination Thailand Visa designed to accommodate remote workers, freelancers and digital nomads.\n\nThailand has the infrastructure, international connectivity, hospitality, culture, affordability and lifestyle to attract global talent.\n\nWhat we still need is better regulation, greater access to capital, stronger technical education and more support for local entrepreneurs.\n\nImagine what Thailand could become if we successfully connected our tourism economy with the global technology economy.\n\nThe opportunity isn't just to bring people to Thailand for a few days.\n\nIt's to give them enough reasons to stay, build, invest and innovate here.\n\nSingapore is where capital meets opportunity.\n\nThailand could be where innovation meets life.\n\nNever underestimate Thailand. 🇹🇭\n\n#Thailand2030 #Technology #Web3 #AI",
+          "text_zh": "🇹🇭 My prediction: Thailand will become one of Asia’s leading technology hubs by 2030.\n\nSingapore has established itself as Southeast Asia’s financial and business hub.\n\nBut Thailand has a different competitive advantage: the freedom to build a business while actually enjoying life.\n\nYou can build a startup in Bangkok, work remotely from the mountains of Chiang Mai, spend your weekends on the beaches of Phuket, or connect with global entrepreneurs in Koh Samui.\n\nThe next generation of talent isn't just looking for higher salaries. They're looking for a better way to live.\n\nAnd the world is already paying attention.\n\nLook at what Thailand has attracted:\n\n→ @EFDevcon 2024 — 12,500 attendees from 135 countries.\n\n→ @binance Blockchain Week 2026, in partnership with @Binance_TH_ — 4,100+ attendees from 110 countries.\n\n→ @TMLthailand_ 2026 — 150,000 festival admissions sold out for Tomorrowland’s first full-scale Asian edition.\n\nBut it's not just about global events.\n\n→ @awscloud — Over $5 billion in planned investment.\n\n→ @GoogleCloud — $1 billion investment and a newly launched cloud region in Bangkok.\n\n→ $33 billion in digital-sector investment applications in H1 2026 alone.\n\n→ Nearly 33 million international tourist arrivals in 2025.\n\n→ Bangkok’s cost of living, including rent, is approximately 62% lower than Singapore’s, based on Numbeo’s 2025 index.\n\n→ A five-year Destination Thailand Visa designed to accommodate remote workers, freelancers and digital nomads.\n\nThailand has the infrastructure, international connectivity, hospitality, culture, affordability and lifestyle to attract global talent.\n\nWhat we still need is better regulation, greater access to capital, stronger technical education and more support for local entrepreneurs.\n\nImagine what Thailand could become if we successfully connected our tourism economy with the global technology economy.\n\nThe opportunity isn't just to bring people to Thailand for a few days.\n\nIt's to give them enough reasons to stay, build, invest and innovate here.\n\nSingapore is where capital meets opportunity.\n\nThailand could be where innovation meets life.\n\nNever underestimate Thailand. 🇹🇭\n\n#Thailand2030 #Technology #Web3 #AI"
+        }
+      ]
+    },
+    {
+      "id": "2132477782705979854",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132477782705979854",
+      "created_at": "2026-12-14T14:08:17.000Z",
+      "created_at_bj": "2026-12-14 22:08",
+      "views": 19142,
+      "rate_per_hour": 19424,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8286,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 19142,
+        "like_count": 204,
+        "quote_count": 9,
+        "reply_count": 92,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "i sold all my clothes for the new macbook https://t.co/lRruBEytGH",
+      "text_zh": "i sold all my clothes for the new macbook https://t.co/lRruBEytGH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132440722049736921",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132440722049736921",
+      "created_at": "2026-12-14T11:41:01.000Z",
+      "created_at_bj": "2026-12-14 19:41",
+      "views": 20113,
+      "rate_per_hour": 4518,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17588,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 126,
+        "impression_count": 20113,
+        "like_count": 208,
+        "quote_count": 4,
+        "reply_count": 56,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Roasted chickpeas are absolutely underrated.\n\n- lower LDL cholesterol\n- 23g of protein per 100g\n- 9g of fibers for your guts\n- foliate, magnesium, iron, manganese\n- delicious\n\nI eat them every day.\n\nWith my breakfast, on top of my lunch, and sometimes just as a snack.\n\nYou want them over-roasted with no oil, no sugar, no salt. Just raw.",
+      "text_zh": "Roasted chickpeas are absolutely underrated.\n\n- lower LDL cholesterol\n- 23g of protein per 100g\n- 9g of fibers for your guts\n- foliate, magnesium, iron, manganese\n- delicious\n\nI eat them every day.\n\nWith my breakfast, on top of my lunch, and sometimes just as a snack.\n\nYou want them over-roasted with no oil, no sugar, no salt. Just raw.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132426003590864906",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132426003590864906",
+      "created_at": "2026-12-14T10:42:32.000Z",
+      "created_at_bj": "2026-12-14 18:42",
+      "views": 65286,
+      "rate_per_hour": 9374,
+      "basis": "snapshot",
+      "prev": {
+        "views": 60047,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 91,
+        "impression_count": 65286,
+        "like_count": 541,
+        "quote_count": 4,
+        "reply_count": 96,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I prep my meals when boarding a plane, because I got addicted to eating healthy I just can’t eat anything else. https://t.co/SffvjkM023",
+      "text_zh": "I prep my meals when boarding a plane, because I got addicted to eating healthy I just can’t eat anything else. https://t.co/SffvjkM023",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132493690639638641",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132493690639638641",
+      "created_at": "2026-12-14T15:11:30.000Z",
+      "created_at_bj": "2026-12-14 23:11",
+      "views": 210,
+      "rate_per_hour": 6870,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 210,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132125943863132579",
+          "user": "egeberkina",
+          "text": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf",
+          "text_zh": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf"
+        }
+      ]
+    },
+    {
+      "id": "2132417454080967105",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132417454080967105",
+      "created_at": "2026-12-14T10:08:34.000Z",
+      "created_at_bj": "2026-12-14 18:08",
+      "views": 2424,
+      "rate_per_hour": 267,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2275,
+        "checked_at": "2026-12-14T22:39:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 2424,
+        "like_count": 63,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "The Swiss Maestro https://t.co/21JYProRTZ",
+      "text_zh": "The Swiss Maestro https://t.co/21JYProRTZ",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2132493690639638641",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132493690639638641",
+      "created_at": "2026-12-14T15:11:30.000Z",
+      "created_at_bj": "2026-12-14 23:11",
+      "views": 210,
+      "rate_per_hour": 6870,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 210,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132125943863132579",
+          "user": "egeberkina",
+          "text": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf",
+          "text_zh": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 14,
+    "new_hits": 1,
+    "snapshots_before": 13,
+    "snapshots_after": 14,
+    "pushed_before": 456,
+    "pushed_after": 457,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-14T15:13:46.767Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 9,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
