@@ -1,0 +1,479 @@
+{
+  "run_at": "2026-12-15T07:36:31+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0736",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132480919718203496",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132480919718203496",
+      "created_at": "2026-12-14T14:20:45.000Z",
+      "created_at_bj": "2026-12-14 22:20",
+      "views": 25359,
+      "rate_per_hour": 724,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25057,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 25359,
+        "like_count": 137,
+        "quote_count": 2,
+        "reply_count": 27,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yep short terms lack direction\n\nWhich is also famously why China is winning, they plan 35 years ahead (not 100 to 1000 years as commonly stated that's debunked) https://t.co/ph6ktt19i3",
+      "text_zh": "Yep short terms lack direction\n\nWhich is also famously why China is winning, they plan 35 years ahead (not 100 to 1000 years as commonly stated that's debunked) https://t.co/ph6ktt19i3",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132468065426194576",
+          "user": "AbrisGains",
+          "text": "I like how they plan in decades instead of the standard European 4-5 year cycles \n\nCall this a hot take (I don’t think it is btw) but one of the downsides of “democracy” is that whatever projects one of the puppets start the other puppet can just undo and change direction so little room is left for longer term projects/visions and/or delayed gratification on top of that because you’ll “haff zu keep ze voterz” so everything you do in your current gov cycle has to come to fruition RIGHT NOW otherwise angry protesters will vote your ass out in favour of the other puppet and the cycle repeats \n\nA more stable monarchy/aristocratic republic-like system gets thrown shit at first being “too authoritarian” but leaves less room for this voter-chasing short-sightedness",
+          "text_zh": "I like how they plan in decades instead of the standard European 4-5 year cycles \n\nCall this a hot take (I don’t think it is btw) but one of the downsides of “democracy” is that whatever projects one of the puppets start the other puppet can just undo and change direction so little room is left for longer term projects/visions and/or delayed gratification on top of that because you’ll “haff zu keep ze voterz” so everything you do in your current gov cycle has to come to fruition RIGHT NOW otherwise angry protesters will vote your ass out in favour of the other puppet and the cycle repeats \n\nA more stable monarchy/aristocratic republic-like system gets thrown shit at first being “too authoritarian” but leaves less room for this voter-chasing short-sightedness"
+        }
+      ]
+    },
+    {
+      "id": "2132467553364746482",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132467553364746482",
+      "created_at": "2026-12-14T13:27:38.000Z",
+      "created_at_bj": "2026-12-14 21:27",
+      "views": 24184,
+      "rate_per_hour": 477,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23985,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 24184,
+        "like_count": 173,
+        "quote_count": 1,
+        "reply_count": 20,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yeah there's oddly lots of incentives for a monarch or president to be benevolent\n\nUAE royal family for example gets richer by attracting more foreigners to their country and not messing it up because then they'll just fly out again taking their money https://t.co/VgmXMsdIc7",
+      "text_zh": "Yeah there's oddly lots of incentives for a monarch or president to be benevolent\n\nUAE royal family for example gets richer by attracting more foreigners to their country and not messing it up because then they'll just fly out again taking their money https://t.co/VgmXMsdIc7",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132466740084838852",
+          "user": "bitfalls",
+          "text": "Would much rather have a single rules-for-live family that is corrupt, than a cohort of 100 or so equally corrupt do-nothings (all EU countries). \n\nAt least a long term dictator/monarch will take care of his living surroundings, precisely because he has to stay there all his life and will want it nice.",
+          "text_zh": "Would much rather have a single rules-for-live family that is corrupt, than a cohort of 100 or so equally corrupt do-nothings (all EU countries). \n\nAt least a long term dictator/monarch will take care of his living surroundings, precisely because he has to stay there all his life and will want it nice."
+        }
+      ]
+    },
+    {
+      "id": "2132465932102742496",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132465932102742496",
+      "created_at": "2026-12-14T13:21:12.000Z",
+      "created_at_bj": "2026-12-14 21:21",
+      "views": 33790,
+      "rate_per_hour": 808,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33453,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 33790,
+        "like_count": 217,
+        "quote_count": 2,
+        "reply_count": 26,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Yep, UAE and Qatar are ran by royal families who own a lot of the country and rule it in an intellectual but authoritarian way\n\n(They don't hide this btw) https://t.co/ctBB1mwCoM",
+      "text_zh": "Yep, UAE and Qatar are ran by royal families who own a lot of the country and rule it in an intellectual but authoritarian way\n\n(They don't hide this btw) https://t.co/ctBB1mwCoM",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132464757009473969",
+          "user": "shawn_oro",
+          "text": "@levelsio Doesn’t Dubai have something like this? I think at least a monarch intelligiently directing into the future",
+          "text_zh": "@levelsio Doesn’t Dubai have something like this? I think at least a monarch intelligiently directing into the future"
+        }
+      ]
+    },
+    {
+      "id": "2132457823770386761",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132457823770386761",
+      "created_at": "2026-12-14T12:48:58.000Z",
+      "created_at_bj": "2026-12-14 20:48",
+      "views": 112350,
+      "rate_per_hour": 2956,
+      "basis": "snapshot",
+      "prev": {
+        "views": 111118,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 221,
+        "impression_count": 112350,
+        "like_count": 961,
+        "quote_count": 40,
+        "reply_count": 309,
+        "retweet_count": 26
+      },
+      "already_pushed": true,
+      "text": "My opinion on democracy has heavily changed too seeing the derelict state of most American and European downtown centers in the last 10 years (and of course Latin American too)\n\nThe democratic process is too slow and inefficient to deal with these kinda of things\n\nI think we should have a long term monarch, king or president, or some board of intellectuals that together has like a 15-25% vote to direct the country into a certain direction would help\n\nImagine the Dutch king could push through AI data centers, or the European president pushing through laws to make it a great place for AI companies\n\nA leader who makes unpopular decisions for the long term benefit of people without the populist democratic process getting in the way\n\nObviously you need a benevolent leader for this, then again if they only have 15-25% of power, there's not a huge risk to it",
+      "text_zh": "My opinion on democracy has heavily changed too seeing the derelict state of most American and European downtown centers in the last 10 years (and of course Latin American too)\n\nThe democratic process is too slow and inefficient to deal with these kinda of things\n\nI think we should have a long term monarch, king or president, or some board of intellectuals that together has like a 15-25% vote to direct the country into a certain direction would help\n\nImagine the Dutch king could push through AI data centers, or the European president pushing through laws to make it a great place for AI companies\n\nA leader who makes unpopular decisions for the long term benefit of people without the populist democratic process getting in the way\n\nObviously you need a benevolent leader for this, then again if they only have 15-25% of power, there's not a huge risk to it",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132450502872859073",
+          "user": "IterIntellectus",
+          "text": "growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviously you'll have to step over a couple of junkies on your way to dinner. you can't have it all\n\nwell, it was all a lie. i just spent a week in dubai and apparently you can actually have it all\n\nlike, what do you mean you can have safety, beauty and technological progress all in the same place AND on top of that it's full of some of the most incredible people i've ever met?! what the fuck?\n\nmaybe we should seriously reconsider this whole “democracy” thing\n\ni've seen the alternative and it's so much better",
+          "text_zh": "growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviously you'll have to step over a couple of junkies on your way to dinner. you can't have it all\n\nwell, it was all a lie. i just spent a week in dubai and apparently you can actually have it all\n\nlike, what do you mean you can have safety, beauty and technological progress all in the same place AND on top of that it's full of some of the most incredible people i've ever met?! what the fuck?\n\nmaybe we should seriously reconsider this whole “democracy” thing\n\ni've seen the alternative and it's so much better"
+        }
+      ]
+    },
+    {
+      "id": "2132444173613912387",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132444173613912387",
+      "created_at": "2026-12-14T11:54:44.000Z",
+      "created_at_bj": "2026-12-14 19:54",
+      "views": 46347,
+      "rate_per_hour": 1461,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45738,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 35,
+        "impression_count": 46347,
+        "like_count": 652,
+        "quote_count": 6,
+        "reply_count": 109,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "Remember the backlash to this project\n\nI got completely cancelled\n\nBut we persevered and now it helped @X to fix the AI reply spam\n\nThanks for everyone supporting me while I was getting cancelled for the list 💪 https://t.co/2x2F4WMIuF",
+      "text_zh": "Remember the backlash to this project\n\nI got completely cancelled\n\nBut we persevered and now it helped @X to fix the AI reply spam\n\nThanks for everyone supporting me while I was getting cancelled for the list 💪 https://t.co/2x2F4WMIuF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132443819346141230",
+          "user": "robj3d3",
+          "text": "For the first time ever @X is actually filtering AI replies correctly into \"probable spam\"\n\nThank you for your service @levelsio\n\nhttps://t.co/Vk5wsiuE9E saving the day https://t.co/n09yJXJd3m",
+          "text_zh": "For the first time ever @X is actually filtering AI replies correctly into \"probable spam\"\n\nThank you for your service @levelsio\n\nhttps://t.co/Vk5wsiuE9E saving the day https://t.co/n09yJXJd3m"
+        }
+      ]
+    },
+    {
+      "id": "2132564791243817273",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132564791243817273",
+      "created_at": "2026-12-14T19:54:02.000Z",
+      "created_at_bj": "2026-12-15 03:54",
+      "views": 37897,
+      "rate_per_hour": 5808,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35476,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 132,
+        "impression_count": 37897,
+        "like_count": 220,
+        "quote_count": 2,
+        "reply_count": 37,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "My friend is looking for a tech guy.\n\nHe started doing SaaS a few months ago, and his startup is already at $20k MRR.\n\nVery smart guy. A lot to learn from him in marketing, check him out. \n\nPS. If he finds the guy through my post, I’ll spend 100% of the referral fee to support  indie hackers projects (or any crazy idea you drop below)",
+      "text_zh": "My friend is looking for a tech guy.\n\nHe started doing SaaS a few months ago, and his startup is already at $20k MRR.\n\nVery smart guy. A lot to learn from him in marketing, check him out. \n\nPS. If he finds the guy through my post, I’ll spend 100% of the referral fee to support  indie hackers projects (or any crazy idea you drop below)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132448024894873817",
+          "user": "AntoineBlanco99",
+          "text": "I'll pay €2,000 to whoever introduces me to PlugKit's next CTO.\n\nWe launched PlugKit in September. First sale on the 7th.\n\nToday, Day 99: $18,505 MRR. 351 active subscriptions. Zero funding, already very profitable.\n\n24 days ago, we were at $10,000.\n\nYesterday, 76 people started a trial with their card. Our best day ever.\n\nAnd this is just the beginning.\n\nSooner or later, every creator, every company, every AI agent will need access to social media. PlugKit is that access. The layer between AIs and social networks. The market is huge.\n\nWe're aiming for over $100k MRR before the end of January.\n\nOver 700,000 people follow me across my channels, and we found an acquisition channel nobody else is using.\nCustomers come in every day.\n\nWhat's missing: the best product on the market. That's why I'm hiring a CTO.\n\nYou're not here to maintain code. You're here to decide what the product becomes: the roadmap, the design, the architecture.\n\nI want to work with the smallest team possible.\n\nThe profile:\n- you've already shipped a product to production, with real users\n- you design your own interfaces, and you have an eye for user experience\n- you understand social media from the inside. Ideally, you create content yourself\n- you talk to customers every day, and churn is your number\n- you code with AI every day\n- you want one main project, not one more\n\nFrench or English, doesn't matter.\n\nWhat you get: equity in the company with vesting, pay that grows with MRR, up to $10,000 a month, and full ownership of the product.\n\nIs that you? Apply here: https://t.co/e1mkPFcXQE\n\nI read every application myself.\n\nKnow that person? Send them this post. If I hire them and they're still here after 3 months, I'll send you €2,000.\n\nThey just put your name in the form.",
+          "text_zh": "I'll pay €2,000 to whoever introduces me to PlugKit's next CTO.\n\nWe launched PlugKit in September. First sale on the 7th.\n\nToday, Day 99: $18,505 MRR. 351 active subscriptions. Zero funding, already very profitable.\n\n24 days ago, we were at $10,000.\n\nYesterday, 76 people started a trial with their card. Our best day ever.\n\nAnd this is just the beginning.\n\nSooner or later, every creator, every company, every AI agent will need access to social media. PlugKit is that access. The layer between AIs and social networks. The market is huge.\n\nWe're aiming for over $100k MRR before the end of January.\n\nOver 700,000 people follow me across my channels, and we found an acquisition channel nobody else is using.\nCustomers come in every day.\n\nWhat's missing: the best product on the market. That's why I'm hiring a CTO.\n\nYou're not here to maintain code. You're here to decide what the product becomes: the roadmap, the design, the architecture.\n\nI want to work with the smallest team possible.\n\nThe profile:\n- you've already shipped a product to production, with real users\n- you design your own interfaces, and you have an eye for user experience\n- you understand social media from the inside. Ideally, you create content yourself\n- you talk to customers every day, and churn is your number\n- you code with AI every day\n- you want one main project, not one more\n\nFrench or English, doesn't matter.\n\nWhat you get: equity in the company with vesting, pay that grows with MRR, up to $10,000 a month, and full ownership of the product.\n\nIs that you? Apply here: https://t.co/e1mkPFcXQE\n\nI read every application myself.\n\nKnow that person? Send them this post. If I hire them and they're still here after 3 months, I'll send you €2,000.\n\nThey just put your name in the form."
+        }
+      ]
+    },
+    {
+      "id": "2132477782705979854",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132477782705979854",
+      "created_at": "2026-12-14T14:08:17.000Z",
+      "created_at_bj": "2026-12-14 22:08",
+      "views": 65692,
+      "rate_per_hour": 1514,
+      "basis": "snapshot",
+      "prev": {
+        "views": 65061,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 35,
+        "impression_count": 65692,
+        "like_count": 488,
+        "quote_count": 16,
+        "reply_count": 181,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "i sold all my clothes for the new macbook https://t.co/lRruBEytGH",
+      "text_zh": "i sold all my clothes for the new macbook https://t.co/lRruBEytGH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132440722049736921",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132440722049736921",
+      "created_at": "2026-12-14T11:41:01.000Z",
+      "created_at_bj": "2026-12-14 19:41",
+      "views": 34734,
+      "rate_per_hour": 576,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34494,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 199,
+        "impression_count": 34734,
+        "like_count": 309,
+        "quote_count": 4,
+        "reply_count": 78,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Roasted chickpeas are absolutely underrated.\n\n- lower LDL cholesterol\n- 23g of protein per 100g\n- 9g of fibers for your guts\n- foliate, magnesium, iron, manganese\n- delicious\n\nI eat them every day.\n\nWith my breakfast, on top of my lunch, and sometimes just as a snack.\n\nYou want them over-roasted with no oil, no sugar, no salt. Just raw.",
+      "text_zh": "Roasted chickpeas are absolutely underrated.\n\n- lower LDL cholesterol\n- 23g of protein per 100g\n- 9g of fibers for your guts\n- foliate, magnesium, iron, manganese\n- delicious\n\nI eat them every day.\n\nWith my breakfast, on top of my lunch, and sometimes just as a snack.\n\nYou want them over-roasted with no oil, no sugar, no salt. Just raw.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132553556263887351",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132553556263887351",
+      "created_at": "2026-12-14T19:09:23.000Z",
+      "created_at_bj": "2026-12-15 03:09",
+      "views": 49778,
+      "rate_per_hour": 9634,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45762,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1331,
+        "impression_count": 49778,
+        "like_count": 619,
+        "quote_count": 8,
+        "reply_count": 51,
+        "retweet_count": 46
+      },
+      "already_pushed": true,
+      "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+      "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132570587646365909",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132570587646365909",
+      "created_at": "2026-12-14T20:17:03.000Z",
+      "created_at_bj": "2026-12-15 04:17",
+      "views": 77292,
+      "rate_per_hour": 12710,
+      "basis": "snapshot",
+      "prev": {
+        "views": 71994,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 254,
+        "impression_count": 77292,
+        "like_count": 1613,
+        "quote_count": 12,
+        "reply_count": 95,
+        "retweet_count": 48
+      },
+      "already_pushed": true,
+      "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "text_zh": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132591477628781016",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132591477628781016",
+      "created_at": "2026-12-14T21:40:04.000Z",
+      "created_at_bj": "2026-12-15 05:40",
+      "views": 1794,
+      "rate_per_hour": 593,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1547,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 1794,
+        "like_count": 54,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132493690639638641",
+          "user": "egeberkina",
+          "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+          "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD"
+        }
+      ]
+    },
+    {
+      "id": "2132504309019627989",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132504309019627989",
+      "created_at": "2026-12-14T15:53:41.000Z",
+      "created_at_bj": "2026-12-14 23:53",
+      "views": 1739,
+      "rate_per_hour": 82,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1705,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1739,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Soon we'll have entire AI casts just like a TV show https://t.co/TTqCFkNxba https://t.co/65kzQRiReY",
+      "text_zh": "Soon we'll have entire AI casts just like a TV show https://t.co/TTqCFkNxba https://t.co/65kzQRiReY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132499236730081379",
+          "user": "n0w00j",
+          "text": "Melius just solved the biggest problem in AI video for marketing.\n\nIntroducing Elements, the ultimate solution to product consistency.\n\nYou or your agent can recreate perfect product placements across all AI video models like Kling, Seedance, Wan, etc., by just uploading pictures of your product.\n\nWe create our own 3D renders under the hood and use our fine-tuned AI models to judge the accuracy of the objects so that you get a perfect looking bottle, hoodie, plushie, every single generation.\n\nAll paid plans get a free element today!",
+          "text_zh": "Melius just solved the biggest problem in AI video for marketing.\n\nIntroducing Elements, the ultimate solution to product consistency.\n\nYou or your agent can recreate perfect product placements across all AI video models like Kling, Seedance, Wan, etc., by just uploading pictures of your product.\n\nWe create our own 3D renders under the hood and use our fine-tuned AI models to judge the accuracy of the objects so that you get a perfect looking bottle, hoodie, plushie, every single generation.\n\nAll paid plans get a free element today!"
+        }
+      ]
+    },
+    {
+      "id": "2132493690639638641",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132493690639638641",
+      "created_at": "2026-12-14T15:11:30.000Z",
+      "created_at_bj": "2026-12-14 23:11",
+      "views": 13212,
+      "rate_per_hour": 2030,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12366,
+        "checked_at": "2026-12-15T07:11:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 93,
+        "impression_count": 13212,
+        "like_count": 500,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 38
+      },
+      "already_pushed": true,
+      "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132125943863132579",
+          "user": "egeberkina",
+          "text": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf",
+          "text_zh": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 13,
+    "new_hits": 0,
+    "snapshots_before": 13,
+    "snapshots_after": 13,
+    "pushed_before": 460,
+    "pushed_after": 460,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-14T23:36:43.121Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 3,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
