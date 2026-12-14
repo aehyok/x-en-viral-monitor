@@ -1,0 +1,290 @@
+{
+  "run_at": "2026-12-14T20:38:44+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2038",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132444173613912387",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132444173613912387",
+      "created_at": "2026-12-14T11:54:44.000Z",
+      "created_at_bj": "2026-12-14 19:54",
+      "views": 11653,
+      "rate_per_hour": 11804,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5486,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 11653,
+        "like_count": 159,
+        "quote_count": 1,
+        "reply_count": 41,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Remember the backlash to this project\n\nI got completely cancelled\n\nBut we persevered and now it helped @X to fix the AI reply spam\n\nThanks for everyone supporting me while I was getting cancelled for the list 💪 https://t.co/2x2F4WMIuF",
+      "text_zh": "Remember the backlash to this project\n\nI got completely cancelled\n\nBut we persevered and now it helped @X to fix the AI reply spam\n\nThanks for everyone supporting me while I was getting cancelled for the list 💪 https://t.co/2x2F4WMIuF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132443819346141230",
+          "user": "robj3d3",
+          "text": "For the first time ever @X is actually filtering AI replies correctly into \"probable spam\"\n\nThank you for your service @levelsio\n\nhttps://t.co/Vk5wsiuE9E saving the day https://t.co/n09yJXJd3m",
+          "text_zh": "For the first time ever @X is actually filtering AI replies correctly into \"probable spam\"\n\nThank you for your service @levelsio\n\nhttps://t.co/Vk5wsiuE9E saving the day https://t.co/n09yJXJd3m"
+        }
+      ]
+    },
+    {
+      "id": "2132427906769191276",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132427906769191276",
+      "created_at": "2026-12-14T10:50:06.000Z",
+      "created_at_bj": "2026-12-14 18:50",
+      "views": 23770,
+      "rate_per_hour": 7266,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19974,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 23770,
+        "like_count": 144,
+        "quote_count": 4,
+        "reply_count": 47,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I think psychedelics and most drugs should only be used with a licensed doctor/practitioner/therapist who guides you through it and actively helps you explore yourself to find things in yourself to solve or relieve or improve\n\nDoing drugs with friends or random strangers is by far absolutely the worst way to use them\n\nThey're very powerful stuff and without professional guidance you end up frying your brain without realizing it\n\nNo your random druggie friend is not professional guidance nor is a random white guy who's now a shaman in Peru after a 6-day online course\n\nI have lots of friends who did cook their brain and became extremely egocentric, narcissistic and essentially unable to have a meaningful conversation",
+      "text_zh": "I think psychedelics and most drugs should only be used with a licensed doctor/practitioner/therapist who guides you through it and actively helps you explore yourself to find things in yourself to solve or relieve or improve\n\nDoing drugs with friends or random strangers is by far absolutely the worst way to use them\n\nThey're very powerful stuff and without professional guidance you end up frying your brain without realizing it\n\nNo your random druggie friend is not professional guidance nor is a random white guy who's now a shaman in Peru after a 6-day online course\n\nI have lots of friends who did cook their brain and became extremely egocentric, narcissistic and essentially unable to have a meaningful conversation",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132386244608872567",
+          "user": "justalexoki",
+          "text": "psychs are essentially mind viruses for 90% of the people who take them. it is by far the most ego inducing type of drug, actually worse than actively being on coke. 75% of the entire scene is just obnoxious assholes who can't hold a straight conversation and 90% of it is because they cant stop abusing psychedelics. its so annoying, because i think it actually ruins what could be the best therapeutic tool of all time",
+          "text_zh": "psychs are essentially mind viruses for 90% of the people who take them. it is by far the most ego inducing type of drug, actually worse than actively being on coke. 75% of the entire scene is just obnoxious assholes who can't hold a straight conversation and 90% of it is because they cant stop abusing psychedelics. its so annoying, because i think it actually ruins what could be the best therapeutic tool of all time"
+        }
+      ]
+    },
+    {
+      "id": "2132409130434670940",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132409130434670940",
+      "created_at": "2026-12-14T09:35:29.000Z",
+      "created_at_bj": "2026-12-14 17:35",
+      "views": 27454,
+      "rate_per_hour": 9170,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22663,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 27454,
+        "like_count": 236,
+        "quote_count": 1,
+        "reply_count": 54,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "The realization that both Brazilians and Koreans constantly say \"opa\"",
+      "text_zh": "The realization that both Brazilians and Koreans constantly say \"opa\"",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132387454267384184",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132387454267384184",
+      "created_at": "2026-12-14T08:09:21.000Z",
+      "created_at_bj": "2026-12-14 16:09",
+      "views": 60100,
+      "rate_per_hour": 12677,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53477,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 226,
+        "impression_count": 60100,
+        "like_count": 516,
+        "quote_count": 6,
+        "reply_count": 64,
+        "retweet_count": 14
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Went to Bangkok's new onsen called Dip\n\nIt's following the trend of fancy wellness clubs that to me are a just an excellent replacement of night clubs\n\nThis one had an actual DJ (in swimsuit) playing, Vice City night club lights, hot baths, cold plunges, sauna, silent rooms, etc\n\nI highly prefer this over night clubs or festivals, just chill with your friends in hot water and chat and feel better and healthier after (instead of feeling worse with alcohol)",
+      "text_zh": "🇹🇭 Went to Bangkok's new onsen called Dip\n\nIt's following the trend of fancy wellness clubs that to me are a just an excellent replacement of night clubs\n\nThis one had an actual DJ (in swimsuit) playing, Vice City night club lights, hot baths, cold plunges, sauna, silent rooms, etc\n\nI highly prefer this over night clubs or festivals, just chill with your friends in hot water and chat and feel better and healthier after (instead of feeling worse with alcohol)",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132379876841984090",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132379876841984090",
+      "created_at": "2026-12-14T07:39:14.000Z",
+      "created_at_bj": "2026-12-14 15:39",
+      "views": 62497,
+      "rate_per_hour": 6426,
+      "basis": "snapshot",
+      "prev": {
+        "views": 59140,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 157,
+        "impression_count": 62497,
+        "like_count": 544,
+        "quote_count": 10,
+        "reply_count": 143,
+        "retweet_count": 39
+      },
+      "already_pushed": true,
+      "text": "Thailand has a really big opportunity in making incorporation easy and running a business easy\n\nThey can take a lot of Singapore's market if they do this well\n\nMost people register Singaporean company's not because of low tax, corporate tax is actually pretty moderate to high (17%) but the bookkeeping is easy and courts and governmeny are pro-business\n\nThailand could do this because they already have foreigners moving here for decades, but they're not capturing the business activity of foreigners, just their personal spending (and maybe personal income tax but not really because usually it's foreign income exempt)\n\nPortugal made the fatal mistake of receiving hundreds of thousands of high income high IQ high tech foreigners from 2020 and making it too difficult to move their company there, missing out on a lot of corporate tax income\n\nIf I would run a country, I'd copy the Singaporean company (Pte Ltd) model, and just copy their company legislation, and attract the best foreigners along with their international companies 👍",
+      "text_zh": "Thailand has a really big opportunity in making incorporation easy and running a business easy\n\nThey can take a lot of Singapore's market if they do this well\n\nMost people register Singaporean company's not because of low tax, corporate tax is actually pretty moderate to high (17%) but the bookkeeping is easy and courts and governmeny are pro-business\n\nThailand could do this because they already have foreigners moving here for decades, but they're not capturing the business activity of foreigners, just their personal spending (and maybe personal income tax but not really because usually it's foreign income exempt)\n\nPortugal made the fatal mistake of receiving hundreds of thousands of high income high IQ high tech foreigners from 2020 and making it too difficult to move their company there, missing out on a lot of corporate tax income\n\nIf I would run a country, I'd copy the Singaporean company (Pte Ltd) model, and just copy their company legislation, and attract the best foreigners along with their international companies 👍",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132260957602910717",
+          "user": "Sutach_Pennysia",
+          "text": "🇹🇭 My prediction: Thailand will become one of Asia’s leading technology hubs by 2030.\n\nSingapore has established itself as Southeast Asia’s financial and business hub.\n\nBut Thailand has a different competitive advantage: the freedom to build a business while actually enjoying life.\n\nYou can build a startup in Bangkok, work remotely from the mountains of Chiang Mai, spend your weekends on the beaches of Phuket, or connect with global entrepreneurs in Koh Samui.\n\nThe next generation of talent isn't just looking for higher salaries. They're looking for a better way to live.\n\nAnd the world is already paying attention.\n\nLook at what Thailand has attracted:\n\n→ @EFDevcon 2024 — 12,500 attendees from 135 countries.\n\n→ @binance Blockchain Week 2026, in partnership with @Binance_TH_ — 4,100+ attendees from 110 countries.\n\n→ @TMLthailand_ 2026 — 150,000 festival admissions sold out for Tomorrowland’s first full-scale Asian edition.\n\nBut it's not just about global events.\n\n→ @awscloud — Over $5 billion in planned investment.\n\n→ @GoogleCloud — $1 billion investment and a newly launched cloud region in Bangkok.\n\n→ $33 billion in digital-sector investment applications in H1 2026 alone.\n\n→ Nearly 33 million international tourist arrivals in 2025.\n\n→ Bangkok’s cost of living, including rent, is approximately 62% lower than Singapore’s, based on Numbeo’s 2025 index.\n\n→ A five-year Destination Thailand Visa designed to accommodate remote workers, freelancers and digital nomads.\n\nThailand has the infrastructure, international connectivity, hospitality, culture, affordability and lifestyle to attract global talent.\n\nWhat we still need is better regulation, greater access to capital, stronger technical education and more support for local entrepreneurs.\n\nImagine what Thailand could become if we successfully connected our tourism economy with the global technology economy.\n\nThe opportunity isn't just to bring people to Thailand for a few days.\n\nIt's to give them enough reasons to stay, build, invest and innovate here.\n\nSingapore is where capital meets opportunity.\n\nThailand could be where innovation meets life.\n\nNever underestimate Thailand. 🇹🇭\n\n#Thailand2030 #Technology #Web3 #AI",
+          "text_zh": "🇹🇭 My prediction: Thailand will become one of Asia’s leading technology hubs by 2030.\n\nSingapore has established itself as Southeast Asia’s financial and business hub.\n\nBut Thailand has a different competitive advantage: the freedom to build a business while actually enjoying life.\n\nYou can build a startup in Bangkok, work remotely from the mountains of Chiang Mai, spend your weekends on the beaches of Phuket, or connect with global entrepreneurs in Koh Samui.\n\nThe next generation of talent isn't just looking for higher salaries. They're looking for a better way to live.\n\nAnd the world is already paying attention.\n\nLook at what Thailand has attracted:\n\n→ @EFDevcon 2024 — 12,500 attendees from 135 countries.\n\n→ @binance Blockchain Week 2026, in partnership with @Binance_TH_ — 4,100+ attendees from 110 countries.\n\n→ @TMLthailand_ 2026 — 150,000 festival admissions sold out for Tomorrowland’s first full-scale Asian edition.\n\nBut it's not just about global events.\n\n→ @awscloud — Over $5 billion in planned investment.\n\n→ @GoogleCloud — $1 billion investment and a newly launched cloud region in Bangkok.\n\n→ $33 billion in digital-sector investment applications in H1 2026 alone.\n\n→ Nearly 33 million international tourist arrivals in 2025.\n\n→ Bangkok’s cost of living, including rent, is approximately 62% lower than Singapore’s, based on Numbeo’s 2025 index.\n\n→ A five-year Destination Thailand Visa designed to accommodate remote workers, freelancers and digital nomads.\n\nThailand has the infrastructure, international connectivity, hospitality, culture, affordability and lifestyle to attract global talent.\n\nWhat we still need is better regulation, greater access to capital, stronger technical education and more support for local entrepreneurs.\n\nImagine what Thailand could become if we successfully connected our tourism economy with the global technology economy.\n\nThe opportunity isn't just to bring people to Thailand for a few days.\n\nIt's to give them enough reasons to stay, build, invest and innovate here.\n\nSingapore is where capital meets opportunity.\n\nThailand could be where innovation meets life.\n\nNever underestimate Thailand. 🇹🇭\n\n#Thailand2030 #Technology #Web3 #AI"
+        }
+      ]
+    },
+    {
+      "id": "2132440722049736921",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132440722049736921",
+      "created_at": "2026-12-14T11:41:01.000Z",
+      "created_at_bj": "2026-12-14 19:41",
+      "views": 7995,
+      "rate_per_hour": 6523,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4587,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 44,
+        "impression_count": 7995,
+        "like_count": 86,
+        "quote_count": 2,
+        "reply_count": 28,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Roasted chickpeas are absolutely underrated.\n\n- lower LDL cholesterol\n- 23g of protein per 100g\n- 9g of fibers for your guts\n- foliate, magnesium, iron, manganese\n- delicious\n\nI eat them every day.\n\nWith my breakfast, on top of my lunch, and sometimes just as a snack.\n\nYou want them over-roasted with no oil, no sugar, no salt. Just raw.",
+      "text_zh": "Roasted chickpeas are absolutely underrated.\n\n- lower LDL cholesterol\n- 23g of protein per 100g\n- 9g of fibers for your guts\n- foliate, magnesium, iron, manganese\n- delicious\n\nI eat them every day.\n\nWith my breakfast, on top of my lunch, and sometimes just as a snack.\n\nYou want them over-roasted with no oil, no sugar, no salt. Just raw.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132426003590864906",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132426003590864906",
+      "created_at": "2026-12-14T10:42:32.000Z",
+      "created_at_bj": "2026-12-14 18:42",
+      "views": 34857,
+      "rate_per_hour": 18205,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25346,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 52,
+        "impression_count": 34857,
+        "like_count": 343,
+        "quote_count": 4,
+        "reply_count": 57,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I prep my meals when boarding a plane, because I got addicted to eating healthy I just can’t eat anything else. https://t.co/SffvjkM023",
+      "text_zh": "I prep my meals when boarding a plane, because I got addicted to eating healthy I just can’t eat anything else. https://t.co/SffvjkM023",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132417454080967105",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132417454080967105",
+      "created_at": "2026-12-14T10:08:34.000Z",
+      "created_at_bj": "2026-12-14 18:08",
+      "views": 1596,
+      "rate_per_hour": 400,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1387,
+        "checked_at": "2026-12-14T20:07:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 1596,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "The Swiss Maestro https://t.co/21JYProRTZ",
+      "text_zh": "The Swiss Maestro https://t.co/21JYProRTZ",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 8,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 8,
+    "pushed_before": 451,
+    "pushed_after": 451,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-14T12:39:03.114Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
