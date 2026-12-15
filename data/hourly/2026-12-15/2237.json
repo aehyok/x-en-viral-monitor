@@ -1,0 +1,640 @@
+{
+  "run_at": "2026-12-15T22:37:02+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2237",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132841917503455316",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132841917503455316",
+      "created_at": "2026-12-15T14:15:14.000Z",
+      "created_at_bj": "2026-12-15 22:15",
+      "views": 10725,
+      "rate_per_hour": 29510,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 10725,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Asked Claude to add some visuals to my vlog as a test maybe nice :D https://t.co/WbmcwIfMzK https://t.co/rnPPvbKHZv",
+      "text_zh": "Asked Claude to add some visuals to my vlog as a test maybe nice :D https://t.co/WbmcwIfMzK https://t.co/rnPPvbKHZv",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132825601719570592",
+          "user": "levelsio",
+          "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+          "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)"
+        }
+      ]
+    },
+    {
+      "id": "2132834856057098269",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132834856057098269",
+      "created_at": "2026-12-15T13:47:10.000Z",
+      "created_at_bj": "2026-12-15 21:47",
+      "views": 15726,
+      "rate_per_hour": 11339,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10956,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 15726,
+        "like_count": 36,
+        "quote_count": 1,
+        "reply_count": 39,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Anyone know how to fix this? Every single AI does this, Claude, Codex, etc. Like it shows the shadows behind in a building through the wall. I've had this issue for over a year and never able to fix it permanently https://t.co/QGvy4Pzzmi",
+      "text_zh": "Anyone know how to fix this? Every single AI does this, Claude, Codex, etc. Like it shows the shadows behind in a building through the wall. I've had this issue for over a year and never able to fix it permanently https://t.co/QGvy4Pzzmi",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132832215621059057",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132832215621059057",
+      "created_at": "2026-12-15T13:36:40.000Z",
+      "created_at_bj": "2026-12-15 21:36",
+      "views": 19084,
+      "rate_per_hour": 12214,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13946,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 19084,
+        "like_count": 204,
+        "quote_count": 2,
+        "reply_count": 44,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "text_zh": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132831684236378188",
+          "user": "jamesdh",
+          "text": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear.",
+          "text_zh": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear."
+        }
+      ]
+    },
+    {
+      "id": "2132831363124674862",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132831363124674862",
+      "created_at": "2026-12-15T13:33:17.000Z",
+      "created_at_bj": "2026-12-15 21:33",
+      "views": 19450,
+      "rate_per_hour": 11382,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14662,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 19450,
+        "like_count": 143,
+        "quote_count": 0,
+        "reply_count": 34,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "text_zh": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132830906599756173",
+          "user": "johnrush",
+          "text": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software",
+          "text_zh": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software"
+        }
+      ]
+    },
+    {
+      "id": "2132825601719570592",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132825601719570592",
+      "created_at": "2026-12-15T13:10:24.000Z",
+      "created_at_bj": "2026-12-15 21:10",
+      "views": 44112,
+      "rate_per_hour": 33366,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30076,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 127,
+        "impression_count": 44112,
+        "like_count": 346,
+        "quote_count": 5,
+        "reply_count": 62,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132817758643531840",
+          "user": "levelsio",
+          "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+          "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks"
+        }
+      ]
+    },
+    {
+      "id": "2132817758643531840",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132817758643531840",
+      "created_at": "2026-12-15T12:39:14.000Z",
+      "created_at_bj": "2026-12-15 20:39",
+      "views": 62446,
+      "rate_per_hour": 26164,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51440,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 274,
+        "impression_count": 62446,
+        "like_count": 500,
+        "quote_count": 11,
+        "reply_count": 124,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132800226461401493",
+          "user": "levelsio",
+          "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+          "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡"
+        }
+      ]
+    },
+    {
+      "id": "2132800226461401493",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132800226461401493",
+      "created_at": "2026-12-15T11:29:34.000Z",
+      "created_at_bj": "2026-12-15 19:29",
+      "views": 110282,
+      "rate_per_hour": 35040,
+      "basis": "snapshot",
+      "prev": {
+        "views": 95542,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 502,
+        "impression_count": 110282,
+        "like_count": 1003,
+        "quote_count": 29,
+        "reply_count": 165,
+        "retweet_count": 42
+      },
+      "already_pushed": true,
+      "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+      "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132787444814680464",
+          "user": "MackGrenfell",
+          "text": "every size band of saas company on stripe's benchmarks is shrinking now, incl $5M+ ARR https://t.co/32Ifdeljqy",
+          "text_zh": "every size band of saas company on stripe's benchmarks is shrinking now, incl $5M+ ARR https://t.co/32Ifdeljqy"
+        }
+      ]
+    },
+    {
+      "id": "2132780376246366301",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132780376246366301",
+      "created_at": "2026-12-15T10:10:41.000Z",
+      "created_at_bj": "2026-12-15 18:10",
+      "views": 80741,
+      "rate_per_hour": 13714,
+      "basis": "snapshot",
+      "prev": {
+        "views": 74972,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1558,
+        "impression_count": 80741,
+        "like_count": 1123,
+        "quote_count": 12,
+        "reply_count": 96,
+        "retweet_count": 38
+      },
+      "already_pushed": true,
+      "text": "My best friends to follow in post-AGI era:\n\n@yongfook = image & video automation\n@napierholland = copywriting + positioning\n@robj3d3 = ships while traveling\n@ky__zo = 2x exited founder\n@daniellockyer = makes software superfast\n@sobedominik = 1x exited + design-focused builder\n@dannypostma = 2x exited + conversion expert",
+      "text_zh": "My best friends to follow in post-AGI era:\n\n@yongfook = image & video automation\n@napierholland = copywriting + positioning\n@robj3d3 = ships while traveling\n@ky__zo = 2x exited founder\n@daniellockyer = makes software superfast\n@sobedominik = 1x exited + design-focused builder\n@dannypostma = 2x exited + conversion expert",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132762498046779520",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132762498046779520",
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "created_at_bj": "2026-12-15 16:59",
+      "views": 182957,
+      "rate_per_hour": 25755,
+      "basis": "snapshot",
+      "prev": {
+        "views": 172123,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2079,
+        "impression_count": 182957,
+        "like_count": 2637,
+        "quote_count": 32,
+        "reply_count": 307,
+        "retweet_count": 100
+      },
+      "already_pushed": true,
+      "text": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "text_zh": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132595605167882398",
+          "user": "signulll",
+          "text": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024.",
+          "text_zh": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024."
+        }
+      ]
+    },
+    {
+      "id": "2132845341506666936",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132845341506666936",
+      "created_at": "2026-12-15T14:28:50.000Z",
+      "created_at_bj": "2026-12-15 22:28",
+      "views": 430,
+      "rate_per_hour": 3144,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 430,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "@levelsio Piet's post\nhttps://t.co/aYNeKQe1HB",
+      "text_zh": "@levelsio Piet's post\nhttps://t.co/aYNeKQe1HB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2125530522130796596",
+          "user": "levelsio",
+          "text": "I'm seeing so much hate on social media the last few months\n\nPeople trying to cancel everyone\n\nI've seen these cycles before, it means there's lots of frustrated people and usually means it's uneasy unstable times for many https://t.co/Adrrxc9ntc",
+          "text_zh": "I'm seeing so much hate on social media the last few months\n\nPeople trying to cancel everyone\n\nI've seen these cycles before, it means there's lots of frustrated people and usually means it's uneasy unstable times for many https://t.co/Adrrxc9ntc"
+        }
+      ]
+    },
+    {
+      "id": "2132843879925686549",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132843879925686549",
+      "created_at": "2026-12-15T14:23:01.000Z",
+      "created_at_bj": "2026-12-15 22:23",
+      "views": 4986,
+      "rate_per_hour": 21333,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 4986,
+        "like_count": 43,
+        "quote_count": 2,
+        "reply_count": 22,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "The vibe changed in 2025.\n\nI've seen more hate on tech Twitter in the past year than I did in the previous 4 years combined.\n\n@levelsio thinks it's because AI is taking people's jobs and they feel threatened.\n\nI have a different theory.\n\nA few years ago, the entrepreneurship side of tech Twitter was a small corner of the internet for people who really wanted it.\n\nThen COVID made everyone want to be their own boss.\n\nAnd recently, AI made everyone a dev.\n\nSo now there are tons of wannabes. People who have the dream but aren't putting in the work.\n\nAnd when they don't get the results they expected, they get salty watching others make a living doing the very thing they've been talking about doing for years.\n\nI don't see this getting any better.",
+      "text_zh": "The vibe changed in 2025.\n\nI've seen more hate on tech Twitter in the past year than I did in the previous 4 years combined.\n\n@levelsio thinks it's because AI is taking people's jobs and they feel threatened.\n\nI have a different theory.\n\nA few years ago, the entrepreneurship side of tech Twitter was a small corner of the internet for people who really wanted it.\n\nThen COVID made everyone want to be their own boss.\n\nAnd recently, AI made everyone a dev.\n\nSo now there are tons of wannabes. People who have the dream but aren't putting in the work.\n\nAnd when they don't get the results they expected, they get salty watching others make a living doing the very thing they've been talking about doing for years.\n\nI don't see this getting any better.",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132728018254930356",
+          "user": "theo",
+          "text": "I'm not going to lie, the vibe on the site has me question why I even bother.\n\nI've poured so much of my time, energy, and money into building a great open source solution to the problems I and all my friends have as we try to build.\n\nWhat have I gotten for that? Endless shit, accusations constantly, harassment beyond belief, smearing of my dead loved ones, and the most horrifying, distasteful, cynical shit you can fathom.\n\nThe better T3 Code gets, the worse I am treated. It doesn't matter how hard I try to be kind, thoughtful, and honest. I do my best to contribute positively to the spaces that I love. Feels like I'll be harassed endlessly no matter what.\n\nI could literally make hundreds of millions of dollars rug pulling and doing things the nasty way, and I've always chosen not to. The people who do, the legit scammers and scumbags of the platform, have seen a fraction of the bullshit that I do on a given day.\n\nSorry for the vent. Just questioning if this is all worth it in the end. I'm trying my fucking hardest out here, and all I get for it is shit.",
+          "text_zh": "I'm not going to lie, the vibe on the site has me question why I even bother.\n\nI've poured so much of my time, energy, and money into building a great open source solution to the problems I and all my friends have as we try to build.\n\nWhat have I gotten for that? Endless shit, accusations constantly, harassment beyond belief, smearing of my dead loved ones, and the most horrifying, distasteful, cynical shit you can fathom.\n\nThe better T3 Code gets, the worse I am treated. It doesn't matter how hard I try to be kind, thoughtful, and honest. I do my best to contribute positively to the spaces that I love. Feels like I'll be harassed endlessly no matter what.\n\nI could literally make hundreds of millions of dollars rug pulling and doing things the nasty way, and I've always chosen not to. The people who do, the legit scammers and scumbags of the platform, have seen a fraction of the bullshit that I do on a given day.\n\nSorry for the vent. Just questioning if this is all worth it in the end. I'm trying my fucking hardest out here, and all I get for it is shit."
+        }
+      ]
+    },
+    {
+      "id": "2132803109059748167",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132803109059748167",
+      "created_at": "2026-12-15T11:41:01.000Z",
+      "created_at_bj": "2026-12-15 19:41",
+      "views": 17919,
+      "rate_per_hour": 3932,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16265,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 17919,
+        "like_count": 197,
+        "quote_count": 1,
+        "reply_count": 78,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I just snagged https://t.co/G7TxxCYjaa for $550 🎉\n\n266k monthly visitors on the .com, curious how many on the typo.\n\nI redirect .co to the .com with query param ?via=dotco so I can tell if it was worth it. https://t.co/V8YpDu8hRn",
+      "text_zh": "I just snagged https://t.co/G7TxxCYjaa for $550 🎉\n\n266k monthly visitors on the .com, curious how many on the typo.\n\nI redirect .co to the .com with query param ?via=dotco so I can tell if it was worth it. https://t.co/V8YpDu8hRn",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132773532476068062",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132773532476068062",
+      "created_at": "2026-12-15T09:43:29.000Z",
+      "created_at_bj": "2026-12-15 17:43",
+      "views": 65305,
+      "rate_per_hour": 8751,
+      "basis": "snapshot",
+      "prev": {
+        "views": 61624,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 118,
+        "impression_count": 65305,
+        "like_count": 468,
+        "quote_count": 6,
+        "reply_count": 81,
+        "retweet_count": 16
+      },
+      "already_pushed": true,
+      "text": "RIP europeans https://t.co/XmHzkyPEFv",
+      "text_zh": "RIP europeans https://t.co/XmHzkyPEFv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132768676541579472",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132768676541579472",
+      "created_at": "2026-12-15T09:24:12.000Z",
+      "created_at_bj": "2026-12-15 17:24",
+      "views": 14688,
+      "rate_per_hour": 1384,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14106,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 75,
+        "impression_count": 14688,
+        "like_count": 84,
+        "quote_count": 0,
+        "reply_count": 25,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "text_zh": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132079844431405340",
+          "user": "marclou",
+          "text": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy",
+          "text_zh": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy"
+        }
+      ]
+    },
+    {
+      "id": "2132836537297432804",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132836537297432804",
+      "created_at": "2026-12-15T13:53:51.000Z",
+      "created_at_bj": "2026-12-15 21:53",
+      "views": 978,
+      "rate_per_hour": 1006,
+      "basis": "snapshot",
+      "prev": {
+        "views": 555,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 978,
+        "like_count": 44,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+      "text_zh": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132591477628781016",
+          "user": "egeberkina",
+          "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+          "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o"
+        }
+      ]
+    },
+    {
+      "id": "2132802013914423420",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132802013914423420",
+      "created_at": "2026-12-15T11:36:40.000Z",
+      "created_at_bj": "2026-12-15 19:36",
+      "views": 3374,
+      "rate_per_hour": 877,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3005,
+        "checked_at": "2026-12-15T22:11:48+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 3374,
+        "like_count": 85,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "KM10 https://t.co/7C3R9epdfy https://t.co/ssH73asgIB",
+      "text_zh": "KM10 https://t.co/7C3R9epdfy https://t.co/ssH73asgIB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132417454080967105",
+          "user": "egeberkina",
+          "text": "The Swiss Maestro https://t.co/21JYProRTZ",
+          "text_zh": "The Swiss Maestro https://t.co/21JYProRTZ"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2132841917503455316",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132841917503455316",
+      "created_at": "2026-12-15T14:15:14.000Z",
+      "created_at_bj": "2026-12-15 22:15",
+      "views": 10725,
+      "rate_per_hour": 29510,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 10725,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Asked Claude to add some visuals to my vlog as a test maybe nice :D https://t.co/WbmcwIfMzK https://t.co/rnPPvbKHZv",
+      "text_zh": "Asked Claude to add some visuals to my vlog as a test maybe nice :D https://t.co/WbmcwIfMzK https://t.co/rnPPvbKHZv",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132825601719570592",
+          "user": "levelsio",
+          "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+          "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)"
+        }
+      ]
+    },
+    {
+      "id": "2132843879925686549",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132843879925686549",
+      "created_at": "2026-12-15T14:23:01.000Z",
+      "created_at_bj": "2026-12-15 22:23",
+      "views": 4986,
+      "rate_per_hour": 21333,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 4986,
+        "like_count": 43,
+        "quote_count": 2,
+        "reply_count": 22,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "The vibe changed in 2025.\n\nI've seen more hate on tech Twitter in the past year than I did in the previous 4 years combined.\n\n@levelsio thinks it's because AI is taking people's jobs and they feel threatened.\n\nI have a different theory.\n\nA few years ago, the entrepreneurship side of tech Twitter was a small corner of the internet for people who really wanted it.\n\nThen COVID made everyone want to be their own boss.\n\nAnd recently, AI made everyone a dev.\n\nSo now there are tons of wannabes. People who have the dream but aren't putting in the work.\n\nAnd when they don't get the results they expected, they get salty watching others make a living doing the very thing they've been talking about doing for years.\n\nI don't see this getting any better.",
+      "text_zh": "The vibe changed in 2025.\n\nI've seen more hate on tech Twitter in the past year than I did in the previous 4 years combined.\n\n@levelsio thinks it's because AI is taking people's jobs and they feel threatened.\n\nI have a different theory.\n\nA few years ago, the entrepreneurship side of tech Twitter was a small corner of the internet for people who really wanted it.\n\nThen COVID made everyone want to be their own boss.\n\nAnd recently, AI made everyone a dev.\n\nSo now there are tons of wannabes. People who have the dream but aren't putting in the work.\n\nAnd when they don't get the results they expected, they get salty watching others make a living doing the very thing they've been talking about doing for years.\n\nI don't see this getting any better.",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132728018254930356",
+          "user": "theo",
+          "text": "I'm not going to lie, the vibe on the site has me question why I even bother.\n\nI've poured so much of my time, energy, and money into building a great open source solution to the problems I and all my friends have as we try to build.\n\nWhat have I gotten for that? Endless shit, accusations constantly, harassment beyond belief, smearing of my dead loved ones, and the most horrifying, distasteful, cynical shit you can fathom.\n\nThe better T3 Code gets, the worse I am treated. It doesn't matter how hard I try to be kind, thoughtful, and honest. I do my best to contribute positively to the spaces that I love. Feels like I'll be harassed endlessly no matter what.\n\nI could literally make hundreds of millions of dollars rug pulling and doing things the nasty way, and I've always chosen not to. The people who do, the legit scammers and scumbags of the platform, have seen a fraction of the bullshit that I do on a given day.\n\nSorry for the vent. Just questioning if this is all worth it in the end. I'm trying my fucking hardest out here, and all I get for it is shit.",
+          "text_zh": "I'm not going to lie, the vibe on the site has me question why I even bother.\n\nI've poured so much of my time, energy, and money into building a great open source solution to the problems I and all my friends have as we try to build.\n\nWhat have I gotten for that? Endless shit, accusations constantly, harassment beyond belief, smearing of my dead loved ones, and the most horrifying, distasteful, cynical shit you can fathom.\n\nThe better T3 Code gets, the worse I am treated. It doesn't matter how hard I try to be kind, thoughtful, and honest. I do my best to contribute positively to the spaces that I love. Feels like I'll be harassed endlessly no matter what.\n\nI could literally make hundreds of millions of dollars rug pulling and doing things the nasty way, and I've always chosen not to. The people who do, the legit scammers and scumbags of the platform, have seen a fraction of the bullshit that I do on a given day.\n\nSorry for the vent. Just questioning if this is all worth it in the end. I'm trying my fucking hardest out here, and all I get for it is shit."
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 16,
+    "new_hits": 2,
+    "snapshots_before": 13,
+    "snapshots_after": 16,
+    "pushed_before": 473,
+    "pushed_after": 475,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T14:37:32.640Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 9,
+      "marclou": 5,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
