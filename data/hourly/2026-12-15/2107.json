@@ -1,0 +1,311 @@
+{
+  "run_at": "2026-12-15T21:07:13+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2107",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132817758643531840",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132817758643531840",
+      "created_at": "2026-12-15T12:39:14.000Z",
+      "created_at_bj": "2026-12-15 20:39",
+      "views": 12310,
+      "rate_per_hour": 22106,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2703,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 82,
+        "impression_count": 12310,
+        "like_count": 155,
+        "quote_count": 2,
+        "reply_count": 54,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132800226461401493",
+          "user": "levelsio",
+          "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+          "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡"
+        }
+      ]
+    },
+    {
+      "id": "2132800226461401493",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132800226461401493",
+      "created_at": "2026-12-15T11:29:34.000Z",
+      "created_at_bj": "2026-12-15 19:29",
+      "views": 53786,
+      "rate_per_hour": 43782,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34759,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 309,
+        "impression_count": 53786,
+        "like_count": 607,
+        "quote_count": 17,
+        "reply_count": 118,
+        "retweet_count": 25
+      },
+      "already_pushed": true,
+      "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+      "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132787444814680464",
+          "user": "MackGrenfell",
+          "text": "every size band of saas company on stripe's benchmarks is shrinking now, incl $5M+ ARR https://t.co/32Ifdeljqy",
+          "text_zh": "every size band of saas company on stripe's benchmarks is shrinking now, incl $5M+ ARR https://t.co/32Ifdeljqy"
+        }
+      ]
+    },
+    {
+      "id": "2132780376246366301",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132780376246366301",
+      "created_at": "2026-12-15T10:10:41.000Z",
+      "created_at_bj": "2026-12-15 18:10",
+      "views": 58621,
+      "rate_per_hour": 17037,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51217,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1170,
+        "impression_count": 58621,
+        "like_count": 885,
+        "quote_count": 12,
+        "reply_count": 79,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "My best friends to follow in post-AGI era:\n\n@yongfook = image & video automation\n@napierholland = copywriting + positioning\n@robj3d3 = ships while traveling\n@ky__zo = 2x exited founder\n@daniellockyer = makes software superfast\n@sobedominik = 1x exited + design-focused builder\n@dannypostma = 2x exited + conversion expert",
+      "text_zh": "My best friends to follow in post-AGI era:\n\n@yongfook = image & video automation\n@napierholland = copywriting + positioning\n@robj3d3 = ships while traveling\n@ky__zo = 2x exited founder\n@daniellockyer = makes software superfast\n@sobedominik = 1x exited + design-focused builder\n@dannypostma = 2x exited + conversion expert",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132762498046779520",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132762498046779520",
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "created_at_bj": "2026-12-15 16:59",
+      "views": 141390,
+      "rate_per_hour": 31861,
+      "basis": "snapshot",
+      "prev": {
+        "views": 127544,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1671,
+        "impression_count": 141390,
+        "like_count": 2099,
+        "quote_count": 30,
+        "reply_count": 271,
+        "retweet_count": 80
+      },
+      "already_pushed": true,
+      "text": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "text_zh": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132595605167882398",
+          "user": "signulll",
+          "text": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024.",
+          "text_zh": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024."
+        }
+      ]
+    },
+    {
+      "id": "2132803109059748167",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132803109059748167",
+      "created_at": "2026-12-15T11:41:01.000Z",
+      "created_at_bj": "2026-12-15 19:41",
+      "views": 11379,
+      "rate_per_hour": 4729,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9324,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 11379,
+        "like_count": 124,
+        "quote_count": 0,
+        "reply_count": 48,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "I just snagged https://t.co/G7TxxCYjaa for $550 🎉\n\n266k monthly visitors on the .com, curious how many on the typo.\n\nI redirect .co to the .com with query param ?via=dotco so I can tell if it was worth it. https://t.co/V8YpDu8hRn",
+      "text_zh": "I just snagged https://t.co/G7TxxCYjaa for $550 🎉\n\n266k monthly visitors on the .com, curious how many on the typo.\n\nI redirect .co to the .com with query param ?via=dotco so I can tell if it was worth it. https://t.co/V8YpDu8hRn",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132773532476068062",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132773532476068062",
+      "created_at": "2026-12-15T09:43:29.000Z",
+      "created_at_bj": "2026-12-15 17:43",
+      "views": 49662,
+      "rate_per_hour": 11379,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44717,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 100,
+        "impression_count": 49662,
+        "like_count": 378,
+        "quote_count": 4,
+        "reply_count": 65,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "RIP europeans https://t.co/XmHzkyPEFv",
+      "text_zh": "RIP europeans https://t.co/XmHzkyPEFv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132768676541579472",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132768676541579472",
+      "created_at": "2026-12-15T09:24:12.000Z",
+      "created_at_bj": "2026-12-15 17:24",
+      "views": 12511,
+      "rate_per_hour": 1666,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11787,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 56,
+        "impression_count": 12511,
+        "like_count": 66,
+        "quote_count": 0,
+        "reply_count": 24,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "text_zh": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132079844431405340",
+          "user": "marclou",
+          "text": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy",
+          "text_zh": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy"
+        }
+      ]
+    },
+    {
+      "id": "2132802013914423420",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132802013914423420",
+      "created_at": "2026-12-15T11:36:40.000Z",
+      "created_at_bj": "2026-12-15 19:36",
+      "views": 1774,
+      "rate_per_hour": 1174,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1264,
+        "checked_at": "2026-12-15T20:41:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 1774,
+        "like_count": 46,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "KM10 https://t.co/7C3R9epdfy https://t.co/ssH73asgIB",
+      "text_zh": "KM10 https://t.co/7C3R9epdfy https://t.co/ssH73asgIB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132417454080967105",
+          "user": "egeberkina",
+          "text": "The Swiss Maestro https://t.co/21JYProRTZ",
+          "text_zh": "The Swiss Maestro https://t.co/21JYProRTZ"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 8,
+    "new_hits": 0,
+    "snapshots_before": 10,
+    "snapshots_after": 8,
+    "pushed_before": 469,
+    "pushed_after": 469,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T13:07:38.179Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
