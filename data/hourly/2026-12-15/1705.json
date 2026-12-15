@@ -1,0 +1,215 @@
+{
+  "run_at": "2026-12-15T17:05:16+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1705",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132762498046779520",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132762498046779520",
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "created_at_bj": "2026-12-15 16:59",
+      "views": 3918,
+      "rate_per_hour": 41803,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 3918,
+        "like_count": 37,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "text_zh": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132595605167882398",
+          "user": "signulll",
+          "text": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024.",
+          "text_zh": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024."
+        }
+      ]
+    },
+    {
+      "id": "2132640187096432942",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132640187096432942",
+      "created_at": "2026-12-15T00:53:37.000Z",
+      "created_at_bj": "2026-12-15 08:53",
+      "views": 22833,
+      "rate_per_hour": 960,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22370,
+        "checked_at": "2026-12-15T16:36:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 295,
+        "impression_count": 22833,
+        "like_count": 183,
+        "quote_count": 1,
+        "reply_count": 33,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "text_zh": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132553556263887351",
+          "user": "gregisenberg",
+          "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+          "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E"
+        }
+      ]
+    },
+    {
+      "id": "2132637898381869494",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132637898381869494",
+      "created_at": "2026-12-15T00:44:32.000Z",
+      "created_at_bj": "2026-12-15 08:44",
+      "views": 44424,
+      "rate_per_hour": 2133,
+      "basis": "snapshot",
+      "prev": {
+        "views": 43395,
+        "checked_at": "2026-12-15T16:36:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 565,
+        "impression_count": 44424,
+        "like_count": 420,
+        "quote_count": 9,
+        "reply_count": 68,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "text_zh": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132582066567123369",
+          "user": "bot",
+          "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
+          "text_zh": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y"
+        }
+      ]
+    },
+    {
+      "id": "2132591477628781016",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132591477628781016",
+      "created_at": "2026-12-14T21:40:04.000Z",
+      "created_at_bj": "2026-12-15 05:40",
+      "views": 3955,
+      "rate_per_hour": 129,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3893,
+        "checked_at": "2026-12-15T16:36:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 3955,
+        "like_count": 146,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 13
+      },
+      "already_pushed": false,
+      "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132493690639638641",
+          "user": "egeberkina",
+          "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+          "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2132762498046779520",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132762498046779520",
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "created_at_bj": "2026-12-15 16:59",
+      "views": 3918,
+      "rate_per_hour": 41803,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 3918,
+        "like_count": 37,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "text_zh": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132595605167882398",
+          "user": "signulll",
+          "text": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024.",
+          "text_zh": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024."
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 4,
+    "new_hits": 1,
+    "snapshots_before": 3,
+    "snapshots_after": 4,
+    "pushed_before": 462,
+    "pushed_after": 463,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T09:05:31.304Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
