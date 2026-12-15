@@ -1,0 +1,504 @@
+{
+  "run_at": "2026-12-15T21:41:12+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2141",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132832215621059057",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132832215621059057",
+      "created_at": "2026-12-15T13:36:40.000Z",
+      "created_at_bj": "2026-12-15 21:36",
+      "views": 3917,
+      "rate_per_hour": 51821,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3917,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "text_zh": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132831684236378188",
+          "user": "jamesdh",
+          "text": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear.",
+          "text_zh": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear."
+        }
+      ]
+    },
+    {
+      "id": "2132831363124674862",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132831363124674862",
+      "created_at": "2026-12-15T13:33:17.000Z",
+      "created_at_bj": "2026-12-15 21:33",
+      "views": 5587,
+      "rate_per_hour": 42334,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 5587,
+        "like_count": 42,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "text_zh": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132830906599756173",
+          "user": "johnrush",
+          "text": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software",
+          "text_zh": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software"
+        }
+      ]
+    },
+    {
+      "id": "2132825601719570592",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132825601719570592",
+      "created_at": "2026-12-15T13:10:24.000Z",
+      "created_at_bj": "2026-12-15 21:10",
+      "views": 18823,
+      "rate_per_hour": 36666,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 61,
+        "impression_count": 18823,
+        "like_count": 171,
+        "quote_count": 1,
+        "reply_count": 38,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132817758643531840",
+          "user": "levelsio",
+          "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+          "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks"
+        }
+      ]
+    },
+    {
+      "id": "2132817758643531840",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132817758643531840",
+      "created_at": "2026-12-15T12:39:14.000Z",
+      "created_at_bj": "2026-12-15 20:39",
+      "views": 35416,
+      "rate_per_hour": 40793,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12310,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 167,
+        "impression_count": 35416,
+        "like_count": 328,
+        "quote_count": 9,
+        "reply_count": 91,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132800226461401493",
+          "user": "levelsio",
+          "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+          "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡"
+        }
+      ]
+    },
+    {
+      "id": "2132800226461401493",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132800226461401493",
+      "created_at": "2026-12-15T11:29:34.000Z",
+      "created_at_bj": "2026-12-15 19:29",
+      "views": 76465,
+      "rate_per_hour": 40039,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53786,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 387,
+        "impression_count": 76465,
+        "like_count": 776,
+        "quote_count": 21,
+        "reply_count": 140,
+        "retweet_count": 32
+      },
+      "already_pushed": true,
+      "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+      "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132787444814680464",
+          "user": "MackGrenfell",
+          "text": "every size band of saas company on stripe's benchmarks is shrinking now, incl $5M+ ARR https://t.co/32Ifdeljqy",
+          "text_zh": "every size band of saas company on stripe's benchmarks is shrinking now, incl $5M+ ARR https://t.co/32Ifdeljqy"
+        }
+      ]
+    },
+    {
+      "id": "2132780376246366301",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132780376246366301",
+      "created_at": "2026-12-15T10:10:41.000Z",
+      "created_at_bj": "2026-12-15 18:10",
+      "views": 67152,
+      "rate_per_hour": 15061,
+      "basis": "snapshot",
+      "prev": {
+        "views": 58621,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1333,
+        "impression_count": 67152,
+        "like_count": 984,
+        "quote_count": 12,
+        "reply_count": 84,
+        "retweet_count": 32
+      },
+      "already_pushed": true,
+      "text": "My best friends to follow in post-AGI era:\n\n@yongfook = image & video automation\n@napierholland = copywriting + positioning\n@robj3d3 = ships while traveling\n@ky__zo = 2x exited founder\n@daniellockyer = makes software superfast\n@sobedominik = 1x exited + design-focused builder\n@dannypostma = 2x exited + conversion expert",
+      "text_zh": "My best friends to follow in post-AGI era:\n\n@yongfook = image & video automation\n@napierholland = copywriting + positioning\n@robj3d3 = ships while traveling\n@ky__zo = 2x exited founder\n@daniellockyer = makes software superfast\n@sobedominik = 1x exited + design-focused builder\n@dannypostma = 2x exited + conversion expert",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132762498046779520",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132762498046779520",
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "created_at_bj": "2026-12-15 16:59",
+      "views": 158064,
+      "rate_per_hour": 29438,
+      "basis": "snapshot",
+      "prev": {
+        "views": 141390,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1831,
+        "impression_count": 158064,
+        "like_count": 2311,
+        "quote_count": 30,
+        "reply_count": 286,
+        "retweet_count": 90
+      },
+      "already_pushed": true,
+      "text": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "text_zh": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132595605167882398",
+          "user": "signulll",
+          "text": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024.",
+          "text_zh": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024."
+        }
+      ]
+    },
+    {
+      "id": "2132803109059748167",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132803109059748167",
+      "created_at": "2026-12-15T11:41:01.000Z",
+      "created_at_bj": "2026-12-15 19:41",
+      "views": 14040,
+      "rate_per_hour": 4698,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11379,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 14040,
+        "like_count": 150,
+        "quote_count": 0,
+        "reply_count": 61,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I just snagged https://t.co/G7TxxCYjaa for $550 🎉\n\n266k monthly visitors on the .com, curious how many on the typo.\n\nI redirect .co to the .com with query param ?via=dotco so I can tell if it was worth it. https://t.co/V8YpDu8hRn",
+      "text_zh": "I just snagged https://t.co/G7TxxCYjaa for $550 🎉\n\n266k monthly visitors on the .com, curious how many on the typo.\n\nI redirect .co to the .com with query param ?via=dotco so I can tell if it was worth it. https://t.co/V8YpDu8hRn",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132773532476068062",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132773532476068062",
+      "created_at": "2026-12-15T09:43:29.000Z",
+      "created_at_bj": "2026-12-15 17:43",
+      "views": 56268,
+      "rate_per_hour": 11663,
+      "basis": "snapshot",
+      "prev": {
+        "views": 49662,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 108,
+        "impression_count": 56268,
+        "like_count": 411,
+        "quote_count": 5,
+        "reply_count": 69,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "RIP europeans https://t.co/XmHzkyPEFv",
+      "text_zh": "RIP europeans https://t.co/XmHzkyPEFv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132768676541579472",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132768676541579472",
+      "created_at": "2026-12-15T09:24:12.000Z",
+      "created_at_bj": "2026-12-15 17:24",
+      "views": 13335,
+      "rate_per_hour": 1455,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12511,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 61,
+        "impression_count": 13335,
+        "like_count": 72,
+        "quote_count": 0,
+        "reply_count": 24,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "text_zh": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132079844431405340",
+          "user": "marclou",
+          "text": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy",
+          "text_zh": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy"
+        }
+      ]
+    },
+    {
+      "id": "2132802013914423420",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132802013914423420",
+      "created_at": "2026-12-15T11:36:40.000Z",
+      "created_at_bj": "2026-12-15 19:36",
+      "views": 2432,
+      "rate_per_hour": 1162,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1774,
+        "checked_at": "2026-12-15T21:07:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 2432,
+        "like_count": 66,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "KM10 https://t.co/7C3R9epdfy https://t.co/ssH73asgIB",
+      "text_zh": "KM10 https://t.co/7C3R9epdfy https://t.co/ssH73asgIB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132417454080967105",
+          "user": "egeberkina",
+          "text": "The Swiss Maestro https://t.co/21JYProRTZ",
+          "text_zh": "The Swiss Maestro https://t.co/21JYProRTZ"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2132832215621059057",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132832215621059057",
+      "created_at": "2026-12-15T13:36:40.000Z",
+      "created_at_bj": "2026-12-15 21:36",
+      "views": 3917,
+      "rate_per_hour": 51821,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3917,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "text_zh": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132831684236378188",
+          "user": "jamesdh",
+          "text": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear.",
+          "text_zh": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear."
+        }
+      ]
+    },
+    {
+      "id": "2132831363124674862",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132831363124674862",
+      "created_at": "2026-12-15T13:33:17.000Z",
+      "created_at_bj": "2026-12-15 21:33",
+      "views": 5587,
+      "rate_per_hour": 42334,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 5587,
+        "like_count": 42,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "text_zh": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132830906599756173",
+          "user": "johnrush",
+          "text": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software",
+          "text_zh": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software"
+        }
+      ]
+    },
+    {
+      "id": "2132825601719570592",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132825601719570592",
+      "created_at": "2026-12-15T13:10:24.000Z",
+      "created_at_bj": "2026-12-15 21:10",
+      "views": 18823,
+      "rate_per_hour": 36666,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 61,
+        "impression_count": 18823,
+        "like_count": 171,
+        "quote_count": 1,
+        "reply_count": 38,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132817758643531840",
+          "user": "levelsio",
+          "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+          "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 11,
+    "new_hits": 3,
+    "snapshots_before": 8,
+    "snapshots_after": 11,
+    "pushed_before": 469,
+    "pushed_after": 472,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T13:41:34.094Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
