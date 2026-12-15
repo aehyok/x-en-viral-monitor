@@ -1,0 +1,185 @@
+{
+  "run_at": "2026-12-15T16:13:53+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1613",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132640187096432942",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132640187096432942",
+      "created_at": "2026-12-15T00:53:37.000Z",
+      "created_at_bj": "2026-12-15 08:53",
+      "views": 22000,
+      "rate_per_hour": 1049,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21323,
+        "checked_at": "2026-12-15T15:35:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 276,
+        "impression_count": 22000,
+        "like_count": 173,
+        "quote_count": 0,
+        "reply_count": 30,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "text_zh": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132553556263887351",
+          "user": "gregisenberg",
+          "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+          "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E"
+        }
+      ]
+    },
+    {
+      "id": "2132637898381869494",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132637898381869494",
+      "created_at": "2026-12-15T00:44:32.000Z",
+      "created_at_bj": "2026-12-15 08:44",
+      "views": 42527,
+      "rate_per_hour": 2079,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41185,
+        "checked_at": "2026-12-15T15:35:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 530,
+        "impression_count": 42527,
+        "like_count": 395,
+        "quote_count": 8,
+        "reply_count": 64,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "text_zh": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132582066567123369",
+          "user": "bot",
+          "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
+          "text_zh": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y"
+        }
+      ]
+    },
+    {
+      "id": "2132570587646365909",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132570587646365909",
+      "created_at": "2026-12-14T20:17:03.000Z",
+      "created_at_bj": "2026-12-15 04:17",
+      "views": 121704,
+      "rate_per_hour": 3244,
+      "basis": "snapshot",
+      "prev": {
+        "views": 119610,
+        "checked_at": "2026-12-15T15:35:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 386,
+        "impression_count": 121704,
+        "like_count": 2521,
+        "quote_count": 14,
+        "reply_count": 126,
+        "retweet_count": 89
+      },
+      "already_pushed": true,
+      "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "text_zh": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132591477628781016",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132591477628781016",
+      "created_at": "2026-12-14T21:40:04.000Z",
+      "created_at_bj": "2026-12-15 05:40",
+      "views": 3844,
+      "rate_per_hour": 166,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3737,
+        "checked_at": "2026-12-15T15:35:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 3844,
+        "like_count": 145,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 13
+      },
+      "already_pushed": false,
+      "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132493690639638641",
+          "user": "egeberkina",
+          "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+          "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 462,
+    "pushed_after": 462,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T08:14:07.893Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
