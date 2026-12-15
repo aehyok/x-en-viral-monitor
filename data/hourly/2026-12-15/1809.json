@@ -1,0 +1,220 @@
+{
+  "run_at": "2026-12-15T18:09:28+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1809",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132762498046779520",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132762498046779520",
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "created_at_bj": "2026-12-15 16:59",
+      "views": 43529,
+      "rate_per_hour": 42295,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26068,
+        "checked_at": "2026-12-15T17:44:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 574,
+        "impression_count": 43529,
+        "like_count": 729,
+        "quote_count": 12,
+        "reply_count": 142,
+        "retweet_count": 28
+      },
+      "already_pushed": true,
+      "text": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "text_zh": "All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock\n\nThey'll eat (almost) everything\n\nNot that I like it but it's the most logical investment thesis to me fully shared by most of my high IQ rich friends\n\nThat and maybe robotics suppliers",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132595605167882398",
+          "user": "signulll",
+          "text": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024.",
+          "text_zh": "do not read this if you’re uncomfortable with any sort of uncertainty.\n\nai model + product companies have no conventional tam. their tam is the the god damn economy.\n\n& if a handful of companies capture even a fraction of global economic output through the substitution of human labor & commoditization of services / software, modern capitalism as we understand it will likely break down. \n\nincredible times we live in. the world is heading towards super power law outcomes. i wonder if you’re the president how you would think about or handle this situation? most ppl seem to be sleeping. reminds of the time when air france 447 was plunging towards the ground while the pilots were confused & the captain was sleeping… & when he finally walked in to figure out what was happening, it was way too late.\n\nthis was one of my many posts about this in 2024."
+        }
+      ]
+    },
+    {
+      "id": "2132773532476068062",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132773532476068062",
+      "created_at": "2026-12-15T09:43:29.000Z",
+      "created_at_bj": "2026-12-15 17:43",
+      "views": 8084,
+      "rate_per_hour": 16340,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1338,
+        "checked_at": "2026-12-15T17:44:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 8084,
+        "like_count": 77,
+        "quote_count": 2,
+        "reply_count": 26,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "RIP europeans https://t.co/XmHzkyPEFv",
+      "text_zh": "RIP europeans https://t.co/XmHzkyPEFv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132768676541579472",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132768676541579472",
+      "created_at": "2026-12-15T09:24:12.000Z",
+      "created_at_bj": "2026-12-15 17:24",
+      "views": 5956,
+      "rate_per_hour": 4857,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3951,
+        "checked_at": "2026-12-15T17:44:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 5956,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "text_zh": "NEW:\n\n📍 Farm loop\n🐉 Mob portraits\n⚔️ Class &amp; level difficulty estimates\n🔎 Zone filters &amp; interactive farming routes\n🗺️ One-click Wowhead maps &amp; loot\n💰 Personalized gold/hour calculator\n🔄 Hourly auction house updates\n🎯 More accurate drop rates from real players https://t.co/n5sjFgJNM8 https://t.co/PeBoTJSKs2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132079844431405340",
+          "user": "marclou",
+          "text": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy",
+          "text_zh": "I built a site to show the best mobs to farm in WoW Forever based on real-time auction house supply and demand\n\nhttps://t.co/vEUDM5ix4t https://t.co/ZDv0Xc8edy"
+        }
+      ]
+    },
+    {
+      "id": "2132640187096432942",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132640187096432942",
+      "created_at": "2026-12-15T00:53:37.000Z",
+      "created_at_bj": "2026-12-15 08:53",
+      "views": 24083,
+      "rate_per_hour": 1153,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23607,
+        "checked_at": "2026-12-15T17:44:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 307,
+        "impression_count": 24083,
+        "like_count": 194,
+        "quote_count": 1,
+        "reply_count": 40,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "text_zh": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132553556263887351",
+          "user": "gregisenberg",
+          "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+          "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E"
+        }
+      ]
+    },
+    {
+      "id": "2132637898381869494",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132637898381869494",
+      "created_at": "2026-12-15T00:44:32.000Z",
+      "created_at_bj": "2026-12-15 08:44",
+      "views": 46866,
+      "rate_per_hour": 2277,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45926,
+        "checked_at": "2026-12-15T17:44:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 599,
+        "impression_count": 46866,
+        "like_count": 450,
+        "quote_count": 9,
+        "reply_count": 72,
+        "retweet_count": 25
+      },
+      "already_pushed": true,
+      "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "text_zh": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132582066567123369",
+          "user": "bot",
+          "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
+          "text_zh": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 465,
+    "pushed_after": 465,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T10:09:51.138Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
