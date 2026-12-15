@@ -1,0 +1,381 @@
+{
+  "run_at": "2026-12-15T09:39:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0939",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132480919718203496",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132480919718203496",
+      "created_at": "2026-12-14T14:20:45.000Z",
+      "created_at_bj": "2026-12-14 22:20",
+      "views": 26801,
+      "rate_per_hour": 534,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26527,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 26801,
+        "like_count": 143,
+        "quote_count": 2,
+        "reply_count": 29,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yep short terms lack direction\n\nWhich is also famously why China is winning, they plan 35 years ahead (not 100 to 1000 years as commonly stated that's debunked) https://t.co/ph6ktt19i3",
+      "text_zh": "Yep short terms lack direction\n\nWhich is also famously why China is winning, they plan 35 years ahead (not 100 to 1000 years as commonly stated that's debunked) https://t.co/ph6ktt19i3",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132468065426194576",
+          "user": "AbrisGains",
+          "text": "I like how they plan in decades instead of the standard European 4-5 year cycles \n\nCall this a hot take (I don’t think it is btw) but one of the downsides of “democracy” is that whatever projects one of the puppets start the other puppet can just undo and change direction so little room is left for longer term projects/visions and/or delayed gratification on top of that because you’ll “haff zu keep ze voterz” so everything you do in your current gov cycle has to come to fruition RIGHT NOW otherwise angry protesters will vote your ass out in favour of the other puppet and the cycle repeats \n\nA more stable monarchy/aristocratic republic-like system gets thrown shit at first being “too authoritarian” but leaves less room for this voter-chasing short-sightedness",
+          "text_zh": "I like how they plan in decades instead of the standard European 4-5 year cycles \n\nCall this a hot take (I don’t think it is btw) but one of the downsides of “democracy” is that whatever projects one of the puppets start the other puppet can just undo and change direction so little room is left for longer term projects/visions and/or delayed gratification on top of that because you’ll “haff zu keep ze voterz” so everything you do in your current gov cycle has to come to fruition RIGHT NOW otherwise angry protesters will vote your ass out in favour of the other puppet and the cycle repeats \n\nA more stable monarchy/aristocratic republic-like system gets thrown shit at first being “too authoritarian” but leaves less room for this voter-chasing short-sightedness"
+        }
+      ]
+    },
+    {
+      "id": "2132564791243817273",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132564791243817273",
+      "created_at": "2026-12-14T19:54:02.000Z",
+      "created_at_bj": "2026-12-15 03:54",
+      "views": 46980,
+      "rate_per_hour": 3682,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45091,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 175,
+        "impression_count": 46980,
+        "like_count": 264,
+        "quote_count": 2,
+        "reply_count": 38,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "My friend is looking for a tech guy.\n\nHe started doing SaaS a few months ago, and his startup is already at $20k MRR.\n\nVery smart guy. A lot to learn from him in marketing, check him out. \n\nPS. If he finds the guy through my post, I’ll spend 100% of the referral fee to support  indie hackers projects (or any crazy idea you drop below)",
+      "text_zh": "My friend is looking for a tech guy.\n\nHe started doing SaaS a few months ago, and his startup is already at $20k MRR.\n\nVery smart guy. A lot to learn from him in marketing, check him out. \n\nPS. If he finds the guy through my post, I’ll spend 100% of the referral fee to support  indie hackers projects (or any crazy idea you drop below)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132448024894873817",
+          "user": "AntoineBlanco99",
+          "text": "I'll pay €2,000 to whoever introduces me to PlugKit's next CTO.\n\nWe launched PlugKit in September. First sale on the 7th.\n\nToday, Day 99: $18,505 MRR. 351 active subscriptions. Zero funding, already very profitable.\n\n24 days ago, we were at $10,000.\n\nYesterday, 76 people started a trial with their card. Our best day ever.\n\nAnd this is just the beginning.\n\nSooner or later, every creator, every company, every AI agent will need access to social media. PlugKit is that access. The layer between AIs and social networks. The market is huge.\n\nWe're aiming for over $100k MRR before the end of January.\n\nOver 700,000 people follow me across my channels, and we found an acquisition channel nobody else is using.\nCustomers come in every day.\n\nWhat's missing: the best product on the market. That's why I'm hiring a CTO.\n\nYou're not here to maintain code. You're here to decide what the product becomes: the roadmap, the design, the architecture.\n\nI want to work with the smallest team possible.\n\nThe profile:\n- you've already shipped a product to production, with real users\n- you design your own interfaces, and you have an eye for user experience\n- you understand social media from the inside. Ideally, you create content yourself\n- you talk to customers every day, and churn is your number\n- you code with AI every day\n- you want one main project, not one more\n\nFrench or English, doesn't matter.\n\nWhat you get: equity in the company with vesting, pay that grows with MRR, up to $10,000 a month, and full ownership of the product.\n\nIs that you? Apply here: https://t.co/e1mkPFcXQE\n\nI read every application myself.\n\nKnow that person? Send them this post. If I hire them and they're still here after 3 months, I'll send you €2,000.\n\nThey just put your name in the form.",
+          "text_zh": "I'll pay €2,000 to whoever introduces me to PlugKit's next CTO.\n\nWe launched PlugKit in September. First sale on the 7th.\n\nToday, Day 99: $18,505 MRR. 351 active subscriptions. Zero funding, already very profitable.\n\n24 days ago, we were at $10,000.\n\nYesterday, 76 people started a trial with their card. Our best day ever.\n\nAnd this is just the beginning.\n\nSooner or later, every creator, every company, every AI agent will need access to social media. PlugKit is that access. The layer between AIs and social networks. The market is huge.\n\nWe're aiming for over $100k MRR before the end of January.\n\nOver 700,000 people follow me across my channels, and we found an acquisition channel nobody else is using.\nCustomers come in every day.\n\nWhat's missing: the best product on the market. That's why I'm hiring a CTO.\n\nYou're not here to maintain code. You're here to decide what the product becomes: the roadmap, the design, the architecture.\n\nI want to work with the smallest team possible.\n\nThe profile:\n- you've already shipped a product to production, with real users\n- you design your own interfaces, and you have an eye for user experience\n- you understand social media from the inside. Ideally, you create content yourself\n- you talk to customers every day, and churn is your number\n- you code with AI every day\n- you want one main project, not one more\n\nFrench or English, doesn't matter.\n\nWhat you get: equity in the company with vesting, pay that grows with MRR, up to $10,000 a month, and full ownership of the product.\n\nIs that you? Apply here: https://t.co/e1mkPFcXQE\n\nI read every application myself.\n\nKnow that person? Send them this post. If I hire them and they're still here after 3 months, I'll send you €2,000.\n\nThey just put your name in the form."
+        }
+      ]
+    },
+    {
+      "id": "2132477782705979854",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132477782705979854",
+      "created_at": "2026-12-14T14:08:17.000Z",
+      "created_at_bj": "2026-12-14 22:08",
+      "views": 68383,
+      "rate_per_hour": 1049,
+      "basis": "snapshot",
+      "prev": {
+        "views": 67845,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 37,
+        "impression_count": 68383,
+        "like_count": 503,
+        "quote_count": 16,
+        "reply_count": 183,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "i sold all my clothes for the new macbook https://t.co/lRruBEytGH",
+      "text_zh": "i sold all my clothes for the new macbook https://t.co/lRruBEytGH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132640187096432942",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132640187096432942",
+      "created_at": "2026-12-15T00:53:37.000Z",
+      "created_at_bj": "2026-12-15 08:53",
+      "views": 7698,
+      "rate_per_hour": 6447,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4390,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 66,
+        "impression_count": 7698,
+        "like_count": 39,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "text_zh": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132553556263887351",
+          "user": "gregisenberg",
+          "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+          "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E"
+        }
+      ]
+    },
+    {
+      "id": "2132637898381869494",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132637898381869494",
+      "created_at": "2026-12-15T00:44:32.000Z",
+      "created_at_bj": "2026-12-15 08:44",
+      "views": 13197,
+      "rate_per_hour": 12670,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6696,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 135,
+        "impression_count": 13197,
+        "like_count": 116,
+        "quote_count": 2,
+        "reply_count": 23,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "text_zh": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132582066567123369",
+          "user": "bot",
+          "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
+          "text_zh": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y"
+        }
+      ]
+    },
+    {
+      "id": "2132553556263887351",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132553556263887351",
+      "created_at": "2026-12-14T19:09:23.000Z",
+      "created_at_bj": "2026-12-15 03:09",
+      "views": 68708,
+      "rate_per_hour": 11471,
+      "basis": "snapshot",
+      "prev": {
+        "views": 62822,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1645,
+        "impression_count": 68708,
+        "like_count": 749,
+        "quote_count": 10,
+        "reply_count": 56,
+        "retweet_count": 59
+      },
+      "already_pushed": true,
+      "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+      "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132570587646365909",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132570587646365909",
+      "created_at": "2026-12-14T20:17:03.000Z",
+      "created_at_bj": "2026-12-15 04:17",
+      "views": 92740,
+      "rate_per_hour": 5617,
+      "basis": "snapshot",
+      "prev": {
+        "views": 89858,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 309,
+        "impression_count": 92740,
+        "like_count": 1919,
+        "quote_count": 12,
+        "reply_count": 106,
+        "retweet_count": 60
+      },
+      "already_pushed": true,
+      "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "text_zh": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132591477628781016",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132591477628781016",
+      "created_at": "2026-12-14T21:40:04.000Z",
+      "created_at_bj": "2026-12-15 05:40",
+      "views": 2605,
+      "rate_per_hour": 322,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2440,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 2605,
+        "like_count": 88,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 8
+      },
+      "already_pushed": false,
+      "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132493690639638641",
+          "user": "egeberkina",
+          "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+          "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD"
+        }
+      ]
+    },
+    {
+      "id": "2132504309019627989",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132504309019627989",
+      "created_at": "2026-12-14T15:53:41.000Z",
+      "created_at_bj": "2026-12-14 23:53",
+      "views": 1886,
+      "rate_per_hour": 82,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1844,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1886,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Soon we'll have entire AI casts just like a TV show https://t.co/TTqCFkNxba https://t.co/65kzQRiReY",
+      "text_zh": "Soon we'll have entire AI casts just like a TV show https://t.co/TTqCFkNxba https://t.co/65kzQRiReY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132499236730081379",
+          "user": "n0w00j",
+          "text": "Melius just solved the biggest problem in AI video for marketing.\n\nIntroducing Elements, the ultimate solution to product consistency.\n\nYou or your agent can recreate perfect product placements across all AI video models like Kling, Seedance, Wan, etc., by just uploading pictures of your product.\n\nWe create our own 3D renders under the hood and use our fine-tuned AI models to judge the accuracy of the objects so that you get a perfect looking bottle, hoodie, plushie, every single generation.\n\nAll paid plans get a free element today!",
+          "text_zh": "Melius just solved the biggest problem in AI video for marketing.\n\nIntroducing Elements, the ultimate solution to product consistency.\n\nYou or your agent can recreate perfect product placements across all AI video models like Kling, Seedance, Wan, etc., by just uploading pictures of your product.\n\nWe create our own 3D renders under the hood and use our fine-tuned AI models to judge the accuracy of the objects so that you get a perfect looking bottle, hoodie, plushie, every single generation.\n\nAll paid plans get a free element today!"
+        }
+      ]
+    },
+    {
+      "id": "2132493690639638641",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132493690639638641",
+      "created_at": "2026-12-14T15:11:30.000Z",
+      "created_at_bj": "2026-12-14 23:11",
+      "views": 17372,
+      "rate_per_hour": 2120,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16284,
+        "checked_at": "2026-12-15T09:08:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 125,
+        "impression_count": 17372,
+        "like_count": 665,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 46
+      },
+      "already_pushed": true,
+      "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132125943863132579",
+          "user": "egeberkina",
+          "text": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf",
+          "text_zh": "One color was enough https://t.co/fAkNbjPJDi https://t.co/RYy648phZf"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 10,
+    "new_hits": 0,
+    "snapshots_before": 12,
+    "snapshots_after": 10,
+    "pushed_before": 462,
+    "pushed_after": 462,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T01:39:24.578Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 3,
+      "steipete": 1,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
