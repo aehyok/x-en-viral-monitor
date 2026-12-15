@@ -1,0 +1,220 @@
+{
+  "run_at": "2026-12-15T15:35:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1535",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132564791243817273",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132564791243817273",
+      "created_at": "2026-12-14T19:54:02.000Z",
+      "created_at_bj": "2026-12-15 03:54",
+      "views": 71089,
+      "rate_per_hour": 4448,
+      "basis": "snapshot",
+      "prev": {
+        "views": 69323,
+        "checked_at": "2026-12-15T15:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 262,
+        "impression_count": 71089,
+        "like_count": 396,
+        "quote_count": 2,
+        "reply_count": 48,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "My friend is looking for a tech guy.\n\nHe started doing SaaS a few months ago, and his startup is already at $20k MRR.\n\nVery smart guy. A lot to learn from him in marketing, check him out. \n\nPS. If he finds the guy through my post, I’ll spend 100% of the referral fee to support  indie hackers projects (or any crazy idea you drop below)",
+      "text_zh": "My friend is looking for a tech guy.\n\nHe started doing SaaS a few months ago, and his startup is already at $20k MRR.\n\nVery smart guy. A lot to learn from him in marketing, check him out. \n\nPS. If he finds the guy through my post, I’ll spend 100% of the referral fee to support  indie hackers projects (or any crazy idea you drop below)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132448024894873817",
+          "user": "AntoineBlanco99",
+          "text": "I'll pay €2,000 to whoever introduces me to PlugKit's next CTO.\n\nWe launched PlugKit in September. First sale on the 7th.\n\nToday, Day 99: $18,505 MRR. 351 active subscriptions. Zero funding, already very profitable.\n\n24 days ago, we were at $10,000.\n\nYesterday, 76 people started a trial with their card. Our best day ever.\n\nAnd this is just the beginning.\n\nSooner or later, every creator, every company, every AI agent will need access to social media. PlugKit is that access. The layer between AIs and social networks. The market is huge.\n\nWe're aiming for over $100k MRR before the end of January.\n\nOver 700,000 people follow me across my channels, and we found an acquisition channel nobody else is using.\nCustomers come in every day.\n\nWhat's missing: the best product on the market. That's why I'm hiring a CTO.\n\nYou're not here to maintain code. You're here to decide what the product becomes: the roadmap, the design, the architecture.\n\nI want to work with the smallest team possible.\n\nThe profile:\n- you've already shipped a product to production, with real users\n- you design your own interfaces, and you have an eye for user experience\n- you understand social media from the inside. Ideally, you create content yourself\n- you talk to customers every day, and churn is your number\n- you code with AI every day\n- you want one main project, not one more\n\nFrench or English, doesn't matter.\n\nWhat you get: equity in the company with vesting, pay that grows with MRR, up to $10,000 a month, and full ownership of the product.\n\nIs that you? Apply here: https://t.co/e1mkPFcXQE\n\nI read every application myself.\n\nKnow that person? Send them this post. If I hire them and they're still here after 3 months, I'll send you €2,000.\n\nThey just put your name in the form.",
+          "text_zh": "I'll pay €2,000 to whoever introduces me to PlugKit's next CTO.\n\nWe launched PlugKit in September. First sale on the 7th.\n\nToday, Day 99: $18,505 MRR. 351 active subscriptions. Zero funding, already very profitable.\n\n24 days ago, we were at $10,000.\n\nYesterday, 76 people started a trial with their card. Our best day ever.\n\nAnd this is just the beginning.\n\nSooner or later, every creator, every company, every AI agent will need access to social media. PlugKit is that access. The layer between AIs and social networks. The market is huge.\n\nWe're aiming for over $100k MRR before the end of January.\n\nOver 700,000 people follow me across my channels, and we found an acquisition channel nobody else is using.\nCustomers come in every day.\n\nWhat's missing: the best product on the market. That's why I'm hiring a CTO.\n\nYou're not here to maintain code. You're here to decide what the product becomes: the roadmap, the design, the architecture.\n\nI want to work with the smallest team possible.\n\nThe profile:\n- you've already shipped a product to production, with real users\n- you design your own interfaces, and you have an eye for user experience\n- you understand social media from the inside. Ideally, you create content yourself\n- you talk to customers every day, and churn is your number\n- you code with AI every day\n- you want one main project, not one more\n\nFrench or English, doesn't matter.\n\nWhat you get: equity in the company with vesting, pay that grows with MRR, up to $10,000 a month, and full ownership of the product.\n\nIs that you? Apply here: https://t.co/e1mkPFcXQE\n\nI read every application myself.\n\nKnow that person? Send them this post. If I hire them and they're still here after 3 months, I'll send you €2,000.\n\nThey just put your name in the form."
+        }
+      ]
+    },
+    {
+      "id": "2132640187096432942",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132640187096432942",
+      "created_at": "2026-12-15T00:53:37.000Z",
+      "created_at_bj": "2026-12-15 08:53",
+      "views": 21323,
+      "rate_per_hour": 1111,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20882,
+        "checked_at": "2026-12-15T15:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 267,
+        "impression_count": 21323,
+        "like_count": 169,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "text_zh": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP https://t.co/cFGRo87ug2",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132553556263887351",
+          "user": "gregisenberg",
+          "text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E",
+          "text_zh": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers: https://t.co/S9WwGT1n5E"
+        }
+      ]
+    },
+    {
+      "id": "2132637898381869494",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2132637898381869494",
+      "created_at": "2026-12-15T00:44:32.000Z",
+      "created_at_bj": "2026-12-15 08:44",
+      "views": 41185,
+      "rate_per_hour": 2398,
+      "basis": "snapshot",
+      "prev": {
+        "views": 40233,
+        "checked_at": "2026-12-15T15:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 510,
+        "impression_count": 41185,
+        "like_count": 382,
+        "quote_count": 8,
+        "reply_count": 61,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "text_zh": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132582066567123369",
+          "user": "bot",
+          "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
+          "text_zh": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y"
+        }
+      ]
+    },
+    {
+      "id": "2132570587646365909",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132570587646365909",
+      "created_at": "2026-12-14T20:17:03.000Z",
+      "created_at_bj": "2026-12-15 04:17",
+      "views": 119610,
+      "rate_per_hour": 3184,
+      "basis": "snapshot",
+      "prev": {
+        "views": 118346,
+        "checked_at": "2026-12-15T15:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 382,
+        "impression_count": 119610,
+        "like_count": 2485,
+        "quote_count": 14,
+        "reply_count": 125,
+        "retweet_count": 88
+      },
+      "already_pushed": true,
+      "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "text_zh": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132557293476823050",
+          "user": "OpenAI",
+          "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text_zh": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+        }
+      ]
+    },
+    {
+      "id": "2132591477628781016",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132591477628781016",
+      "created_at": "2026-12-14T21:40:04.000Z",
+      "created_at_bj": "2026-12-15 05:40",
+      "views": 3737,
+      "rate_per_hour": 161,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3673,
+        "checked_at": "2026-12-15T15:11:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 3737,
+        "like_count": 138,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132493690639638641",
+          "user": "egeberkina",
+          "text": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD",
+          "text_zh": "Yellow is the dress code https://t.co/O5JQnaRLWP https://t.co/wuL0cDxFjD"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 462,
+    "pushed_after": 462,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-15T07:35:30.183Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
