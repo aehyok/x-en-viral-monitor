@@ -1,0 +1,556 @@
+{
+  "run_at": "2026-12-16T08:06:32+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0806",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132911055483621612",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132911055483621612",
+      "created_at": "2026-12-15T18:49:57.000Z",
+      "created_at_bj": "2026-12-16 02:49",
+      "views": 50854,
+      "rate_per_hour": 4016,
+      "basis": "snapshot",
+      "prev": {
+        "views": 49302,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 191,
+        "impression_count": 50854,
+        "like_count": 281,
+        "quote_count": 19,
+        "reply_count": 89,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Here's data from @ChartMogul that my good friend @Nick_Franklin just generated for me\n\nChartMogul tracks revenue for thousands of SaaS companies\n\nMedian yearly ARR growth, Dec 2023 to now by ARR size:\n\n<$300k: 21.6% → 2.0% 🔴 \n $300k–$1M: 29.6% → 9.7% 🔴\n $1M–$3M: 21.6% → 12.3% 🔴\n $3M–$8M: 26.1% → 14.7% 🔴\n $8M–$15M: 23.8% → 21.7% 🔴\n >$15M: 25.9% → 28.9% 🟢 \n\n3 years ago every company was growing 20-30% per year, no matter the size\n\nNow the smaller you are, the slower you grow\n\nUnder $300k ARR, growth is down 90%\n\nEveryone under $8M ARR lost over 40% of their growth\n\nOnly the biggest SaaS companies with over $15M ARR are still growing faster than before\n\nAGI labs are as I expected wiping out the bottom of the market",
+      "text_zh": "Here's data from @ChartMogul that my good friend @Nick_Franklin just generated for me\n\nChartMogul tracks revenue for thousands of SaaS companies\n\nMedian yearly ARR growth, Dec 2023 to now by ARR size:\n\n<$300k: 21.6% → 2.0% 🔴 \n $300k–$1M: 29.6% → 9.7% 🔴\n $1M–$3M: 21.6% → 12.3% 🔴\n $3M–$8M: 26.1% → 14.7% 🔴\n $8M–$15M: 23.8% → 21.7% 🔴\n >$15M: 25.9% → 28.9% 🟢 \n\n3 years ago every company was growing 20-30% per year, no matter the size\n\nNow the smaller you are, the slower you grow\n\nUnder $300k ARR, growth is down 90%\n\nEveryone under $8M ARR lost over 40% of their growth\n\nOnly the biggest SaaS companies with over $15M ARR are still growing faster than before\n\nAGI labs are as I expected wiping out the bottom of the market",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132800226461401493",
+          "user": "levelsio",
+          "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+          "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡"
+        }
+      ]
+    },
+    {
+      "id": "2132841917503455316",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132841917503455316",
+      "created_at": "2026-12-15T14:15:14.000Z",
+      "created_at_bj": "2026-12-15 22:15",
+      "views": 46662,
+      "rate_per_hour": 955,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46293,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 65,
+        "impression_count": 46662,
+        "like_count": 234,
+        "quote_count": 2,
+        "reply_count": 84,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "Asked Claude to add some visuals to my vlog as a test maybe nice :D https://t.co/WbmcwIfMzK https://t.co/rnPPvbKHZv",
+      "text_zh": "Asked Claude to add some visuals to my vlog as a test maybe nice :D https://t.co/WbmcwIfMzK https://t.co/rnPPvbKHZv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132825601719570592",
+          "user": "levelsio",
+          "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+          "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)"
+        }
+      ]
+    },
+    {
+      "id": "2132834856057098269",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132834856057098269",
+      "created_at": "2026-12-15T13:47:10.000Z",
+      "created_at_bj": "2026-12-15 21:47",
+      "views": 53141,
+      "rate_per_hour": 1014,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52749,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 53141,
+        "like_count": 99,
+        "quote_count": 1,
+        "reply_count": 95,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Anyone know how to fix this? Every single AI does this, Claude, Codex, etc. Like it shows the shadows behind in a building through the wall. I've had this issue for over a year and never able to fix it permanently https://t.co/QGvy4Pzzmi",
+      "text_zh": "Anyone know how to fix this? Every single AI does this, Claude, Codex, etc. Like it shows the shadows behind in a building through the wall. I've had this issue for over a year and never able to fix it permanently https://t.co/QGvy4Pzzmi",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132832215621059057",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132832215621059057",
+      "created_at": "2026-12-15T13:36:40.000Z",
+      "created_at_bj": "2026-12-15 21:36",
+      "views": 57478,
+      "rate_per_hour": 2812,
+      "basis": "snapshot",
+      "prev": {
+        "views": 56391,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 135,
+        "impression_count": 57478,
+        "like_count": 581,
+        "quote_count": 8,
+        "reply_count": 92,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "text_zh": "Yep my view is something like that\n\nI think Trump will force the AGI labs to give away ownership to all Americans who then receive dividends from it\n\nThe question is what will happen to the rest of the world like Europe, who have no AGI companies, so no AGI dividends, and once ASML is replaced by a US and Chinese company, no AGI supply chain anymore",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132831684236378188",
+          "user": "jamesdh",
+          "text": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear.",
+          "text_zh": "@levelsio You’re forgetting we have anti-monopoly laws in the USA. Right now all the attention is on regulatory capture by Anthropic because they are paying off DC and the media, but sentiment is quickly souring in the US and if anything trumps money for politicians, it’s fear."
+        }
+      ]
+    },
+    {
+      "id": "2132831363124674862",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132831363124674862",
+      "created_at": "2026-12-15T13:33:17.000Z",
+      "created_at_bj": "2026-12-15 21:33",
+      "views": 47079,
+      "rate_per_hour": 1185,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46621,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 51,
+        "impression_count": 47079,
+        "like_count": 261,
+        "quote_count": 0,
+        "reply_count": 48,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "text_zh": "Yes, that's the one pattern you can spot since 2022 with new AI breakthroughs, every single time people underestimated it! https://t.co/MI3WQynNzU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132830906599756173",
+          "user": "johnrush",
+          "text": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software",
+          "text_zh": "@levelsio Everyone is literally wrong every time\n\n- LLMs will never write code as humans \n\n- LLMs hit plateau \n\n- computer use is so slow it’s useless\n \n- mcps are useless \n\n- “90% of code will be AI generated” lol, haha, never gonna happen;\n\n- nobody gonna vibe code their own software"
+        }
+      ]
+    },
+    {
+      "id": "2132825601719570592",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132825601719570592",
+      "created_at": "2026-12-15T13:10:24.000Z",
+      "created_at_bj": "2026-12-15 21:10",
+      "views": 135020,
+      "rate_per_hour": 3824,
+      "basis": "snapshot",
+      "prev": {
+        "views": 133542,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 353,
+        "impression_count": 135020,
+        "like_count": 859,
+        "quote_count": 11,
+        "reply_count": 128,
+        "retweet_count": 35
+      },
+      "already_pushed": true,
+      "text": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "text_zh": "Bangkok and other Asian mega cities are a good example of how post-AGI leisure life might look like\n\nThere's so much stuff to do almost 24/7\n\nWhen humans are much worse at work than AGI, humans will be better suited at just enjoying their life, meeting friends, eating nice food and exploring\n\nAGI labs can't allow for the total destruction of the economy, because people would simply revolt\n\nSo UBI-type dividends make sense while the % human share of work will keep dropping\n\nReleasing in a way everyone from the shackles of life long work and creating a leisure class\n\nThat's the optimistic view of course and if that will be fairly distributed around regions, countries, and even people, is the question. But we can be hopeful! ✌️ \n\n(Part 2 in the reply)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132817758643531840",
+          "user": "levelsio",
+          "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+          "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks"
+        }
+      ]
+    },
+    {
+      "id": "2132817758643531840",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132817758643531840",
+      "created_at": "2026-12-15T12:39:14.000Z",
+      "created_at_bj": "2026-12-15 20:39",
+      "views": 156306,
+      "rate_per_hour": 3019,
+      "basis": "snapshot",
+      "prev": {
+        "views": 155139,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 682,
+        "impression_count": 156306,
+        "like_count": 1086,
+        "quote_count": 32,
+        "reply_count": 227,
+        "retweet_count": 44
+      },
+      "already_pushed": true,
+      "text": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "text_zh": "Economically everything is now getting simplified to this basic equation:\n\nToken cost + your direction < revenue\n\nIf you can spend millions of tokens in cost in letting your AGI swarm making something (or many many many things!) while you direct it\n\nAnd then can make more money back on it than you spend on tokens\n\nYou have a business\n\nThere is almost no requirement at all of skill, just pure grit and high level token spending and taking risks",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132800226461401493",
+          "user": "levelsio",
+          "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+          "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡"
+        }
+      ]
+    },
+    {
+      "id": "2132852379103920260",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132852379103920260",
+      "created_at": "2026-12-15T14:56:48.000Z",
+      "created_at_bj": "2026-12-15 22:56",
+      "views": 29585,
+      "rate_per_hour": 1428,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29033,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 124,
+        "impression_count": 29585,
+        "like_count": 189,
+        "quote_count": 4,
+        "reply_count": 41,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Congrats, you're the fastest growing startup of the week on TrustMRR! 👏\n\n@jmnoel95 built https://t.co/xOgcCbpUI2: a marine voyage planner. You add 2 ports 🛳️ and it computes distance, ETA, canal and strait transits, piracy and emission-control zones.\n\nThe founder has 29 followers on X\n\ndata from https://t.co/BtzMW6205l",
+      "text_zh": "Congrats, you're the fastest growing startup of the week on TrustMRR! 👏\n\n@jmnoel95 built https://t.co/xOgcCbpUI2: a marine voyage planner. You add 2 ports 🛳️ and it computes distance, ETA, canal and strait transits, piracy and emission-control zones.\n\nThe founder has 29 followers on X\n\ndata from https://t.co/BtzMW6205l",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128101023457870142",
+          "user": "jmnoel95",
+          "text": "I made 💰$10,824 in November.\n(Typing this is unbelievable for me)\n\nRevenue breakdown per app:\n\nNaviBoss: $10,824\n\nThat's the whole list.\n\nI'm a seafarer. I built the tool I needed at sea, spent $999 on Meta ads, and ignored every shiny new idea.\n\nOne product > ten side projects.\n\nOctober revenue: $182 (launch month) with organic reach\n\nWant my simple strategy, prompts and Meta ads setup? \n\nReply BOSS and I'll send it.",
+          "text_zh": "I made 💰$10,824 in November.\n(Typing this is unbelievable for me)\n\nRevenue breakdown per app:\n\nNaviBoss: $10,824\n\nThat's the whole list.\n\nI'm a seafarer. I built the tool I needed at sea, spent $999 on Meta ads, and ignored every shiny new idea.\n\nOne product > ten side projects.\n\nOctober revenue: $182 (launch month) with organic reach\n\nWant my simple strategy, prompts and Meta ads setup? \n\nReply BOSS and I'll send it."
+        }
+      ]
+    },
+    {
+      "id": "2132845341506666936",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132845341506666936",
+      "created_at": "2026-12-15T14:28:50.000Z",
+      "created_at_bj": "2026-12-15 22:28",
+      "views": 3975,
+      "rate_per_hour": 150,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3917,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3975,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "@levelsio Piet's post\nhttps://t.co/aYNeKQe1HB",
+      "text_zh": "@levelsio Piet's post\nhttps://t.co/aYNeKQe1HB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2125530522130796596",
+          "user": "levelsio",
+          "text": "I'm seeing so much hate on social media the last few months\n\nPeople trying to cancel everyone\n\nI've seen these cycles before, it means there's lots of frustrated people and usually means it's uneasy unstable times for many https://t.co/Adrrxc9ntc",
+          "text_zh": "I'm seeing so much hate on social media the last few months\n\nPeople trying to cancel everyone\n\nI've seen these cycles before, it means there's lots of frustrated people and usually means it's uneasy unstable times for many https://t.co/Adrrxc9ntc"
+        }
+      ]
+    },
+    {
+      "id": "2132843879925686549",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2132843879925686549",
+      "created_at": "2026-12-15T14:23:01.000Z",
+      "created_at_bj": "2026-12-15 22:23",
+      "views": 50479,
+      "rate_per_hour": 2142,
+      "basis": "snapshot",
+      "prev": {
+        "views": 49651,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 90,
+        "impression_count": 50479,
+        "like_count": 459,
+        "quote_count": 18,
+        "reply_count": 72,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "The vibe changed in 2025.\n\nI've seen more hate on tech Twitter in the past year than I did in the previous 4 years combined.\n\n@levelsio thinks it's because AI is taking people's jobs and they feel threatened.\n\nI have a different theory.\n\nA few years ago, the entrepreneurship side of tech Twitter was a small corner of the internet for people who really wanted it.\n\nThen COVID made everyone want to be their own boss.\n\nAnd recently, AI made everyone a dev.\n\nSo now there are tons of wannabes. People who have the dream but aren't putting in the work.\n\nAnd when they don't get the results they expected, they get salty watching others make a living doing the very thing they've been talking about doing for years.\n\nI don't see this getting any better.",
+      "text_zh": "The vibe changed in 2025.\n\nI've seen more hate on tech Twitter in the past year than I did in the previous 4 years combined.\n\n@levelsio thinks it's because AI is taking people's jobs and they feel threatened.\n\nI have a different theory.\n\nA few years ago, the entrepreneurship side of tech Twitter was a small corner of the internet for people who really wanted it.\n\nThen COVID made everyone want to be their own boss.\n\nAnd recently, AI made everyone a dev.\n\nSo now there are tons of wannabes. People who have the dream but aren't putting in the work.\n\nAnd when they don't get the results they expected, they get salty watching others make a living doing the very thing they've been talking about doing for years.\n\nI don't see this getting any better.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132728018254930356",
+          "user": "theo",
+          "text": "I'm not going to lie, the vibe on the site has me question why I even bother.\n\nI've poured so much of my time, energy, and money into building a great open source solution to the problems I and all my friends have as we try to build.\n\nWhat have I gotten for that? Endless shit, accusations constantly, harassment beyond belief, smearing of my dead loved ones, and the most horrifying, distasteful, cynical shit you can fathom.\n\nThe better T3 Code gets, the worse I am treated. It doesn't matter how hard I try to be kind, thoughtful, and honest. I do my best to contribute positively to the spaces that I love. Feels like I'll be harassed endlessly no matter what.\n\nI could literally make hundreds of millions of dollars rug pulling and doing things the nasty way, and I've always chosen not to. The people who do, the legit scammers and scumbags of the platform, have seen a fraction of the bullshit that I do on a given day.\n\nSorry for the vent. Just questioning if this is all worth it in the end. I'm trying my fucking hardest out here, and all I get for it is shit.",
+          "text_zh": "I'm not going to lie, the vibe on the site has me question why I even bother.\n\nI've poured so much of my time, energy, and money into building a great open source solution to the problems I and all my friends have as we try to build.\n\nWhat have I gotten for that? Endless shit, accusations constantly, harassment beyond belief, smearing of my dead loved ones, and the most horrifying, distasteful, cynical shit you can fathom.\n\nThe better T3 Code gets, the worse I am treated. It doesn't matter how hard I try to be kind, thoughtful, and honest. I do my best to contribute positively to the spaces that I love. Feels like I'll be harassed endlessly no matter what.\n\nI could literally make hundreds of millions of dollars rug pulling and doing things the nasty way, and I've always chosen not to. The people who do, the legit scammers and scumbags of the platform, have seen a fraction of the bullshit that I do on a given day.\n\nSorry for the vent. Just questioning if this is all worth it in the end. I'm trying my fucking hardest out here, and all I get for it is shit."
+        }
+      ]
+    },
+    {
+      "id": "2132972106111762749",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "created_at": "2026-12-15T22:52:33.000Z",
+      "created_at_bj": "2026-12-16 06:52",
+      "views": 22541,
+      "rate_per_hour": 15377,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16598,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 70,
+        "impression_count": 22541,
+        "like_count": 175,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "slick. https://t.co/QPFxEKaaGJ",
+      "text_zh": "slick. https://t.co/QPFxEKaaGJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132852150405325223",
+          "user": "Ubiquiti",
+          "text": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo",
+          "text_zh": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo"
+        }
+      ]
+    },
+    {
+      "id": "2132947141899280785",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132947141899280785",
+      "created_at": "2026-12-15T21:13:21.000Z",
+      "created_at_bj": "2026-12-16 05:13",
+      "views": 3403,
+      "rate_per_hour": 869,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3067,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 3403,
+        "like_count": 100,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+      "text_zh": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132836537297432804",
+          "user": "egeberkina",
+          "text": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+          "text_zh": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv"
+        }
+      ]
+    },
+    {
+      "id": "2132885560255537305",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132885560255537305",
+      "created_at": "2026-12-15T17:08:39.000Z",
+      "created_at_bj": "2026-12-16 01:08",
+      "views": 1551,
+      "rate_per_hour": 31,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1539,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1551,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Anime style storytelling just got more interesting. \n\nKling 4.5 Preview is now live on CapCut and I'm already thinking about all the character driven stories I want to create.\n\nhttps://t.co/UgVz5ukuTZ\n\n#CapCut #CapCutDidThat https://t.co/Z1cMGQGt4k",
+      "text_zh": "Anime style storytelling just got more interesting. \n\nKling 4.5 Preview is now live on CapCut and I'm already thinking about all the character driven stories I want to create.\n\nhttps://t.co/UgVz5ukuTZ\n\n#CapCut #CapCutDidThat https://t.co/Z1cMGQGt4k",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132856217295090032",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132856217295090032",
+      "created_at": "2026-12-15T15:12:03.000Z",
+      "created_at_bj": "2026-12-15 23:12",
+      "views": 1625,
+      "rate_per_hour": 47,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1607,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1625,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "A five year old's drawing come to life https://t.co/tadLjfFq4A https://t.co/JCIb0szlKw",
+      "text_zh": "A five year old's drawing come to life https://t.co/tadLjfFq4A https://t.co/JCIb0szlKw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132847079060119813",
+          "user": "canva",
+          "text": "Meet the new Dream Lab. 💭 \n\nWith 15+ of the world’s leading AI models for image, video and audio built in, Dream Lab is a playground to bring your boldest ideas to life.\n\nTry the latest models, compare frames, and bring it all together as a publish-ready video that’s easy to edit and share.\n\nHere’s what’s new 👇",
+          "text_zh": "Meet the new Dream Lab. 💭 \n\nWith 15+ of the world’s leading AI models for image, video and audio built in, Dream Lab is a playground to bring your boldest ideas to life.\n\nTry the latest models, compare frames, and bring it all together as a publish-ready video that’s easy to edit and share.\n\nHere’s what’s new 👇"
+        }
+      ]
+    },
+    {
+      "id": "2132836537297432804",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132836537297432804",
+      "created_at": "2026-12-15T13:53:51.000Z",
+      "created_at_bj": "2026-12-15 21:53",
+      "views": 20844,
+      "rate_per_hour": 1314,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20336,
+        "checked_at": "2026-12-16T07:43:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 131,
+        "impression_count": 20844,
+        "like_count": 944,
+        "quote_count": 5,
+        "reply_count": 5,
+        "retweet_count": 86
+      },
+      "already_pushed": false,
+      "text": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+      "text_zh": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132591477628781016",
+          "user": "egeberkina",
+          "text": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o",
+          "text_zh": "A healthy dose of yellow https://t.co/qZrML8uazh https://t.co/VXkowgvc7o"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 15,
+    "new_hits": 0,
+    "snapshots_before": 15,
+    "snapshots_after": 15,
+    "pushed_before": 478,
+    "pushed_after": 478,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T00:06:47.102Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 4,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
