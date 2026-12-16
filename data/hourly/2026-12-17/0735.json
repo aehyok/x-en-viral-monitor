@@ -1,0 +1,298 @@
+{
+  "run_at": "2026-12-17T07:35:18+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0735",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133174012415234448",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133174012415234448",
+      "created_at": "2026-12-16T12:14:51.000Z",
+      "created_at_bj": "2026-12-16 20:14",
+      "views": 27149,
+      "rate_per_hour": 402,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26994,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 27149,
+        "like_count": 324,
+        "quote_count": 0,
+        "reply_count": 63,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+      "text_zh": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133274895157223522",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133274895157223522",
+      "created_at": "2026-12-16T18:55:43.000Z",
+      "created_at_bj": "2026-12-17 02:55",
+      "views": 33373,
+      "rate_per_hour": 2887,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32259,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 33373,
+        "like_count": 193,
+        "quote_count": 1,
+        "reply_count": 50,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀",
+      "text_zh": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133165997481976078",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133165997481976078",
+      "created_at": "2026-12-16T11:43:00.000Z",
+      "created_at_bj": "2026-12-16 19:43",
+      "views": 34888,
+      "rate_per_hour": 785,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34585,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 74,
+        "impression_count": 34888,
+        "like_count": 285,
+        "quote_count": 37,
+        "reply_count": 118,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "The $150K Hackathon ends today.\n\nHere's what happened:\n\n👥 7,898 participants\n🌍 131 countries\n💰 $904,130 in total revenue\n🤑 312 people made money\n🔥 118 made $100+\n🚀 42 made $1,000+\n🤯 11 made $10,000+\n\nWhat the revenue-generating builders shipped:\n\n📣 53 marketing and sales tools\n🎬 50 photo and video products\n⚡ 46 productivity tools\n🛠️ 28 developer tools\n🎄 26 Christmas products\n📚 14 educational products\n🎮 10 games\n\n$904,130 in combined revenue... Has any hackathon in history generated this much in 30 days?\n\nMy mum said it's awesome and we should do a livestream handing over the prizes. @jackfriks and I are working on it, so stay tunned!\n\nI can't tell you how happy this makes me.\n\nBuilding apps changed my life, but it hasn't always been easy. For years, I struggled to stay motivated. I wasn't getting results, and I wanted to quit.\n\nOver the past 30 days, I've seen countless tweets and videos of you guys showing up and building.\n\nIt made me happy to feel like I was helping you do the very thing I struggled with for years.\n\nAnd with almost $1M in revenue generated, I'd say it worked!\n\nI'm also grateful to my friend @jackfriks, who has a similar story and ran this hackathon with me.\n\nAnd of course, to @higgsfield_ai for sponsoring the whole thing and giving us 100% creative freedom with no constraints whatsoever.\n\nCongrats to all 7,898 of you.\n\nYou guys have been awesome, and I wish you all the best with your next projects ❤️",
+      "text_zh": "The $150K Hackathon ends today.\n\nHere's what happened:\n\n👥 7,898 participants\n🌍 131 countries\n💰 $904,130 in total revenue\n🤑 312 people made money\n🔥 118 made $100+\n🚀 42 made $1,000+\n🤯 11 made $10,000+\n\nWhat the revenue-generating builders shipped:\n\n📣 53 marketing and sales tools\n🎬 50 photo and video products\n⚡ 46 productivity tools\n🛠️ 28 developer tools\n🎄 26 Christmas products\n📚 14 educational products\n🎮 10 games\n\n$904,130 in combined revenue... Has any hackathon in history generated this much in 30 days?\n\nMy mum said it's awesome and we should do a livestream handing over the prizes. @jackfriks and I are working on it, so stay tunned!\n\nI can't tell you how happy this makes me.\n\nBuilding apps changed my life, but it hasn't always been easy. For years, I struggled to stay motivated. I wasn't getting results, and I wanted to quit.\n\nOver the past 30 days, I've seen countless tweets and videos of you guys showing up and building.\n\nIt made me happy to feel like I was helping you do the very thing I struggled with for years.\n\nAnd with almost $1M in revenue generated, I'd say it worked!\n\nI'm also grateful to my friend @jackfriks, who has a similar story and ran this hackathon with me.\n\nAnd of course, to @higgsfield_ai for sponsoring the whole thing and giving us 100% creative freedom with no constraints whatsoever.\n\nCongrats to all 7,898 of you.\n\nYou guys have been awesome, and I wish you all the best with your next projects ❤️",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2120155404957311464",
+          "user": "marclou",
+          "text": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡",
+          "text_zh": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡"
+        }
+      ]
+    },
+    {
+      "id": "2133208002089906465",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133208002089906465",
+      "created_at": "2026-12-16T14:29:55.000Z",
+      "created_at_bj": "2026-12-16 22:29",
+      "views": 15272,
+      "rate_per_hour": 345,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15139,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 78,
+        "impression_count": 15272,
+        "like_count": 107,
+        "quote_count": 6,
+        "reply_count": 112,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "how do you design apps when there are billions of AI agents on the internet https://t.co/QRTRv30qFz https://t.co/50f9g3GcxA",
+      "text_zh": "how do you design apps when there are billions of AI agents on the internet https://t.co/QRTRv30qFz https://t.co/50f9g3GcxA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133013777666683147",
+          "user": "gregisenberg",
+          "text": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+          "text_zh": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI"
+        }
+      ]
+    },
+    {
+      "id": "2133320800728125523",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133320800728125523",
+      "created_at": "2026-12-16T21:58:08.000Z",
+      "created_at_bj": "2026-12-17 05:58",
+      "views": 5121,
+      "rate_per_hour": 7071,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2393,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 67,
+        "impression_count": 5121,
+        "like_count": 305,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 30
+      },
+      "already_pushed": false,
+      "text": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "text_zh": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2133264340409299261",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133264340409299261",
+      "created_at": "2026-12-16T18:13:47.000Z",
+      "created_at_bj": "2026-12-17 02:13",
+      "views": 1343,
+      "rate_per_hour": 231,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1254,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1343,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "GPT-6.3 Astra in ChatGPT + Tripo H3.5 on fal is a cheat code.\n\nmade a browser game where a very good boy skis away from an avalanche\n\nplayable right now 👇 https://t.co/tidRloIOn7 https://t.co/A9MF5sSuX5",
+      "text_zh": "GPT-6.3 Astra in ChatGPT + Tripo H3.5 on fal is a cheat code.\n\nmade a browser game where a very good boy skis away from an avalanche\n\nplayable right now 👇 https://t.co/tidRloIOn7 https://t.co/A9MF5sSuX5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131547952401309803",
+          "user": "fal",
+          "text": "GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game development.\n\nCodex with the fal MCP generated the concept art, 3D modeled, rigged, and animated the game character in Blender.\n\nAstra and fal give everyone the power to make their dream game and to share it with the world.",
+          "text_zh": "GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game development.\n\nCodex with the fal MCP generated the concept art, 3D modeled, rigged, and animated the game character in Blender.\n\nAstra and fal give everyone the power to make their dream game and to share it with the world."
+        }
+      ]
+    },
+    {
+      "id": "2133201618308944271",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133201618308944271",
+      "created_at": "2026-12-16T14:04:33.000Z",
+      "created_at_bj": "2026-12-16 22:04",
+      "views": 4203,
+      "rate_per_hour": 153,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4144,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 33,
+        "impression_count": 4203,
+        "like_count": 159,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 10
+      },
+      "already_pushed": false,
+      "text": "A totally normal amount of red https://t.co/Nuyn6zMaVC https://t.co/m4tbOwIe0h",
+      "text_zh": "A totally normal amount of red https://t.co/Nuyn6zMaVC https://t.co/m4tbOwIe0h",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132947141899280785",
+          "user": "egeberkina",
+          "text": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+          "text_zh": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133320800728125523",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133320800728125523",
+      "created_at": "2026-12-16T21:58:08.000Z",
+      "created_at_bj": "2026-12-17 05:58",
+      "views": 5121,
+      "rate_per_hour": 7071,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2393,
+        "checked_at": "2026-12-17T07:12:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 67,
+        "impression_count": 5121,
+        "like_count": 305,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 30
+      },
+      "already_pushed": false,
+      "text": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "text_zh": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 7,
+    "new_hits": 1,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 485,
+    "pushed_after": 486,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T23:36:00.084Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
