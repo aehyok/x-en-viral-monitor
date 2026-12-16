@@ -1,0 +1,199 @@
+{
+  "run_at": "2026-12-16T21:40:37+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2140",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133174012415234448",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133174012415234448",
+      "created_at": "2026-12-16T12:14:51.000Z",
+      "created_at_bj": "2026-12-16 20:14",
+      "views": 14785,
+      "rate_per_hour": 4872,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12478,
+        "checked_at": "2026-12-16T21:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 14785,
+        "like_count": 151,
+        "quote_count": 0,
+        "reply_count": 36,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+      "text_zh": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133153520195158429",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133153520195158429",
+      "created_at": "2026-12-16T10:53:25.000Z",
+      "created_at_bj": "2026-12-16 18:53",
+      "views": 15740,
+      "rate_per_hour": 2095,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14748,
+        "checked_at": "2026-12-16T21:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 15740,
+        "like_count": 76,
+        "quote_count": 0,
+        "reply_count": 32,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "A life of love and play https://t.co/apMvWFFnuB",
+      "text_zh": "A life of love and play https://t.co/apMvWFFnuB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132970202467811697",
+          "user": "franzbruckhoff",
+          "text": "I share @levelsio's optimistic view. Life after AGI will be great.\n\nIt's easy for us insiders to say this because we can see and feel it. \n\nBut many people simply can't, they are so busy running in the hamster wheel of life that the prospect of the wheel ever stopping gives them unbearable levels of anxiety, sleepless nights, fear of the future and the unknown. Unsure how to survive without a job. It's understandable and perfectly reasonable to have these thoughts and fears.\n\nAnd if that's you, if AI scares you because it might take your job, your ability to earn an income and pay your bills, then this is for you.\n\nAnd if this is not you, it's probably for someone you know.\n\nAI is not here to ruin anyone's life, and especially not yours.\n\nFor much of human history we've been losing the most precious years of our lives working chores, doing work we never chose, sacrificing precious moments with family and friends and ruining our health, just to make a living.\n\nSome of us more, some of us less, but for the most part, this seems universally true, and of course with some few exceptions.\n\nUp until now, we've had to earn our right to live life or be born rich, or be part of a tribe somewhere in a jungle.\n\nNow, for the first time in history, all our suffering and fight for survival might come to an end. \n\nFor the first time we will get a chance to wake up in the morning and work on something because we want to, and not because we have to. \n\nFor the first time, children growing up will start asking what they might do in the future that makes them happy, rather than what's going to pay their bills best.\n\nThere is a very high probability that you don't believe any of this, and based on your world model, that is, everything you have come to know about the world and how it works, this is completely normal.\n\nWe've spent our whole lives in a world in which losing our jobs meant losing our ability to pay our bills, and we've all seen the consequences of that. Poverty, homelessness, illness, crime, broken families, loneliness, hopelessness and dead dreams.\n\nAll this talk about AI taking away all jobs is not very helpful without sufficient context.\n\nThe important thing to see is that AI does not change only one side of the equation, the side that eliminates all jobs.\n\nAI also fundamentally changes the other side. It changes how everything we know is going to be produced. It systematically eradicates any and all inefficiencies in existence, leading to a superconducting economy in which the friction between demand and supply approaches zero.\n\nYes, some physical scarcity will continue to exist for some time. But don't even think for a second that AI is not going to figure this out. The groundwork for asteroid mining is already underway, and the raw materials we have come to think of as being scarce today will become as abundant as the water in our world's oceans.\n\nIt might still be very difficult for you to imagine how any of these AI advancements will benefit you in the future. AI is taking away all jobs, after all, or so nearly everyone believes, right?\n\nThis is the point where we cross the event horizon of the singularity into a new world, that has almost nothing to do with the old one. \n\nA new, better, more abundant world, with less suffering, less poverty, and technology so unbelievable, not even the wildest SciFi visionaries could have thought of. A world without pain. Without disease. Without hunger. A world where everyone has all the time they wish to have to go after whatever it is they wish to do. I think it's going to be much more spiritual, but not in a creepy / super religious way. More in a way of everyone being more based, happier, more connected with others and nature, and opportunities for activities that go far beyond anything currently possible on Earth.\n\nIn this new world, beyond the event horizon of the AI singularity, we have to rethink nearly everything. Our known relationships between work, money and our ability to get the things we need or want will no longer follow the old rules.\n\nIn essence, we've been living a lie.\n\nAnd the lie was that we must work until we're nearly dead, so we can have a beautiful home, eat healthy food, travel and enjoy life in the few holidays we get.\n\nThis is not how it was meant to be, and AI is here to change that for the better.\n\nWhat scares me is the transition. Not because I have doubts in where things are going in the long term. But because the benefits of AI are being initialized with an uneven distribution. \n\nSome of us who are well positioned will experience immense prosperity, while some others will feel the pain of uncertainty. \n\nFor most people it seems it's going to be hard, but also much harder than necessary if we resist change instead of adapting.\n\nIn the age of AI, the best thing we can do is to identify as being adaptive and experimental.\n\nThe more we resist it, the more we will suffer through it. In fact, the resistance to \"what is\", is the general root cause of all suffering. Eckhart Tolle writes extensively about this, and I think this is pretty much a universally true principle.\n\nThat said, I see some immensely powerful economic forces which are going to steer it all in the right direction.\n\nSo as AI eliminates more and more inefficiencies absolutely everywhere it goes, it naturally increases Earth's capacity to produce unprecedented levels of wealth, and with it, the capacity to provide incredibly well for absolutely everyone, with no exceptions.\n\nNow what about the billionaires and trillionaires owning AI? \n\nHundreds of millions, likely billions, will lose their incomes to AI and robotics. Businesses will lose all customers, and governments will lose all their taxpayers.\n\nEarth's runtime is changing, and all systems and governments will be forced to adapt to a new economic reality where human labor is no longer the driver of wealth creation. \n\nIt seems plausible to extrapolate from here that instead of taxing labor, governments will tax capital and automated production, while we'll see new mechanisms for wealth distribution emerge, such as UBI.\n\nBut I don't think this is what's going to happen. I don't think so because AI is going to fundamentally change the nature of wealth itself.\n\nIt is very difficult for us to imagine a world freed from our entrenched economic framework of scarcity, and I don't believe in UBI as a post-AGI solution because it emerged from that very framework I believe AI is going to upend.\n\nOnce AI's advancements have brought us closer to a superconducting economy in which the marginal cost of creating anything is approaching zero, then we might actually no longer care about distributing money, since money is going to become increasingly unnecessary.\n\nOf course this is speculative, but I've thought long and deeply about this, and I believe that three major forces will prevent Earth from ending up in a dystopia where only a handful of deca-trillionaires have everything while the rest of us are starving.\n\n1) Competition\n2) Technological diffusion\n3) The need to keep societies stable\n\nTechnological diffusion here means that math & information want to be free, and they will find a way, just like life always finds a way.\n\nI don't know how painful this transition might get, but I have a very good sense for what awaits us beyond the horizon, and it's going to be worth it.\n\nOf course I'm not expecting you to share my optimism. Maybe you do, that would be great. But if you don't, that's ok. You also don't have to believe AI will make life better. The good thing is, you don't have to believe any of it, and you can just start playing with it and seeing for yourself what the potential is.\n\nFor you, individually, this means not to resist it. Not to fight it. But instead, learn to ride this wave, and to enjoy riding it. You are not your job. You are not just a software engineer, accountant or customer service agent, or anything like that. That's just one part of who you are, right? You have been doing software engineering. You have been doing accounting. You have been doing customer support. And it doesn't really matter whether you loved all these things or not. Maybe you did, maybe you did not. Think about it, and you will discover that there is a lot more to being you than what you've been actively doing for a living, right?\n\nIf you have been following for a while what's happening in AI, then you know that we are in a decisive moment. Open source and open-weight AI absolutely must remain free and must remain strong. Math & information want to be free, and they will.\n\nStop resisting AI and start exploring it instead. Be curious about it and what it can do for you. Learn to use it to your advantage. Play with it. Experiment with it. Create with it. You're not creative? That's a limiting belief. You are. It's in you. You were not born to do hard work. AI was, and right now, as you are reading this, it is waiting for your instructions. Learn to prompt it. Level up. \n\nTransform the monster that scares you into an empowering ally. The following questions can help you do that.\n\na) Who could I become if only I would no longer have to work hard by myself?\n\nb) What could I create or accomplish if I had all the help in the world?\n\nc) Which of my dreams could become reality?\n\nI've written all of this a bit hastily, but I hope that you've found something useful in here.\n\nI'd like to invite you to reflect on these questions a bit and explore your answers with your AI of choice. Then see where it leads you, and what great new possibilities might await you beyond the horizon.\n\nDo not believe for one second that your dreams, ambitions, skills and great taste will no longer matter. This is a lie.\n\nThe world is a mirror of your beliefs, and what you believe shapes the reality you create for yourself and the people around you. So choose wisely.\n\nAI won't make you irrelevant. It will amplify you and expand who you can become.",
+          "text_zh": "I share @levelsio's optimistic view. Life after AGI will be great.\n\nIt's easy for us insiders to say this because we can see and feel it. \n\nBut many people simply can't, they are so busy running in the hamster wheel of life that the prospect of the wheel ever stopping gives them unbearable levels of anxiety, sleepless nights, fear of the future and the unknown. Unsure how to survive without a job. It's understandable and perfectly reasonable to have these thoughts and fears.\n\nAnd if that's you, if AI scares you because it might take your job, your ability to earn an income and pay your bills, then this is for you.\n\nAnd if this is not you, it's probably for someone you know.\n\nAI is not here to ruin anyone's life, and especially not yours.\n\nFor much of human history we've been losing the most precious years of our lives working chores, doing work we never chose, sacrificing precious moments with family and friends and ruining our health, just to make a living.\n\nSome of us more, some of us less, but for the most part, this seems universally true, and of course with some few exceptions.\n\nUp until now, we've had to earn our right to live life or be born rich, or be part of a tribe somewhere in a jungle.\n\nNow, for the first time in history, all our suffering and fight for survival might come to an end. \n\nFor the first time we will get a chance to wake up in the morning and work on something because we want to, and not because we have to. \n\nFor the first time, children growing up will start asking what they might do in the future that makes them happy, rather than what's going to pay their bills best.\n\nThere is a very high probability that you don't believe any of this, and based on your world model, that is, everything you have come to know about the world and how it works, this is completely normal.\n\nWe've spent our whole lives in a world in which losing our jobs meant losing our ability to pay our bills, and we've all seen the consequences of that. Poverty, homelessness, illness, crime, broken families, loneliness, hopelessness and dead dreams.\n\nAll this talk about AI taking away all jobs is not very helpful without sufficient context.\n\nThe important thing to see is that AI does not change only one side of the equation, the side that eliminates all jobs.\n\nAI also fundamentally changes the other side. It changes how everything we know is going to be produced. It systematically eradicates any and all inefficiencies in existence, leading to a superconducting economy in which the friction between demand and supply approaches zero.\n\nYes, some physical scarcity will continue to exist for some time. But don't even think for a second that AI is not going to figure this out. The groundwork for asteroid mining is already underway, and the raw materials we have come to think of as being scarce today will become as abundant as the water in our world's oceans.\n\nIt might still be very difficult for you to imagine how any of these AI advancements will benefit you in the future. AI is taking away all jobs, after all, or so nearly everyone believes, right?\n\nThis is the point where we cross the event horizon of the singularity into a new world, that has almost nothing to do with the old one. \n\nA new, better, more abundant world, with less suffering, less poverty, and technology so unbelievable, not even the wildest SciFi visionaries could have thought of. A world without pain. Without disease. Without hunger. A world where everyone has all the time they wish to have to go after whatever it is they wish to do. I think it's going to be much more spiritual, but not in a creepy / super religious way. More in a way of everyone being more based, happier, more connected with others and nature, and opportunities for activities that go far beyond anything currently possible on Earth.\n\nIn this new world, beyond the event horizon of the AI singularity, we have to rethink nearly everything. Our known relationships between work, money and our ability to get the things we need or want will no longer follow the old rules.\n\nIn essence, we've been living a lie.\n\nAnd the lie was that we must work until we're nearly dead, so we can have a beautiful home, eat healthy food, travel and enjoy life in the few holidays we get.\n\nThis is not how it was meant to be, and AI is here to change that for the better.\n\nWhat scares me is the transition. Not because I have doubts in where things are going in the long term. But because the benefits of AI are being initialized with an uneven distribution. \n\nSome of us who are well positioned will experience immense prosperity, while some others will feel the pain of uncertainty. \n\nFor most people it seems it's going to be hard, but also much harder than necessary if we resist change instead of adapting.\n\nIn the age of AI, the best thing we can do is to identify as being adaptive and experimental.\n\nThe more we resist it, the more we will suffer through it. In fact, the resistance to \"what is\", is the general root cause of all suffering. Eckhart Tolle writes extensively about this, and I think this is pretty much a universally true principle.\n\nThat said, I see some immensely powerful economic forces which are going to steer it all in the right direction.\n\nSo as AI eliminates more and more inefficiencies absolutely everywhere it goes, it naturally increases Earth's capacity to produce unprecedented levels of wealth, and with it, the capacity to provide incredibly well for absolutely everyone, with no exceptions.\n\nNow what about the billionaires and trillionaires owning AI? \n\nHundreds of millions, likely billions, will lose their incomes to AI and robotics. Businesses will lose all customers, and governments will lose all their taxpayers.\n\nEarth's runtime is changing, and all systems and governments will be forced to adapt to a new economic reality where human labor is no longer the driver of wealth creation. \n\nIt seems plausible to extrapolate from here that instead of taxing labor, governments will tax capital and automated production, while we'll see new mechanisms for wealth distribution emerge, such as UBI.\n\nBut I don't think this is what's going to happen. I don't think so because AI is going to fundamentally change the nature of wealth itself.\n\nIt is very difficult for us to imagine a world freed from our entrenched economic framework of scarcity, and I don't believe in UBI as a post-AGI solution because it emerged from that very framework I believe AI is going to upend.\n\nOnce AI's advancements have brought us closer to a superconducting economy in which the marginal cost of creating anything is approaching zero, then we might actually no longer care about distributing money, since money is going to become increasingly unnecessary.\n\nOf course this is speculative, but I've thought long and deeply about this, and I believe that three major forces will prevent Earth from ending up in a dystopia where only a handful of deca-trillionaires have everything while the rest of us are starving.\n\n1) Competition\n2) Technological diffusion\n3) The need to keep societies stable\n\nTechnological diffusion here means that math & information want to be free, and they will find a way, just like life always finds a way.\n\nI don't know how painful this transition might get, but I have a very good sense for what awaits us beyond the horizon, and it's going to be worth it.\n\nOf course I'm not expecting you to share my optimism. Maybe you do, that would be great. But if you don't, that's ok. You also don't have to believe AI will make life better. The good thing is, you don't have to believe any of it, and you can just start playing with it and seeing for yourself what the potential is.\n\nFor you, individually, this means not to resist it. Not to fight it. But instead, learn to ride this wave, and to enjoy riding it. You are not your job. You are not just a software engineer, accountant or customer service agent, or anything like that. That's just one part of who you are, right? You have been doing software engineering. You have been doing accounting. You have been doing customer support. And it doesn't really matter whether you loved all these things or not. Maybe you did, maybe you did not. Think about it, and you will discover that there is a lot more to being you than what you've been actively doing for a living, right?\n\nIf you have been following for a while what's happening in AI, then you know that we are in a decisive moment. Open source and open-weight AI absolutely must remain free and must remain strong. Math & information want to be free, and they will.\n\nStop resisting AI and start exploring it instead. Be curious about it and what it can do for you. Learn to use it to your advantage. Play with it. Experiment with it. Create with it. You're not creative? That's a limiting belief. You are. It's in you. You were not born to do hard work. AI was, and right now, as you are reading this, it is waiting for your instructions. Learn to prompt it. Level up. \n\nTransform the monster that scares you into an empowering ally. The following questions can help you do that.\n\na) Who could I become if only I would no longer have to work hard by myself?\n\nb) What could I create or accomplish if I had all the help in the world?\n\nc) Which of my dreams could become reality?\n\nI've written all of this a bit hastily, but I hope that you've found something useful in here.\n\nI'd like to invite you to reflect on these questions a bit and explore your answers with your AI of choice. Then see where it leads you, and what great new possibilities might await you beyond the horizon.\n\nDo not believe for one second that your dreams, ambitions, skills and great taste will no longer matter. This is a lie.\n\nThe world is a mirror of your beliefs, and what you believe shapes the reality you create for yourself and the people around you. So choose wisely.\n\nAI won't make you irrelevant. It will amplify you and expand who you can become."
+        }
+      ]
+    },
+    {
+      "id": "2133165997481976078",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133165997481976078",
+      "created_at": "2026-12-16T11:43:00.000Z",
+      "created_at_bj": "2026-12-16 19:43",
+      "views": 10471,
+      "rate_per_hour": 4429,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8374,
+        "checked_at": "2026-12-16T21:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 10471,
+        "like_count": 120,
+        "quote_count": 12,
+        "reply_count": 68,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "The $150K Hackathon ends today.\n\nHere's what happened:\n\n👥 7,898 participants\n🌍 131 countries\n💰 $904,130 in total revenue\n🤑 312 people made money\n🔥 118 made $100+\n🚀 42 made $1,000+\n🤯 11 made $10,000+\n\nWhat the revenue-generating builders shipped:\n\n📣 53 marketing and sales tools\n🎬 50 photo and video products\n⚡ 46 productivity tools\n🛠️ 28 developer tools\n🎄 26 Christmas products\n📚 14 educational products\n🎮 10 games\n\n$904,130 in combined revenue... Has any hackathon in history generated this much in 30 days?\n\nMy mum said it's awesome and we should do a livestream handing over the prizes. @jackfriks and I are working on it, so stay tunned!\n\nI can't tell you how happy this makes me.\n\nBuilding apps changed my life, but it hasn't always been easy. For years, I struggled to stay motivated. I wasn't getting results, and I wanted to quit.\n\nOver the past 30 days, I've seen countless tweets and videos of you guys showing up and building.\n\nIt made me happy to feel like I was helping you do the very thing I struggled with for years.\n\nAnd with almost $1M in revenue generated, I'd say it worked!\n\nI'm also grateful to my friend @jackfriks, who has a similar story and ran this hackathon with me.\n\nAnd of course, to @higgsfield_ai for sponsoring the whole thing and giving us 100% creative freedom with no constraints whatsoever.\n\nCongrats to all 7,898 of you.\n\nYou guys have been awesome, and I wish you all the best with your next projects ❤️",
+      "text_zh": "The $150K Hackathon ends today.\n\nHere's what happened:\n\n👥 7,898 participants\n🌍 131 countries\n💰 $904,130 in total revenue\n🤑 312 people made money\n🔥 118 made $100+\n🚀 42 made $1,000+\n🤯 11 made $10,000+\n\nWhat the revenue-generating builders shipped:\n\n📣 53 marketing and sales tools\n🎬 50 photo and video products\n⚡ 46 productivity tools\n🛠️ 28 developer tools\n🎄 26 Christmas products\n📚 14 educational products\n🎮 10 games\n\n$904,130 in combined revenue... Has any hackathon in history generated this much in 30 days?\n\nMy mum said it's awesome and we should do a livestream handing over the prizes. @jackfriks and I are working on it, so stay tunned!\n\nI can't tell you how happy this makes me.\n\nBuilding apps changed my life, but it hasn't always been easy. For years, I struggled to stay motivated. I wasn't getting results, and I wanted to quit.\n\nOver the past 30 days, I've seen countless tweets and videos of you guys showing up and building.\n\nIt made me happy to feel like I was helping you do the very thing I struggled with for years.\n\nAnd with almost $1M in revenue generated, I'd say it worked!\n\nI'm also grateful to my friend @jackfriks, who has a similar story and ran this hackathon with me.\n\nAnd of course, to @higgsfield_ai for sponsoring the whole thing and giving us 100% creative freedom with no constraints whatsoever.\n\nCongrats to all 7,898 of you.\n\nYou guys have been awesome, and I wish you all the best with your next projects ❤️",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2120155404957311464",
+          "user": "marclou",
+          "text": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡",
+          "text_zh": "Higgsfield gave me $100,000 to realize my dream:\n\nA hackathon where participants build a real business, not just an app.\n\nSo... Introducing The $100K Hackathon:\n🏴‍☠️ https://t.co/nHDJ5Qruhu 🏴‍☠️\n\nIt starts on November 16, and you'll have 30 days to build a startup and make it profitable. The prizes:\n\n🥇 $100,000\n🥈 iPhone Duo\n🥉 MacBook Neo\n\nThis is not a joke. The winner will get $100,000 in cash.\n\nTo win, you must:\n\n1. Start a completely new business on Nov 16\n2. Build a digital product (SaaS, directory, etc.)\n3. Make the most profit (not revenue)\n\nYou can already register at $99. When the hackathon starts on Nov 16, you can still join for $149.\n\nI'm running this with my dear friend @jackfriks, and we'll manually review each potential winner to make sure everything holds up.\n\nSee you on November 16, builders 🏴‍☠️🫡"
+        }
+      ]
+    },
+    {
+      "id": "2133132285516079159",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133132285516079159",
+      "created_at": "2026-12-16T09:29:03.000Z",
+      "created_at_bj": "2026-12-16 17:29",
+      "views": 8976,
+      "rate_per_hour": 1728,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8158,
+        "checked_at": "2026-12-16T21:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 8976,
+        "like_count": 68,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "text_zh": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133129640156020920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133129640156020920",
+      "created_at": "2026-12-16T09:18:32.000Z",
+      "created_at_bj": "2026-12-16 17:18",
+      "views": 1984,
+      "rate_per_hour": 283,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1850,
+        "checked_at": "2026-12-16T21:12:13+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 1984,
+        "like_count": 53,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Ant-Man https://t.co/54E0uiwLws",
+      "text_zh": "Ant-Man https://t.co/54E0uiwLws",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 5,
+    "pushed_before": 484,
+    "pushed_after": 484,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T13:40:54.346Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
