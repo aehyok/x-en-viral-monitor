@@ -1,0 +1,184 @@
+{
+  "run_at": "2026-12-16T17:39:18+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1739",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133132285516079159",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133132285516079159",
+      "created_at": "2026-12-16T09:29:03.000Z",
+      "created_at_bj": "2026-12-16 17:29",
+      "views": 1952,
+      "rate_per_hour": 11423,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1952,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "text_zh": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2133013777666683147",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133013777666683147",
+      "created_at": "2026-12-16T01:38:08.000Z",
+      "created_at_bj": "2026-12-16 09:38",
+      "views": 16361,
+      "rate_per_hour": 622,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16040,
+        "checked_at": "2026-12-16T17:08:19+08:00"
+      },
+      "edit_of": "2133012683481887084",
+      "metrics": {
+        "bookmark_count": 113,
+        "impression_count": 16361,
+        "like_count": 150,
+        "quote_count": 0,
+        "reply_count": 62,
+        "retweet_count": 14
+      },
+      "already_pushed": true,
+      "text": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "text_zh": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132972106111762749",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "created_at": "2026-12-15T22:52:33.000Z",
+      "created_at_bj": "2026-12-16 06:52",
+      "views": 80551,
+      "rate_per_hour": 3518,
+      "basis": "snapshot",
+      "prev": {
+        "views": 78734,
+        "checked_at": "2026-12-16T17:08:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 322,
+        "impression_count": 80551,
+        "like_count": 597,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 21
+      },
+      "already_pushed": true,
+      "text": "slick. https://t.co/QPFxEKaaGJ",
+      "text_zh": "slick. https://t.co/QPFxEKaaGJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132852150405325223",
+          "user": "Ubiquiti",
+          "text": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo",
+          "text_zh": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo"
+        }
+      ]
+    },
+    {
+      "id": "2133129640156020920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133129640156020920",
+      "created_at": "2026-12-16T09:18:32.000Z",
+      "created_at_bj": "2026-12-16 17:18",
+      "views": 422,
+      "rate_per_hour": 1219,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 422,
+        "like_count": 6,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Ant-Man https://t.co/54E0uiwLws",
+      "text_zh": "Ant-Man https://t.co/54E0uiwLws",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133132285516079159",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133132285516079159",
+      "created_at": "2026-12-16T09:29:03.000Z",
+      "created_at_bj": "2026-12-16 17:29",
+      "views": 1952,
+      "rate_per_hour": 11423,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1952,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "text_zh": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 4,
+    "new_hits": 1,
+    "snapshots_before": 3,
+    "snapshots_after": 4,
+    "pushed_before": 480,
+    "pushed_after": 481,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T09:39:34.324Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
