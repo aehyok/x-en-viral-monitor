@@ -1,0 +1,164 @@
+{
+  "run_at": "2026-12-16T18:10:01+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1810",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133132285516079159",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133132285516079159",
+      "created_at": "2026-12-16T09:29:03.000Z",
+      "created_at_bj": "2026-12-16 17:29",
+      "views": 3569,
+      "rate_per_hour": 3158,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1952,
+        "checked_at": "2026-12-16T17:39:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 3569,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "text_zh": "If you're one of the 7,898 hackathon participants:\n\nWe have a recap call today at 2 pm UTC. Totally optional, @jackfriks and I just want to see your faces!\n\nLink is in your /dashboard. https://t.co/CrkxGIQSAA",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133013777666683147",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133013777666683147",
+      "created_at": "2026-12-16T01:38:08.000Z",
+      "created_at_bj": "2026-12-16 09:38",
+      "views": 16669,
+      "rate_per_hour": 601,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16361,
+        "checked_at": "2026-12-16T17:39:18+08:00"
+      },
+      "edit_of": "2133012683481887084",
+      "metrics": {
+        "bookmark_count": 114,
+        "impression_count": 16669,
+        "like_count": 155,
+        "quote_count": 0,
+        "reply_count": 65,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "text_zh": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132972106111762749",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "created_at": "2026-12-15T22:52:33.000Z",
+      "created_at_bj": "2026-12-16 06:52",
+      "views": 82781,
+      "rate_per_hour": 4355,
+      "basis": "snapshot",
+      "prev": {
+        "views": 80551,
+        "checked_at": "2026-12-16T17:39:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 331,
+        "impression_count": 82781,
+        "like_count": 618,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 21
+      },
+      "already_pushed": true,
+      "text": "slick. https://t.co/QPFxEKaaGJ",
+      "text_zh": "slick. https://t.co/QPFxEKaaGJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132852150405325223",
+          "user": "Ubiquiti",
+          "text": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo",
+          "text_zh": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo"
+        }
+      ]
+    },
+    {
+      "id": "2133129640156020920",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133129640156020920",
+      "created_at": "2026-12-16T09:18:32.000Z",
+      "created_at_bj": "2026-12-16 17:18",
+      "views": 757,
+      "rate_per_hour": 654,
+      "basis": "snapshot",
+      "prev": {
+        "views": 422,
+        "checked_at": "2026-12-16T17:39:18+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 757,
+        "like_count": 16,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Ant-Man https://t.co/54E0uiwLws",
+      "text_zh": "Ant-Man https://t.co/54E0uiwLws",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 4,
+    "snapshots_after": 4,
+    "pushed_before": 481,
+    "pushed_after": 481,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T10:10:17.007Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
