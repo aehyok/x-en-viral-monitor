@@ -1,0 +1,206 @@
+{
+  "run_at": "2026-12-16T12:06:21+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1206",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2132911055483621612",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2132911055483621612",
+      "created_at": "2026-12-15T18:49:57.000Z",
+      "created_at_bj": "2026-12-16 02:49",
+      "views": 61068,
+      "rate_per_hour": 2175,
+      "basis": "snapshot",
+      "prev": {
+        "views": 60063,
+        "checked_at": "2026-12-16T11:38:38+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 214,
+        "impression_count": 61068,
+        "like_count": 314,
+        "quote_count": 22,
+        "reply_count": 107,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "Here's data from @ChartMogul that my good friend @Nick_Franklin just generated for me\n\nChartMogul tracks revenue for thousands of SaaS companies\n\nMedian yearly ARR growth, Dec 2023 to now by ARR size:\n\n<$300k: 21.6% → 2.0% 🔴 \n $300k–$1M: 29.6% → 9.7% 🔴\n $1M–$3M: 21.6% → 12.3% 🔴\n $3M–$8M: 26.1% → 14.7% 🔴\n $8M–$15M: 23.8% → 21.7% 🔴\n >$15M: 25.9% → 28.9% 🟢 \n\n3 years ago every company was growing 20-30% per year, no matter the size\n\nNow the smaller you are, the slower you grow\n\nUnder $300k ARR, growth is down 90%\n\nEveryone under $8M ARR lost over 40% of their growth\n\nOnly the biggest SaaS companies with over $15M ARR are still growing faster than before\n\nAGI labs are as I expected wiping out the bottom of the market",
+      "text_zh": "Here's data from @ChartMogul that my good friend @Nick_Franklin just generated for me\n\nChartMogul tracks revenue for thousands of SaaS companies\n\nMedian yearly ARR growth, Dec 2023 to now by ARR size:\n\n<$300k: 21.6% → 2.0% 🔴 \n $300k–$1M: 29.6% → 9.7% 🔴\n $1M–$3M: 21.6% → 12.3% 🔴\n $3M–$8M: 26.1% → 14.7% 🔴\n $8M–$15M: 23.8% → 21.7% 🔴\n >$15M: 25.9% → 28.9% 🟢 \n\n3 years ago every company was growing 20-30% per year, no matter the size\n\nNow the smaller you are, the slower you grow\n\nUnder $300k ARR, growth is down 90%\n\nEveryone under $8M ARR lost over 40% of their growth\n\nOnly the biggest SaaS companies with over $15M ARR are still growing faster than before\n\nAGI labs are as I expected wiping out the bottom of the market",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132800226461401493",
+          "user": "levelsio",
+          "text": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡",
+          "text_zh": "For everyone who keeps saying there's no SaaSpocalypse due to AGI:\n\nHere's the data to show there absolutely is and it's complete biased wishful thinking that there isn't\n\nWe're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion dollar question\n\nThe people who keep denying this make their money with it so they have to deny it!\n\nAs always I prefer to talk facts and embrace it and see how to pivot and transition to the other side intact\n\nGodspeed everyone! 🫡"
+        }
+      ]
+    },
+    {
+      "id": "2133013777666683147",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133013777666683147",
+      "created_at": "2026-12-16T01:38:08.000Z",
+      "created_at_bj": "2026-12-16 09:38",
+      "views": 10196,
+      "rate_per_hour": 1926,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9306,
+        "checked_at": "2026-12-16T11:38:38+08:00"
+      },
+      "edit_of": "2133012683481887084",
+      "metrics": {
+        "bookmark_count": 56,
+        "impression_count": 10196,
+        "like_count": 81,
+        "quote_count": 0,
+        "reply_count": 37,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "text_zh": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132972106111762749",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "created_at": "2026-12-15T22:52:33.000Z",
+      "created_at_bj": "2026-12-16 06:52",
+      "views": 53943,
+      "rate_per_hour": 5735,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51293,
+        "checked_at": "2026-12-16T11:38:38+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 217,
+        "impression_count": 53943,
+        "like_count": 414,
+        "quote_count": 0,
+        "reply_count": 26,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "slick. https://t.co/QPFxEKaaGJ",
+      "text_zh": "slick. https://t.co/QPFxEKaaGJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132852150405325223",
+          "user": "Ubiquiti",
+          "text": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo",
+          "text_zh": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo"
+        }
+      ]
+    },
+    {
+      "id": "2132947141899280785",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132947141899280785",
+      "created_at": "2026-12-15T21:13:21.000Z",
+      "created_at_bj": "2026-12-16 05:13",
+      "views": 6070,
+      "rate_per_hour": 405,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5883,
+        "checked_at": "2026-12-16T11:38:38+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 38,
+        "impression_count": 6070,
+        "like_count": 179,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 18
+      },
+      "already_pushed": false,
+      "text": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+      "text_zh": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132836537297432804",
+          "user": "egeberkina",
+          "text": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+          "text_zh": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv"
+        }
+      ]
+    },
+    {
+      "id": "2132885560255537305",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132885560255537305",
+      "created_at": "2026-12-15T17:08:39.000Z",
+      "created_at_bj": "2026-12-16 01:08",
+      "views": 1837,
+      "rate_per_hour": 48,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1815,
+        "checked_at": "2026-12-16T11:38:38+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1837,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Anime style storytelling just got more interesting. \n\nKling 4.5 Preview is now live on CapCut and I'm already thinking about all the character driven stories I want to create.\n\nhttps://t.co/UgVz5ukuTZ\n\n#CapCut #CapCutDidThat https://t.co/Z1cMGQGt4k",
+      "text_zh": "Anime style storytelling just got more interesting. \n\nKling 4.5 Preview is now live on CapCut and I'm already thinking about all the character driven stories I want to create.\n\nhttps://t.co/UgVz5ukuTZ\n\n#CapCut #CapCutDidThat https://t.co/Z1cMGQGt4k",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 480,
+    "pushed_after": 480,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T04:06:43.213Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
