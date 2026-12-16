@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-16T16:15:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1615",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133013777666683147",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133013777666683147",
+      "created_at": "2026-12-16T01:38:08.000Z",
+      "created_at_bj": "2026-12-16 09:38",
+      "views": 15486,
+      "rate_per_hour": 899,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14960,
+        "checked_at": "2026-12-16T15:39:54+08:00"
+      },
+      "edit_of": "2133012683481887084",
+      "metrics": {
+        "bookmark_count": 98,
+        "impression_count": 15486,
+        "like_count": 141,
+        "quote_count": 0,
+        "reply_count": 59,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "text_zh": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2132972106111762749",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "created_at": "2026-12-15T22:52:33.000Z",
+      "created_at_bj": "2026-12-16 06:52",
+      "views": 75150,
+      "rate_per_hour": 5320,
+      "basis": "snapshot",
+      "prev": {
+        "views": 72037,
+        "checked_at": "2026-12-16T15:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 305,
+        "impression_count": 75150,
+        "like_count": 561,
+        "quote_count": 0,
+        "reply_count": 28,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "slick. https://t.co/QPFxEKaaGJ",
+      "text_zh": "slick. https://t.co/QPFxEKaaGJ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132852150405325223",
+          "user": "Ubiquiti",
+          "text": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo",
+          "text_zh": "KVM, now native to UniFi.\n\nIntroducing UniFi Remote.\n\n🔹 Remote Viewer - See what users see.\n🔹 Remote Desktop - Control Macs and PCs from Site Manager.\n🔹 UniFi Remote Hardware KVM - Share BIOS-level access across your Org Fabric\n\nCompletely license-free.\nhttps://t.co/C3EKGIWFOw https://t.co/CqpHxFReCo"
+        }
+      ]
+    },
+    {
+      "id": "2132947141899280785",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2132947141899280785",
+      "created_at": "2026-12-15T21:13:21.000Z",
+      "created_at_bj": "2026-12-16 05:13",
+      "views": 11024,
+      "rate_per_hour": 3370,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9052,
+        "checked_at": "2026-12-16T15:39:54+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 70,
+        "impression_count": 11024,
+        "like_count": 331,
+        "quote_count": 3,
+        "reply_count": 7,
+        "retweet_count": 36
+      },
+      "already_pushed": false,
+      "text": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+      "text_zh": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132836537297432804",
+          "user": "egeberkina",
+          "text": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv",
+          "text_zh": "Green gone wild https://t.co/MuBRmmIWtg https://t.co/QEvLHNiJSv"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 480,
+    "pushed_after": 480,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-16T08:15:17.056Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
