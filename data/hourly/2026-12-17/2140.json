@@ -1,0 +1,383 @@
+{
+  "run_at": "2026-12-17T21:40:39+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2140",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133536718691381366",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133536718691381366",
+      "created_at": "2026-12-17T12:16:07.000Z",
+      "created_at_bj": "2026-12-17 20:16",
+      "views": 21087,
+      "rate_per_hour": 9293,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11433,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 21087,
+        "like_count": 326,
+        "quote_count": 8,
+        "reply_count": 59,
+        "retweet_count": 35
+      },
+      "already_pushed": true,
+      "text": "🇪🇺 Updated chart with today's $2B fine to TikTok:\n\nThe EU now makes almost double in fining foreign tech companies (now Chinese too) \n\nAs the total tax income it gets from public European tech companies https://t.co/jfUJQN8OXS https://t.co/64kP1rO0lN",
+      "text_zh": "🇪🇺 Updated chart with today's $2B fine to TikTok:\n\nThe EU now makes almost double in fining foreign tech companies (now Chinese too) \n\nAs the total tax income it gets from public European tech companies https://t.co/jfUJQN8OXS https://t.co/64kP1rO0lN",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2080314960656159018",
+          "user": "levelsio",
+          "text": "🇪🇺 This year the European Union will again make more money from fining US tech companies\n\nThan from the total tax income from Europe's own public tech companies! https://t.co/OTEzMJGfFV https://t.co/k77gYkuiM9",
+          "text_zh": "🇪🇺 This year the European Union will again make more money from fining US tech companies\n\nThan from the total tax income from Europe's own public tech companies! https://t.co/OTEzMJGfFV https://t.co/k77gYkuiM9"
+        }
+      ]
+    },
+    {
+      "id": "2133528284772323797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133528284772323797",
+      "created_at": "2026-12-17T11:42:36.000Z",
+      "created_at_bj": "2026-12-17 19:42",
+      "views": 37818,
+      "rate_per_hour": 16783,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20384,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 253,
+        "impression_count": 37818,
+        "like_count": 494,
+        "quote_count": 2,
+        "reply_count": 108,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "Got into @anthropic's Cyber Verification Program (CVP)\n\nIt lets you get blocked less if you try do stuff like hack your own server and look for security holes\n\nVery useful to stay safe\n\nThx @dannypostma for the idea https://t.co/6AHyxH9Xd0",
+      "text_zh": "Got into @anthropic's Cyber Verification Program (CVP)\n\nIt lets you get blocked less if you try do stuff like hack your own server and look for security holes\n\nVery useful to stay safe\n\nThx @dannypostma for the idea https://t.co/6AHyxH9Xd0",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133521866237378944",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133521866237378944",
+      "created_at": "2026-12-17T11:17:06.000Z",
+      "created_at_bj": "2026-12-17 19:17",
+      "views": 17975,
+      "rate_per_hour": 3864,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13961,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 17975,
+        "like_count": 129,
+        "quote_count": 0,
+        "reply_count": 42,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "text_zh": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133174012415234448",
+          "user": "levelsio",
+          "text": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+          "text_zh": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2"
+        }
+      ]
+    },
+    {
+      "id": "2133495812042920008",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133495812042920008",
+      "created_at": "2026-12-17T09:33:34.000Z",
+      "created_at_bj": "2026-12-17 17:33",
+      "views": 26023,
+      "rate_per_hour": 2743,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23174,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 26023,
+        "like_count": 135,
+        "quote_count": 2,
+        "reply_count": 36,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "I love how intrinsically lazy Asia is but in a very good and inventive way 😂 https://t.co/t3imDt5ruB",
+      "text_zh": "I love how intrinsically lazy Asia is but in a very good and inventive way 😂 https://t.co/t3imDt5ruB",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133419266506715501",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133419266506715501",
+      "created_at": "2026-12-17T04:29:24.000Z",
+      "created_at_bj": "2026-12-17 12:29",
+      "views": 88102,
+      "rate_per_hour": 5363,
+      "basis": "snapshot",
+      "prev": {
+        "views": 82531,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 199,
+        "impression_count": 88102,
+        "like_count": 632,
+        "quote_count": 17,
+        "reply_count": 95,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "And it tells me to bet on US, China and maybe India, Indonesia and Nigeria https://t.co/MUHJvvkyXb",
+      "text_zh": "And it tells me to bet on US, China and maybe India, Indonesia and Nigeria https://t.co/MUHJvvkyXb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133416694223954310",
+          "user": "levelsio",
+          "text": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+          "text_zh": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯"
+        }
+      ]
+    },
+    {
+      "id": "2133416694223954310",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133416694223954310",
+      "created_at": "2026-12-17T04:19:11.000Z",
+      "created_at_bj": "2026-12-17 12:19",
+      "views": 220216,
+      "rate_per_hour": 16924,
+      "basis": "snapshot",
+      "prev": {
+        "views": 202635,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 506,
+        "impression_count": 220216,
+        "like_count": 2030,
+        "quote_count": 34,
+        "reply_count": 244,
+        "retweet_count": 84
+      },
+      "already_pushed": true,
+      "text": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+      "text_zh": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133108796457468416",
+          "user": "kasperloock",
+          "text": "Box 3, exit taxes and all the other shenanigans in the EU have pushed my friends and me to move to Asia.\n\nYou’re perpetually being punished (especially in Belgium) for being a risk-taker, yet somehow you’re being rewarded for abusing the system.\n\nI really wonder how Europe is gonna turn this around with some of the slowest governments, some of the most inefficient public spending and a constant focus on all the wrong things.\n\nJust to put things into perspective, in 2025 alone, governments across the EU collected €7.69 TRILLION in taxes and social contributions and spent roughly €9.33 trillion. Around €1.94 trillion of that went towards public-sector employee compensation alone.\n\nBelgium somehow managed to have the second-highest tax burden in the EU AND the third-highest budget deficit relative to GDP.\n\nWe collected the equivalent of 44.7% of our GDP in taxes and social contributions, spent 54.4% of our GDP and still ended the year €33.4 billion short. Roughly €81 billion went towards government employee compensation alone. That's almost 1 in every 4 euros the government spent.\n\nAt what point do we start questioning how efficiently our money is being spent instead of constantly looking for new ways to tax people?\n\nFunny enough, having seen up close how some people in Brussels enrich their friends with our tax money, I can assure you they’re quite efficient at that.\n\nIt’s easier than ever to just move elsewhere when you run an online business. I genuinely wonder how the EU is gonna turn this all around when the very people who create jobs are leaving for a better entrepreneurial environment, a better quality of life and a place where you actually get rewarded for your efforts.\n\nAlso, congrats to the Belgian federal government for falling again. I was born in 2000 and this is already the fourth time in my lifetime. 👏",
+          "text_zh": "Box 3, exit taxes and all the other shenanigans in the EU have pushed my friends and me to move to Asia.\n\nYou’re perpetually being punished (especially in Belgium) for being a risk-taker, yet somehow you’re being rewarded for abusing the system.\n\nI really wonder how Europe is gonna turn this around with some of the slowest governments, some of the most inefficient public spending and a constant focus on all the wrong things.\n\nJust to put things into perspective, in 2025 alone, governments across the EU collected €7.69 TRILLION in taxes and social contributions and spent roughly €9.33 trillion. Around €1.94 trillion of that went towards public-sector employee compensation alone.\n\nBelgium somehow managed to have the second-highest tax burden in the EU AND the third-highest budget deficit relative to GDP.\n\nWe collected the equivalent of 44.7% of our GDP in taxes and social contributions, spent 54.4% of our GDP and still ended the year €33.4 billion short. Roughly €81 billion went towards government employee compensation alone. That's almost 1 in every 4 euros the government spent.\n\nAt what point do we start questioning how efficiently our money is being spent instead of constantly looking for new ways to tax people?\n\nFunny enough, having seen up close how some people in Brussels enrich their friends with our tax money, I can assure you they’re quite efficient at that.\n\nIt’s easier than ever to just move elsewhere when you run an online business. I genuinely wonder how the EU is gonna turn this all around when the very people who create jobs are leaving for a better entrepreneurial environment, a better quality of life and a place where you actually get rewarded for your efforts.\n\nAlso, congrats to the Belgian federal government for falling again. I was born in 2000 and this is already the fourth time in my lifetime. 👏"
+        }
+      ]
+    },
+    {
+      "id": "2133551290043273644",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133551290043273644",
+      "created_at": "2026-12-17T13:14:01.000Z",
+      "created_at_bj": "2026-12-17 21:14",
+      "views": 6613,
+      "rate_per_hour": 14891,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 6613,
+        "like_count": 56,
+        "quote_count": 1,
+        "reply_count": 29,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "My Claude Plugin for MailCheap got approved!\n\nYou can now run your entire newsletter without ever opening https://t.co/doMhF11flP https://t.co/OlJq09fduZ",
+      "text_zh": "My Claude Plugin for MailCheap got approved!\n\nYou can now run your entire newsletter without ever opening https://t.co/doMhF11flP https://t.co/OlJq09fduZ",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2133529396518789317",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133529396518789317",
+      "created_at": "2026-12-17T11:47:01.000Z",
+      "created_at_bj": "2026-12-17 19:47",
+      "views": 56054,
+      "rate_per_hour": 36508,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18129,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 344,
+        "impression_count": 56054,
+        "like_count": 755,
+        "quote_count": 31,
+        "reply_count": 149,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn’t. https://t.co/WZ7L1VBMIo",
+      "text_zh": "Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn’t. https://t.co/WZ7L1VBMIo",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133483294956425608",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133483294956425608",
+      "created_at": "2026-12-17T08:43:50.000Z",
+      "created_at_bj": "2026-12-17 16:43",
+      "views": 11169,
+      "rate_per_hour": 1719,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9383,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 11169,
+        "like_count": 63,
+        "quote_count": 0,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Why I never workout after midday: https://t.co/ZrQI9RxdQN https://t.co/UtHE6VO2DC",
+      "text_zh": "Why I never workout after midday: https://t.co/ZrQI9RxdQN https://t.co/UtHE6VO2DC",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133274895157223522",
+          "user": "marclou",
+          "text": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀",
+          "text_zh": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀"
+        }
+      ]
+    },
+    {
+      "id": "2133510617411801175",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133510617411801175",
+      "created_at": "2026-12-17T10:32:24.000Z",
+      "created_at_bj": "2026-12-17 18:32",
+      "views": 1470,
+      "rate_per_hour": 231,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1230,
+        "checked_at": "2026-12-17T20:38:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1470,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+      "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133551290043273644",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133551290043273644",
+      "created_at": "2026-12-17T13:14:01.000Z",
+      "created_at_bj": "2026-12-17 21:14",
+      "views": 6613,
+      "rate_per_hour": 14891,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 6613,
+        "like_count": 56,
+        "quote_count": 1,
+        "reply_count": 29,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "My Claude Plugin for MailCheap got approved!\n\nYou can now run your entire newsletter without ever opening https://t.co/doMhF11flP https://t.co/OlJq09fduZ",
+      "text_zh": "My Claude Plugin for MailCheap got approved!\n\nYou can now run your entire newsletter without ever opening https://t.co/doMhF11flP https://t.co/OlJq09fduZ",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 10,
+    "new_hits": 1,
+    "snapshots_before": 9,
+    "snapshots_after": 10,
+    "pushed_before": 494,
+    "pushed_after": 495,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-17T13:41:17.280Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 6,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
