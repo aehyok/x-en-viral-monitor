@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-17T15:43:38+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1543",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133419266506715501",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133419266506715501",
+      "created_at": "2026-12-17T04:29:24.000Z",
+      "created_at_bj": "2026-12-17 12:29",
+      "views": 48314,
+      "rate_per_hour": 10851,
+      "basis": "snapshot",
+      "prev": {
+        "views": 42245,
+        "checked_at": "2026-12-17T15:10:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 97,
+        "impression_count": 48314,
+        "like_count": 357,
+        "quote_count": 9,
+        "reply_count": 60,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "And it tells me to bet on US, China and maybe India, Indonesia and Nigeria https://t.co/MUHJvvkyXb",
+      "text_zh": "And it tells me to bet on US, China and maybe India, Indonesia and Nigeria https://t.co/MUHJvvkyXb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133416694223954310",
+          "user": "levelsio",
+          "text": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+          "text_zh": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯"
+        }
+      ]
+    },
+    {
+      "id": "2133416694223954310",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133416694223954310",
+      "created_at": "2026-12-17T04:19:11.000Z",
+      "created_at_bj": "2026-12-17 12:19",
+      "views": 106343,
+      "rate_per_hour": 28955,
+      "basis": "snapshot",
+      "prev": {
+        "views": 90149,
+        "checked_at": "2026-12-17T15:10:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 222,
+        "impression_count": 106343,
+        "like_count": 883,
+        "quote_count": 13,
+        "reply_count": 122,
+        "retweet_count": 39
+      },
+      "already_pushed": true,
+      "text": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+      "text_zh": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133108796457468416",
+          "user": "kasperloock",
+          "text": "Box 3, exit taxes and all the other shenanigans in the EU have pushed my friends and me to move to Asia.\n\nYou’re perpetually being punished (especially in Belgium) for being a risk-taker, yet somehow you’re being rewarded for abusing the system.\n\nI really wonder how Europe is gonna turn this around with some of the slowest governments, some of the most inefficient public spending and a constant focus on all the wrong things.\n\nJust to put things into perspective, in 2025 alone, governments across the EU collected €7.69 TRILLION in taxes and social contributions and spent roughly €9.33 trillion. Around €1.94 trillion of that went towards public-sector employee compensation alone.\n\nBelgium somehow managed to have the second-highest tax burden in the EU AND the third-highest budget deficit relative to GDP.\n\nWe collected the equivalent of 44.7% of our GDP in taxes and social contributions, spent 54.4% of our GDP and still ended the year €33.4 billion short. Roughly €81 billion went towards government employee compensation alone. That's almost 1 in every 4 euros the government spent.\n\nAt what point do we start questioning how efficiently our money is being spent instead of constantly looking for new ways to tax people?\n\nFunny enough, having seen up close how some people in Brussels enrich their friends with our tax money, I can assure you they’re quite efficient at that.\n\nIt’s easier than ever to just move elsewhere when you run an online business. I genuinely wonder how the EU is gonna turn this all around when the very people who create jobs are leaving for a better entrepreneurial environment, a better quality of life and a place where you actually get rewarded for your efforts.\n\nAlso, congrats to the Belgian federal government for falling again. I was born in 2000 and this is already the fourth time in my lifetime. 👏",
+          "text_zh": "Box 3, exit taxes and all the other shenanigans in the EU have pushed my friends and me to move to Asia.\n\nYou’re perpetually being punished (especially in Belgium) for being a risk-taker, yet somehow you’re being rewarded for abusing the system.\n\nI really wonder how Europe is gonna turn this around with some of the slowest governments, some of the most inefficient public spending and a constant focus on all the wrong things.\n\nJust to put things into perspective, in 2025 alone, governments across the EU collected €7.69 TRILLION in taxes and social contributions and spent roughly €9.33 trillion. Around €1.94 trillion of that went towards public-sector employee compensation alone.\n\nBelgium somehow managed to have the second-highest tax burden in the EU AND the third-highest budget deficit relative to GDP.\n\nWe collected the equivalent of 44.7% of our GDP in taxes and social contributions, spent 54.4% of our GDP and still ended the year €33.4 billion short. Roughly €81 billion went towards government employee compensation alone. That's almost 1 in every 4 euros the government spent.\n\nAt what point do we start questioning how efficiently our money is being spent instead of constantly looking for new ways to tax people?\n\nFunny enough, having seen up close how some people in Brussels enrich their friends with our tax money, I can assure you they’re quite efficient at that.\n\nIt’s easier than ever to just move elsewhere when you run an online business. I genuinely wonder how the EU is gonna turn this all around when the very people who create jobs are leaving for a better entrepreneurial environment, a better quality of life and a place where you actually get rewarded for your efforts.\n\nAlso, congrats to the Belgian federal government for falling again. I was born in 2000 and this is already the fourth time in my lifetime. 👏"
+        }
+      ]
+    },
+    {
+      "id": "2133320800728125523",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133320800728125523",
+      "created_at": "2026-12-16T21:58:08.000Z",
+      "created_at_bj": "2026-12-17 05:58",
+      "views": 459249,
+      "rate_per_hour": 19550,
+      "basis": "snapshot",
+      "prev": {
+        "views": 448315,
+        "checked_at": "2026-12-17T15:10:05+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3516,
+        "impression_count": 459249,
+        "like_count": 22017,
+        "quote_count": 161,
+        "reply_count": 39,
+        "retweet_count": 2774
+      },
+      "already_pushed": true,
+      "text": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "text_zh": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 488,
+    "pushed_after": 488,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-17T07:44:17.333Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
