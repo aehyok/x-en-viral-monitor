@@ -1,0 +1,271 @@
+{
+  "run_at": "2026-12-17T19:40:29+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1940",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133521866237378944",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133521866237378944",
+      "created_at": "2026-12-17T11:17:06.000Z",
+      "created_at_bj": "2026-12-17 19:17",
+      "views": 7792,
+      "rate_per_hour": 19985,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 7792,
+        "like_count": 42,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "text_zh": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2133174012415234448",
+          "user": "levelsio",
+          "text": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+          "text_zh": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2"
+        }
+      ]
+    },
+    {
+      "id": "2133495812042920008",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133495812042920008",
+      "created_at": "2026-12-17T09:33:34.000Z",
+      "created_at_bj": "2026-12-17 17:33",
+      "views": 19971,
+      "rate_per_hour": 4475,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18031,
+        "checked_at": "2026-12-17T19:14:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 19971,
+        "like_count": 108,
+        "quote_count": 2,
+        "reply_count": 30,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "I love how intrinsically lazy Asia is but in a very good and inventive way 😂 https://t.co/t3imDt5ruB",
+      "text_zh": "I love how intrinsically lazy Asia is but in a very good and inventive way 😂 https://t.co/t3imDt5ruB",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133419266506715501",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133419266506715501",
+      "created_at": "2026-12-17T04:29:24.000Z",
+      "created_at_bj": "2026-12-17 12:29",
+      "views": 77573,
+      "rate_per_hour": 5606,
+      "basis": "snapshot",
+      "prev": {
+        "views": 75143,
+        "checked_at": "2026-12-17T19:14:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 181,
+        "impression_count": 77573,
+        "like_count": 562,
+        "quote_count": 15,
+        "reply_count": 92,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "And it tells me to bet on US, China and maybe India, Indonesia and Nigeria https://t.co/MUHJvvkyXb",
+      "text_zh": "And it tells me to bet on US, China and maybe India, Indonesia and Nigeria https://t.co/MUHJvvkyXb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133416694223954310",
+          "user": "levelsio",
+          "text": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+          "text_zh": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯"
+        }
+      ]
+    },
+    {
+      "id": "2133416694223954310",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133416694223954310",
+      "created_at": "2026-12-17T04:19:11.000Z",
+      "created_at_bj": "2026-12-17 12:19",
+      "views": 185339,
+      "rate_per_hour": 16893,
+      "basis": "snapshot",
+      "prev": {
+        "views": 178016,
+        "checked_at": "2026-12-17T19:14:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 421,
+        "impression_count": 185339,
+        "like_count": 1696,
+        "quote_count": 29,
+        "reply_count": 209,
+        "retweet_count": 71
+      },
+      "already_pushed": true,
+      "text": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+      "text_zh": "I've asked both Fable 5.2 and Astra 6.3 at the highest effort levels to predict Europe's future considering all the available data (in an empty incognito session)\n\nEssentially asking \"when will Europe turn around and get better?\"\n\nAnd it said \"if Europe executes the perfect policy today it would still take 10 years to see the effects\"\n\nThen I asked \"is Europe executing the perfect policy now?\" and it answered \"absolutely not\"\n\nSo then I asked \"when will it turn around and get better with current policy?\"\n\nI was expecting an answer like \"in 2040 it'll turn around\"\n\nAnd it said \"never, it's much more likely it'll turn into a Japan-like society: stagnant and shrinking for the next 50 years\" 🤯",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133108796457468416",
+          "user": "kasperloock",
+          "text": "Box 3, exit taxes and all the other shenanigans in the EU have pushed my friends and me to move to Asia.\n\nYou’re perpetually being punished (especially in Belgium) for being a risk-taker, yet somehow you’re being rewarded for abusing the system.\n\nI really wonder how Europe is gonna turn this around with some of the slowest governments, some of the most inefficient public spending and a constant focus on all the wrong things.\n\nJust to put things into perspective, in 2025 alone, governments across the EU collected €7.69 TRILLION in taxes and social contributions and spent roughly €9.33 trillion. Around €1.94 trillion of that went towards public-sector employee compensation alone.\n\nBelgium somehow managed to have the second-highest tax burden in the EU AND the third-highest budget deficit relative to GDP.\n\nWe collected the equivalent of 44.7% of our GDP in taxes and social contributions, spent 54.4% of our GDP and still ended the year €33.4 billion short. Roughly €81 billion went towards government employee compensation alone. That's almost 1 in every 4 euros the government spent.\n\nAt what point do we start questioning how efficiently our money is being spent instead of constantly looking for new ways to tax people?\n\nFunny enough, having seen up close how some people in Brussels enrich their friends with our tax money, I can assure you they’re quite efficient at that.\n\nIt’s easier than ever to just move elsewhere when you run an online business. I genuinely wonder how the EU is gonna turn this all around when the very people who create jobs are leaving for a better entrepreneurial environment, a better quality of life and a place where you actually get rewarded for your efforts.\n\nAlso, congrats to the Belgian federal government for falling again. I was born in 2000 and this is already the fourth time in my lifetime. 👏",
+          "text_zh": "Box 3, exit taxes and all the other shenanigans in the EU have pushed my friends and me to move to Asia.\n\nYou’re perpetually being punished (especially in Belgium) for being a risk-taker, yet somehow you’re being rewarded for abusing the system.\n\nI really wonder how Europe is gonna turn this around with some of the slowest governments, some of the most inefficient public spending and a constant focus on all the wrong things.\n\nJust to put things into perspective, in 2025 alone, governments across the EU collected €7.69 TRILLION in taxes and social contributions and spent roughly €9.33 trillion. Around €1.94 trillion of that went towards public-sector employee compensation alone.\n\nBelgium somehow managed to have the second-highest tax burden in the EU AND the third-highest budget deficit relative to GDP.\n\nWe collected the equivalent of 44.7% of our GDP in taxes and social contributions, spent 54.4% of our GDP and still ended the year €33.4 billion short. Roughly €81 billion went towards government employee compensation alone. That's almost 1 in every 4 euros the government spent.\n\nAt what point do we start questioning how efficiently our money is being spent instead of constantly looking for new ways to tax people?\n\nFunny enough, having seen up close how some people in Brussels enrich their friends with our tax money, I can assure you they’re quite efficient at that.\n\nIt’s easier than ever to just move elsewhere when you run an online business. I genuinely wonder how the EU is gonna turn this all around when the very people who create jobs are leaving for a better entrepreneurial environment, a better quality of life and a place where you actually get rewarded for your efforts.\n\nAlso, congrats to the Belgian federal government for falling again. I was born in 2000 and this is already the fourth time in my lifetime. 👏"
+        }
+      ]
+    },
+    {
+      "id": "2133483294956425608",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133483294956425608",
+      "created_at": "2026-12-17T08:43:50.000Z",
+      "created_at_bj": "2026-12-17 16:43",
+      "views": 8104,
+      "rate_per_hour": 1315,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7534,
+        "checked_at": "2026-12-17T19:14:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8104,
+        "like_count": 47,
+        "quote_count": 0,
+        "reply_count": 18,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Why I never workout after midday: https://t.co/ZrQI9RxdQN https://t.co/UtHE6VO2DC",
+      "text_zh": "Why I never workout after midday: https://t.co/ZrQI9RxdQN https://t.co/UtHE6VO2DC",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133274895157223522",
+          "user": "marclou",
+          "text": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀",
+          "text_zh": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀"
+        }
+      ]
+    },
+    {
+      "id": "2133510617411801175",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133510617411801175",
+      "created_at": "2026-12-17T10:32:24.000Z",
+      "created_at_bj": "2026-12-17 18:32",
+      "views": 961,
+      "rate_per_hour": 367,
+      "basis": "snapshot",
+      "prev": {
+        "views": 802,
+        "checked_at": "2026-12-17T19:14:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 961,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+      "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133521866237378944",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133521866237378944",
+      "created_at": "2026-12-17T11:17:06.000Z",
+      "created_at_bj": "2026-12-17 19:17",
+      "views": 7792,
+      "rate_per_hour": 19985,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 7792,
+        "like_count": 42,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "text_zh": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2133174012415234448",
+          "user": "levelsio",
+          "text": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+          "text_zh": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 490,
+    "pushed_after": 491,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-17T11:41:08.252Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
