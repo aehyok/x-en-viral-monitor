@@ -1,0 +1,206 @@
+{
+  "run_at": "2026-12-17T09:10:33+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0910",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133274895157223522",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133274895157223522",
+      "created_at": "2026-12-16T18:55:43.000Z",
+      "created_at_bj": "2026-12-17 02:55",
+      "views": 37656,
+      "rate_per_hour": 2674,
+      "basis": "snapshot",
+      "prev": {
+        "views": 36426,
+        "checked_at": "2026-12-17T08:42:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 37656,
+        "like_count": 210,
+        "quote_count": 2,
+        "reply_count": 55,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀",
+      "text_zh": "Another double-HYROX day today 🥵\n\nI did the first with my friend Grégoire in 59:15, my first sub 60!  🥳\n\nAnd  the second one with my wife @wonjitos in 1:03:20, about 90 seconds earlier than our race in Turkey in September! \n\nI ran 20km, carried weights, and burned 2000kcal. About to go to bed and sleep for 12 hours 💀",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133208002089906465",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133208002089906465",
+      "created_at": "2026-12-16T14:29:55.000Z",
+      "created_at_bj": "2026-12-16 22:29",
+      "views": 15912,
+      "rate_per_hour": 433,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15713,
+        "checked_at": "2026-12-17T08:42:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 83,
+        "impression_count": 15912,
+        "like_count": 110,
+        "quote_count": 6,
+        "reply_count": 113,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "how do you design apps when there are billions of AI agents on the internet https://t.co/QRTRv30qFz https://t.co/50f9g3GcxA",
+      "text_zh": "how do you design apps when there are billions of AI agents on the internet https://t.co/QRTRv30qFz https://t.co/50f9g3GcxA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133013777666683147",
+          "user": "gregisenberg",
+          "text": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+          "text_zh": "will skydive by chatgpt make you more money/make you more productive?\n\nlet's talk about it with @danshipper on today's ep of @startupideaspod \n\n1. a live demo \n2. when it's actually worth using \n3. agent shopping, underrated or overrated\n4. the startup ideas it opens up https://t.co/eqLUMB1iQI"
+        }
+      ]
+    },
+    {
+      "id": "2133320800728125523",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133320800728125523",
+      "created_at": "2026-12-16T21:58:08.000Z",
+      "created_at_bj": "2026-12-17 05:58",
+      "views": 115539,
+      "rate_per_hour": 99613,
+      "basis": "snapshot",
+      "prev": {
+        "views": 69712,
+        "checked_at": "2026-12-17T08:42:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1133,
+        "impression_count": 115539,
+        "like_count": 6709,
+        "quote_count": 40,
+        "reply_count": 19,
+        "retweet_count": 786
+      },
+      "already_pushed": true,
+      "text": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "text_zh": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133264340409299261",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133264340409299261",
+      "created_at": "2026-12-16T18:13:47.000Z",
+      "created_at_bj": "2026-12-17 02:13",
+      "views": 1762,
+      "rate_per_hour": 274,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1636,
+        "checked_at": "2026-12-17T08:42:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1762,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "GPT-6.3 Astra in ChatGPT + Tripo H3.5 on fal is a cheat code.\n\nmade a browser game where a very good boy skis away from an avalanche\n\nplayable right now 👇 https://t.co/tidRloIOn7 https://t.co/A9MF5sSuX5",
+      "text_zh": "GPT-6.3 Astra in ChatGPT + Tripo H3.5 on fal is a cheat code.\n\nmade a browser game where a very good boy skis away from an avalanche\n\nplayable right now 👇 https://t.co/tidRloIOn7 https://t.co/A9MF5sSuX5",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131547952401309803",
+          "user": "fal",
+          "text": "GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game development.\n\nCodex with the fal MCP generated the concept art, 3D modeled, rigged, and animated the game character in Blender.\n\nAstra and fal give everyone the power to make their dream game and to share it with the world.",
+          "text_zh": "GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game development.\n\nCodex with the fal MCP generated the concept art, 3D modeled, rigged, and animated the game character in Blender.\n\nAstra and fal give everyone the power to make their dream game and to share it with the world."
+        }
+      ]
+    },
+    {
+      "id": "2133201618308944271",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133201618308944271",
+      "created_at": "2026-12-16T14:04:33.000Z",
+      "created_at_bj": "2026-12-16 22:04",
+      "views": 4595,
+      "rate_per_hour": 239,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4485,
+        "checked_at": "2026-12-17T08:42:57+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 34,
+        "impression_count": 4595,
+        "like_count": 168,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 11
+      },
+      "already_pushed": false,
+      "text": "A totally normal amount of red https://t.co/Nuyn6zMaVC https://t.co/m4tbOwIe0h",
+      "text_zh": "A totally normal amount of red https://t.co/Nuyn6zMaVC https://t.co/m4tbOwIe0h",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132947141899280785",
+          "user": "egeberkina",
+          "text": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR",
+          "text_zh": "Fruit is a sport https://t.co/Gb5cjRyWkP https://t.co/l3Rzum8XDR"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 486,
+    "pushed_after": 486,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-17T01:11:13.500Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
