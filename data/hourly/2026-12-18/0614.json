@@ -1,0 +1,386 @@
+{
+  "run_at": "2026-12-18T06:14:41+08:00",
+  "baseline": true,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0614",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133536718691381366",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133536718691381366",
+      "created_at": "2026-12-17T12:16:07.000Z",
+      "created_at_bj": "2026-12-17 20:16",
+      "views": 54254,
+      "rate_per_hour": 3570,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30744,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 95,
+        "impression_count": 54254,
+        "like_count": 766,
+        "quote_count": 28,
+        "reply_count": 108,
+        "retweet_count": 51
+      },
+      "already_pushed": true,
+      "text": "🇪🇺 Updated chart with today's $2B fine to TikTok:\n\nThe EU now makes almost double in fining foreign tech companies (now Chinese too) \n\nAs the total tax income it gets from public European tech companies https://t.co/jfUJQN8OXS https://t.co/64kP1rO0lN",
+      "text_zh": "🇪🇺 Updated chart with today's $2B fine to TikTok:\n\nThe EU now makes almost double in fining foreign tech companies (now Chinese too) \n\nAs the total tax income it gets from public European tech companies https://t.co/jfUJQN8OXS https://t.co/64kP1rO0lN",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2080314960656159018",
+          "user": "levelsio",
+          "text": "🇪🇺 This year the European Union will again make more money from fining US tech companies\n\nThan from the total tax income from Europe's own public tech companies! https://t.co/OTEzMJGfFV https://t.co/k77gYkuiM9",
+          "text_zh": "🇪🇺 This year the European Union will again make more money from fining US tech companies\n\nThan from the total tax income from Europe's own public tech companies! https://t.co/OTEzMJGfFV https://t.co/k77gYkuiM9"
+        }
+      ]
+    },
+    {
+      "id": "2133528284772323797",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133528284772323797",
+      "created_at": "2026-12-17T11:42:36.000Z",
+      "created_at_bj": "2026-12-17 19:42",
+      "views": 112517,
+      "rate_per_hour": 7289,
+      "basis": "snapshot",
+      "prev": {
+        "views": 64517,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 635,
+        "impression_count": 112517,
+        "like_count": 1257,
+        "quote_count": 18,
+        "reply_count": 213,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "Got into @anthropic's Cyber Verification Program (CVP)\n\nIt lets you get blocked less if you try do stuff like hack your own server and look for security holes\n\nVery useful to stay safe\n\nThx @dannypostma for the idea https://t.co/6AHyxH9Xd0",
+      "text_zh": "Got into @anthropic's Cyber Verification Program (CVP)\n\nIt lets you get blocked less if you try do stuff like hack your own server and look for security holes\n\nVery useful to stay safe\n\nThx @dannypostma for the idea https://t.co/6AHyxH9Xd0",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133521866237378944",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133521866237378944",
+      "created_at": "2026-12-17T11:17:06.000Z",
+      "created_at_bj": "2026-12-17 19:17",
+      "views": 28333,
+      "rate_per_hour": 871,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22595,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 28333,
+        "like_count": 202,
+        "quote_count": 0,
+        "reply_count": 52,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "text_zh": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133174012415234448",
+          "user": "levelsio",
+          "text": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2",
+          "text_zh": "I am starting to see more and more 🍃 plants around Bangkok\n\nVery nice, on top of skywalks, buildings, roof top terraces, and even sidewalks\n\nA green city does a lot to your psychology and a concrete jungle like Bangkok needs it! ✌️ https://t.co/NltbkVuyM2"
+        }
+      ]
+    },
+    {
+      "id": "2133551290043273644",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133551290043273644",
+      "created_at": "2026-12-17T13:14:01.000Z",
+      "created_at_bj": "2026-12-17 21:14",
+      "views": 23228,
+      "rate_per_hour": 1405,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13977,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 66,
+        "impression_count": 23228,
+        "like_count": 192,
+        "quote_count": 4,
+        "reply_count": 73,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "My Claude Plugin for MailCheap got approved!\n\nYou can now run your entire newsletter without ever opening https://t.co/doMhF11flP https://t.co/OlJq09fduZ",
+      "text_zh": "My Claude Plugin for MailCheap got approved!\n\nYou can now run your entire newsletter without ever opening https://t.co/doMhF11flP https://t.co/OlJq09fduZ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133529396518789317",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133529396518789317",
+      "created_at": "2026-12-17T11:47:01.000Z",
+      "created_at_bj": "2026-12-17 19:47",
+      "views": 220415,
+      "rate_per_hour": 12799,
+      "basis": "snapshot",
+      "prev": {
+        "views": 136137,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1084,
+        "impression_count": 220415,
+        "like_count": 2060,
+        "quote_count": 68,
+        "reply_count": 294,
+        "retweet_count": 62
+      },
+      "already_pushed": true,
+      "text": "Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn’t. https://t.co/WZ7L1VBMIo",
+      "text_zh": "Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn’t. https://t.co/WZ7L1VBMIo",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133663700275827085",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133663700275827085",
+      "created_at": "2026-12-17T20:40:42.000Z",
+      "created_at_bj": "2026-12-18 04:40",
+      "views": 19198,
+      "rate_per_hour": 12255,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 337,
+        "impression_count": 19198,
+        "like_count": 202,
+        "quote_count": 0,
+        "reply_count": 26,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "text_zh": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133559087795171444",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133559087795171444",
+      "created_at": "2026-12-17T13:45:00.000Z",
+      "created_at_bj": "2026-12-17 21:45",
+      "views": 75626,
+      "rate_per_hour": 7625,
+      "basis": "snapshot",
+      "prev": {
+        "views": 25414,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 486,
+        "impression_count": 75626,
+        "like_count": 674,
+        "quote_count": 17,
+        "reply_count": 140,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "In retrospect, it makes sense that Meta would make the best AI model for UGC. \n\nMuse Video 2 is the first time I've really felt that from them.\n\nThey have the videos, but they also know which UGC ads actually made people buy. And this is going straight into their ad tools.\n\nSo one company now makes the ad, runs the ad and sees if it worked. \n\nI think that's why Meta (with IG) and Google (with YouTube) win video models.\n\nExciting times.",
+      "text_zh": "In retrospect, it makes sense that Meta would make the best AI model for UGC. \n\nMuse Video 2 is the first time I've really felt that from them.\n\nThey have the videos, but they also know which UGC ads actually made people buy. And this is going straight into their ad tools.\n\nSo one company now makes the ad, runs the ad and sees if it worked. \n\nI think that's why Meta (with IG) and Google (with YouTube) win video models.\n\nExciting times.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133376479631143158",
+          "user": "gokayfem",
+          "text": "Meta Muse Video 2 is a bit scary because it is too real! https://t.co/U6MPXgCdAT",
+          "text_zh": "Meta Muse Video 2 is a bit scary because it is too real! https://t.co/U6MPXgCdAT"
+        }
+      ]
+    },
+    {
+      "id": "2133668066114535633",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133668066114535633",
+      "created_at": "2026-12-17T20:58:03.000Z",
+      "created_at_bj": "2026-12-18 04:58",
+      "views": 1543,
+      "rate_per_hour": 1208,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1543,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "text_zh": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133510617411801175",
+          "user": "egeberkina",
+          "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+          "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d"
+        }
+      ]
+    },
+    {
+      "id": "2133629670595961333",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133629670595961333",
+      "created_at": "2026-12-17T18:25:29.000Z",
+      "created_at_bj": "2026-12-18 02:25",
+      "views": 1134,
+      "rate_per_hour": 297,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1134,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "yo guys check this out real quick\n\nso flick tv just dropped and they literally show you the whole workflow behind the films. like you watch it, you're like \"wait how'd they do that\" and boom, it's right there\n\nif you're tryna learn ai filmmaking this is lowkey the cheat code @flickartHQ",
+      "text_zh": "yo guys check this out real quick\n\nso flick tv just dropped and they literally show you the whole workflow behind the films. like you watch it, you're like \"wait how'd they do that\" and boom, it's right there\n\nif you're tryna learn ai filmmaking this is lowkey the cheat code @flickartHQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133608173177286845",
+          "user": "flickartHQ",
+          "text": "Today, we’re proud to premiere Fall 2026 Residency Film Series.\n\nAcross three cohorts of Flick Filmmaker Residency, we’ve witnessed AI filmmaking mature, a new generation of filmmakers emerge, and the boundaries of independent filmmaking expand.\n\nThis fall, one of our residents completed a 90-minute feature film during the residency.\n\n21 filmmakers. 21 original films. All made with Flick.\n\nWatch now at https://t.co/LkHEsUe2wF\nMeet the filmmakers at https://t.co/6fs0cgIYoi",
+          "text_zh": "Today, we’re proud to premiere Fall 2026 Residency Film Series.\n\nAcross three cohorts of Flick Filmmaker Residency, we’ve witnessed AI filmmaking mature, a new generation of filmmakers emerge, and the boundaries of independent filmmaking expand.\n\nThis fall, one of our residents completed a 90-minute feature film during the residency.\n\n21 filmmakers. 21 original films. All made with Flick.\n\nWatch now at https://t.co/LkHEsUe2wF\nMeet the filmmakers at https://t.co/6fs0cgIYoi"
+        }
+      ]
+    },
+    {
+      "id": "2133578398895399069",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133578398895399069",
+      "created_at": "2026-12-17T15:01:44.000Z",
+      "created_at_bj": "2026-12-17 23:01",
+      "views": 8179,
+      "rate_per_hour": 1065,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1166,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 69,
+        "impression_count": 8179,
+        "like_count": 360,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 28
+      },
+      "already_pushed": false,
+      "text": "Just do orange https://t.co/ajpPvGxpr1 https://t.co/yD0UfMEnJ4",
+      "text_zh": "Just do orange https://t.co/ajpPvGxpr1 https://t.co/yD0UfMEnJ4",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133201618308944271",
+          "user": "egeberkina",
+          "text": "A totally normal amount of red https://t.co/Nuyn6zMaVC https://t.co/m4tbOwIe0h",
+          "text_zh": "A totally normal amount of red https://t.co/Nuyn6zMaVC https://t.co/m4tbOwIe0h"
+        }
+      ]
+    },
+    {
+      "id": "2133510617411801175",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133510617411801175",
+      "created_at": "2026-12-17T10:32:24.000Z",
+      "created_at_bj": "2026-12-17 18:32",
+      "views": 3822,
+      "rate_per_hour": 304,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1818,
+        "checked_at": "2026-12-17T23:39:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 3822,
+        "like_count": 33,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+      "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 11,
+    "new_hits": 0,
+    "snapshots_before": 12,
+    "snapshots_after": 11,
+    "pushed_before": 496,
+    "pushed_after": 496,
+    "left_window": 4
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-17T22:15:34.195Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 4,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
