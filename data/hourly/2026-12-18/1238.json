@@ -1,0 +1,236 @@
+{
+  "run_at": "2026-12-18T12:38:36+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1238",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133750027042406746",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133750027042406746",
+      "created_at": "2026-12-18T02:23:44.000Z",
+      "created_at_bj": "2026-12-18 10:23",
+      "views": 15712,
+      "rate_per_hour": 3785,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13598,
+        "checked_at": "2026-12-18T12:05:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 282,
+        "impression_count": 15712,
+        "like_count": 171,
+        "quote_count": 1,
+        "reply_count": 45,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "text_zh": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133663700275827085",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133663700275827085",
+      "created_at": "2026-12-17T20:40:42.000Z",
+      "created_at_bj": "2026-12-18 04:40",
+      "views": 36490,
+      "rate_per_hour": 1896,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35431,
+        "checked_at": "2026-12-18T12:05:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 698,
+        "impression_count": 36490,
+        "like_count": 443,
+        "quote_count": 1,
+        "reply_count": 46,
+        "retweet_count": 27
+      },
+      "already_pushed": false,
+      "text": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "text_zh": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133782890219778540",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2133782890219778540",
+      "created_at": "2026-12-18T04:34:19.000Z",
+      "created_at_bj": "2026-12-18 12:34",
+      "views": 3715,
+      "rate_per_hour": 51933,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3715,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "text_zh": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2133703627026129355",
+          "user": "andonlabs",
+          "text": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh",
+          "text_zh": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh"
+        }
+      ]
+    },
+    {
+      "id": "2133668066114535633",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133668066114535633",
+      "created_at": "2026-12-17T20:58:03.000Z",
+      "created_at_bj": "2026-12-18 04:58",
+      "views": 2984,
+      "rate_per_hour": 100,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2928,
+        "checked_at": "2026-12-18T12:05:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 2984,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "text_zh": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133510617411801175",
+          "user": "egeberkina",
+          "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+          "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d"
+        }
+      ]
+    },
+    {
+      "id": "2133629670595961333",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133629670595961333",
+      "created_at": "2026-12-17T18:25:29.000Z",
+      "created_at_bj": "2026-12-18 02:25",
+      "views": 1864,
+      "rate_per_hour": 64,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1828,
+        "checked_at": "2026-12-18T12:05:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1864,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "yo guys check this out real quick\n\nso flick tv just dropped and they literally show you the whole workflow behind the films. like you watch it, you're like \"wait how'd they do that\" and boom, it's right there\n\nif you're tryna learn ai filmmaking this is lowkey the cheat code @flickartHQ",
+      "text_zh": "yo guys check this out real quick\n\nso flick tv just dropped and they literally show you the whole workflow behind the films. like you watch it, you're like \"wait how'd they do that\" and boom, it's right there\n\nif you're tryna learn ai filmmaking this is lowkey the cheat code @flickartHQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133608173177286845",
+          "user": "flickartHQ",
+          "text": "Today, we’re proud to premiere Fall 2026 Residency Film Series.\n\nAcross three cohorts of Flick Filmmaker Residency, we’ve witnessed AI filmmaking mature, a new generation of filmmakers emerge, and the boundaries of independent filmmaking expand.\n\nThis fall, one of our residents completed a 90-minute feature film during the residency.\n\n21 filmmakers. 21 original films. All made with Flick.\n\nWatch now at https://t.co/LkHEsUe2wF\nMeet the filmmakers at https://t.co/6fs0cgIYoi",
+          "text_zh": "Today, we’re proud to premiere Fall 2026 Residency Film Series.\n\nAcross three cohorts of Flick Filmmaker Residency, we’ve witnessed AI filmmaking mature, a new generation of filmmakers emerge, and the boundaries of independent filmmaking expand.\n\nThis fall, one of our residents completed a 90-minute feature film during the residency.\n\n21 filmmakers. 21 original films. All made with Flick.\n\nWatch now at https://t.co/LkHEsUe2wF\nMeet the filmmakers at https://t.co/6fs0cgIYoi"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133782890219778540",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2133782890219778540",
+      "created_at": "2026-12-18T04:34:19.000Z",
+      "created_at_bj": "2026-12-18 12:34",
+      "views": 3715,
+      "rate_per_hour": 51933,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3715,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "text_zh": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2133703627026129355",
+          "user": "andonlabs",
+          "text": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh",
+          "text_zh": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 5,
+    "new_hits": 1,
+    "snapshots_before": 4,
+    "snapshots_after": 5,
+    "pushed_before": 497,
+    "pushed_after": 498,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-18T04:39:52.218Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
