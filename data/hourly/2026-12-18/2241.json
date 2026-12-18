@@ -1,0 +1,489 @@
+{
+  "run_at": "2026-12-18T22:41:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2241",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133922525109518384",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133922525109518384",
+      "created_at": "2026-12-18T13:49:11.000Z",
+      "created_at_bj": "2026-12-18 21:49",
+      "views": 14920,
+      "rate_per_hour": 17007,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 14920,
+        "like_count": 82,
+        "quote_count": 1,
+        "reply_count": 31,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "There's a place in 🇹🇭 Thailand where you can get a meal for just $0.03 (or 1 Thai baht)\n\nGreat if you're broke! https://t.co/Nllb6wLU62 https://t.co/pK165NXO6m",
+      "text_zh": "There's a place in 🇹🇭 Thailand where you can get a meal for just $0.03 (or 1 Thai baht)\n\nGreat if you're broke! https://t.co/Nllb6wLU62 https://t.co/pK165NXO6m",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2133521866237378944",
+          "user": "levelsio",
+          "text": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+          "text_zh": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake"
+        }
+      ]
+    },
+    {
+      "id": "2133913942204219679",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133913942204219679",
+      "created_at": "2026-12-18T13:15:04.000Z",
+      "created_at_bj": "2026-12-18 21:15",
+      "views": 21300,
+      "rate_per_hour": 10883,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10326,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 60,
+        "impression_count": 21300,
+        "like_count": 142,
+        "quote_count": 9,
+        "reply_count": 92,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "I think this is accurate\n\nThe SaaS revenue drops do coincide with Google's algo update that prefers to give AI answers where Gemini can answer or do (!) something for users instead of showing the search results with people's apps/sites/saas\n\nWhich kinda confirms the cannibalizing of SaaS by AI, just that it's Google doing it via Google Search taking traffic away from results and redirecting it to itself\n\nOr including your app inside an AI answer",
+      "text_zh": "I think this is accurate\n\nThe SaaS revenue drops do coincide with Google's algo update that prefers to give AI answers where Gemini can answer or do (!) something for users instead of showing the search results with people's apps/sites/saas\n\nWhich kinda confirms the cannibalizing of SaaS by AI, just that it's Google doing it via Google Search taking traffic away from results and redirecting it to itself\n\nOr including your app inside an AI answer",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133535080765169946",
+          "user": "michaelpwalrath",
+          "text": "I wrote a long post below about the stripe data everyone is pointing to that “proves” the SaaS apocalypse.  Here’s a much shorter version of why it’s a pretty weak take.\n\nThis is not a replacement apocalypse.  It is a funnel apocalypse if anything.\n\n1.  Stripe data is massively tilted toward SMB/consumer SaaS and PLG entry points for large company SaaS.\n\n2.  Every line starts descending around the time Google started pushing more robust AI overviews end of August.  This is a top of funnel “click” apocalypse. Not large scale replacement.\n\n3.  This segment of the market IS where much of the AI Native is pointed, so increased competition is almost certainly PART of the story.  \n\nThis is a pretty bearish signal for any SMB/consumer SaaS pure play, and a big question mark for larger players who require lightweight top of funnel PLG, but it’s not necessarily bullish for new entrants in the small ticket SaaS space where competition will be BRUTAL.",
+          "text_zh": "I wrote a long post below about the stripe data everyone is pointing to that “proves” the SaaS apocalypse.  Here’s a much shorter version of why it’s a pretty weak take.\n\nThis is not a replacement apocalypse.  It is a funnel apocalypse if anything.\n\n1.  Stripe data is massively tilted toward SMB/consumer SaaS and PLG entry points for large company SaaS.\n\n2.  Every line starts descending around the time Google started pushing more robust AI overviews end of August.  This is a top of funnel “click” apocalypse. Not large scale replacement.\n\n3.  This segment of the market IS where much of the AI Native is pointed, so increased competition is almost certainly PART of the story.  \n\nThis is a pretty bearish signal for any SMB/consumer SaaS pure play, and a big question mark for larger players who require lightweight top of funnel PLG, but it’s not necessarily bullish for new entrants in the small ticket SaaS space where competition will be BRUTAL."
+        }
+      ]
+    },
+    {
+      "id": "2133881284346905063",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133881284346905063",
+      "created_at": "2026-12-18T11:05:18.000Z",
+      "created_at_bj": "2026-12-18 19:05",
+      "views": 8494,
+      "rate_per_hour": 1294,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7189,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 8494,
+        "like_count": 21,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Here was the last pivot from remote work to AI https://t.co/ITD5suuxpt",
+      "text_zh": "Here was the last pivot from remote work to AI https://t.co/ITD5suuxpt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "1918696586323849588",
+          "user": "levelsio",
+          "text": "AI is now 70% of my revenue and remote work just 22%\n\nMeanwhile my book + my X income + my new merch is 8%\n\n3-year quick pivot from remote work diversifying into AI and other revenue sources! https://t.co/JjGtATe0c6 https://t.co/xI73QLx35E",
+          "text_zh": "AI is now 70% of my revenue and remote work just 22%\n\nMeanwhile my book + my X income + my new merch is 8%\n\n3-year quick pivot from remote work diversifying into AI and other revenue sources! https://t.co/JjGtATe0c6 https://t.co/xI73QLx35E"
+        }
+      ]
+    },
+    {
+      "id": "2133881054998221180",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133881054998221180",
+      "created_at": "2026-12-18T11:04:23.000Z",
+      "created_at_bj": "2026-12-18 19:04",
+      "views": 78596,
+      "rate_per_hour": 17055,
+      "basis": "snapshot",
+      "prev": {
+        "views": 61398,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 376,
+        "impression_count": 78596,
+        "like_count": 713,
+        "quote_count": 7,
+        "reply_count": 105,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "I've been continuously doing this since I started making money with electronic music\n\nNo era lasts forever, so I gotta keep jumping to the next ship before the last sinks! https://t.co/Iw4eRTYdbb https://t.co/XLn35m1oFq",
+      "text_zh": "I've been continuously doing this since I started making money with electronic music\n\nNo era lasts forever, so I gotta keep jumping to the next ship before the last sinks! https://t.co/Iw4eRTYdbb https://t.co/XLn35m1oFq",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133809530677117313",
+          "user": "levelsio",
+          "text": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+          "text_zh": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB"
+        }
+      ]
+    },
+    {
+      "id": "2133809530677117313",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133809530677117313",
+      "created_at": "2026-12-18T06:20:11.000Z",
+      "created_at_bj": "2026-12-18 14:20",
+      "views": 145949,
+      "rate_per_hour": 20911,
+      "basis": "snapshot",
+      "prev": {
+        "views": 124862,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 397,
+        "impression_count": 145949,
+        "like_count": 632,
+        "quote_count": 15,
+        "reply_count": 199,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "text_zh": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131518402703278384",
+          "user": "LoganTGott",
+          "text": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X",
+          "text_zh": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X"
+        }
+      ]
+    },
+    {
+      "id": "2133933371122504141",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133933371122504141",
+      "created_at": "2026-12-18T14:32:16.000Z",
+      "created_at_bj": "2026-12-18 22:32",
+      "views": 2721,
+      "rate_per_hour": 17088,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2721,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Best $20 spent.\n\nSpeak Out (Mâche-Mots in French) is a game where others have to guess what you're saying while wearing a plastic mouth guard.\n\nI played 15 minutes with my dad yesterday. I have abs pain today. https://t.co/3gBSkiFhSe",
+      "text_zh": "Best $20 spent.\n\nSpeak Out (Mâche-Mots in French) is a game where others have to guess what you're saying while wearing a plastic mouth guard.\n\nI played 15 minutes with my dad yesterday. I have abs pain today. https://t.co/3gBSkiFhSe",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2133913465001775258",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133913465001775258",
+      "created_at": "2026-12-18T13:13:10.000Z",
+      "created_at_bj": "2026-12-18 21:13",
+      "views": 18682,
+      "rate_per_hour": 12626,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5950,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 18682,
+        "like_count": 162,
+        "quote_count": 1,
+        "reply_count": 48,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "The new M5 MacBook Pro’s PROLED display is insane.\n\nThe blacks are so black. The whites so white. The contrast is out of this world. Brightness goes brrr.\n\nWhen I look at my old M2, it feels like I’m watching a 480p video. https://t.co/VkewbYrzRe",
+      "text_zh": "The new M5 MacBook Pro’s PROLED display is insane.\n\nThe blacks are so black. The whites so white. The contrast is out of this world. Brightness goes brrr.\n\nWhen I look at my old M2, it feels like I’m watching a 480p video. https://t.co/VkewbYrzRe",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133890356228059529",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133890356228059529",
+      "created_at": "2026-12-18T11:41:21.000Z",
+      "created_at_bj": "2026-12-18 19:41",
+      "views": 28426,
+      "rate_per_hour": 7129,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21237,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 28426,
+        "like_count": 235,
+        "quote_count": 8,
+        "reply_count": 99,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "touching my screen feels like cheating https://t.co/PAxrU9xBRO",
+      "text_zh": "touching my screen feels like cheating https://t.co/PAxrU9xBRO",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133883779055833510",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133883779055833510",
+      "created_at": "2026-12-18T11:15:13.000Z",
+      "created_at_bj": "2026-12-18 19:15",
+      "views": 8300,
+      "rate_per_hour": 1121,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7170,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 8300,
+        "like_count": 44,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I got there building apps and sharing my thoughts 🫡 https://t.co/xcskmlo6rQ",
+      "text_zh": "I got there building apps and sharing my thoughts 🫡 https://t.co/xcskmlo6rQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131518402703278384",
+          "user": "LoganTGott",
+          "text": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X",
+          "text_zh": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X"
+        }
+      ]
+    },
+    {
+      "id": "2133782890219778540",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2133782890219778540",
+      "created_at": "2026-12-18T04:34:19.000Z",
+      "created_at_bj": "2026-12-18 12:34",
+      "views": 55087,
+      "rate_per_hour": 3172,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51888,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 64,
+        "impression_count": 55087,
+        "like_count": 507,
+        "quote_count": 4,
+        "reply_count": 65,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "text_zh": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133703627026129355",
+          "user": "andonlabs",
+          "text": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh",
+          "text_zh": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh"
+        }
+      ]
+    },
+    {
+      "id": "2133919377124630712",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133919377124630712",
+      "created_at": "2026-12-18T13:36:40.000Z",
+      "created_at_bj": "2026-12-18 21:36",
+      "views": 1772,
+      "rate_per_hour": 1475,
+      "basis": "snapshot",
+      "prev": {
+        "views": 285,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 1772,
+        "like_count": 35,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Snow bunnies https://t.co/PGffpqDbCs https://t.co/1MHdJUrpIi",
+      "text_zh": "Snow bunnies https://t.co/PGffpqDbCs https://t.co/1MHdJUrpIi",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133578398895399069",
+          "user": "egeberkina",
+          "text": "Just do orange https://t.co/ajpPvGxpr1 https://t.co/yD0UfMEnJ4",
+          "text_zh": "Just do orange https://t.co/ajpPvGxpr1 https://t.co/yD0UfMEnJ4"
+        }
+      ]
+    },
+    {
+      "id": "2133867641223721181",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133867641223721181",
+      "created_at": "2026-12-18T10:11:05.000Z",
+      "created_at_bj": "2026-12-18 18:11",
+      "views": 1169,
+      "rate_per_hour": 97,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1071,
+        "checked_at": "2026-12-18T21:41:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1169,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Artlist just dropped their new image model, Super Image, and I've been playing with it all night\n\nit comes with built in styles like Noir, Celluloid and Cinemascope. you pick a look, write a short simple prompt and it handles the rest. I kept the same character ref the whole way and just switched styles and every frame came out perfectly lit\n\nthe pink tutu one was the clear winner so I made it the opening shot of a video and let him dance\n\ntry it on Artlist",
+      "text_zh": "Artlist just dropped their new image model, Super Image, and I've been playing with it all night\n\nit comes with built in styles like Noir, Celluloid and Cinemascope. you pick a look, write a short simple prompt and it handles the rest. I kept the same character ref the whole way and just switched styles and every frame came out perfectly lit\n\nthe pink tutu one was the clear winner so I made it the opening shot of a video and let him dance\n\ntry it on Artlist",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133922525109518384",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133922525109518384",
+      "created_at": "2026-12-18T13:49:11.000Z",
+      "created_at_bj": "2026-12-18 21:49",
+      "views": 14920,
+      "rate_per_hour": 17007,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 14920,
+        "like_count": 82,
+        "quote_count": 1,
+        "reply_count": 31,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "There's a place in 🇹🇭 Thailand where you can get a meal for just $0.03 (or 1 Thai baht)\n\nGreat if you're broke! https://t.co/Nllb6wLU62 https://t.co/pK165NXO6m",
+      "text_zh": "There's a place in 🇹🇭 Thailand where you can get a meal for just $0.03 (or 1 Thai baht)\n\nGreat if you're broke! https://t.co/Nllb6wLU62 https://t.co/pK165NXO6m",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2133521866237378944",
+          "user": "levelsio",
+          "text": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake",
+          "text_zh": "🇹🇭 Chiang Mai transport https://t.co/TrumOA4vNV https://t.co/9qsbejuake"
+        }
+      ]
+    },
+    {
+      "id": "2133933371122504141",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133933371122504141",
+      "created_at": "2026-12-18T14:32:16.000Z",
+      "created_at_bj": "2026-12-18 22:32",
+      "views": 2721,
+      "rate_per_hour": 17088,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2721,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Best $20 spent.\n\nSpeak Out (Mâche-Mots in French) is a game where others have to guess what you're saying while wearing a plastic mouth guard.\n\nI played 15 minutes with my dad yesterday. I have abs pain today. https://t.co/3gBSkiFhSe",
+      "text_zh": "Best $20 spent.\n\nSpeak Out (Mâche-Mots in French) is a game where others have to guess what you're saying while wearing a plastic mouth guard.\n\nI played 15 minutes with my dad yesterday. I have abs pain today. https://t.co/3gBSkiFhSe",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 12,
+    "new_hits": 2,
+    "snapshots_before": 11,
+    "snapshots_after": 12,
+    "pushed_before": 505,
+    "pushed_after": 507,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-18T14:43:01.439Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 4,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
