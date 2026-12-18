@@ -1,0 +1,236 @@
+{
+  "run_at": "2026-12-18T14:36:45+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1436",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133809530677117313",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133809530677117313",
+      "created_at": "2026-12-18T06:20:11.000Z",
+      "created_at_bj": "2026-12-18 14:20",
+      "views": 6118,
+      "rate_per_hour": 22142,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 6118,
+        "like_count": 44,
+        "quote_count": 1,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "text_zh": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131518402703278384",
+          "user": "LoganTGott",
+          "text": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X",
+          "text_zh": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X"
+        }
+      ]
+    },
+    {
+      "id": "2133750027042406746",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133750027042406746",
+      "created_at": "2026-12-18T02:23:44.000Z",
+      "created_at_bj": "2026-12-18 10:23",
+      "views": 21907,
+      "rate_per_hour": 3205,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20238,
+        "checked_at": "2026-12-18T14:05:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 472,
+        "impression_count": 21907,
+        "like_count": 263,
+        "quote_count": 2,
+        "reply_count": 53,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "text_zh": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133663700275827085",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133663700275827085",
+      "created_at": "2026-12-17T20:40:42.000Z",
+      "created_at_bj": "2026-12-18 04:40",
+      "views": 40079,
+      "rate_per_hour": 1540,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39277,
+        "checked_at": "2026-12-18T14:05:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 762,
+        "impression_count": 40079,
+        "like_count": 487,
+        "quote_count": 2,
+        "reply_count": 53,
+        "retweet_count": 31
+      },
+      "already_pushed": false,
+      "text": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "text_zh": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133782890219778540",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2133782890219778540",
+      "created_at": "2026-12-18T04:34:19.000Z",
+      "created_at_bj": "2026-12-18 12:34",
+      "views": 22593,
+      "rate_per_hour": 6446,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19236,
+        "checked_at": "2026-12-18T14:05:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 22593,
+        "like_count": 187,
+        "quote_count": 1,
+        "reply_count": 33,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "text_zh": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133703627026129355",
+          "user": "andonlabs",
+          "text": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh",
+          "text_zh": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh"
+        }
+      ]
+    },
+    {
+      "id": "2133668066114535633",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133668066114535633",
+      "created_at": "2026-12-17T20:58:03.000Z",
+      "created_at_bj": "2026-12-18 04:58",
+      "views": 3217,
+      "rate_per_hour": 86,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3172,
+        "checked_at": "2026-12-18T14:05:31+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3217,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "text_zh": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133510617411801175",
+          "user": "egeberkina",
+          "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+          "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2133809530677117313",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133809530677117313",
+      "created_at": "2026-12-18T06:20:11.000Z",
+      "created_at_bj": "2026-12-18 14:20",
+      "views": 6118,
+      "rate_per_hour": 22142,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 6118,
+        "like_count": 44,
+        "quote_count": 1,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "text_zh": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2131518402703278384",
+          "user": "LoganTGott",
+          "text": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X",
+          "text_zh": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 5,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 498,
+    "pushed_after": 499,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-18T06:38:00.991Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
