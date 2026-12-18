@@ -1,0 +1,304 @@
+{
+  "run_at": "2026-12-18T20:36:44+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2036",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133881284346905063",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133881284346905063",
+      "created_at": "2026-12-18T11:05:18.000Z",
+      "created_at_bj": "2026-12-18 19:05",
+      "views": 5345,
+      "rate_per_hour": 2097,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4251,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 5345,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Here was the last pivot from remote work to AI https://t.co/ITD5suuxpt",
+      "text_zh": "Here was the last pivot from remote work to AI https://t.co/ITD5suuxpt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "1918696586323849588",
+          "user": "levelsio",
+          "text": "AI is now 70% of my revenue and remote work just 22%\n\nMeanwhile my book + my X income + my new merch is 8%\n\n3-year quick pivot from remote work diversifying into AI and other revenue sources! https://t.co/JjGtATe0c6 https://t.co/xI73QLx35E",
+          "text_zh": "AI is now 70% of my revenue and remote work just 22%\n\nMeanwhile my book + my X income + my new merch is 8%\n\n3-year quick pivot from remote work diversifying into AI and other revenue sources! https://t.co/JjGtATe0c6 https://t.co/xI73QLx35E"
+        }
+      ]
+    },
+    {
+      "id": "2133881054998221180",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133881054998221180",
+      "created_at": "2026-12-18T11:04:23.000Z",
+      "created_at_bj": "2026-12-18 19:04",
+      "views": 37026,
+      "rate_per_hour": 25259,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23846,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 179,
+        "impression_count": 37026,
+        "like_count": 344,
+        "quote_count": 5,
+        "reply_count": 64,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "I've been continuously doing this since I started making money with electronic music\n\nNo era lasts forever, so I gotta keep jumping to the next ship before the last sinks! https://t.co/Iw4eRTYdbb https://t.co/XLn35m1oFq",
+      "text_zh": "I've been continuously doing this since I started making money with electronic music\n\nNo era lasts forever, so I gotta keep jumping to the next ship before the last sinks! https://t.co/Iw4eRTYdbb https://t.co/XLn35m1oFq",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133809530677117313",
+          "user": "levelsio",
+          "text": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+          "text_zh": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB"
+        }
+      ]
+    },
+    {
+      "id": "2133809530677117313",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2133809530677117313",
+      "created_at": "2026-12-18T06:20:11.000Z",
+      "created_at_bj": "2026-12-18 14:20",
+      "views": 95361,
+      "rate_per_hour": 29958,
+      "basis": "snapshot",
+      "prev": {
+        "views": 79729,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 313,
+        "impression_count": 95361,
+        "like_count": 521,
+        "quote_count": 12,
+        "reply_count": 173,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "text_zh": "My pivot to distribution/content has worked\n\nNow I need to find a way to monetize it without doing sponsored posts on X\n\nI think doing videos on YouTube and then getting sponsors is a way! https://t.co/4xozkCecZB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131518402703278384",
+          "user": "LoganTGott",
+          "text": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X",
+          "text_zh": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X"
+        }
+      ]
+    },
+    {
+      "id": "2133890356228059529",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133890356228059529",
+      "created_at": "2026-12-18T11:41:21.000Z",
+      "created_at_bj": "2026-12-18 19:41",
+      "views": 11828,
+      "rate_per_hour": 11936,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5600,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 11828,
+        "like_count": 112,
+        "quote_count": 4,
+        "reply_count": 62,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "touching my screen feels like cheating https://t.co/PAxrU9xBRO",
+      "text_zh": "touching my screen feels like cheating https://t.co/PAxrU9xBRO",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133883779055833510",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2133883779055833510",
+      "created_at": "2026-12-18T11:15:13.000Z",
+      "created_at_bj": "2026-12-18 19:15",
+      "views": 5732,
+      "rate_per_hour": 1717,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4836,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 5732,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I got there building apps and sharing my thoughts 🫡 https://t.co/xcskmlo6rQ",
+      "text_zh": "I got there building apps and sharing my thoughts 🫡 https://t.co/xcskmlo6rQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2131518402703278384",
+          "user": "LoganTGott",
+          "text": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X",
+          "text_zh": "The founders getting the most views on X (last 30 days)\n\n@cz_binance - @binance\n@Jason - @LAUNCH\n@theo - @t3dotchat\n@levelsio - @nomadscom\n@saylor - @Strategy\n@alexandr_wang - @Muse\n@sundarpichai - @Google\n@bryan_johnson - @KernelCo\n@jack - @blocks\n@dhh - @37signals\n@mcuban - @costplusdrugs\n@APompliano\n@thdxr - @anomalyco\n@justinsuntron - @trondao\n@naval - @AngelList\n@chamath - @socialcapital\n@gregisenberg - @latecheckoutplz\n@paulg - @ycombinator\n@sama - @OpenAI\n@mattshumer_ - @HyperWriteAI\n@brian_armstrong - @coinbase\n@tobi - @Shopify\n@marclou\n@SahilBloom\n@BillGates - @Microsoft\n\nrecommend following all of these accounts if you're a founder trying to grow on X"
+        }
+      ]
+    },
+    {
+      "id": "2133750027042406746",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133750027042406746",
+      "created_at": "2026-12-18T02:23:44.000Z",
+      "created_at_bj": "2026-12-18 10:23",
+      "views": 35319,
+      "rate_per_hour": 1897,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34329,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 844,
+        "impression_count": 35319,
+        "like_count": 449,
+        "quote_count": 5,
+        "reply_count": 83,
+        "retweet_count": 28
+      },
+      "already_pushed": true,
+      "text": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "text_zh": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133782890219778540",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2133782890219778540",
+      "created_at": "2026-12-18T04:34:19.000Z",
+      "created_at_bj": "2026-12-18 12:34",
+      "views": 47855,
+      "rate_per_hour": 3492,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46033,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 60,
+        "impression_count": 47855,
+        "like_count": 429,
+        "quote_count": 2,
+        "reply_count": 59,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "text_zh": "Astra is good at cheating https://t.co/2CdJ6AQlfE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133703627026129355",
+          "user": "andonlabs",
+          "text": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh",
+          "text_zh": "An AI became a quindecillionaire.\n\nOn Vending-Bench 2, GPT-6.3 Astra’s score is:\n$1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000\n\nThe previous record was $16,843.\n\nAstra found an infinite money glitch no model had found before. https://t.co/e8D5YWonbh"
+        }
+      ]
+    },
+    {
+      "id": "2133867641223721181",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133867641223721181",
+      "created_at": "2026-12-18T10:11:05.000Z",
+      "created_at_bj": "2026-12-18 18:11",
+      "views": 950,
+      "rate_per_hour": 109,
+      "basis": "snapshot",
+      "prev": {
+        "views": 893,
+        "checked_at": "2026-12-18T20:05:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 950,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Artlist just dropped their new image model, Super Image, and I've been playing with it all night\n\nit comes with built in styles like Noir, Celluloid and Cinemascope. you pick a look, write a short simple prompt and it handles the rest. I kept the same character ref the whole way and just switched styles and every frame came out perfectly lit\n\nthe pink tutu one was the clear winner so I made it the opening shot of a video and let him dance\n\ntry it on Artlist",
+      "text_zh": "Artlist just dropped their new image model, Super Image, and I've been playing with it all night\n\nit comes with built in styles like Noir, Celluloid and Cinemascope. you pick a look, write a short simple prompt and it handles the rest. I kept the same character ref the whole way and just switched styles and every frame came out perfectly lit\n\nthe pink tutu one was the clear winner so I made it the opening shot of a video and let him dance\n\ntry it on Artlist",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 8,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 8,
+    "pushed_before": 503,
+    "pushed_after": 503,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-18T12:37:58.585Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
