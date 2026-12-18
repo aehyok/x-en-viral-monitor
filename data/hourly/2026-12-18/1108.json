@@ -1,0 +1,171 @@
+{
+  "run_at": "2026-12-18T11:08:31+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1108",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2133750027042406746",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133750027042406746",
+      "created_at": "2026-12-18T02:23:44.000Z",
+      "created_at_bj": "2026-12-18 10:23",
+      "views": 8677,
+      "rate_per_hour": 7839,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5428,
+        "checked_at": "2026-12-18T10:43:39+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 146,
+        "impression_count": 8677,
+        "like_count": 91,
+        "quote_count": 1,
+        "reply_count": 23,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "text_zh": "i found this cool little free github skill for AEO so I’m sharing it here in case it’s helpful to someone out there who uses claude code, codex etc https://t.co/FUYxa24iYE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133663700275827085",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2133663700275827085",
+      "created_at": "2026-12-17T20:40:42.000Z",
+      "created_at_bj": "2026-12-18 04:40",
+      "views": 33140,
+      "rate_per_hour": 2338,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32171,
+        "checked_at": "2026-12-18T10:43:39+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 642,
+        "impression_count": 33140,
+        "like_count": 398,
+        "quote_count": 1,
+        "reply_count": 43,
+        "retweet_count": 24
+      },
+      "already_pushed": false,
+      "text": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "text_zh": "this is what a small self-running cash flowing AI business powered by grok @bot looks like https://t.co/mC1wS0pReH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2133668066114535633",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133668066114535633",
+      "created_at": "2026-12-17T20:58:03.000Z",
+      "created_at_bj": "2026-12-18 04:58",
+      "views": 2813,
+      "rate_per_hour": 188,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2735,
+        "checked_at": "2026-12-18T10:43:39+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 2813,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "text_zh": "muse video 2 is scary good at ugc https://t.co/Zpc8Bb6Wv6 https://t.co/vpcIdVfzGP",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133510617411801175",
+          "user": "egeberkina",
+          "text": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d",
+          "text_zh": "yeah muse video 2 is cracked https://t.co/sKuzX0ZO1d"
+        }
+      ]
+    },
+    {
+      "id": "2133629670595961333",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2133629670595961333",
+      "created_at": "2026-12-17T18:25:29.000Z",
+      "created_at_bj": "2026-12-18 02:25",
+      "views": 1701,
+      "rate_per_hour": 111,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1655,
+        "checked_at": "2026-12-18T10:43:39+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1701,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "yo guys check this out real quick\n\nso flick tv just dropped and they literally show you the whole workflow behind the films. like you watch it, you're like \"wait how'd they do that\" and boom, it's right there\n\nif you're tryna learn ai filmmaking this is lowkey the cheat code @flickartHQ",
+      "text_zh": "yo guys check this out real quick\n\nso flick tv just dropped and they literally show you the whole workflow behind the films. like you watch it, you're like \"wait how'd they do that\" and boom, it's right there\n\nif you're tryna learn ai filmmaking this is lowkey the cheat code @flickartHQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133608173177286845",
+          "user": "flickartHQ",
+          "text": "Today, we’re proud to premiere Fall 2026 Residency Film Series.\n\nAcross three cohorts of Flick Filmmaker Residency, we’ve witnessed AI filmmaking mature, a new generation of filmmakers emerge, and the boundaries of independent filmmaking expand.\n\nThis fall, one of our residents completed a 90-minute feature film during the residency.\n\n21 filmmakers. 21 original films. All made with Flick.\n\nWatch now at https://t.co/LkHEsUe2wF\nMeet the filmmakers at https://t.co/6fs0cgIYoi",
+          "text_zh": "Today, we’re proud to premiere Fall 2026 Residency Film Series.\n\nAcross three cohorts of Flick Filmmaker Residency, we’ve witnessed AI filmmaking mature, a new generation of filmmakers emerge, and the boundaries of independent filmmaking expand.\n\nThis fall, one of our residents completed a 90-minute feature film during the residency.\n\n21 filmmakers. 21 original films. All made with Flick.\n\nWatch now at https://t.co/LkHEsUe2wF\nMeet the filmmakers at https://t.co/6fs0cgIYoi"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 497,
+    "pushed_after": 497,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-18T03:09:49.813Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
