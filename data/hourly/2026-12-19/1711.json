@@ -1,0 +1,136 @@
+{
+  "run_at": "2026-12-19T17:11:15+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1711",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134079715489054867",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134079715489054867",
+      "created_at": "2026-12-19T00:13:48.000Z",
+      "created_at_bj": "2026-12-19 08:13",
+      "views": 74815,
+      "rate_per_hour": 4178,
+      "basis": "snapshot",
+      "prev": {
+        "views": 72301,
+        "checked_at": "2026-12-19T16:35:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1603,
+        "impression_count": 74815,
+        "like_count": 826,
+        "quote_count": 18,
+        "reply_count": 131,
+        "retweet_count": 43
+      },
+      "already_pushed": true,
+      "text": "grok bot is getting scary good at marketing\n\n1. give it 1 tool with ads, AEO and social data (data factory)\n2. have it build a specialist for each job (agent team)\n3. make it log what worked every week so its skills improve (company brain)\n\nhow to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
+      "text_zh": "grok bot is getting scary good at marketing\n\n1. give it 1 tool with ads, AEO and social data (data factory)\n2. have it build a specialist for each job (agent team)\n3. make it log what worked every week so its skills improve (company brain)\n\nhow to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134072181172908514",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134072181172908514",
+      "created_at": "2026-12-18T23:43:51.000Z",
+      "created_at_bj": "2026-12-19 07:43",
+      "views": 1968,
+      "rate_per_hour": 168,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1867,
+        "checked_at": "2026-12-19T16:35:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1968,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "She's drumming her way through every art style \n\nMade with Seedance 2.6 on CapCut\n\nhttps://t.co/dErwWf825Y\n\n#CapCut #CapCutDidThat #Seedance26 https://t.co/GbqQ7dsU7J",
+      "text_zh": "She's drumming her way through every art style \n\nMade with Seedance 2.6 on CapCut\n\nhttps://t.co/dErwWf825Y\n\n#CapCut #CapCutDidThat #Seedance26 https://t.co/GbqQ7dsU7J",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134033846652031443",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134033846652031443",
+      "created_at": "2026-12-18T21:11:32.000Z",
+      "created_at_bj": "2026-12-19 05:11",
+      "views": 75773,
+      "rate_per_hour": 4597,
+      "basis": "snapshot",
+      "prev": {
+        "views": 73007,
+        "checked_at": "2026-12-19T16:35:09+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 609,
+        "impression_count": 75773,
+        "like_count": 2324,
+        "quote_count": 10,
+        "reply_count": 3,
+        "retweet_count": 254
+      },
+      "already_pushed": true,
+      "text": "Long live Muad'Dib https://t.co/eqkffkZktF https://t.co/wSYTVjgERd",
+      "text_zh": "Long live Muad'Dib https://t.co/eqkffkZktF https://t.co/wSYTVjgERd",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133320800728125523",
+          "user": "egeberkina",
+          "text": "Lisan al-Gaib https://t.co/fLh4VcqOos",
+          "text_zh": "Lisan al-Gaib https://t.co/fLh4VcqOos"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 4,
+    "snapshots_after": 3,
+    "pushed_before": 510,
+    "pushed_after": 510,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-19T09:11:40.605Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
