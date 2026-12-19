@@ -1,0 +1,166 @@
+{
+  "run_at": "2026-12-19T17:37:13+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1737",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134219943998874092",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134219943998874092",
+      "created_at": "2026-12-19T09:31:01.000Z",
+      "created_at_bj": "2026-12-19 17:31",
+      "views": 3889,
+      "rate_per_hour": 37579,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 3889,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "💯 \n\nif I'd short stocks (I don't), I'd short commercial office real estate and coworking businesses long term\n\nKnowledge work will probably not be done in any regular office or coworking in the future anymore I think https://t.co/K5wIlF9nlV",
+      "text_zh": "💯 \n\nif I'd short stocks (I don't), I'd short commercial office real estate and coworking businesses long term\n\nKnowledge work will probably not be done in any regular office or coworking in the future anymore I think https://t.co/K5wIlF9nlV",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134013789066723660",
+          "user": "rameerez",
+          "text": "Offices will become obsolete\n\nThe entire concept of an \"office\" will stop making sense\n\nEvery job where a human needs to operate a computer will be automated\n\nThere will just be no point in having humans sitting in front of a computer for 8 hours a day\n\n75% of downtown SF is office space\n\n83% of downtown Boston. 70% of downtown Chicago. 50% of downtown NYC\n\nThink about WeWork. Coworking spaces. Entire buildings dedicated to seating humans in front of screens\n\nPlus all the restaurants, cafés, parking spaces, infrastructure, bus lines, trains etc built around these offices and white collars\n\nThere's a good chance that cities become more and more empty",
+          "text_zh": "Offices will become obsolete\n\nThe entire concept of an \"office\" will stop making sense\n\nEvery job where a human needs to operate a computer will be automated\n\nThere will just be no point in having humans sitting in front of a computer for 8 hours a day\n\n75% of downtown SF is office space\n\n83% of downtown Boston. 70% of downtown Chicago. 50% of downtown NYC\n\nThink about WeWork. Coworking spaces. Entire buildings dedicated to seating humans in front of screens\n\nPlus all the restaurants, cafés, parking spaces, infrastructure, bus lines, trains etc built around these offices and white collars\n\nThere's a good chance that cities become more and more empty"
+        }
+      ]
+    },
+    {
+      "id": "2134079715489054867",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134079715489054867",
+      "created_at": "2026-12-19T00:13:48.000Z",
+      "created_at_bj": "2026-12-19 08:13",
+      "views": 76780,
+      "rate_per_hour": 4539,
+      "basis": "snapshot",
+      "prev": {
+        "views": 74815,
+        "checked_at": "2026-12-19T17:11:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1639,
+        "impression_count": 76780,
+        "like_count": 846,
+        "quote_count": 18,
+        "reply_count": 134,
+        "retweet_count": 43
+      },
+      "already_pushed": true,
+      "text": "grok bot is getting scary good at marketing\n\n1. give it 1 tool with ads, AEO and social data (data factory)\n2. have it build a specialist for each job (agent team)\n3. make it log what worked every week so its skills improve (company brain)\n\nhow to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
+      "text_zh": "grok bot is getting scary good at marketing\n\n1. give it 1 tool with ads, AEO and social data (data factory)\n2. have it build a specialist for each job (agent team)\n3. make it log what worked every week so its skills improve (company brain)\n\nhow to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134072181172908514",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134072181172908514",
+      "created_at": "2026-12-18T23:43:51.000Z",
+      "created_at_bj": "2026-12-19 07:43",
+      "views": 2028,
+      "rate_per_hour": 139,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1968,
+        "checked_at": "2026-12-19T17:11:15+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2028,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "She's drumming her way through every art style \n\nMade with Seedance 2.6 on CapCut\n\nhttps://t.co/dErwWf825Y\n\n#CapCut #CapCutDidThat #Seedance26 https://t.co/GbqQ7dsU7J",
+      "text_zh": "She's drumming her way through every art style \n\nMade with Seedance 2.6 on CapCut\n\nhttps://t.co/dErwWf825Y\n\n#CapCut #CapCutDidThat #Seedance26 https://t.co/GbqQ7dsU7J",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2134219943998874092",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134219943998874092",
+      "created_at": "2026-12-19T09:31:01.000Z",
+      "created_at_bj": "2026-12-19 17:31",
+      "views": 3889,
+      "rate_per_hour": 37579,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 3889,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "💯 \n\nif I'd short stocks (I don't), I'd short commercial office real estate and coworking businesses long term\n\nKnowledge work will probably not be done in any regular office or coworking in the future anymore I think https://t.co/K5wIlF9nlV",
+      "text_zh": "💯 \n\nif I'd short stocks (I don't), I'd short commercial office real estate and coworking businesses long term\n\nKnowledge work will probably not be done in any regular office or coworking in the future anymore I think https://t.co/K5wIlF9nlV",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134013789066723660",
+          "user": "rameerez",
+          "text": "Offices will become obsolete\n\nThe entire concept of an \"office\" will stop making sense\n\nEvery job where a human needs to operate a computer will be automated\n\nThere will just be no point in having humans sitting in front of a computer for 8 hours a day\n\n75% of downtown SF is office space\n\n83% of downtown Boston. 70% of downtown Chicago. 50% of downtown NYC\n\nThink about WeWork. Coworking spaces. Entire buildings dedicated to seating humans in front of screens\n\nPlus all the restaurants, cafés, parking spaces, infrastructure, bus lines, trains etc built around these offices and white collars\n\nThere's a good chance that cities become more and more empty",
+          "text_zh": "Offices will become obsolete\n\nThe entire concept of an \"office\" will stop making sense\n\nEvery job where a human needs to operate a computer will be automated\n\nThere will just be no point in having humans sitting in front of a computer for 8 hours a day\n\n75% of downtown SF is office space\n\n83% of downtown Boston. 70% of downtown Chicago. 50% of downtown NYC\n\nThink about WeWork. Coworking spaces. Entire buildings dedicated to seating humans in front of screens\n\nPlus all the restaurants, cafés, parking spaces, infrastructure, bus lines, trains etc built around these offices and white collars\n\nThere's a good chance that cities become more and more empty"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 3,
+    "new_hits": 1,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 510,
+    "pushed_after": 511,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-19T09:37:38.838Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
