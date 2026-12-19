@@ -1,0 +1,271 @@
+{
+  "run_at": "2026-12-19T19:11:19+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1911",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134230067379347683",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134230067379347683",
+      "created_at": "2026-12-19T10:11:14.000Z",
+      "created_at_bj": "2026-12-19 18:11",
+      "views": 12764,
+      "rate_per_hour": 7939,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8765,
+        "checked_at": "2026-12-19T18:41:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 12764,
+        "like_count": 75,
+        "quote_count": 1,
+        "reply_count": 34,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South East Asia and South America\n\nIn Thailand 90% of EV sales are now Chinese! In Singapore over 50%\n\nYou start seeing them in Europe but still \"only\" 13% of total EV sales but not banned (yet)\n\nThey look and feel much more modern than whatever traditional car manufacturers now make which I think is part of the appeal (the other being they're much cheaper!)",
+      "text_zh": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South East Asia and South America\n\nIn Thailand 90% of EV sales are now Chinese! In Singapore over 50%\n\nYou start seeing them in Europe but still \"only\" 13% of total EV sales but not banned (yet)\n\nThey look and feel much more modern than whatever traditional car manufacturers now make which I think is part of the appeal (the other being they're much cheaper!)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133922525109518384",
+          "user": "levelsio",
+          "text": "There's a place in 🇹🇭 Thailand where you can get a meal for just $0.03 (or 1 Thai baht)\n\nGreat if you're broke! https://t.co/Nllb6wLU62 https://t.co/pK165NXO6m",
+          "text_zh": "There's a place in 🇹🇭 Thailand where you can get a meal for just $0.03 (or 1 Thai baht)\n\nGreat if you're broke! https://t.co/Nllb6wLU62 https://t.co/pK165NXO6m"
+        }
+      ]
+    },
+    {
+      "id": "2134219943998874092",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134219943998874092",
+      "created_at": "2026-12-19T09:31:01.000Z",
+      "created_at_bj": "2026-12-19 17:31",
+      "views": 24275,
+      "rate_per_hour": 10324,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19075,
+        "checked_at": "2026-12-19T18:41:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 70,
+        "impression_count": 24275,
+        "like_count": 328,
+        "quote_count": 4,
+        "reply_count": 100,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "💯 \n\nif I'd short stocks (I don't), I'd short commercial office real estate and coworking businesses long term\n\nKnowledge work will probably not be done in any regular office or coworking in the future anymore I think https://t.co/K5wIlF9nlV",
+      "text_zh": "💯 \n\nif I'd short stocks (I don't), I'd short commercial office real estate and coworking businesses long term\n\nKnowledge work will probably not be done in any regular office or coworking in the future anymore I think https://t.co/K5wIlF9nlV",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134013789066723660",
+          "user": "rameerez",
+          "text": "Offices will become obsolete\n\nThe entire concept of an \"office\" will stop making sense\n\nEvery job where a human needs to operate a computer will be automated\n\nThere will just be no point in having humans sitting in front of a computer for 8 hours a day\n\n75% of downtown SF is office space\n\n83% of downtown Boston. 70% of downtown Chicago. 50% of downtown NYC\n\nThink about WeWork. Coworking spaces. Entire buildings dedicated to seating humans in front of screens\n\nPlus all the restaurants, cafés, parking spaces, infrastructure, bus lines, trains etc built around these offices and white collars\n\nThere's a good chance that cities become more and more empty",
+          "text_zh": "Offices will become obsolete\n\nThe entire concept of an \"office\" will stop making sense\n\nEvery job where a human needs to operate a computer will be automated\n\nThere will just be no point in having humans sitting in front of a computer for 8 hours a day\n\n75% of downtown SF is office space\n\n83% of downtown Boston. 70% of downtown Chicago. 50% of downtown NYC\n\nThink about WeWork. Coworking spaces. Entire buildings dedicated to seating humans in front of screens\n\nPlus all the restaurants, cafés, parking spaces, infrastructure, bus lines, trains etc built around these offices and white collars\n\nThere's a good chance that cities become more and more empty"
+        }
+      ]
+    },
+    {
+      "id": "2134243858955575658",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134243858955575658",
+      "created_at": "2026-12-19T11:06:02.000Z",
+      "created_at_bj": "2026-12-19 19:06",
+      "views": 1589,
+      "rate_per_hour": 18027,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1589,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "+63% since that post so I made $30,000 out of sheer luck https://t.co/dPkZenimnb",
+      "text_zh": "+63% since that post so I made $30,000 out of sheer luck https://t.co/dPkZenimnb",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2123483195970662647",
+          "user": "marclou",
+          "text": "I just bought 500 $ANT https://t.co/RGTrpwyFFC",
+          "text_zh": "I just bought 500 $ANT https://t.co/RGTrpwyFFC"
+        }
+      ]
+    },
+    {
+      "id": "2134079715489054867",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134079715489054867",
+      "created_at": "2026-12-19T00:13:48.000Z",
+      "created_at_bj": "2026-12-19 08:13",
+      "views": 83081,
+      "rate_per_hour": 3667,
+      "basis": "snapshot",
+      "prev": {
+        "views": 81234,
+        "checked_at": "2026-12-19T18:41:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1749,
+        "impression_count": 83081,
+        "like_count": 892,
+        "quote_count": 19,
+        "reply_count": 145,
+        "retweet_count": 45
+      },
+      "already_pushed": true,
+      "text": "grok bot is getting scary good at marketing\n\n1. give it 1 tool with ads, AEO and social data (data factory)\n2. have it build a specialist for each job (agent team)\n3. make it log what worked every week so its skills improve (company brain)\n\nhow to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
+      "text_zh": "grok bot is getting scary good at marketing\n\n1. give it 1 tool with ads, AEO and social data (data factory)\n2. have it build a specialist for each job (agent team)\n3. make it log what worked every week so its skills improve (company brain)\n\nhow to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134234967274094709",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134234967274094709",
+      "created_at": "2026-12-19T10:30:43.000Z",
+      "created_at_bj": "2026-12-19 18:30",
+      "views": 281,
+      "rate_per_hour": 357,
+      "basis": "snapshot",
+      "prev": {
+        "views": 101,
+        "checked_at": "2026-12-19T18:41:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 281,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "One character, 15 scenes 👇\nhttps://t.co/zq2ldJxryW",
+      "text_zh": "One character, 15 scenes 👇\nhttps://t.co/zq2ldJxryW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133867641223721181",
+          "user": "egeberkina",
+          "text": "Artlist just dropped their new image model, Super Image, and I've been playing with it all night\n\nit comes with built in styles like Noir, Celluloid and Cinemascope. you pick a look, write a short simple prompt and it handles the rest. I kept the same character ref the whole way and just switched styles and every frame came out perfectly lit\n\nthe pink tutu one was the clear winner so I made it the opening shot of a video and let him dance\n\ntry it on Artlist",
+          "text_zh": "Artlist just dropped their new image model, Super Image, and I've been playing with it all night\n\nit comes with built in styles like Noir, Celluloid and Cinemascope. you pick a look, write a short simple prompt and it handles the rest. I kept the same character ref the whole way and just switched styles and every frame came out perfectly lit\n\nthe pink tutu one was the clear winner so I made it the opening shot of a video and let him dance\n\ntry it on Artlist"
+        }
+      ]
+    },
+    {
+      "id": "2134072181172908514",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134072181172908514",
+      "created_at": "2026-12-18T23:43:51.000Z",
+      "created_at_bj": "2026-12-19 07:43",
+      "views": 2162,
+      "rate_per_hour": 48,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2138,
+        "checked_at": "2026-12-19T18:41:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2162,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "She's drumming her way through every art style \n\nMade with Seedance 2.6 on CapCut\n\nhttps://t.co/dErwWf825Y\n\n#CapCut #CapCutDidThat #Seedance26 https://t.co/GbqQ7dsU7J",
+      "text_zh": "She's drumming her way through every art style \n\nMade with Seedance 2.6 on CapCut\n\nhttps://t.co/dErwWf825Y\n\n#CapCut #CapCutDidThat #Seedance26 https://t.co/GbqQ7dsU7J",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2134243858955575658",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134243858955575658",
+      "created_at": "2026-12-19T11:06:02.000Z",
+      "created_at_bj": "2026-12-19 19:06",
+      "views": 1589,
+      "rate_per_hour": 18027,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1589,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "+63% since that post so I made $30,000 out of sheer luck https://t.co/dPkZenimnb",
+      "text_zh": "+63% since that post so I made $30,000 out of sheer luck https://t.co/dPkZenimnb",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2123483195970662647",
+          "user": "marclou",
+          "text": "I just bought 500 $ANT https://t.co/RGTrpwyFFC",
+          "text_zh": "I just bought 500 $ANT https://t.co/RGTrpwyFFC"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 512,
+    "pushed_after": 513,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-19T11:11:43.020Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
