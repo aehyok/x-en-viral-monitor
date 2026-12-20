@@ -1,0 +1,171 @@
+{
+  "run_at": "2026-12-20T14:42:21+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1442",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134389367389274404",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134389367389274404",
+      "created_at": "2026-12-19T20:44:14.000Z",
+      "created_at_bj": "2026-12-20 04:44",
+      "views": 52074,
+      "rate_per_hour": 2631,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50848,
+        "checked_at": "2026-12-20T14:14:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 77,
+        "impression_count": 52074,
+        "like_count": 267,
+        "quote_count": 8,
+        "reply_count": 43,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yes, women really do have a sixth sense for people that become a problem later on which I can't see at all https://t.co/O5TjXTLKAn",
+      "text_zh": "是的，女性确实对那些日后会变成麻烦的人有第六感，而我完全看不出来 https://t.co/O5TjXTLKAn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134388244246868089",
+          "user": "BrentDanis",
+          "text": "@mitechen @levelsio You’re not wrong. My wife can sense it from a mile away. \n\nMe on the other hand, I’m an eternal optimist so I’m always like “na, they good people”, only for her to be proven right 90% of the time. I’ve since followed her gut instincts on this with no questions asked. Hahaha",
+          "text_zh": "@mitechen @levelsio 你没说错。我妻子隔着一英里都能察觉到。\n\n而我呢，我是个永远的乐观主义者，所以总是说“不，他们是好人”，结果她十次有九次都被证明是对的。从那以后，我在这件事上就毫无异议地相信她的直觉。哈哈哈"
+        }
+      ]
+    },
+    {
+      "id": "2134363043991822489",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134363043991822489",
+      "created_at": "2026-12-19T18:59:38.000Z",
+      "created_at_bj": "2026-12-20 02:59",
+      "views": 59056,
+      "rate_per_hour": 1897,
+      "basis": "snapshot",
+      "prev": {
+        "views": 58172,
+        "checked_at": "2026-12-20T14:14:24+08:00"
+      },
+      "edit_of": "2134362609973649705",
+      "metrics": {
+        "bookmark_count": 143,
+        "impression_count": 59056,
+        "like_count": 545,
+        "quote_count": 16,
+        "reply_count": 133,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "🚨 New record!\n\n💰My pure @X revenue is ~$20,000 this month\n\n$7,506 + $5,997 X ad rev share (30.5d)\n$1,215 X subs revenue (30.5d)\n$5,000 X video kickstart bonus\n= $19,718\n\n(Before I included other revenue via X like my book but seems not fair math)\n\nX's video kickstart bonus is nice, it pays you $5K if you upload 15 videos in 30 days!\n\nX wants to incentivize producing and posting videos on here, and it's good for me to force me to post more videos as well because I'm more used to just writing text\n\nX team keeps improving to pay creators more and more in line with YouTube and that's great news for everyone posting on here! 🙏",
+      "text_zh": "🚨 新纪录！\n\n💰我这个月在 @X 上的纯收入大约是 $20,000\n\n$7,506 + $5,997 X 广告收入分成（30.5 天）\n$1,215 X 订阅收入（30.5 天）\n$5,000 X 视频启动奖励\n= $19,718\n\n（以前我把通过 X 获得的其他收入也算进去，比如我的书，但那样算似乎不公平）\n\nX 的视频启动奖励不错，如果你在 30 天内上传 15 个视频，它会给你 $5K！\n\nX 想激励大家在这里制作和发布视频，这对我也有好处，能逼我多发视频，因为我更习惯只写文字\n\nX 团队一直在改进，让创作者收入越来越接近 YouTube，这对所有在这里发帖的人都是好消息！🙏",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2088427441169584258",
+          "user": "levelsio",
+          "text": "🚨 New record!\n\n💰My @X revenue is ~$25,000 this month\n\n$9,307 + $7,032 X ad rev share (28d)\n$1,389 X subs revenue (28d)\n$4,658 book revenue\n$773 merch revenue\n\n=$24,744\n\nThis is by far my highest X payout ever, just @X revenue here would be $19,312/mo! \n\nThis is for about 73 million views btw\n\nI think it's so high now because they're pivoting it towards Original Content (OC) only\n\nThe entire pool of money before was being split over OC creators and people reposting other people's videos/memes/etc\n\nSo this is great news for people like me who just shitpost every day about their life and ideas and also people like citizen journalists who create real original content\n\n(including book + merch now as they're directly linked to X and the majority source of their revenue now)",
+          "text_zh": "🚨 新纪录！\n\n💰我这个月的 @X 收入大约是 $25,000\n\n$9,307 + $7,032 X 广告收入分成（28 天）\n$1,389 X 订阅收入（28 天）\n$4,658 图书收入\n$773 周边收入\n\n=$24,744\n\n这是我迄今为止最高的一笔 X 收入，仅 @X 收入这一项就达到每月 $19,312！\n\n顺便说一下，这大约对应 7300 万次浏览\n\n我觉得现在这么高，是因为他们正在把它转向只针对原创内容（OC）\n\n以前整个资金池是在原创内容创作者和转发别人视频/梗图等的人之间分配的\n\n所以这对像我这样每天只是随手发关于自己生活和想法的内容的人，以及创作真正原创内容的公民记者来说，是个好消息\n\n（现在把书和周边也算进去，因为它们直接和 X 相关，而且现在是它们收入的主要来源）"
+        }
+      ]
+    },
+    {
+      "id": "2134475607366828218",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134475607366828218",
+      "created_at": "2026-12-20T02:26:56.000Z",
+      "created_at_bj": "2026-12-20 10:26",
+      "views": 22733,
+      "rate_per_hour": 2498,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21569,
+        "checked_at": "2026-12-20T14:14:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 327,
+        "impression_count": 22733,
+        "like_count": 217,
+        "quote_count": 3,
+        "reply_count": 68,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "text_zh": "给 2027 年最值得创办的 AI 驱动的代理公司业务排个名\n\n把定制微调模型作为一项服务来训练，属于 S 级\n\n1. 拥有这个 AI 员工\n2. 拥有这套智能\n3. 把它租给各家公司 https://t.co/OYmMMIixlH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134393952996630927",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134393952996630927",
+      "created_at": "2026-12-19T21:02:28.000Z",
+      "created_at_bj": "2026-12-20 05:02",
+      "views": 2100,
+      "rate_per_hour": 137,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2036,
+        "checked_at": "2026-12-20T14:14:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 2100,
+        "like_count": 28,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "text_zh": "窗户不对\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 521,
+    "pushed_after": 521,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T06:42:47.366Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
