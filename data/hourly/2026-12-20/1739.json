@@ -1,0 +1,108 @@
+{
+  "run_at": "2026-12-20T17:39:40+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1739",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134552024582955390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134552024582955390",
+      "created_at": "2026-12-20T07:30:35.000Z",
+      "created_at_bj": "2026-12-20 15:30",
+      "views": 20630,
+      "rate_per_hour": 6975,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17155,
+        "checked_at": "2026-12-20T17:09:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 20630,
+        "like_count": 331,
+        "quote_count": 4,
+        "reply_count": 44,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "text_zh": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134464166174101549",
+          "user": "alexmacgregor__",
+          "text": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq",
+          "text_zh": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq"
+        }
+      ]
+    },
+    {
+      "id": "2134475607366828218",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134475607366828218",
+      "created_at": "2026-12-20T02:26:56.000Z",
+      "created_at_bj": "2026-12-20 10:26",
+      "views": 28843,
+      "rate_per_hour": 1836,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27928,
+        "checked_at": "2026-12-20T17:09:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 432,
+        "impression_count": 28843,
+        "like_count": 281,
+        "quote_count": 7,
+        "reply_count": 96,
+        "retweet_count": 16
+      },
+      "already_pushed": true,
+      "text": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "text_zh": "给 2027 年最值得创办的 AI 驱动的代理公司业务排个名\n\n把定制微调模型作为一项服务来训练，属于 S 级\n\n1. 拥有这个 AI 员工\n2. 拥有这套智能\n3. 把它租给各家公司 https://t.co/OYmMMIixlH",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 2,
+    "new_hits": 0,
+    "snapshots_before": 2,
+    "snapshots_after": 2,
+    "pushed_before": 522,
+    "pushed_after": 522,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T09:40:08.254Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
