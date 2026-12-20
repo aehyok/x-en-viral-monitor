@@ -1,0 +1,168 @@
+{
+  "run_at": "2026-12-20T21:42:35+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2142",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134552024582955390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134552024582955390",
+      "created_at": "2026-12-20T07:30:35.000Z",
+      "created_at_bj": "2026-12-20 15:30",
+      "views": 40220,
+      "rate_per_hour": 4619,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37854,
+        "checked_at": "2026-12-20T21:11:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 76,
+        "impression_count": 40220,
+        "like_count": 715,
+        "quote_count": 11,
+        "reply_count": 86,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "text_zh": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134464166174101549",
+          "user": "alexmacgregor__",
+          "text": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq",
+          "text_zh": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq"
+        }
+      ]
+    },
+    {
+      "id": "2134475607366828218",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134475607366828218",
+      "created_at": "2026-12-20T02:26:56.000Z",
+      "created_at_bj": "2026-12-20 10:26",
+      "views": 36130,
+      "rate_per_hour": 1987,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35112,
+        "checked_at": "2026-12-20T21:11:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 564,
+        "impression_count": 36130,
+        "like_count": 388,
+        "quote_count": 9,
+        "reply_count": 123,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "text_zh": "给 2027 年最值得创办的 AI 驱动的代理公司业务排个名\n\n把定制微调模型作为一项服务来训练，属于 S 级\n\n1. 拥有这个 AI 员工\n2. 拥有这套智能\n3. 把它租给各家公司 https://t.co/OYmMMIixlH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134639179728670741",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134639179728670741",
+      "created_at": "2026-12-20T13:16:54.000Z",
+      "created_at_bj": "2026-12-20 21:16",
+      "views": 520,
+      "rate_per_hour": 1215,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 520,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Point Break https://t.co/gFU9X26OTh",
+      "text_zh": "Point Break https://t.co/gFU9X26OTh",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134585092295078331",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134585092295078331",
+      "created_at": "2026-12-20T09:41:59.000Z",
+      "created_at_bj": "2026-12-20 17:41",
+      "views": 1410,
+      "rate_per_hour": 187,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1314,
+        "checked_at": "2026-12-20T21:11:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1410,
+        "like_count": 33,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "WILD https://t.co/H0IMs22u2G https://t.co/Fni2HBX7YD",
+      "text_zh": "WILD https://t.co/H0IMs22u2G https://t.co/Fni2HBX7YD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134393952996630927",
+          "user": "egeberkina",
+          "text": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+          "text_zh": "窗户不对\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 4,
+    "pushed_before": 522,
+    "pushed_after": 522,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T13:42:58.817Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
