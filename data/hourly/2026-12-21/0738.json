@@ -1,0 +1,199 @@
+{
+  "run_at": "2026-12-21T07:38:57+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0738",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134730232896881014",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134730232896881014",
+      "created_at": "2026-12-20T19:18:43.000Z",
+      "created_at_bj": "2026-12-21 03:18",
+      "views": 14431,
+      "rate_per_hour": 975,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14011,
+        "checked_at": "2026-12-21T07:13:07+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 14431,
+        "like_count": 69,
+        "quote_count": 2,
+        "reply_count": 39,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Macbook's touchscreen is the new iPad https://t.co/mVGOkFcuC3 https://t.co/y6kAXXWS8A",
+      "text_zh": "Macbook's touchscreen is the new iPad https://t.co/mVGOkFcuC3 https://t.co/y6kAXXWS8A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134276349808554058",
+          "user": "levelsio",
+          "text": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once https://t.co/ZfVsTnpcXx",
+          "text_zh": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once https://t.co/ZfVsTnpcXx"
+        }
+      ]
+    },
+    {
+      "id": "2134727923852611869",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134727923852611869",
+      "created_at": "2026-12-20T19:09:33.000Z",
+      "created_at_bj": "2026-12-21 03:09",
+      "views": 34894,
+      "rate_per_hour": 4059,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33146,
+        "checked_at": "2026-12-21T07:13:07+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 157,
+        "impression_count": 34894,
+        "like_count": 512,
+        "quote_count": 2,
+        "reply_count": 41,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Every single day I train outside, someone compliments me. Some whistle at me. Some give me a thumbs up. Some ask how I got my muscles.\n\nSometimes people look at my chest or biceps while we talk. That’s something I’d never experienced before I started lifting weights 2 years ago.\n\nPeople are just nicer to me. Men show me more respect. Women smile at me more.\n\nBeing in shape completely changed my social life.",
+      "text_zh": "Every single day I train outside, someone compliments me. Some whistle at me. Some give me a thumbs up. Some ask how I got my muscles.\n\nSometimes people look at my chest or biceps while we talk. That’s something I’d never experienced before I started lifting weights 2 years ago.\n\nPeople are just nicer to me. Men show me more respect. Women smile at me more.\n\nBeing in shape completely changed my social life.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134593253106450507",
+          "user": "alexstyl",
+          "text": "After losing 35kg I can confidently say that people do treat you differently.\n\nWomen smile at you out of nowhere.\n\nMen respect you more.",
+          "text_zh": "After losing 35kg I can confidently say that people do treat you differently.\n\nWomen smile at you out of nowhere.\n\nMen respect you more."
+        }
+      ]
+    },
+    {
+      "id": "2134729003441541274",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134729003441541274",
+      "created_at": "2026-12-20T19:13:50.000Z",
+      "created_at_bj": "2026-12-21 03:13",
+      "views": 1528,
+      "rate_per_hour": 86,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1491,
+        "checked_at": "2026-12-21T07:13:07+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1528,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I like Muse for other stuff but for martial arts scenes? Seedance 2.6 all day\n\nTried it at its Dreamina debut and the choreography goes so HARD \n\nalso love that I can reuse the same references across shots in Dreamina Canvas\n\nand Seedance 2.6 flash is at seedance 2.0 pricing, so yeah i'm gonna be experimenting a lot",
+      "text_zh": "I like Muse for other stuff but for martial arts scenes? Seedance 2.6 all day\n\nTried it at its Dreamina debut and the choreography goes so HARD \n\nalso love that I can reuse the same references across shots in Dreamina Canvas\n\nand Seedance 2.6 flash is at seedance 2.0 pricing, so yeah i'm gonna be experimenting a lot",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134705242327363890",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134705242327363890",
+      "created_at": "2026-12-20T17:39:25.000Z",
+      "created_at_bj": "2026-12-21 01:39",
+      "views": 2773,
+      "rate_per_hour": 142,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2712,
+        "checked_at": "2026-12-21T07:13:07+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 2773,
+        "like_count": 79,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 11
+      },
+      "already_pushed": false,
+      "text": "Ocean in 4K https://t.co/9ABu4HQbmv",
+      "text_zh": "Ocean in 4K https://t.co/9ABu4HQbmv",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134639179728670741",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134639179728670741",
+      "created_at": "2026-12-20T13:16:54.000Z",
+      "created_at_bj": "2026-12-20 21:16",
+      "views": 9685,
+      "rate_per_hour": 290,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9560,
+        "checked_at": "2026-12-21T07:13:07+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 84,
+        "impression_count": 9685,
+        "like_count": 359,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 29
+      },
+      "already_pushed": false,
+      "text": "Point Break https://t.co/gFU9X26OTh",
+      "text_zh": "Point Break https://t.co/gFU9X26OTh",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 523,
+    "pushed_after": 523,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T23:39:23.332Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
