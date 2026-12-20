@@ -1,0 +1,201 @@
+{
+  "run_at": "2026-12-20T15:43:35+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1543",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134552024582955390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134552024582955390",
+      "created_at": "2026-12-20T07:30:35.000Z",
+      "created_at_bj": "2026-12-20 15:30",
+      "views": 5010,
+      "rate_per_hour": 23112,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 5010,
+        "like_count": 58,
+        "quote_count": 2,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "text_zh": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134464166174101549",
+          "user": "alexmacgregor__",
+          "text": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq",
+          "text_zh": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq"
+        }
+      ]
+    },
+    {
+      "id": "2134389367389274404",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134389367389274404",
+      "created_at": "2026-12-19T20:44:14.000Z",
+      "created_at_bj": "2026-12-20 04:44",
+      "views": 54902,
+      "rate_per_hour": 2709,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53217,
+        "checked_at": "2026-12-20T15:06:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 79,
+        "impression_count": 54902,
+        "like_count": 277,
+        "quote_count": 8,
+        "reply_count": 43,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yes, women really do have a sixth sense for people that become a problem later on which I can't see at all https://t.co/O5TjXTLKAn",
+      "text_zh": "是的，女性确实对那些日后会变成麻烦的人有第六感，而我完全看不出来 https://t.co/O5TjXTLKAn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134388244246868089",
+          "user": "BrentDanis",
+          "text": "@mitechen @levelsio You’re not wrong. My wife can sense it from a mile away. \n\nMe on the other hand, I’m an eternal optimist so I’m always like “na, they good people”, only for her to be proven right 90% of the time. I’ve since followed her gut instincts on this with no questions asked. Hahaha",
+          "text_zh": "@mitechen @levelsio 你没说错。我妻子隔着一英里都能察觉到。\n\n而我呢，我是个永远的乐观主义者，所以总是说“不，他们是好人”，结果她十次有九次都被证明是对的。从那以后，我在这件事上就毫无异议地相信她的直觉。哈哈哈"
+        }
+      ]
+    },
+    {
+      "id": "2134475607366828218",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134475607366828218",
+      "created_at": "2026-12-20T02:26:56.000Z",
+      "created_at_bj": "2026-12-20 10:26",
+      "views": 25155,
+      "rate_per_hour": 2255,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23752,
+        "checked_at": "2026-12-20T15:06:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 365,
+        "impression_count": 25155,
+        "like_count": 235,
+        "quote_count": 4,
+        "reply_count": 79,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "text_zh": "给 2027 年最值得创办的 AI 驱动的代理公司业务排个名\n\n把定制微调模型作为一项服务来训练，属于 S 级\n\n1. 拥有这个 AI 员工\n2. 拥有这套智能\n3. 把它租给各家公司 https://t.co/OYmMMIixlH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134393952996630927",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134393952996630927",
+      "created_at": "2026-12-19T21:02:28.000Z",
+      "created_at_bj": "2026-12-20 05:02",
+      "views": 2265,
+      "rate_per_hour": 153,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2170,
+        "checked_at": "2026-12-20T15:06:16+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 2265,
+        "like_count": 28,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "text_zh": "窗户不对\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2134552024582955390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134552024582955390",
+      "created_at": "2026-12-20T07:30:35.000Z",
+      "created_at_bj": "2026-12-20 15:30",
+      "views": 5010,
+      "rate_per_hour": 23112,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 5010,
+        "like_count": 58,
+        "quote_count": 2,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "text_zh": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134464166174101549",
+          "user": "alexmacgregor__",
+          "text": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq",
+          "text_zh": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 4,
+    "new_hits": 1,
+    "snapshots_before": 3,
+    "snapshots_after": 4,
+    "pushed_before": 521,
+    "pushed_after": 522,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T07:44:01.663Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
