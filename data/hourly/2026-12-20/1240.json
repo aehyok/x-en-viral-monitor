@@ -1,0 +1,234 @@
+{
+  "run_at": "2026-12-20T12:40:40+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1240",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134389367389274404",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134389367389274404",
+      "created_at": "2026-12-19T20:44:14.000Z",
+      "created_at_bj": "2026-12-20 04:44",
+      "views": 46212,
+      "rate_per_hour": 2721,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44757,
+        "checked_at": "2026-12-20T12:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 73,
+        "impression_count": 46212,
+        "like_count": 241,
+        "quote_count": 6,
+        "reply_count": 40,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Yes, women really do have a sixth sense for people that become a problem later on which I can't see at all https://t.co/O5TjXTLKAn",
+      "text_zh": "Yes, women really do have a sixth sense for people that become a problem later on which I can't see at all https://t.co/O5TjXTLKAn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134388244246868089",
+          "user": "BrentDanis",
+          "text": "@mitechen @levelsio You’re not wrong. My wife can sense it from a mile away. \n\nMe on the other hand, I’m an eternal optimist so I’m always like “na, they good people”, only for her to be proven right 90% of the time. I’ve since followed her gut instincts on this with no questions asked. Hahaha",
+          "text_zh": "@mitechen @levelsio You’re not wrong. My wife can sense it from a mile away. \n\nMe on the other hand, I’m an eternal optimist so I’m always like “na, they good people”, only for her to be proven right 90% of the time. I’ve since followed her gut instincts on this with no questions asked. Hahaha"
+        }
+      ]
+    },
+    {
+      "id": "2134363043991822489",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134363043991822489",
+      "created_at": "2026-12-19T18:59:38.000Z",
+      "created_at_bj": "2026-12-20 02:59",
+      "views": 55195,
+      "rate_per_hour": 1894,
+      "basis": "snapshot",
+      "prev": {
+        "views": 54182,
+        "checked_at": "2026-12-20T12:08:35+08:00"
+      },
+      "edit_of": "2134362609973649705",
+      "metrics": {
+        "bookmark_count": 136,
+        "impression_count": 55195,
+        "like_count": 509,
+        "quote_count": 13,
+        "reply_count": 124,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "🚨 New record!\n\n💰My pure @X revenue is ~$20,000 this month\n\n$7,506 + $5,997 X ad rev share (30.5d)\n$1,215 X subs revenue (30.5d)\n$5,000 X video kickstart bonus\n= $19,718\n\n(Before I included other revenue via X like my book but seems not fair math)\n\nX's video kickstart bonus is nice, it pays you $5K if you upload 15 videos in 30 days!\n\nX wants to incentivize producing and posting videos on here, and it's good for me to force me to post more videos as well because I'm more used to just writing text\n\nX team keeps improving to pay creators more and more in line with YouTube and that's great news for everyone posting on here! 🙏",
+      "text_zh": "🚨 New record!\n\n💰My pure @X revenue is ~$20,000 this month\n\n$7,506 + $5,997 X ad rev share (30.5d)\n$1,215 X subs revenue (30.5d)\n$5,000 X video kickstart bonus\n= $19,718\n\n(Before I included other revenue via X like my book but seems not fair math)\n\nX's video kickstart bonus is nice, it pays you $5K if you upload 15 videos in 30 days!\n\nX wants to incentivize producing and posting videos on here, and it's good for me to force me to post more videos as well because I'm more used to just writing text\n\nX team keeps improving to pay creators more and more in line with YouTube and that's great news for everyone posting on here! 🙏",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2088427441169584258",
+          "user": "levelsio",
+          "text": "🚨 New record!\n\n💰My @X revenue is ~$25,000 this month\n\n$9,307 + $7,032 X ad rev share (28d)\n$1,389 X subs revenue (28d)\n$4,658 book revenue\n$773 merch revenue\n\n=$24,744\n\nThis is by far my highest X payout ever, just @X revenue here would be $19,312/mo! \n\nThis is for about 73 million views btw\n\nI think it's so high now because they're pivoting it towards Original Content (OC) only\n\nThe entire pool of money before was being split over OC creators and people reposting other people's videos/memes/etc\n\nSo this is great news for people like me who just shitpost every day about their life and ideas and also people like citizen journalists who create real original content\n\n(including book + merch now as they're directly linked to X and the majority source of their revenue now)",
+          "text_zh": "🚨 New record!\n\n💰My @X revenue is ~$25,000 this month\n\n$9,307 + $7,032 X ad rev share (28d)\n$1,389 X subs revenue (28d)\n$4,658 book revenue\n$773 merch revenue\n\n=$24,744\n\nThis is by far my highest X payout ever, just @X revenue here would be $19,312/mo! \n\nThis is for about 73 million views btw\n\nI think it's so high now because they're pivoting it towards Original Content (OC) only\n\nThe entire pool of money before was being split over OC creators and people reposting other people's videos/memes/etc\n\nSo this is great news for people like me who just shitpost every day about their life and ideas and also people like citizen journalists who create real original content\n\n(including book + merch now as they're directly linked to X and the majority source of their revenue now)"
+        }
+      ]
+    },
+    {
+      "id": "2134356098538942876",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134356098538942876",
+      "created_at": "2026-12-19T18:32:02.000Z",
+      "created_at_bj": "2026-12-20 02:32",
+      "views": 230474,
+      "rate_per_hour": 19670,
+      "basis": "snapshot",
+      "prev": {
+        "views": 219954,
+        "checked_at": "2026-12-20T12:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 531,
+        "impression_count": 230474,
+        "like_count": 1402,
+        "quote_count": 25,
+        "reply_count": 134,
+        "retweet_count": 54
+      },
+      "already_pushed": true,
+      "text": "🇨🇳 100% accurate in my experience\n\nChina is so much nicer for me to visit than Japan partly because Chinese are usually very direct and open in daily life\n\nThey have little to hide, aren't sneakily backstabbing you, and definitely aren't fake. Not saying Japanese aren't nice btw but they're nice to everyone even if they don't like you\n\nI have a strong difficulty with indirect cultures like that, Austrians too for example\n\nChristopher Waltz has this famous interview discussing the differences between Germans and Austrians as exactly that. It's hard to know if an Austrian is your friend or not, they don't open up much, same with Japanese\n\nIn my experience from living in Korea for years, Koreans are a bit more direct and less fake than Japanese\n\nI'm Dutch so I'm used to directness, honesty, nothing to hide, no secrets, so living for months in Japan was always hard on me,  relatedly super super super lonely which you'll hear from most foreigners living there long-term: \"wow everyone here is SO nice to me why don't I have ANY Japanese friends after 5 years\"\n\nMeanwhile I have a Dutch friend who moved to China, learnt the language from immersion, speaks it imperfectly (which he says doesn't matter because everyone does because China is so big and has so many dialects), met his wife he married, and all the Chinese treat him essentially like a Chinese person, he has a big social life etc\n\nAnd this guy is from a rural village near my hometown, someone you wouldn't expect at all to move to other side of world and build a life there, and he did it quite easily\n\nThere's lots of things not nice about China too, like one of the AI labs we visited last year told us about China's startup scene, I asked if they were going to be acquired, and he said \"not really no\" because in China the big tech companies just clone your app and make their own, and they'll do it with no shame and without hiding it\n\nObviously you can think about that what you want, but the fact they do that while saying it to your face is a very particular Chinese directness that I learnt about and can be appreciated \n\nMy point being Chinese culture is generally really direct and open\n\n(Regardless of what you think of the politics, that's a different topic)",
+      "text_zh": "🇨🇳 100% accurate in my experience\n\nChina is so much nicer for me to visit than Japan partly because Chinese are usually very direct and open in daily life\n\nThey have little to hide, aren't sneakily backstabbing you, and definitely aren't fake. Not saying Japanese aren't nice btw but they're nice to everyone even if they don't like you\n\nI have a strong difficulty with indirect cultures like that, Austrians too for example\n\nChristopher Waltz has this famous interview discussing the differences between Germans and Austrians as exactly that. It's hard to know if an Austrian is your friend or not, they don't open up much, same with Japanese\n\nIn my experience from living in Korea for years, Koreans are a bit more direct and less fake than Japanese\n\nI'm Dutch so I'm used to directness, honesty, nothing to hide, no secrets, so living for months in Japan was always hard on me,  relatedly super super super lonely which you'll hear from most foreigners living there long-term: \"wow everyone here is SO nice to me why don't I have ANY Japanese friends after 5 years\"\n\nMeanwhile I have a Dutch friend who moved to China, learnt the language from immersion, speaks it imperfectly (which he says doesn't matter because everyone does because China is so big and has so many dialects), met his wife he married, and all the Chinese treat him essentially like a Chinese person, he has a big social life etc\n\nAnd this guy is from a rural village near my hometown, someone you wouldn't expect at all to move to other side of world and build a life there, and he did it quite easily\n\nThere's lots of things not nice about China too, like one of the AI labs we visited last year told us about China's startup scene, I asked if they were going to be acquired, and he said \"not really no\" because in China the big tech companies just clone your app and make their own, and they'll do it with no shame and without hiding it\n\nObviously you can think about that what you want, but the fact they do that while saying it to your face is a very particular Chinese directness that I learnt about and can be appreciated \n\nMy point being Chinese culture is generally really direct and open\n\n(Regardless of what you think of the politics, that's a different topic)",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132082606720037205",
+          "user": "Ridiculouszhang",
+          "text": "不少日本人以“亞洲白人”自居。\n我不知道日本人是否明白：日本人，中國人，韓國人在白人眼裡都是一樣的黃種人。\n這個白人講了“中國人與日本人的區別”\n這可不是我說的，這是真正的白人說的。\n你們同意他說的嗎？ https://t.co/I0SfoOWtog",
+          "text_zh": "不少日本人以“亞洲白人”自居。\n我不知道日本人是否明白：日本人，中國人，韓國人在白人眼裡都是一樣的黃種人。\n這個白人講了“中國人與日本人的區別”\n這可不是我說的，這是真正的白人說的。\n你們同意他說的嗎？ https://t.co/I0SfoOWtog"
+        }
+      ]
+    },
+    {
+      "id": "2134475607366828218",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134475607366828218",
+      "created_at": "2026-12-20T02:26:56.000Z",
+      "created_at_bj": "2026-12-20 10:26",
+      "views": 16944,
+      "rate_per_hour": 3902,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14857,
+        "checked_at": "2026-12-20T12:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 236,
+        "impression_count": 16944,
+        "like_count": 159,
+        "quote_count": 2,
+        "reply_count": 43,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "text_zh": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134393952996630927",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134393952996630927",
+      "created_at": "2026-12-19T21:02:28.000Z",
+      "created_at_bj": "2026-12-20 05:02",
+      "views": 1873,
+      "rate_per_hour": 88,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1826,
+        "checked_at": "2026-12-20T12:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 1873,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "text_zh": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134331784620118175",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134331784620118175",
+      "created_at": "2026-12-19T16:55:26.000Z",
+      "created_at_bj": "2026-12-20 00:55",
+      "views": 2182,
+      "rate_per_hour": 97,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2130,
+        "checked_at": "2026-12-20T12:08:35+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2182,
+        "like_count": 23,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "A man dies and gets one last chance to say goodbye to his wife who passed away 30 years ago.\n\nI wanted this to feel like a lost British sci-fi film from the early ’70s\n\nMade with Seedance 2.6 and Nano Banana 3 on Dreamina.\n\n#DreaminaAI #Seedance #DreaminaPartner https://t.co/tZJrn6sN5V",
+      "text_zh": "A man dies and gets one last chance to say goodbye to his wife who passed away 30 years ago.\n\nI wanted this to feel like a lost British sci-fi film from the early ’70s\n\nMade with Seedance 2.6 and Nano Banana 3 on Dreamina.\n\n#DreaminaAI #Seedance #DreaminaPartner https://t.co/tZJrn6sN5V",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 521,
+    "pushed_after": 521,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T04:41:06.865Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
