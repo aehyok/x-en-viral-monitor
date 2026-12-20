@@ -1,0 +1,206 @@
+{
+  "run_at": "2026-12-20T14:14:24+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1414",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134389367389274404",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134389367389274404",
+      "created_at": "2026-12-19T20:44:14.000Z",
+      "created_at_bj": "2026-12-20 04:44",
+      "views": 50848,
+      "rate_per_hour": 2635,
+      "basis": "snapshot",
+      "prev": {
+        "views": 49451,
+        "checked_at": "2026-12-20T13:42:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 76,
+        "impression_count": 50848,
+        "like_count": 261,
+        "quote_count": 8,
+        "reply_count": 43,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Yes, women really do have a sixth sense for people that become a problem later on which I can't see at all https://t.co/O5TjXTLKAn",
+      "text_zh": "是的，女性确实对那些日后会变成麻烦的人有第六感，而我完全看不出来 https://t.co/O5TjXTLKAn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134388244246868089",
+          "user": "BrentDanis",
+          "text": "@mitechen @levelsio You’re not wrong. My wife can sense it from a mile away. \n\nMe on the other hand, I’m an eternal optimist so I’m always like “na, they good people”, only for her to be proven right 90% of the time. I’ve since followed her gut instincts on this with no questions asked. Hahaha",
+          "text_zh": "@mitechen @levelsio 你没说错。我妻子隔着一英里都能察觉到。\n\n而我呢，我是个永远的乐观主义者，所以总是说“不，他们是好人”，结果她十次有九次都被证明是对的。从那以后，我在这件事上就毫无异议地相信她的直觉。哈哈哈"
+        }
+      ]
+    },
+    {
+      "id": "2134363043991822489",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134363043991822489",
+      "created_at": "2026-12-19T18:59:38.000Z",
+      "created_at_bj": "2026-12-20 02:59",
+      "views": 58172,
+      "rate_per_hour": 1803,
+      "basis": "snapshot",
+      "prev": {
+        "views": 57216,
+        "checked_at": "2026-12-20T13:42:36+08:00"
+      },
+      "edit_of": "2134362609973649705",
+      "metrics": {
+        "bookmark_count": 141,
+        "impression_count": 58172,
+        "like_count": 535,
+        "quote_count": 15,
+        "reply_count": 132,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "🚨 New record!\n\n💰My pure @X revenue is ~$20,000 this month\n\n$7,506 + $5,997 X ad rev share (30.5d)\n$1,215 X subs revenue (30.5d)\n$5,000 X video kickstart bonus\n= $19,718\n\n(Before I included other revenue via X like my book but seems not fair math)\n\nX's video kickstart bonus is nice, it pays you $5K if you upload 15 videos in 30 days!\n\nX wants to incentivize producing and posting videos on here, and it's good for me to force me to post more videos as well because I'm more used to just writing text\n\nX team keeps improving to pay creators more and more in line with YouTube and that's great news for everyone posting on here! 🙏",
+      "text_zh": "🚨 新纪录！\n\n💰我这个月在 @X 上的纯收入大约是 $20,000\n\n$7,506 + $5,997 X 广告收入分成（30.5 天）\n$1,215 X 订阅收入（30.5 天）\n$5,000 X 视频启动奖励\n= $19,718\n\n（以前我把通过 X 获得的其他收入也算进去，比如我的书，但那样算似乎不公平）\n\nX 的视频启动奖励不错，如果你在 30 天内上传 15 个视频，它会给你 $5K！\n\nX 想激励大家在这里制作和发布视频，这对我也有好处，能逼我多发视频，因为我更习惯只写文字\n\nX 团队一直在改进，让创作者收入越来越接近 YouTube，这对所有在这里发帖的人都是好消息！🙏",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2088427441169584258",
+          "user": "levelsio",
+          "text": "🚨 New record!\n\n💰My @X revenue is ~$25,000 this month\n\n$9,307 + $7,032 X ad rev share (28d)\n$1,389 X subs revenue (28d)\n$4,658 book revenue\n$773 merch revenue\n\n=$24,744\n\nThis is by far my highest X payout ever, just @X revenue here would be $19,312/mo! \n\nThis is for about 73 million views btw\n\nI think it's so high now because they're pivoting it towards Original Content (OC) only\n\nThe entire pool of money before was being split over OC creators and people reposting other people's videos/memes/etc\n\nSo this is great news for people like me who just shitpost every day about their life and ideas and also people like citizen journalists who create real original content\n\n(including book + merch now as they're directly linked to X and the majority source of their revenue now)",
+          "text_zh": "🚨 新纪录！\n\n💰我这个月的 @X 收入大约是 $25,000\n\n$9,307 + $7,032 X 广告收入分成（28 天）\n$1,389 X 订阅收入（28 天）\n$4,658 图书收入\n$773 周边收入\n\n=$24,744\n\n这是我迄今为止最高的一笔 X 收入，仅 @X 收入这一项就达到每月 $19,312！\n\n顺便说一下，这大约对应 7300 万次浏览\n\n我觉得现在这么高，是因为他们正在把它转向只针对原创内容（OC）\n\n以前整个资金池是在原创内容创作者和转发别人视频/梗图等的人之间分配的\n\n所以这对像我这样每天只是随手发关于自己生活和想法的内容的人，以及创作真正原创内容的公民记者来说，是个好消息\n\n（现在把书和周边也算进去，因为它们直接和 X 相关，而且现在是它们收入的主要来源）"
+        }
+      ]
+    },
+    {
+      "id": "2134356098538942876",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134356098538942876",
+      "created_at": "2026-12-19T18:32:02.000Z",
+      "created_at_bj": "2026-12-20 02:32",
+      "views": 260200,
+      "rate_per_hour": 19577,
+      "basis": "snapshot",
+      "prev": {
+        "views": 249821,
+        "checked_at": "2026-12-20T13:42:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 569,
+        "impression_count": 260200,
+        "like_count": 1532,
+        "quote_count": 28,
+        "reply_count": 142,
+        "retweet_count": 60
+      },
+      "already_pushed": true,
+      "text": "🇨🇳 100% accurate in my experience\n\nChina is so much nicer for me to visit than Japan partly because Chinese are usually very direct and open in daily life\n\nThey have little to hide, aren't sneakily backstabbing you, and definitely aren't fake. Not saying Japanese aren't nice btw but they're nice to everyone even if they don't like you\n\nI have a strong difficulty with indirect cultures like that, Austrians too for example\n\nChristopher Waltz has this famous interview discussing the differences between Germans and Austrians as exactly that. It's hard to know if an Austrian is your friend or not, they don't open up much, same with Japanese\n\nIn my experience from living in Korea for years, Koreans are a bit more direct and less fake than Japanese\n\nI'm Dutch so I'm used to directness, honesty, nothing to hide, no secrets, so living for months in Japan was always hard on me,  relatedly super super super lonely which you'll hear from most foreigners living there long-term: \"wow everyone here is SO nice to me why don't I have ANY Japanese friends after 5 years\"\n\nMeanwhile I have a Dutch friend who moved to China, learnt the language from immersion, speaks it imperfectly (which he says doesn't matter because everyone does because China is so big and has so many dialects), met his wife he married, and all the Chinese treat him essentially like a Chinese person, he has a big social life etc\n\nAnd this guy is from a rural village near my hometown, someone you wouldn't expect at all to move to other side of world and build a life there, and he did it quite easily\n\nThere's lots of things not nice about China too, like one of the AI labs we visited last year told us about China's startup scene, I asked if they were going to be acquired, and he said \"not really no\" because in China the big tech companies just clone your app and make their own, and they'll do it with no shame and without hiding it\n\nObviously you can think about that what you want, but the fact they do that while saying it to your face is a very particular Chinese directness that I learnt about and can be appreciated \n\nMy point being Chinese culture is generally really direct and open\n\n(Regardless of what you think of the politics, that's a different topic)",
+      "text_zh": "🇨🇳 以我的经验来看，百分之百准确\n\n对我来说，去中国旅行比去日本舒服得多，部分原因是中国人在日常生活中通常非常直接、开放\n\n他们没什么好隐瞒的，不会偷偷在背后捅你一刀，而且绝对不虚伪。顺便说一句，我不是说日本人不友善，但他们对每个人都很友善，即使他们并不喜欢你\n\n我对这种含蓄的文化很不适应，比如奥地利人也是这样\n\nChristopher Waltz 有一场著名的采访，讨论德国人和奥地利人的区别，说的正是这一点。很难知道一个奥地利人是不是你的朋友，他们不太敞开心扉，日本人也一样\n\n根据我在韩国生活多年的经验，韩国人比日本人更直接一些，也没那么虚伪\n\n我是荷兰人，所以习惯了直接、诚实、没什么可隐瞒、没有秘密，因此在日本住几个月对我来说总是很难，相应地也会超级超级超级孤独，大多数长期住在那里的外国人都会这么说：“哇，这里每个人都对我这么好，为什么我住了 5 年还没有任何日本朋友”\n\n与此同时，我有一个荷兰朋友搬到了中国，通过沉浸式学习学会了语言，说得并不完美（他说这没关系，因为大家都这样，中国太大，方言太多），遇到了他后来娶的妻子，所有中国人基本上都把他当作中国人对待，他有很丰富的社交生活等等\n\n而这个人来自我家乡附近的一个农村，你完全想不到他会搬到世界另一边并在那里建立生活，但他相当轻松地做到了\n\n中国也有很多不那么好的地方，比如我们去年参观的一家 AI 实验室跟我们讲了中国的创业生态，我问他们会不会被收购，他说“其实不会”，因为在中国，大型科技公司会直接克隆你的应用并自己做一个，而且他们会毫不羞愧、毫不掩饰地这么做\n\n当然你可以对此有自己的看法，但他们一边这么做一边当面告诉你，这是一种非常独特的中国式直接，我后来了解到了，而且这一点是值得欣赏的\n\n我想说的是，中国文化总体上真的非常直接和开放\n\n（不管你怎么看政治，那是另一个话题）",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132082606720037205",
+          "user": "Ridiculouszhang",
+          "text": "不少日本人以“亞洲白人”自居。\n我不知道日本人是否明白：日本人，中國人，韓國人在白人眼裡都是一樣的黃種人。\n這個白人講了“中國人與日本人的區別”\n這可不是我說的，這是真正的白人說的。\n你們同意他說的嗎？ https://t.co/I0SfoOWtog",
+          "text_zh": "不少日本人以“亞洲白人”自居。\n我不知道日本人是否明白：日本人，中國人，韓國人在白人眼裡都是一樣的黃種人。\n這個白人講了“中國人與日本人的區別”\n這可不是我說的，這是真正的白人說的。\n你們同意他說的嗎？ https://t.co/I0SfoOWtog"
+        }
+      ]
+    },
+    {
+      "id": "2134475607366828218",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134475607366828218",
+      "created_at": "2026-12-20T02:26:56.000Z",
+      "created_at_bj": "2026-12-20 10:26",
+      "views": 21569,
+      "rate_per_hour": 2539,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20223,
+        "checked_at": "2026-12-20T13:42:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 311,
+        "impression_count": 21569,
+        "like_count": 207,
+        "quote_count": 3,
+        "reply_count": 63,
+        "retweet_count": 14
+      },
+      "already_pushed": true,
+      "text": "ranking the best ai powered agency businesses to start in 2027\n\ntrain custom fine tuned models as a service is s tier\n\n1. own the ai employee\n2. own the intelligence\n3. rent it out to companies https://t.co/OYmMMIixlH",
+      "text_zh": "给 2027 年最值得创办的 AI 驱动的代理公司业务排个名\n\n把定制微调模型作为一项服务来训练，属于 S 级\n\n1. 拥有这个 AI 员工\n2. 拥有这套智能\n3. 把它租给各家公司 https://t.co/OYmMMIixlH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134393952996630927",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134393952996630927",
+      "created_at": "2026-12-19T21:02:28.000Z",
+      "created_at_bj": "2026-12-20 05:02",
+      "views": 2036,
+      "rate_per_hour": 92,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1987,
+        "checked_at": "2026-12-20T13:42:36+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 2036,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "text_zh": "窗户不对\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 521,
+    "pushed_after": 521,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T06:14:50.848Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
