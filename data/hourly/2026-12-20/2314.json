@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-20T23:14:51+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2314",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134552024582955390",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134552024582955390",
+      "created_at": "2026-12-20T07:30:35.000Z",
+      "created_at_bj": "2026-12-20 15:30",
+      "views": 46878,
+      "rate_per_hour": 3808,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44768,
+        "checked_at": "2026-12-20T22:41:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 87,
+        "impression_count": 46878,
+        "like_count": 852,
+        "quote_count": 11,
+        "reply_count": 94,
+        "retweet_count": 28
+      },
+      "already_pushed": true,
+      "text": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "text_zh": "What both don't wanna hear is Americans and Chinese are the most similar cultures right now\n\nPragmatic, hard working and extreme national pride https://t.co/ePXmZKqH7N",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134464166174101549",
+          "user": "alexmacgregor__",
+          "text": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq",
+          "text_zh": "The fact that Americans and Chinese are both the friendliest and most hard working people on the planet gives me a lot of hope for the future. https://t.co/ZuED1BSISq"
+        }
+      ]
+    },
+    {
+      "id": "2134639179728670741",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134639179728670741",
+      "created_at": "2026-12-20T13:16:54.000Z",
+      "created_at_bj": "2026-12-20 21:16",
+      "views": 1647,
+      "rate_per_hour": 966,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1112,
+        "checked_at": "2026-12-20T22:41:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 1647,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "Point Break https://t.co/gFU9X26OTh",
+      "text_zh": "Point Break https://t.co/gFU9X26OTh",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134585092295078331",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134585092295078331",
+      "created_at": "2026-12-20T09:41:59.000Z",
+      "created_at_bj": "2026-12-20 17:41",
+      "views": 1641,
+      "rate_per_hour": 166,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1549,
+        "checked_at": "2026-12-20T22:41:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1641,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "WILD https://t.co/H0IMs22u2G https://t.co/Fni2HBX7YD",
+      "text_zh": "WILD https://t.co/H0IMs22u2G https://t.co/Fni2HBX7YD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134393952996630927",
+          "user": "egeberkina",
+          "text": "Wrong window\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T",
+          "text_zh": "窗户不对\n\n--sref 2237634771 --v 9 https://t.co/PGx93Z6T1T"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 522,
+    "pushed_after": 522,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-20T15:15:20.618Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
