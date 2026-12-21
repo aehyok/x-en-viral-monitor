@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-21T17:12:30+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1712",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134897321364410843",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134897321364410843",
+      "created_at": "2026-12-21T06:22:40.000Z",
+      "created_at_bj": "2026-12-21 14:22",
+      "views": 22926,
+      "rate_per_hour": 5416,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20220,
+        "checked_at": "2026-12-21T16:42:32+08:00"
+      },
+      "edit_of": "2134892252057235891",
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 22926,
+        "like_count": 111,
+        "quote_count": 2,
+        "reply_count": 23,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "text_zh": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133120445121745231",
+          "user": "MrMichaelSpicer",
+          "text": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W",
+          "text_zh": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W"
+        }
+      ]
+    },
+    {
+      "id": "2134831458250326025",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134831458250326025",
+      "created_at": "2026-12-21T02:00:57.000Z",
+      "created_at_bj": "2026-12-21 10:00",
+      "views": 79203,
+      "rate_per_hour": 8322,
+      "basis": "snapshot",
+      "prev": {
+        "views": 75045,
+        "checked_at": "2026-12-21T16:42:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1329,
+        "impression_count": 79203,
+        "like_count": 1480,
+        "quote_count": 22,
+        "reply_count": 181,
+        "retweet_count": 65
+      },
+      "already_pushed": true,
+      "text": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "text_zh": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134825607020388427",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2134825607020388427",
+      "created_at": "2026-12-21T01:37:42.000Z",
+      "created_at_bj": "2026-12-21 09:37",
+      "views": 54316,
+      "rate_per_hour": 4931,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51852,
+        "checked_at": "2026-12-21T16:42:32+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 93,
+        "impression_count": 54316,
+        "like_count": 730,
+        "quote_count": 3,
+        "reply_count": 41,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "text_zh": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132592082573521062",
+          "user": "lennysan",
+          "text": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\"",
+          "text_zh": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\""
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 527,
+    "pushed_after": 527,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T09:12:56.100Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
