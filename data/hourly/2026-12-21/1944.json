@@ -1,0 +1,199 @@
+{
+  "run_at": "2026-12-21T19:44:58+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1944",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134965701287018516",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134965701287018516",
+      "created_at": "2026-12-21T10:54:23.000Z",
+      "created_at_bj": "2026-12-21 18:54",
+      "views": 21222,
+      "rate_per_hour": 24951,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5180,
+        "checked_at": "2026-12-21T19:06:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 21222,
+        "like_count": 233,
+        "quote_count": 2,
+        "reply_count": 52,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Dear @durov from @telegram,\n\nHere is my Christmas gift request to upgrade Telegram's Bot API file size limit from 20MB to 2GB\n\nBots can only download files up to 20MB (getFile) and send up to 50MB. Users can send 2GB, or 4GB with Premium. So when someone sends me or my friend's bot a phone video, it's often over 20MB already and the bot just can't read it\n\nEspecially now we use Telegram as a platform to run all our AI agents, this makes no sense anymore\n\nIn 2026 that's tiny. One minute of 4K iPhone video is bigger than that\n\nCould you raise the limits on the public Bot API servers? Ideally the same as users (2GB) for both download and upload would change everything. If you're worried about abuse, you could tie it to Premium bot users only\n\nThe FAQ has said \"this limit may be changed in the future\" for years 😅 \n\nI would love to see that finally happen!\n\nThanks for building Telegram 🙏\n\n- @levelsio",
+      "text_zh": "Dear @durov from @telegram,\n\nHere is my Christmas gift request to upgrade Telegram's Bot API file size limit from 20MB to 2GB\n\nBots can only download files up to 20MB (getFile) and send up to 50MB. Users can send 2GB, or 4GB with Premium. So when someone sends me or my friend's bot a phone video, it's often over 20MB already and the bot just can't read it\n\nEspecially now we use Telegram as a platform to run all our AI agents, this makes no sense anymore\n\nIn 2026 that's tiny. One minute of 4K iPhone video is bigger than that\n\nCould you raise the limits on the public Bot API servers? Ideally the same as users (2GB) for both download and upload would change everything. If you're worried about abuse, you could tie it to Premium bot users only\n\nThe FAQ has said \"this limit may be changed in the future\" for years 😅 \n\nI would love to see that finally happen!\n\nThanks for building Telegram 🙏\n\n- @levelsio",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134964726904000644",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134964726904000644",
+      "created_at": "2026-12-21T10:50:31.000Z",
+      "created_at_bj": "2026-12-21 18:50",
+      "views": 16443,
+      "rate_per_hour": 14222,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7299,
+        "checked_at": "2026-12-21T19:06:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 16443,
+        "like_count": 139,
+        "quote_count": 4,
+        "reply_count": 38,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+      "text_zh": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134897321364410843",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134897321364410843",
+      "created_at": "2026-12-21T06:22:40.000Z",
+      "created_at_bj": "2026-12-21 14:22",
+      "views": 33894,
+      "rate_per_hour": 3658,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31542,
+        "checked_at": "2026-12-21T19:06:24+08:00"
+      },
+      "edit_of": "2134892252057235891",
+      "metrics": {
+        "bookmark_count": 50,
+        "impression_count": 33894,
+        "like_count": 169,
+        "quote_count": 2,
+        "reply_count": 38,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "text_zh": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133120445121745231",
+          "user": "MrMichaelSpicer",
+          "text": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W",
+          "text_zh": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W"
+        }
+      ]
+    },
+    {
+      "id": "2134831458250326025",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134831458250326025",
+      "created_at": "2026-12-21T02:00:57.000Z",
+      "created_at_bj": "2026-12-21 10:00",
+      "views": 96340,
+      "rate_per_hour": 6662,
+      "basis": "snapshot",
+      "prev": {
+        "views": 92057,
+        "checked_at": "2026-12-21T19:06:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1582,
+        "impression_count": 96340,
+        "like_count": 1820,
+        "quote_count": 34,
+        "reply_count": 220,
+        "retweet_count": 79
+      },
+      "already_pushed": true,
+      "text": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "text_zh": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134825607020388427",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2134825607020388427",
+      "created_at": "2026-12-21T01:37:42.000Z",
+      "created_at_bj": "2026-12-21 09:37",
+      "views": 65375,
+      "rate_per_hour": 4153,
+      "basis": "snapshot",
+      "prev": {
+        "views": 62705,
+        "checked_at": "2026-12-21T19:06:24+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 114,
+        "impression_count": 65375,
+        "like_count": 894,
+        "quote_count": 6,
+        "reply_count": 46,
+        "retweet_count": 27
+      },
+      "already_pushed": true,
+      "text": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "text_zh": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132592082573521062",
+          "user": "lennysan",
+          "text": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\"",
+          "text_zh": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\""
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 529,
+    "pushed_after": 529,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T11:45:26.359Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
