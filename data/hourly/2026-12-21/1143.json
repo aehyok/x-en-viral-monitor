@@ -1,0 +1,234 @@
+{
+  "run_at": "2026-12-21T11:43:55+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1143",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134730232896881014",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134730232896881014",
+      "created_at": "2026-12-20T19:18:43.000Z",
+      "created_at_bj": "2026-12-21 03:18",
+      "views": 17895,
+      "rate_per_hour": 681,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17553,
+        "checked_at": "2026-12-21T11:13:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 17895,
+        "like_count": 86,
+        "quote_count": 3,
+        "reply_count": 42,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Macbook's touchscreen is the new iPad https://t.co/mVGOkFcuC3 https://t.co/y6kAXXWS8A",
+      "text_zh": "Macbook's touchscreen is the new iPad https://t.co/mVGOkFcuC3 https://t.co/y6kAXXWS8A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134276349808554058",
+          "user": "levelsio",
+          "text": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once https://t.co/ZfVsTnpcXx",
+          "text_zh": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once https://t.co/ZfVsTnpcXx"
+        }
+      ]
+    },
+    {
+      "id": "2134727923852611869",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134727923852611869",
+      "created_at": "2026-12-20T19:09:33.000Z",
+      "created_at_bj": "2026-12-21 03:09",
+      "views": 46434,
+      "rate_per_hour": 2279,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45290,
+        "checked_at": "2026-12-21T11:13:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 209,
+        "impression_count": 46434,
+        "like_count": 683,
+        "quote_count": 3,
+        "reply_count": 47,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "Every single day I train outside, someone compliments me. Some whistle at me. Some give me a thumbs up. Some ask how I got my muscles.\n\nSometimes people look at my chest or biceps while we talk. That’s something I’d never experienced before I started lifting weights 2 years ago.\n\nPeople are just nicer to me. Men show me more respect. Women smile at me more.\n\nBeing in shape completely changed my social life.",
+      "text_zh": "Every single day I train outside, someone compliments me. Some whistle at me. Some give me a thumbs up. Some ask how I got my muscles.\n\nSometimes people look at my chest or biceps while we talk. That’s something I’d never experienced before I started lifting weights 2 years ago.\n\nPeople are just nicer to me. Men show me more respect. Women smile at me more.\n\nBeing in shape completely changed my social life.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134593253106450507",
+          "user": "alexstyl",
+          "text": "After losing 35kg I can confidently say that people do treat you differently.\n\nWomen smile at you out of nowhere.\n\nMen respect you more.",
+          "text_zh": "After losing 35kg I can confidently say that people do treat you differently.\n\nWomen smile at you out of nowhere.\n\nMen respect you more."
+        }
+      ]
+    },
+    {
+      "id": "2134831458250326025",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134831458250326025",
+      "created_at": "2026-12-21T02:00:57.000Z",
+      "created_at_bj": "2026-12-21 10:00",
+      "views": 26808,
+      "rate_per_hour": 16354,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18600,
+        "checked_at": "2026-12-21T11:13:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 435,
+        "impression_count": 26808,
+        "like_count": 431,
+        "quote_count": 7,
+        "reply_count": 73,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "text_zh": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134825607020388427",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2134825607020388427",
+      "created_at": "2026-12-21T01:37:42.000Z",
+      "created_at_bj": "2026-12-21 09:37",
+      "views": 22868,
+      "rate_per_hour": 7201,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19254,
+        "checked_at": "2026-12-21T11:13:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 22868,
+        "like_count": 312,
+        "quote_count": 2,
+        "reply_count": 27,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "text_zh": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2132592082573521062",
+          "user": "lennysan",
+          "text": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\"",
+          "text_zh": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\""
+        }
+      ]
+    },
+    {
+      "id": "2134729003441541274",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134729003441541274",
+      "created_at": "2026-12-20T19:13:50.000Z",
+      "created_at_bj": "2026-12-21 03:13",
+      "views": 1837,
+      "rate_per_hour": 88,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1793,
+        "checked_at": "2026-12-21T11:13:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1837,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I like Muse for other stuff but for martial arts scenes? Seedance 2.6 all day\n\nTried it at its Dreamina debut and the choreography goes so HARD \n\nalso love that I can reuse the same references across shots in Dreamina Canvas\n\nand Seedance 2.6 flash is at seedance 2.0 pricing, so yeah i'm gonna be experimenting a lot",
+      "text_zh": "I like Muse for other stuff but for martial arts scenes? Seedance 2.6 all day\n\nTried it at its Dreamina debut and the choreography goes so HARD \n\nalso love that I can reuse the same references across shots in Dreamina Canvas\n\nand Seedance 2.6 flash is at seedance 2.0 pricing, so yeah i'm gonna be experimenting a lot",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134705242327363890",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134705242327363890",
+      "created_at": "2026-12-20T17:39:25.000Z",
+      "created_at_bj": "2026-12-21 01:39",
+      "views": 3397,
+      "rate_per_hour": 130,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3332,
+        "checked_at": "2026-12-21T11:13:49+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 3397,
+        "like_count": 99,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "Ocean in 4K https://t.co/9ABu4HQbmv",
+      "text_zh": "Ocean in 4K https://t.co/9ABu4HQbmv",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 525,
+    "pushed_after": 525,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T03:44:19.920Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
