@@ -1,0 +1,498 @@
+{
+  "run_at": "2026-12-21T21:42:29+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2142",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134999714265498029",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134999714265498029",
+      "created_at": "2026-12-21T13:09:32.000Z",
+      "created_at_bj": "2026-12-21 21:09",
+      "views": 10571,
+      "rate_per_hour": 19243,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": "2134999667725443187",
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 10571,
+        "like_count": 104,
+        "quote_count": 0,
+        "reply_count": 33,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "text_zh": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134791439481520447",
+          "user": "rynorhn",
+          "text": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip.",
+          "text_zh": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip."
+        }
+      ]
+    },
+    {
+      "id": "2134995716041039989",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134995716041039989",
+      "created_at": "2026-12-21T12:53:39.000Z",
+      "created_at_bj": "2026-12-21 20:53",
+      "views": 10068,
+      "rate_per_hour": 12368,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 10068,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "text_zh": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134992168544878741",
+          "user": "janwithfear",
+          "text": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?",
+          "text_zh": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?"
+        }
+      ]
+    },
+    {
+      "id": "2134980687874957360",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134980687874957360",
+      "created_at": "2026-12-21T11:53:56.000Z",
+      "created_at_bj": "2026-12-21 19:53",
+      "views": 21070,
+      "rate_per_hour": 8255,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12300,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 21070,
+        "like_count": 116,
+        "quote_count": 0,
+        "reply_count": 29,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I Do Not HaVe adhD https://t.co/rOaPk1wfYU",
+      "text_zh": "I Do Not HaVe adhD https://t.co/rOaPk1wfYU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134964726904000644",
+          "user": "levelsio",
+          "text": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+          "text_zh": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd"
+        }
+      ]
+    },
+    {
+      "id": "2134979717128438070",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134979717128438070",
+      "created_at": "2026-12-21T11:50:05.000Z",
+      "created_at_bj": "2026-12-21 19:50",
+      "views": 22145,
+      "rate_per_hour": 6643,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15088,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 56,
+        "impression_count": 22145,
+        "like_count": 174,
+        "quote_count": 0,
+        "reply_count": 29,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "I think the neuroplasticity benefits of being in a different place on the other side of the world far outweigh the negatives\n\nObviously I don't like things like fliyng itself, I'd rather teleport but it's a necessary evil\n\nBeing in a different place makes your brain fired up, and I'll always believe humans are biologically nomadic\n\nAlso I try adjust timezones slowly, for example we fly Portugal to Dubai, stay there for a week to adjust the 4 hours difference (1 hour per day adjustment so 4 days)\n\nThen Dubai to Singapore, stay there for a week (again 4 hour difference, so 4 days)\n\nThen Singapore to Thailand which is just 1 hour difference, so 1 day\n\nI think it IS probably bad to just fly direct",
+      "text_zh": "I think the neuroplasticity benefits of being in a different place on the other side of the world far outweigh the negatives\n\nObviously I don't like things like fliyng itself, I'd rather teleport but it's a necessary evil\n\nBeing in a different place makes your brain fired up, and I'll always believe humans are biologically nomadic\n\nAlso I try adjust timezones slowly, for example we fly Portugal to Dubai, stay there for a week to adjust the 4 hours difference (1 hour per day adjustment so 4 days)\n\nThen Dubai to Singapore, stay there for a week (again 4 hour difference, so 4 days)\n\nThen Singapore to Thailand which is just 1 hour difference, so 1 day\n\nI think it IS probably bad to just fly direct",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134971772168753300",
+          "user": "Nerexis1",
+          "text": "@levelsio @theannalux In previous posts you have mentioned you eat clean etc. but at the same time you do time zone hopping which is one of the worst things you can do for longevity. Just curious why, isn’t it cancelling out all the benefits or is it best effort only strategy.",
+          "text_zh": "@levelsio @theannalux In previous posts you have mentioned you eat clean etc. but at the same time you do time zone hopping which is one of the worst things you can do for longevity. Just curious why, isn’t it cancelling out all the benefits or is it best effort only strategy."
+        }
+      ]
+    },
+    {
+      "id": "2134965701287018516",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134965701287018516",
+      "created_at": "2026-12-21T10:54:23.000Z",
+      "created_at_bj": "2026-12-21 18:54",
+      "views": 82643,
+      "rate_per_hour": 28989,
+      "basis": "snapshot",
+      "prev": {
+        "views": 51845,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 98,
+        "impression_count": 82643,
+        "like_count": 791,
+        "quote_count": 8,
+        "reply_count": 124,
+        "retweet_count": 28
+      },
+      "already_pushed": true,
+      "text": "Dear @durov from @telegram,\n\nHere is my Christmas gift request to upgrade Telegram's Bot API file size limit from 20MB to 2GB\n\nBots can only download files up to 20MB (getFile) and send up to 50MB. Users can send 2GB, or 4GB with Premium. So when someone sends me or my friend's bot a phone video, it's often over 20MB already and the bot just can't read it\n\nEspecially now we use Telegram as a platform to run all our AI agents, this makes no sense anymore\n\nIn 2026 that's tiny. One minute of 4K iPhone video is bigger than that\n\nCould you raise the limits on the public Bot API servers? Ideally the same as users (2GB) for both download and upload would change everything. If you're worried about abuse, you could tie it to Premium bot users only\n\nThe FAQ has said \"this limit may be changed in the future\" for years 😅 \n\nI would love to see that finally happen!\n\nThanks for building Telegram 🙏\n\n- @levelsio",
+      "text_zh": "Dear @durov from @telegram,\n\nHere is my Christmas gift request to upgrade Telegram's Bot API file size limit from 20MB to 2GB\n\nBots can only download files up to 20MB (getFile) and send up to 50MB. Users can send 2GB, or 4GB with Premium. So when someone sends me or my friend's bot a phone video, it's often over 20MB already and the bot just can't read it\n\nEspecially now we use Telegram as a platform to run all our AI agents, this makes no sense anymore\n\nIn 2026 that's tiny. One minute of 4K iPhone video is bigger than that\n\nCould you raise the limits on the public Bot API servers? Ideally the same as users (2GB) for both download and upload would change everything. If you're worried about abuse, you could tie it to Premium bot users only\n\nThe FAQ has said \"this limit may be changed in the future\" for years 😅 \n\nI would love to see that finally happen!\n\nThanks for building Telegram 🙏\n\n- @levelsio",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134964726904000644",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134964726904000644",
+      "created_at": "2026-12-21T10:50:31.000Z",
+      "created_at_bj": "2026-12-21 18:50",
+      "views": 56536,
+      "rate_per_hour": 18016,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37396,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 126,
+        "impression_count": 56536,
+        "like_count": 317,
+        "quote_count": 12,
+        "reply_count": 74,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+      "text_zh": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134897321364410843",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134897321364410843",
+      "created_at": "2026-12-21T06:22:40.000Z",
+      "created_at_bj": "2026-12-21 14:22",
+      "views": 39388,
+      "rate_per_hour": 2352,
+      "basis": "snapshot",
+      "prev": {
+        "views": 36889,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": "2134892252057235891",
+      "metrics": {
+        "bookmark_count": 60,
+        "impression_count": 39388,
+        "like_count": 199,
+        "quote_count": 3,
+        "reply_count": 40,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "text_zh": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133120445121745231",
+          "user": "MrMichaelSpicer",
+          "text": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W",
+          "text_zh": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W"
+        }
+      ]
+    },
+    {
+      "id": "2135000837206512112",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135000837206512112",
+      "created_at": "2026-12-21T13:14:00.000Z",
+      "created_at_bj": "2026-12-21 21:14",
+      "views": 8980,
+      "rate_per_hour": 18909,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 8980,
+        "like_count": 209,
+        "quote_count": 3,
+        "reply_count": 76,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "text_zh": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2134997244315414640",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134997244315414640",
+      "created_at": "2026-12-21T12:59:44.000Z",
+      "created_at_bj": "2026-12-21 20:59",
+      "views": 10086,
+      "rate_per_hour": 14152,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 10086,
+        "like_count": 106,
+        "quote_count": 1,
+        "reply_count": 16,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "text_zh": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2134831458250326025",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2134831458250326025",
+      "created_at": "2026-12-21T02:00:57.000Z",
+      "created_at_bj": "2026-12-21 10:00",
+      "views": 109209,
+      "rate_per_hour": 6291,
+      "basis": "snapshot",
+      "prev": {
+        "views": 102525,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1749,
+        "impression_count": 109209,
+        "like_count": 2038,
+        "quote_count": 41,
+        "reply_count": 254,
+        "retweet_count": 92
+      },
+      "already_pushed": true,
+      "text": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "text_zh": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134988392215752838",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134988392215752838",
+      "created_at": "2026-12-21T12:24:33.000Z",
+      "created_at_bj": "2026-12-21 20:24",
+      "views": 936,
+      "rate_per_hour": 457,
+      "basis": "snapshot",
+      "prev": {
+        "views": 450,
+        "checked_at": "2026-12-21T20:38:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 936,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Up close https://t.co/rz9zHNofWt https://t.co/GYTRPcAVAT",
+      "text_zh": "Up close https://t.co/rz9zHNofWt https://t.co/GYTRPcAVAT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134705242327363890",
+          "user": "egeberkina",
+          "text": "Ocean in 4K https://t.co/9ABu4HQbmv",
+          "text_zh": "Ocean in 4K https://t.co/9ABu4HQbmv"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2134999714265498029",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134999714265498029",
+      "created_at": "2026-12-21T13:09:32.000Z",
+      "created_at_bj": "2026-12-21 21:09",
+      "views": 10571,
+      "rate_per_hour": 19243,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": "2134999667725443187",
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 10571,
+        "like_count": 104,
+        "quote_count": 0,
+        "reply_count": 33,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "text_zh": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134791439481520447",
+          "user": "rynorhn",
+          "text": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip.",
+          "text_zh": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip."
+        }
+      ]
+    },
+    {
+      "id": "2134995716041039989",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134995716041039989",
+      "created_at": "2026-12-21T12:53:39.000Z",
+      "created_at_bj": "2026-12-21 20:53",
+      "views": 10068,
+      "rate_per_hour": 12368,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 10068,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "text_zh": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134992168544878741",
+          "user": "janwithfear",
+          "text": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?",
+          "text_zh": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?"
+        }
+      ]
+    },
+    {
+      "id": "2135000837206512112",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135000837206512112",
+      "created_at": "2026-12-21T13:14:00.000Z",
+      "created_at_bj": "2026-12-21 21:14",
+      "views": 8980,
+      "rate_per_hour": 18909,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 8980,
+        "like_count": 209,
+        "quote_count": 3,
+        "reply_count": 76,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "text_zh": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2134997244315414640",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134997244315414640",
+      "created_at": "2026-12-21T12:59:44.000Z",
+      "created_at_bj": "2026-12-21 20:59",
+      "views": 10086,
+      "rate_per_hour": 14152,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 10086,
+        "like_count": 106,
+        "quote_count": 1,
+        "reply_count": 16,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "text_zh": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 11,
+    "new_hits": 4,
+    "snapshots_before": 8,
+    "snapshots_after": 11,
+    "pushed_before": 531,
+    "pushed_after": 535,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T13:42:55.287Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
