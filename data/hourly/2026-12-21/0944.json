@@ -1,0 +1,236 @@
+{
+  "run_at": "2026-12-21T09:44:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0944",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2134730232896881014",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134730232896881014",
+      "created_at": "2026-12-20T19:18:43.000Z",
+      "created_at_bj": "2026-12-21 03:18",
+      "views": 16422,
+      "rate_per_hour": 958,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15890,
+        "checked_at": "2026-12-21T09:10:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 16422,
+        "like_count": 78,
+        "quote_count": 2,
+        "reply_count": 41,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Macbook's touchscreen is the new iPad https://t.co/mVGOkFcuC3 https://t.co/y6kAXXWS8A",
+      "text_zh": "Macbook's touchscreen is the new iPad https://t.co/mVGOkFcuC3 https://t.co/y6kAXXWS8A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134276349808554058",
+          "user": "levelsio",
+          "text": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once https://t.co/ZfVsTnpcXx",
+          "text_zh": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once https://t.co/ZfVsTnpcXx"
+        }
+      ]
+    },
+    {
+      "id": "2134727923852611869",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134727923852611869",
+      "created_at": "2026-12-20T19:09:33.000Z",
+      "created_at_bj": "2026-12-21 03:09",
+      "views": 41518,
+      "rate_per_hour": 2735,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39999,
+        "checked_at": "2026-12-21T09:10:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 187,
+        "impression_count": 41518,
+        "like_count": 606,
+        "quote_count": 2,
+        "reply_count": 43,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "Every single day I train outside, someone compliments me. Some whistle at me. Some give me a thumbs up. Some ask how I got my muscles.\n\nSometimes people look at my chest or biceps while we talk. That’s something I’d never experienced before I started lifting weights 2 years ago.\n\nPeople are just nicer to me. Men show me more respect. Women smile at me more.\n\nBeing in shape completely changed my social life.",
+      "text_zh": "Every single day I train outside, someone compliments me. Some whistle at me. Some give me a thumbs up. Some ask how I got my muscles.\n\nSometimes people look at my chest or biceps while we talk. That’s something I’d never experienced before I started lifting weights 2 years ago.\n\nPeople are just nicer to me. Men show me more respect. Women smile at me more.\n\nBeing in shape completely changed my social life.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134593253106450507",
+          "user": "alexstyl",
+          "text": "After losing 35kg I can confidently say that people do treat you differently.\n\nWomen smile at you out of nowhere.\n\nMen respect you more.",
+          "text_zh": "After losing 35kg I can confidently say that people do treat you differently.\n\nWomen smile at you out of nowhere.\n\nMen respect you more."
+        }
+      ]
+    },
+    {
+      "id": "2134825607020388427",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2134825607020388427",
+      "created_at": "2026-12-21T01:37:42.000Z",
+      "created_at_bj": "2026-12-21 09:37",
+      "views": 3971,
+      "rate_per_hour": 36795,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 3971,
+        "like_count": 47,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "text_zh": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132592082573521062",
+          "user": "lennysan",
+          "text": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\"",
+          "text_zh": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\""
+        }
+      ]
+    },
+    {
+      "id": "2134729003441541274",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134729003441541274",
+      "created_at": "2026-12-20T19:13:50.000Z",
+      "created_at_bj": "2026-12-21 03:13",
+      "views": 1668,
+      "rate_per_hour": 58,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1636,
+        "checked_at": "2026-12-21T09:10:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1668,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "I like Muse for other stuff but for martial arts scenes? Seedance 2.6 all day\n\nTried it at its Dreamina debut and the choreography goes so HARD \n\nalso love that I can reuse the same references across shots in Dreamina Canvas\n\nand Seedance 2.6 flash is at seedance 2.0 pricing, so yeah i'm gonna be experimenting a lot",
+      "text_zh": "I like Muse for other stuff but for martial arts scenes? Seedance 2.6 all day\n\nTried it at its Dreamina debut and the choreography goes so HARD \n\nalso love that I can reuse the same references across shots in Dreamina Canvas\n\nand Seedance 2.6 flash is at seedance 2.0 pricing, so yeah i'm gonna be experimenting a lot",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134705242327363890",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134705242327363890",
+      "created_at": "2026-12-20T17:39:25.000Z",
+      "created_at_bj": "2026-12-21 01:39",
+      "views": 3113,
+      "rate_per_hour": 113,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3050,
+        "checked_at": "2026-12-21T09:10:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 3113,
+        "like_count": 89,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 11
+      },
+      "already_pushed": false,
+      "text": "Ocean in 4K https://t.co/9ABu4HQbmv",
+      "text_zh": "Ocean in 4K https://t.co/9ABu4HQbmv",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2134825607020388427",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2134825607020388427",
+      "created_at": "2026-12-21T01:37:42.000Z",
+      "created_at_bj": "2026-12-21 09:37",
+      "views": 3971,
+      "rate_per_hour": 36795,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 3971,
+        "like_count": 47,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "text_zh": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2132592082573521062",
+          "user": "lennysan",
+          "text": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\"",
+          "text_zh": "Looking at someone's vibe-coded app is like looking at photos of other people's kids.  \"Aww! How nice. You must be very proud.\""
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 5,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 523,
+    "pushed_after": 524,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T01:44:36.696Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
