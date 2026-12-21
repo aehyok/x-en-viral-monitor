@@ -1,0 +1,546 @@
+{
+  "run_at": "2026-12-21T22:16:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2216",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135010784204005849",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010784204005849",
+      "created_at": "2026-12-21T13:53:32.000Z",
+      "created_at_bj": "2026-12-21 21:53",
+      "views": 7207,
+      "rate_per_hour": 19102,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 7207,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "So good 😍 https://t.co/yxzj75jO38",
+      "text_zh": "So good 😍 https://t.co/yxzj75jO38",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134963193638191369",
+          "user": "EoghanH",
+          "text": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl",
+          "text_zh": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl"
+        }
+      ]
+    },
+    {
+      "id": "2135010551055126576",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010551055126576",
+      "created_at": "2026-12-21T13:52:36.000Z",
+      "created_at_bj": "2026-12-21 21:52",
+      "views": 10219,
+      "rate_per_hour": 26013,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 10219,
+        "like_count": 68,
+        "quote_count": 2,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "text_zh": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2135010238483075371",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010238483075371",
+      "created_at": "2026-12-21T13:51:22.000Z",
+      "created_at_bj": "2026-12-21 21:51",
+      "views": 7611,
+      "rate_per_hour": 18411,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 7611,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "text_zh": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134992340972457999",
+          "user": "yasser_elsaid_",
+          "text": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB",
+          "text_zh": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB"
+        }
+      ]
+    },
+    {
+      "id": "2134999714265498029",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134999714265498029",
+      "created_at": "2026-12-21T13:09:32.000Z",
+      "created_at_bj": "2026-12-21 21:09",
+      "views": 14535,
+      "rate_per_hour": 7060,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10571,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": "2134999667725443187",
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 14535,
+        "like_count": 129,
+        "quote_count": 0,
+        "reply_count": 38,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "text_zh": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134791439481520447",
+          "user": "rynorhn",
+          "text": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip.",
+          "text_zh": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip."
+        }
+      ]
+    },
+    {
+      "id": "2134995716041039989",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134995716041039989",
+      "created_at": "2026-12-21T12:53:39.000Z",
+      "created_at_bj": "2026-12-21 20:53",
+      "views": 11889,
+      "rate_per_hour": 3243,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10068,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 11889,
+        "like_count": 21,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "text_zh": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134992168544878741",
+          "user": "janwithfear",
+          "text": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?",
+          "text_zh": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?"
+        }
+      ]
+    },
+    {
+      "id": "2134980687874957360",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134980687874957360",
+      "created_at": "2026-12-21T11:53:56.000Z",
+      "created_at_bj": "2026-12-21 19:53",
+      "views": 26290,
+      "rate_per_hour": 9297,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21070,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 26290,
+        "like_count": 134,
+        "quote_count": 0,
+        "reply_count": 30,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I Do Not HaVe adhD https://t.co/rOaPk1wfYU",
+      "text_zh": "I Do Not HaVe adhD https://t.co/rOaPk1wfYU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134964726904000644",
+          "user": "levelsio",
+          "text": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+          "text_zh": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd"
+        }
+      ]
+    },
+    {
+      "id": "2134979717128438070",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134979717128438070",
+      "created_at": "2026-12-21T11:50:05.000Z",
+      "created_at_bj": "2026-12-21 19:50",
+      "views": 24679,
+      "rate_per_hour": 4513,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22145,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 59,
+        "impression_count": 24679,
+        "like_count": 196,
+        "quote_count": 0,
+        "reply_count": 29,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "I think the neuroplasticity benefits of being in a different place on the other side of the world far outweigh the negatives\n\nObviously I don't like things like fliyng itself, I'd rather teleport but it's a necessary evil\n\nBeing in a different place makes your brain fired up, and I'll always believe humans are biologically nomadic\n\nAlso I try adjust timezones slowly, for example we fly Portugal to Dubai, stay there for a week to adjust the 4 hours difference (1 hour per day adjustment so 4 days)\n\nThen Dubai to Singapore, stay there for a week (again 4 hour difference, so 4 days)\n\nThen Singapore to Thailand which is just 1 hour difference, so 1 day\n\nI think it IS probably bad to just fly direct",
+      "text_zh": "I think the neuroplasticity benefits of being in a different place on the other side of the world far outweigh the negatives\n\nObviously I don't like things like fliyng itself, I'd rather teleport but it's a necessary evil\n\nBeing in a different place makes your brain fired up, and I'll always believe humans are biologically nomadic\n\nAlso I try adjust timezones slowly, for example we fly Portugal to Dubai, stay there for a week to adjust the 4 hours difference (1 hour per day adjustment so 4 days)\n\nThen Dubai to Singapore, stay there for a week (again 4 hour difference, so 4 days)\n\nThen Singapore to Thailand which is just 1 hour difference, so 1 day\n\nI think it IS probably bad to just fly direct",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134971772168753300",
+          "user": "Nerexis1",
+          "text": "@levelsio @theannalux In previous posts you have mentioned you eat clean etc. but at the same time you do time zone hopping which is one of the worst things you can do for longevity. Just curious why, isn’t it cancelling out all the benefits or is it best effort only strategy.",
+          "text_zh": "@levelsio @theannalux In previous posts you have mentioned you eat clean etc. but at the same time you do time zone hopping which is one of the worst things you can do for longevity. Just curious why, isn’t it cancelling out all the benefits or is it best effort only strategy."
+        }
+      ]
+    },
+    {
+      "id": "2134965701287018516",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134965701287018516",
+      "created_at": "2026-12-21T10:54:23.000Z",
+      "created_at_bj": "2026-12-21 18:54",
+      "views": 95165,
+      "rate_per_hour": 22303,
+      "basis": "snapshot",
+      "prev": {
+        "views": 82643,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 119,
+        "impression_count": 95165,
+        "like_count": 905,
+        "quote_count": 9,
+        "reply_count": 139,
+        "retweet_count": 33
+      },
+      "already_pushed": true,
+      "text": "Dear @durov from @telegram,\n\nHere is my Christmas gift request to upgrade Telegram's Bot API file size limit from 20MB to 2GB\n\nBots can only download files up to 20MB (getFile) and send up to 50MB. Users can send 2GB, or 4GB with Premium. So when someone sends me or my friend's bot a phone video, it's often over 20MB already and the bot just can't read it\n\nEspecially now we use Telegram as a platform to run all our AI agents, this makes no sense anymore\n\nIn 2026 that's tiny. One minute of 4K iPhone video is bigger than that\n\nCould you raise the limits on the public Bot API servers? Ideally the same as users (2GB) for both download and upload would change everything. If you're worried about abuse, you could tie it to Premium bot users only\n\nThe FAQ has said \"this limit may be changed in the future\" for years 😅 \n\nI would love to see that finally happen!\n\nThanks for building Telegram 🙏\n\n- @levelsio",
+      "text_zh": "Dear @durov from @telegram,\n\nHere is my Christmas gift request to upgrade Telegram's Bot API file size limit from 20MB to 2GB\n\nBots can only download files up to 20MB (getFile) and send up to 50MB. Users can send 2GB, or 4GB with Premium. So when someone sends me or my friend's bot a phone video, it's often over 20MB already and the bot just can't read it\n\nEspecially now we use Telegram as a platform to run all our AI agents, this makes no sense anymore\n\nIn 2026 that's tiny. One minute of 4K iPhone video is bigger than that\n\nCould you raise the limits on the public Bot API servers? Ideally the same as users (2GB) for both download and upload would change everything. If you're worried about abuse, you could tie it to Premium bot users only\n\nThe FAQ has said \"this limit may be changed in the future\" for years 😅 \n\nI would love to see that finally happen!\n\nThanks for building Telegram 🙏\n\n- @levelsio",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134964726904000644",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134964726904000644",
+      "created_at": "2026-12-21T10:50:31.000Z",
+      "created_at_bj": "2026-12-21 18:50",
+      "views": 67172,
+      "rate_per_hour": 18944,
+      "basis": "snapshot",
+      "prev": {
+        "views": 56536,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 150,
+        "impression_count": 67172,
+        "like_count": 360,
+        "quote_count": 12,
+        "reply_count": 78,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+      "text_zh": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134897321364410843",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134897321364410843",
+      "created_at": "2026-12-21T06:22:40.000Z",
+      "created_at_bj": "2026-12-21 14:22",
+      "views": 40396,
+      "rate_per_hour": 1795,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39388,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": "2134892252057235891",
+      "metrics": {
+        "bookmark_count": 62,
+        "impression_count": 40396,
+        "like_count": 199,
+        "quote_count": 3,
+        "reply_count": 40,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "text_zh": "This is literally the radio in every Grab taxi I was in in Singapore!\n\nSingaporean radio is all normie NPC junk like this with those fake radio voices that are a mix of American/Singaporean/Australian\n\nI keep noticing it every time I'm in Singapore https://t.co/L3LlK79uA9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2133120445121745231",
+          "user": "MrMichaelSpicer",
+          "text": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W",
+          "text_zh": "POV: You decide to give Radio 2 a go. https://t.co/atZtxnEx4W"
+        }
+      ]
+    },
+    {
+      "id": "2135000837206512112",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135000837206512112",
+      "created_at": "2026-12-21T13:14:00.000Z",
+      "created_at_bj": "2026-12-21 21:14",
+      "views": 22499,
+      "rate_per_hour": 24079,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8980,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 22499,
+        "like_count": 461,
+        "quote_count": 7,
+        "reply_count": 120,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "text_zh": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134997244315414640",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134997244315414640",
+      "created_at": "2026-12-21T12:59:44.000Z",
+      "created_at_bj": "2026-12-21 20:59",
+      "views": 16959,
+      "rate_per_hour": 12241,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10086,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 16959,
+        "like_count": 165,
+        "quote_count": 1,
+        "reply_count": 20,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "text_zh": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134988392215752838",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134988392215752838",
+      "created_at": "2026-12-21T12:24:33.000Z",
+      "created_at_bj": "2026-12-21 20:24",
+      "views": 1080,
+      "rate_per_hour": 256,
+      "basis": "snapshot",
+      "prev": {
+        "views": 936,
+        "checked_at": "2026-12-21T21:42:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1080,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Up close https://t.co/rz9zHNofWt https://t.co/GYTRPcAVAT",
+      "text_zh": "Up close https://t.co/rz9zHNofWt https://t.co/GYTRPcAVAT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134705242327363890",
+          "user": "egeberkina",
+          "text": "Ocean in 4K https://t.co/9ABu4HQbmv",
+          "text_zh": "Ocean in 4K https://t.co/9ABu4HQbmv"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135010784204005849",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010784204005849",
+      "created_at": "2026-12-21T13:53:32.000Z",
+      "created_at_bj": "2026-12-21 21:53",
+      "views": 7207,
+      "rate_per_hour": 19102,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 7207,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "So good 😍 https://t.co/yxzj75jO38",
+      "text_zh": "So good 😍 https://t.co/yxzj75jO38",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134963193638191369",
+          "user": "EoghanH",
+          "text": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl",
+          "text_zh": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl"
+        }
+      ]
+    },
+    {
+      "id": "2135010551055126576",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010551055126576",
+      "created_at": "2026-12-21T13:52:36.000Z",
+      "created_at_bj": "2026-12-21 21:52",
+      "views": 10219,
+      "rate_per_hour": 26013,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 10219,
+        "like_count": 68,
+        "quote_count": 2,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "text_zh": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2135010238483075371",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010238483075371",
+      "created_at": "2026-12-21T13:51:22.000Z",
+      "created_at_bj": "2026-12-21 21:51",
+      "views": 7611,
+      "rate_per_hour": 18411,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 7611,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "text_zh": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2134992340972457999",
+          "user": "yasser_elsaid_",
+          "text": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB",
+          "text_zh": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 13,
+    "new_hits": 3,
+    "snapshots_before": 11,
+    "snapshots_after": 13,
+    "pushed_before": 535,
+    "pushed_after": 538,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T14:16:36.754Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 10,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
