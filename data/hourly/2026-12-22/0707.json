@@ -1,0 +1,570 @@
+{
+  "run_at": "2026-12-22T07:07:47+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0707",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135070592739205348",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135070592739205348",
+      "created_at": "2026-12-21T17:51:11.000Z",
+      "created_at_bj": "2026-12-22 01:51",
+      "views": 12016,
+      "rate_per_hour": 1023,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11579,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 12016,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "text_zh": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134984330137210947",
+          "user": "burakeregar",
+          "text": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product",
+          "text_zh": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product"
+        }
+      ]
+    },
+    {
+      "id": "2135060637869040059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135060637869040059",
+      "created_at": "2026-12-21T17:11:38.000Z",
+      "created_at_bj": "2026-12-22 01:11",
+      "views": 49575,
+      "rate_per_hour": 5294,
+      "basis": "snapshot",
+      "prev": {
+        "views": 47314,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 71,
+        "impression_count": 49575,
+        "like_count": 271,
+        "quote_count": 7,
+        "reply_count": 119,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "People keep talking about a few outliers that are still growing in the SaaSpocalypse\n\nBut those are usually the exact outliers who spend 80% on marketing and have tiny profit margins https://t.co/yFKJxivYzn",
+      "text_zh": "People keep talking about a few outliers that are still growing in the SaaSpocalypse\n\nBut those are usually the exact outliers who spend 80% on marketing and have tiny profit margins https://t.co/yFKJxivYzn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135048538450960640",
+          "user": "alexaaronlab",
+          "text": "You can run an app at 200k monthly rev even @ 2x ROAS(including all marketing) and still take home less than 10k months \n\n>30% to apple: $60k\n>50% marketing: $100k\n>$7k employees and agencies  \n>$6k inference \n\nThis gives you and your cofounder a $27k split. Each getting $13.5k take home before taxes. This is sub $10k post-tax. Brutal.",
+          "text_zh": "You can run an app at 200k monthly rev even @ 2x ROAS(including all marketing) and still take home less than 10k months \n\n>30% to apple: $60k\n>50% marketing: $100k\n>$7k employees and agencies  \n>$6k inference \n\nThis gives you and your cofounder a $27k split. Each getting $13.5k take home before taxes. This is sub $10k post-tax. Brutal."
+        }
+      ]
+    },
+    {
+      "id": "2135010784204005849",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010784204005849",
+      "created_at": "2026-12-21T13:53:32.000Z",
+      "created_at_bj": "2026-12-21 21:53",
+      "views": 21056,
+      "rate_per_hour": 431,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20872,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 21056,
+        "like_count": 93,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "So good 😍 https://t.co/yxzj75jO38",
+      "text_zh": "So good 😍 https://t.co/yxzj75jO38",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134963193638191369",
+          "user": "EoghanH",
+          "text": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl",
+          "text_zh": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl"
+        }
+      ]
+    },
+    {
+      "id": "2135010551055126576",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010551055126576",
+      "created_at": "2026-12-21T13:52:36.000Z",
+      "created_at_bj": "2026-12-21 21:52",
+      "views": 36003,
+      "rate_per_hour": 752,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35682,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 36003,
+        "like_count": 249,
+        "quote_count": 5,
+        "reply_count": 99,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "text_zh": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135010238483075371",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010238483075371",
+      "created_at": "2026-12-21T13:51:22.000Z",
+      "created_at_bj": "2026-12-21 21:51",
+      "views": 27668,
+      "rate_per_hour": 461,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27471,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 27668,
+        "like_count": 99,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "text_zh": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134992340972457999",
+          "user": "yasser_elsaid_",
+          "text": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB",
+          "text_zh": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB"
+        }
+      ]
+    },
+    {
+      "id": "2134999714265498029",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134999714265498029",
+      "created_at": "2026-12-21T13:09:32.000Z",
+      "created_at_bj": "2026-12-21 21:09",
+      "views": 28745,
+      "rate_per_hour": 517,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28524,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": "2134999667725443187",
+      "metrics": {
+        "bookmark_count": 40,
+        "impression_count": 28745,
+        "like_count": 235,
+        "quote_count": 1,
+        "reply_count": 50,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "text_zh": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134791439481520447",
+          "user": "rynorhn",
+          "text": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip.",
+          "text_zh": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip."
+        }
+      ]
+    },
+    {
+      "id": "2134995716041039989",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134995716041039989",
+      "created_at": "2026-12-21T12:53:39.000Z",
+      "created_at_bj": "2026-12-21 20:53",
+      "views": 20111,
+      "rate_per_hour": 810,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19765,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 20111,
+        "like_count": 30,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "text_zh": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134992168544878741",
+          "user": "janwithfear",
+          "text": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?",
+          "text_zh": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?"
+        }
+      ]
+    },
+    {
+      "id": "2134980687874957360",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134980687874957360",
+      "created_at": "2026-12-21T11:53:56.000Z",
+      "created_at_bj": "2026-12-21 19:53",
+      "views": 52790,
+      "rate_per_hour": 951,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52384,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 48,
+        "impression_count": 52790,
+        "like_count": 229,
+        "quote_count": 1,
+        "reply_count": 37,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I Do Not HaVe adhD https://t.co/rOaPk1wfYU",
+      "text_zh": "I Do Not HaVe adhD https://t.co/rOaPk1wfYU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134964726904000644",
+          "user": "levelsio",
+          "text": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd",
+          "text_zh": "🎒  I've traveled to 35 cities in 16 countries for 85,690 km this year!\n\nYou can make your own on https://t.co/1z6UN2dycP now (go to your profile and tap Recap) \n\nIdea by and music via @diplo 🙏 (I fixed the music mashup a bit also)\n\ninb4 🇸🇪 flygskam https://t.co/QIMWBXgNVd"
+        }
+      ]
+    },
+    {
+      "id": "2134979717128438070",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134979717128438070",
+      "created_at": "2026-12-21T11:50:05.000Z",
+      "created_at_bj": "2026-12-21 19:50",
+      "views": 40005,
+      "rate_per_hour": 646,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39729,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 106,
+        "impression_count": 40005,
+        "like_count": 312,
+        "quote_count": 0,
+        "reply_count": 40,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "I think the neuroplasticity benefits of being in a different place on the other side of the world far outweigh the negatives\n\nObviously I don't like things like fliyng itself, I'd rather teleport but it's a necessary evil\n\nBeing in a different place makes your brain fired up, and I'll always believe humans are biologically nomadic\n\nAlso I try adjust timezones slowly, for example we fly Portugal to Dubai, stay there for a week to adjust the 4 hours difference (1 hour per day adjustment so 4 days)\n\nThen Dubai to Singapore, stay there for a week (again 4 hour difference, so 4 days)\n\nThen Singapore to Thailand which is just 1 hour difference, so 1 day\n\nI think it IS probably bad to just fly direct",
+      "text_zh": "I think the neuroplasticity benefits of being in a different place on the other side of the world far outweigh the negatives\n\nObviously I don't like things like fliyng itself, I'd rather teleport but it's a necessary evil\n\nBeing in a different place makes your brain fired up, and I'll always believe humans are biologically nomadic\n\nAlso I try adjust timezones slowly, for example we fly Portugal to Dubai, stay there for a week to adjust the 4 hours difference (1 hour per day adjustment so 4 days)\n\nThen Dubai to Singapore, stay there for a week (again 4 hour difference, so 4 days)\n\nThen Singapore to Thailand which is just 1 hour difference, so 1 day\n\nI think it IS probably bad to just fly direct",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134971772168753300",
+          "user": "Nerexis1",
+          "text": "@levelsio @theannalux In previous posts you have mentioned you eat clean etc. but at the same time you do time zone hopping which is one of the worst things you can do for longevity. Just curious why, isn’t it cancelling out all the benefits or is it best effort only strategy.",
+          "text_zh": "@levelsio @theannalux In previous posts you have mentioned you eat clean etc. but at the same time you do time zone hopping which is one of the worst things you can do for longevity. Just curious why, isn’t it cancelling out all the benefits or is it best effort only strategy."
+        }
+      ]
+    },
+    {
+      "id": "2135000837206512112",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135000837206512112",
+      "created_at": "2026-12-21T13:14:00.000Z",
+      "created_at_bj": "2026-12-21 21:14",
+      "views": 87378,
+      "rate_per_hour": 3126,
+      "basis": "snapshot",
+      "prev": {
+        "views": 86043,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 41,
+        "impression_count": 87378,
+        "like_count": 1428,
+        "quote_count": 28,
+        "reply_count": 279,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "text_zh": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134997244315414640",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134997244315414640",
+      "created_at": "2026-12-21T12:59:44.000Z",
+      "created_at_bj": "2026-12-21 20:59",
+      "views": 52800,
+      "rate_per_hour": 1260,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52262,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 52800,
+        "like_count": 410,
+        "quote_count": 3,
+        "reply_count": 44,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "text_zh": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135132724583112868",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135132724583112868",
+      "created_at": "2026-12-21T21:58:05.000Z",
+      "created_at_bj": "2026-12-22 05:58",
+      "views": 18089,
+      "rate_per_hour": 15232,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11583,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 492,
+        "impression_count": 18089,
+        "like_count": 273,
+        "quote_count": 6,
+        "reply_count": 53,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+      "text_zh": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135019374993940492",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135019374993940492",
+      "created_at": "2026-12-21T14:27:40.000Z",
+      "created_at_bj": "2026-12-21 22:27",
+      "views": 73842,
+      "rate_per_hour": 3313,
+      "basis": "snapshot",
+      "prev": {
+        "views": 72427,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1489,
+        "impression_count": 73842,
+        "like_count": 715,
+        "quote_count": 17,
+        "reply_count": 145,
+        "retweet_count": 51
+      },
+      "already_pushed": true,
+      "text": "the best skydive use cases i can think of that 99.9% of people aren't doing (yet):\n\n1. have it search your state's unclaimed property site for your name, your old addresses and your company. more people have money sitting there than you'd think. \n\n2. have it check every tool you already pay for to see if it has a referral or affiliate program, then sign you up. you recommend these tools anyway.\n\n3. at month end, have it log into every vendor portal, download last month's invoices and put them in 1 folder for your accountant. that's an hour of clicking you can stop doing.\n\n4. have it go through 5 competitors' checkouts up to the payment page and screenshot every upsell, discount popup and exit offer. you'll see every trick they use to raise the order size.\n\n5. have it open your ads manager and list every ad that spent money in the last 14 days without a single sale. then you decide what to turn off.\n\n6. have it log into every tool your team pays for, open the users page and list every seat nobody has used in 30 days. i'd bet you're paying for someone who left.\n\n7. the best lead lists in america are stuck inside county websites built in 2009. every new pool permit is a lead for a fence company, and every new restaurant license is a lead for someone selling payment systems. those sites have no API, and it can click through them and build the list anyway.\n\n8. use it as a tutor. open figma, excel or premiere and say \"show me how to do this.\" it circles the button on your screen so you do it yourself, which is how you learn a tool for real.\n\n9. every state posts new business registrations, and a brand new llc needs a bank, an accountant, insurance and a website right away. have it pull this week's filings into a sheet. i think it's the freshest b2b lead list there is, and it's public.\n\n10. give it 1 doc with your company's standard answers and have it fill out vendor and RFP portals for you, stopping before submit. those forms are the reason a lot of small companies never bid.\n\n11. a lot of the software you pay for has a startup program with free credits, and the only reason you haven't applied is the form. give it your company details once and let it fill out every application while you watch.\n\n12. it's december, so open every dashboard you have (stripe, youtube studio, app store connect, your ad accounts) and ask it to pull this year's numbers onto 1 page. you'll finally see your whole year in 1 place.\n\n13. ask your 5 biggest competitors the same support question through their chat widgets and have it time how long each one takes to answer. if you're faster, that number belongs on your homepage lol.\n\n14. people get 2 quotes because filling out 10 quote forms is miserable. it will fill out all 10 with the same specs for insurance, printing or shipping, and you compare the replies.\n\n15. for app developers: app store connect lets you have a listing in 10 languages and up to 70 custom pages, and i'd bet most apps have 1 of each because the clicking is endless. hand it a spreadsheet and let it do the clicking!\n\n16. your crm is full of duplicates and half-empty contacts. it can merge the doubles and fill in titles and phone numbers from the email signatures already sitting in your inbox.\n\n17. open your biggest spreadsheet and ask it to circle every cell where the formula doesn't match the rest of its row. it draws right on your screen, and inconsistent formulas are where a lot of spreadsheet mistakes hide.\n\n18. nobody wants to write help docs. let it use your product the way a new customer would and write a page for each feature, with screenshots, as it goes.\n\n19. go back through 90 days of orders in the apps you use and have it list every late delivery, missing item and double charge. then you pick which ones to ask about.\n\n20. before your accountant asks, let it go through the uncategorized transactions in your books and sort them, flagging the ones it isn't sure about. january you will be grateful.\n\nthat's what i've got so far. i'm still playing with skydive and i'll report back with more, and yes, i wish it was cheaper too.",
+      "text_zh": "the best skydive use cases i can think of that 99.9% of people aren't doing (yet):\n\n1. have it search your state's unclaimed property site for your name, your old addresses and your company. more people have money sitting there than you'd think. \n\n2. have it check every tool you already pay for to see if it has a referral or affiliate program, then sign you up. you recommend these tools anyway.\n\n3. at month end, have it log into every vendor portal, download last month's invoices and put them in 1 folder for your accountant. that's an hour of clicking you can stop doing.\n\n4. have it go through 5 competitors' checkouts up to the payment page and screenshot every upsell, discount popup and exit offer. you'll see every trick they use to raise the order size.\n\n5. have it open your ads manager and list every ad that spent money in the last 14 days without a single sale. then you decide what to turn off.\n\n6. have it log into every tool your team pays for, open the users page and list every seat nobody has used in 30 days. i'd bet you're paying for someone who left.\n\n7. the best lead lists in america are stuck inside county websites built in 2009. every new pool permit is a lead for a fence company, and every new restaurant license is a lead for someone selling payment systems. those sites have no API, and it can click through them and build the list anyway.\n\n8. use it as a tutor. open figma, excel or premiere and say \"show me how to do this.\" it circles the button on your screen so you do it yourself, which is how you learn a tool for real.\n\n9. every state posts new business registrations, and a brand new llc needs a bank, an accountant, insurance and a website right away. have it pull this week's filings into a sheet. i think it's the freshest b2b lead list there is, and it's public.\n\n10. give it 1 doc with your company's standard answers and have it fill out vendor and RFP portals for you, stopping before submit. those forms are the reason a lot of small companies never bid.\n\n11. a lot of the software you pay for has a startup program with free credits, and the only reason you haven't applied is the form. give it your company details once and let it fill out every application while you watch.\n\n12. it's december, so open every dashboard you have (stripe, youtube studio, app store connect, your ad accounts) and ask it to pull this year's numbers onto 1 page. you'll finally see your whole year in 1 place.\n\n13. ask your 5 biggest competitors the same support question through their chat widgets and have it time how long each one takes to answer. if you're faster, that number belongs on your homepage lol.\n\n14. people get 2 quotes because filling out 10 quote forms is miserable. it will fill out all 10 with the same specs for insurance, printing or shipping, and you compare the replies.\n\n15. for app developers: app store connect lets you have a listing in 10 languages and up to 70 custom pages, and i'd bet most apps have 1 of each because the clicking is endless. hand it a spreadsheet and let it do the clicking!\n\n16. your crm is full of duplicates and half-empty contacts. it can merge the doubles and fill in titles and phone numbers from the email signatures already sitting in your inbox.\n\n17. open your biggest spreadsheet and ask it to circle every cell where the formula doesn't match the rest of its row. it draws right on your screen, and inconsistent formulas are where a lot of spreadsheet mistakes hide.\n\n18. nobody wants to write help docs. let it use your product the way a new customer would and write a page for each feature, with screenshots, as it goes.\n\n19. go back through 90 days of orders in the apps you use and have it list every late delivery, missing item and double charge. then you pick which ones to ask about.\n\n20. before your accountant asks, let it go through the uncategorized transactions in your books and sort them, flagging the ones it isn't sure about. january you will be grateful.\n\nthat's what i've got so far. i'm still playing with skydive and i'll report back with more, and yes, i wish it was cheaper too.",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134831458250326025",
+          "user": "gregisenberg",
+          "text": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself.",
+          "text_zh": "openai's skydive lets chatgpt use a computer by watching the screen, so here's a fun one:\n\n1. give it a fresh email address and your signup page\n2. ask it to sign up and do the first thing a customer would do\n3. have it write down every place it got confused or stuck\n4. fix the top 3 and run it again\n\ncongrats, you just built a conversion rate optimization loop that runs itself."
+        }
+      ]
+    },
+    {
+      "id": "2135124821574889585",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135124821574889585",
+      "created_at": "2026-12-21T21:26:40.000Z",
+      "created_at_bj": "2026-12-22 05:26",
+      "views": 1163,
+      "rate_per_hour": 496,
+      "basis": "snapshot",
+      "prev": {
+        "views": 951,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1163,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "being unserious https://t.co/YiZMZnL2Sz",
+      "text_zh": "being unserious https://t.co/YiZMZnL2Sz",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135024542401655072",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135024542401655072",
+      "created_at": "2026-12-21T14:48:12.000Z",
+      "created_at_bj": "2026-12-21 22:48",
+      "views": 15961,
+      "rate_per_hour": 4577,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14006,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 186,
+        "impression_count": 15961,
+        "like_count": 646,
+        "quote_count": 3,
+        "reply_count": 5,
+        "retweet_count": 65
+      },
+      "already_pushed": true,
+      "text": "Scarlet era https://t.co/XdbVZPgs5L https://t.co/scqLxFw3RL",
+      "text_zh": "Scarlet era https://t.co/XdbVZPgs5L https://t.co/scqLxFw3RL",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134639179728670741",
+          "user": "egeberkina",
+          "text": "Point Break https://t.co/gFU9X26OTh",
+          "text_zh": "Point Break https://t.co/gFU9X26OTh"
+        }
+      ]
+    },
+    {
+      "id": "2134988392215752838",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2134988392215752838",
+      "created_at": "2026-12-21T12:24:33.000Z",
+      "created_at_bj": "2026-12-21 20:24",
+      "views": 2706,
+      "rate_per_hour": 321,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2569,
+        "checked_at": "2026-12-22T06:42:10+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 2706,
+        "like_count": 71,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "Up close https://t.co/rz9zHNofWt https://t.co/GYTRPcAVAT",
+      "text_zh": "Up close https://t.co/rz9zHNofWt https://t.co/GYTRPcAVAT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134705242327363890",
+          "user": "egeberkina",
+          "text": "Ocean in 4K https://t.co/9ABu4HQbmv",
+          "text_zh": "Ocean in 4K https://t.co/9ABu4HQbmv"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 16,
+    "new_hits": 0,
+    "snapshots_before": 18,
+    "snapshots_after": 16,
+    "pushed_before": 542,
+    "pushed_after": 542,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-21T23:08:12.039Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 9,
+      "marclou": 2,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
