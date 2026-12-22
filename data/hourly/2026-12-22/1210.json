@@ -1,0 +1,199 @@
+{
+  "run_at": "2026-12-22T12:10:36+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1210",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135070592739205348",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135070592739205348",
+      "created_at": "2026-12-21T17:51:11.000Z",
+      "created_at_bj": "2026-12-22 01:51",
+      "views": 16525,
+      "rate_per_hour": 585,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16205,
+        "checked_at": "2026-12-22T11:37:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 16525,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "text_zh": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134984330137210947",
+          "user": "burakeregar",
+          "text": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product",
+          "text_zh": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product"
+        }
+      ]
+    },
+    {
+      "id": "2135060637869040059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135060637869040059",
+      "created_at": "2026-12-21T17:11:38.000Z",
+      "created_at_bj": "2026-12-22 01:11",
+      "views": 64115,
+      "rate_per_hour": 2080,
+      "basis": "snapshot",
+      "prev": {
+        "views": 62977,
+        "checked_at": "2026-12-22T11:37:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 79,
+        "impression_count": 64115,
+        "like_count": 314,
+        "quote_count": 9,
+        "reply_count": 141,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "People keep talking about a few outliers that are still growing in the SaaSpocalypse\n\nBut those are usually the exact outliers who spend 80% on marketing and have tiny profit margins https://t.co/yFKJxivYzn",
+      "text_zh": "People keep talking about a few outliers that are still growing in the SaaSpocalypse\n\nBut those are usually the exact outliers who spend 80% on marketing and have tiny profit margins https://t.co/yFKJxivYzn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135048538450960640",
+          "user": "alexaaronlab",
+          "text": "You can run an app at 200k monthly rev even @ 2x ROAS(including all marketing) and still take home less than 10k months \n\n>30% to apple: $60k\n>50% marketing: $100k\n>$7k employees and agencies  \n>$6k inference \n\nThis gives you and your cofounder a $27k split. Each getting $13.5k take home before taxes. This is sub $10k post-tax. Brutal.",
+          "text_zh": "You can run an app at 200k monthly rev even @ 2x ROAS(including all marketing) and still take home less than 10k months \n\n>30% to apple: $60k\n>50% marketing: $100k\n>$7k employees and agencies  \n>$6k inference \n\nThis gives you and your cofounder a $27k split. Each getting $13.5k take home before taxes. This is sub $10k post-tax. Brutal."
+        }
+      ]
+    },
+    {
+      "id": "2135176455193813427",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135176455193813427",
+      "created_at": "2026-12-22T00:51:51.000Z",
+      "created_at_bj": "2026-12-22 08:51",
+      "views": 26267,
+      "rate_per_hour": 4535,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23786,
+        "checked_at": "2026-12-22T11:37:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 149,
+        "impression_count": 26267,
+        "like_count": 421,
+        "quote_count": 8,
+        "reply_count": 51,
+        "retweet_count": 45
+      },
+      "already_pushed": true,
+      "text": "here you go, it's the most important hire in 2027 https://t.co/fJo3TxnnaA",
+      "text_zh": "here you go, it's the most important hire in 2027 https://t.co/fJo3TxnnaA",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135132724583112868",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135132724583112868",
+      "created_at": "2026-12-21T21:58:05.000Z",
+      "created_at_bj": "2026-12-22 05:58",
+      "views": 59924,
+      "rate_per_hour": 6150,
+      "basis": "snapshot",
+      "prev": {
+        "views": 56559,
+        "checked_at": "2026-12-22T11:37:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1897,
+        "impression_count": 59924,
+        "like_count": 1156,
+        "quote_count": 8,
+        "reply_count": 113,
+        "retweet_count": 117
+      },
+      "already_pushed": true,
+      "text": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+      "text_zh": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135124821574889585",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135124821574889585",
+      "created_at": "2026-12-21T21:26:40.000Z",
+      "created_at_bj": "2026-12-22 05:26",
+      "views": 2722,
+      "rate_per_hour": 133,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2649,
+        "checked_at": "2026-12-22T11:37:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 2722,
+        "like_count": 89,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "being unserious https://t.co/YiZMZnL2Sz",
+      "text_zh": "being unserious https://t.co/YiZMZnL2Sz",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 543,
+    "pushed_after": 543,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-22T04:10:59.231Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
