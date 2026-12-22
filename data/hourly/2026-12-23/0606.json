@@ -1,0 +1,352 @@
+{
+  "run_at": "2026-12-23T06:06:37+08:00",
+  "baseline": true,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0606",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135413620783907292",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135413620783907292",
+      "created_at": "2026-12-22T16:34:15.000Z",
+      "created_at_bj": "2026-12-23 00:34",
+      "views": 33617,
+      "rate_per_hour": 6069,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 33617,
+        "like_count": 136,
+        "quote_count": 1,
+        "reply_count": 40,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off for walking peacefully through fields of flowers. The Thai didn't look at it as weird though, but all the Westerners I saw were laughing\n\nThen sunset came and we walked to the food market next door which was massive and really nice and loval by the way\n\nThen suddenly symphonic death metal starts playing with water fountains with projections on them and massive fireworks 😂\n\n10/10",
+      "text_zh": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off for walking peacefully through fields of flowers. The Thai didn't look at it as weird though, but all the Westerners I saw were laughing\n\nThen sunset came and we walked to the food market next door which was massive and really nice and loval by the way\n\nThen suddenly symphonic death metal starts playing with water fountains with projections on them and massive fireworks 😂\n\n10/10",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134230067379347683",
+          "user": "levelsio",
+          "text": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South East Asia and South America\n\nIn Thailand 90% of EV sales are now Chinese! In Singapore over 50%\n\nYou start seeing them in Europe but still \"only\" 13% of total EV sales but not banned (yet)\n\nThey look and feel much more modern than whatever traditional car manufacturers now make which I think is part of the appeal (the other being they're much cheaper!)",
+          "text_zh": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South East Asia and South America\n\nIn Thailand 90% of EV sales are now Chinese! In Singapore over 50%\n\nYou start seeing them in Europe but still \"only\" 13% of total EV sales but not banned (yet)\n\nThey look and feel much more modern than whatever traditional car manufacturers now make which I think is part of the appeal (the other being they're much cheaper!)"
+        }
+      ]
+    },
+    {
+      "id": "2135403585265664427",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135403585265664427",
+      "created_at": "2026-12-22T15:54:23.000Z",
+      "created_at_bj": "2026-12-22 23:54",
+      "views": 32812,
+      "rate_per_hour": 5289,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 207,
+        "impression_count": 32812,
+        "like_count": 446,
+        "quote_count": 2,
+        "reply_count": 51,
+        "retweet_count": 15
+      },
+      "already_pushed": false,
+      "text": "I agree with this fully yes https://t.co/Ms5oALqfNb",
+      "text_zh": "I agree with this fully yes https://t.co/Ms5oALqfNb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135401758369419701",
+          "user": "Nii_Ahene",
+          "text": "Attention is the final scarce resource https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO",
+          "text_zh": "Attention is the final scarce resource https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO"
+        }
+      ]
+    },
+    {
+      "id": "2135383248587067510",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135383248587067510",
+      "created_at": "2026-12-22T14:33:34.000Z",
+      "created_at_bj": "2026-12-22 22:33",
+      "views": 156102,
+      "rate_per_hour": 19752,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27454,
+        "checked_at": "2026-12-22T23:35:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1459,
+        "impression_count": 156102,
+        "like_count": 1544,
+        "quote_count": 35,
+        "reply_count": 159,
+        "retweet_count": 114
+      },
+      "already_pushed": true,
+      "text": "More interesting chart is this, indexed to 2027\n\nPrime land and IRL events go up in price\n\nMost things go down in price\n\nAnd yes of course it's conjecture, every single prediction is, we don't know, nobody knows, but this is likely https://t.co/67dSOBoiwD https://t.co/L71ASZxcmW",
+      "text_zh": "More interesting chart is this, indexed to 2027\n\nPrime land and IRL events go up in price\n\nMost things go down in price\n\nAnd yes of course it's conjecture, every single prediction is, we don't know, nobody knows, but this is likely https://t.co/67dSOBoiwD https://t.co/L71ASZxcmW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135381546328838246",
+          "user": "levelsio",
+          "text": "Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG",
+          "text_zh": "Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG"
+        }
+      ]
+    },
+    {
+      "id": "2135381546328838246",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135381546328838246",
+      "created_at": "2026-12-22T14:26:48.000Z",
+      "created_at_bj": "2026-12-22 22:26",
+      "views": 509099,
+      "rate_per_hour": 66191,
+      "basis": "snapshot",
+      "prev": {
+        "views": 77985,
+        "checked_at": "2026-12-22T23:35:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1698,
+        "impression_count": 509099,
+        "like_count": 2742,
+        "quote_count": 75,
+        "reply_count": 251,
+        "retweet_count": 184
+      },
+      "already_pushed": true,
+      "text": "Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG",
+      "text_zh": "Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135377637325639902",
+          "user": "johnawahba",
+          "text": "@Niklas_Sikorra @levelsio The things that stayed below inflation are all examples of atoms that have a lower price because of intelligence (human).\n\nRobotics = leverage https://t.co/jsSuHmA8qD",
+          "text_zh": "@Niklas_Sikorra @levelsio The things that stayed below inflation are all examples of atoms that have a lower price because of intelligence (human).\n\nRobotics = leverage https://t.co/jsSuHmA8qD"
+        }
+      ]
+    },
+    {
+      "id": "2135444856054956417",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135444856054956417",
+      "created_at": "2026-12-22T18:38:22.000Z",
+      "created_at_bj": "2026-12-23 02:38",
+      "views": 34152,
+      "rate_per_hour": 9839,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 34152,
+        "like_count": 305,
+        "quote_count": 6,
+        "reply_count": 74,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+      "text_zh": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135340869092053340",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135340869092053340",
+      "created_at": "2026-12-22T11:45:10.000Z",
+      "created_at_bj": "2026-12-22 19:45",
+      "views": 13572,
+      "rate_per_hour": 583,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9774,
+        "checked_at": "2026-12-22T23:35:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 13572,
+        "like_count": 104,
+        "quote_count": 11,
+        "reply_count": 89,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I just shipped a little Wrapped feature for DataFast users and got curious what my own startup’s Wrapped would look like.\n\nSo... DataFast Wrapped 2026:\n\n- 1,137 customers\n- 15,043 websites\n- 2.38 billion pageviews\n- 15.1 million payments\n- $1,018,518,124 in tracked payments\n\nSome things I found interesting digging into the data:\n\n📱 Mobile accounted for 72% of traffic\n🤖 ChatGPT sent $821K worth of paying customers to DataFast users\n🛒 Black Friday generated 2.9× more money than Cyber Monday\n📈 AI traffic grew 135% while overall traffic grew just 8% across the same websites.\n🕷️ Meta made more verified bot requests than OpenAI, Google, Microsoft and Anthropic combined\n🤖 robots.txt was requested 85× more often than llms.txt\n🇦🇺 Australia ranked 16th for traffic but 2nd for revenue\n💰 $9.99 was paid 119x more often than $10\n🐧 398 pageviews came from Antarctica",
+      "text_zh": "I just shipped a little Wrapped feature for DataFast users and got curious what my own startup’s Wrapped would look like.\n\nSo... DataFast Wrapped 2026:\n\n- 1,137 customers\n- 15,043 websites\n- 2.38 billion pageviews\n- 15.1 million payments\n- $1,018,518,124 in tracked payments\n\nSome things I found interesting digging into the data:\n\n📱 Mobile accounted for 72% of traffic\n🤖 ChatGPT sent $821K worth of paying customers to DataFast users\n🛒 Black Friday generated 2.9× more money than Cyber Monday\n📈 AI traffic grew 135% while overall traffic grew just 8% across the same websites.\n🕷️ Meta made more verified bot requests than OpenAI, Google, Microsoft and Anthropic combined\n🤖 robots.txt was requested 85× more often than llms.txt\n🇦🇺 Australia ranked 16th for traffic but 2nd for revenue\n💰 $9.99 was paid 119x more often than $10\n🐧 398 pageviews came from Antarctica",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135460476347924791",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "created_at": "2026-12-22T19:40:27.000Z",
+      "created_at_bj": "2026-12-23 03:40",
+      "views": 41286,
+      "rate_per_hour": 16947,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 177,
+        "impression_count": 41286,
+        "like_count": 398,
+        "quote_count": 18,
+        "reply_count": 132,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "text_zh": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135422710687912266",
+          "user": "nichochar",
+          "text": "multiple bots was the wrong abstraction\n\nit's a gimmick\n\nit's useful insofar as it helps people understand that they should treat ai more like a teammate than a program\n\nthis is helpful, because it tricks people's brains into asking it for more ambitious tasks\n\nthat being said, multiple bots is a gimmick and will disappear. \n\ni bet that a year from now grok bot will have changed: it will be one main bot + projects",
+          "text_zh": "multiple bots was the wrong abstraction\n\nit's a gimmick\n\nit's useful insofar as it helps people understand that they should treat ai more like a teammate than a program\n\nthis is helpful, because it tricks people's brains into asking it for more ambitious tasks\n\nthat being said, multiple bots is a gimmick and will disappear. \n\ni bet that a year from now grok bot will have changed: it will be one main bot + projects"
+        }
+      ]
+    },
+    {
+      "id": "2135492631635329424",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135492631635329424",
+      "created_at": "2026-12-22T21:48:13.000Z",
+      "created_at_bj": "2026-12-23 05:48",
+      "views": 383,
+      "rate_per_hour": 1249,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 383,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "they're watching https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "text_zh": "they're watching https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135124821574889585",
+          "user": "egeberkina",
+          "text": "being unserious https://t.co/YiZMZnL2Sz",
+          "text_zh": "being unserious https://t.co/YiZMZnL2Sz"
+        }
+      ]
+    },
+    {
+      "id": "2135389306231615926",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135389306231615926",
+      "created_at": "2026-12-22T14:57:38.000Z",
+      "created_at_bj": "2026-12-22 22:57",
+      "views": 7148,
+      "rate_per_hour": 986,
+      "basis": "snapshot",
+      "prev": {
+        "views": 727,
+        "checked_at": "2026-12-22T23:35:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 66,
+        "impression_count": 7148,
+        "like_count": 270,
+        "quote_count": 2,
+        "reply_count": 3,
+        "retweet_count": 25
+      },
+      "already_pushed": false,
+      "text": "The Black Mamba https://t.co/WF1i26gKsQ",
+      "text_zh": "The Black Mamba https://t.co/WF1i26gKsQ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135323097976775046",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135323097976775046",
+      "created_at": "2026-12-22T10:34:33.000Z",
+      "created_at_bj": "2026-12-22 18:34",
+      "views": 2392,
+      "rate_per_hour": 106,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1703,
+        "checked_at": "2026-12-22T23:35:50+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 2392,
+        "like_count": 35,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Turn iconic landmarks into tiny worlds with Nano Banana 3\n\nPrompt: A miniature isometric architectural diorama of [LANDMARK NAME], accurately reflecting its real-world structure and proportions, placed on a small floating base with subtle surrounding buildings and landscape elements inspired by [CITY / COUNTRY]. Realistic materials and natural textures, physically accurate stone, concrete, metal, and glass surfaces. True-to-life color palette based on the actual landmark, muted and realistic tones. Off-white studio background with soft, natural lighting, gentle shadows, and clean composition. High-detail, realistic yet refined 3D render, premium architectural model aesthetic, no people, no text.",
+      "text_zh": "Turn iconic landmarks into tiny worlds with Nano Banana 3\n\nPrompt: A miniature isometric architectural diorama of [LANDMARK NAME], accurately reflecting its real-world structure and proportions, placed on a small floating base with subtle surrounding buildings and landscape elements inspired by [CITY / COUNTRY]. Realistic materials and natural textures, physically accurate stone, concrete, metal, and glass surfaces. True-to-life color palette based on the actual landmark, muted and realistic tones. Off-white studio background with soft, natural lighting, gentle shadows, and clean composition. High-detail, realistic yet refined 3D render, premium architectural model aesthetic, no people, no text.",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 10,
+    "new_hits": 0,
+    "snapshots_before": 12,
+    "snapshots_after": 10,
+    "pushed_before": 553,
+    "pushed_after": 553,
+    "left_window": 7
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-22T22:07:06.154Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
