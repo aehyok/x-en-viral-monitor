@@ -1,0 +1,356 @@
+{
+  "run_at": "2026-12-22T08:08:23+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0808",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135070592739205348",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135070592739205348",
+      "created_at": "2026-12-21T17:51:11.000Z",
+      "created_at_bj": "2026-12-22 01:51",
+      "views": 13092,
+      "rate_per_hour": 1082,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12629,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 13092,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "text_zh": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134984330137210947",
+          "user": "",
+          "text": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product",
+          "text_zh": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product"
+        }
+      ]
+    },
+    {
+      "id": "2135060637869040059",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135060637869040059",
+      "created_at": "2026-12-21T17:11:38.000Z",
+      "created_at_bj": "2026-12-22 01:11",
+      "views": 54022,
+      "rate_per_hour": 4365,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52155,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 73,
+        "impression_count": 54022,
+        "like_count": 283,
+        "quote_count": 8,
+        "reply_count": 122,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "People keep talking about a few outliers that are still growing in the SaaSpocalypse\n\nBut those are usually the exact outliers who spend 80% on marketing and have tiny profit margins https://t.co/yFKJxivYzn",
+      "text_zh": "People keep talking about a few outliers that are still growing in the SaaSpocalypse\n\nBut those are usually the exact outliers who spend 80% on marketing and have tiny profit margins https://t.co/yFKJxivYzn",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135048538450960640",
+          "user": "",
+          "text": "You can run an app at 200k monthly rev even @ 2x ROAS(including all marketing) and still take home less than 10k months \n\n&gt;30% to apple: $60k\n&gt;50% marketing: $100k\n&gt;$7k employees and agencies  \n&gt;$6k inference \n\nThis gives you and your cofounder a $27k split. Each getting $13.5k",
+          "text_zh": "You can run an app at 200k monthly rev even @ 2x ROAS(including all marketing) and still take home less than 10k months \n\n&gt;30% to apple: $60k\n&gt;50% marketing: $100k\n&gt;$7k employees and agencies  \n&gt;$6k inference \n\nThis gives you and your cofounder a $27k split. Each getting $13.5k"
+        }
+      ]
+    },
+    {
+      "id": "2135010784204005849",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010784204005849",
+      "created_at": "2026-12-21T13:53:32.000Z",
+      "created_at_bj": "2026-12-21 21:53",
+      "views": 21429,
+      "rate_per_hour": 313,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21295,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 21429,
+        "like_count": 96,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "So good 😍 https://t.co/yxzj75jO38",
+      "text_zh": "So good 😍 https://t.co/yxzj75jO38",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134963193638191369",
+          "user": "",
+          "text": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl",
+          "text_zh": "Vice City on real Nintendo 64 hardware!\n\nFits (just *barely*) on a standard 64MB Cartridge, no expansion pack needed\n\nIncluding ALL 11 HOURS of in-game radio\n\nDraw distance, polys, and textures took a big hit but it's real, and it's playable!! https://t.co/VpvNJvYrDl"
+        }
+      ]
+    },
+    {
+      "id": "2135010551055126576",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010551055126576",
+      "created_at": "2026-12-21T13:52:36.000Z",
+      "created_at_bj": "2026-12-21 21:52",
+      "views": 36727,
+      "rate_per_hour": 706,
+      "basis": "snapshot",
+      "prev": {
+        "views": 36425,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 36727,
+        "like_count": 255,
+        "quote_count": 5,
+        "reply_count": 99,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "text_zh": "If I can give on summary of what changed in Thailand since I've been in 2023\n\nAI images have taken over EVERYTHING here https://t.co/Z6i0oM8EuV",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135010238483075371",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135010238483075371",
+      "created_at": "2026-12-21T13:51:22.000Z",
+      "created_at_bj": "2026-12-21 21:51",
+      "views": 28120,
+      "rate_per_hour": 411,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27944,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 28120,
+        "like_count": 99,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "text_zh": "https://t.co/UblIjkVtS3 https://t.co/MHR84M6pHp",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134992340972457999",
+          "user": "",
+          "text": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB",
+          "text_zh": "What I am most excited about for the post-SaaS era is going to back to the idea of a business owner who actually owns assets and has personal relationships with their biggest customers and not just a digital nomad indiehacker bro. https://t.co/pA4wZbvYrB"
+        }
+      ]
+    },
+    {
+      "id": "2134999714265498029",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134999714265498029",
+      "created_at": "2026-12-21T13:09:32.000Z",
+      "created_at_bj": "2026-12-21 21:09",
+      "views": 29250,
+      "rate_per_hour": 447,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29059,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": "2134999667725443187",
+      "metrics": {
+        "bookmark_count": 41,
+        "impression_count": 29250,
+        "like_count": 239,
+        "quote_count": 1,
+        "reply_count": 50,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "text_zh": "Today we discovered AGI is, in fact, a woman https://t.co/2Th0uwuI75",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134791439481520447",
+          "user": "",
+          "text": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1. https://t.co/3ZzFzOBB54 https://t.co/C2nM0zEqzI",
+          "text_zh": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1. https://t.co/3ZzFzOBB54 https://t.co/C2nM0zEqzI"
+        }
+      ]
+    },
+    {
+      "id": "2134995716041039989",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2134995716041039989",
+      "created_at": "2026-12-21T12:53:39.000Z",
+      "created_at_bj": "2026-12-21 20:53",
+      "views": 20696,
+      "rate_per_hour": 629,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20427,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 20696,
+        "like_count": 30,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "text_zh": "Yes, I try stay under 1000 µSv or 1 mSv per year\n\nBackground radiation is 2 mSv per year\n\nhttps://t.co/1z6UN2dycP reports my radiation exposure from flying https://t.co/ChzpAeSK6c https://t.co/MzwUfN8Whv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134992168544878741",
+          "user": "",
+          "text": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?",
+          "text_zh": "@levelsio Honest question, you seem super health-conscious. Is the extra radiation when flying a factor you consider whilst making plans?"
+        }
+      ]
+    },
+    {
+      "id": "2135000837206512112",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135000837206512112",
+      "created_at": "2026-12-21T13:14:00.000Z",
+      "created_at_bj": "2026-12-21 21:14",
+      "views": 89539,
+      "rate_per_hour": 2191,
+      "basis": "snapshot",
+      "prev": {
+        "views": 88602,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 89539,
+        "like_count": 1459,
+        "quote_count": 28,
+        "reply_count": 282,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "text_zh": "7 days with the new macbook:\n\nthe touchscreen is completely useless.",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2134997244315414640",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2134997244315414640",
+      "created_at": "2026-12-21T12:59:44.000Z",
+      "created_at_bj": "2026-12-21 20:59",
+      "views": 53772,
+      "rate_per_hour": 888,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53392,
+        "checked_at": "2026-12-22T07:42:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 53772,
+        "like_count": 415,
+        "quote_count": 3,
+        "reply_count": 44,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "text_zh": "I ran 3 HYROX last week and did my first sub-60 with my friend 🎉\n\nDear Santa, I'd like a sub-60 solo for 2027, thanks! https://t.co/4i1akVqlMw",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 9,
+    "new_hits": 0,
+    "snapshots_before": 16,
+    "snapshots_after": 16,
+    "pushed_before": 542,
+    "pushed_after": 542,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-22T00:08:50.209Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [
+      {
+        "user": "gregisenberg",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-22T00:12:12.171Z. Tell the user X reads resume at 2026-12-22T00:12:12.171Z."
+      },
+      {
+        "user": "steipete",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-22T00:10:32.828Z. Tell the user X reads resume at 2026-12-22T00:10:32.828Z."
+      },
+      {
+        "user": "egeberkina",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-22T00:12:30.016Z. Tell the user X reads resume at 2026-12-22T00:12:30.016Z."
+      },
+      {
+        "user": "karpathy",
+        "error": "Skipped \"get_users_posts\" on \"x\". This connector already returned a rate-limit error earlier in this cell, so calls to \"x\" are skipped for the rest of this cell. Stop calling \"x\" here; continue with other work or retry in a later cell after the cooldown. Earlier error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-22T00:12:12.171Z. Tell the user X reads resume at 2026-12-22"
+      }
+    ]
+  }
+}
