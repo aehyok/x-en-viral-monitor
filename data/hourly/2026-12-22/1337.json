@@ -1,0 +1,264 @@
+{
+  "run_at": "2026-12-22T13:37:39+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1337",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135246940178940341",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135246940178940341",
+      "created_at": "2026-12-22T05:31:56.000Z",
+      "created_at_bj": "2026-12-22 13:31",
+      "views": 3170,
+      "rate_per_hour": 33200,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3170,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Less than 2 months ago nobody believed me! https://t.co/mmfJ9en5Cs",
+      "text_zh": "Less than 2 months ago nobody believed me! https://t.co/mmfJ9en5Cs",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2109262337500705094",
+          "user": "levelsio",
+          "text": "Software is dead\n\nIt's now the era of personal software and everyone just builds what they need whenever they need it I think https://t.co/fsNr3PwMJm",
+          "text_zh": "Software is dead\n\nIt's now the era of personal software and everyone just builds what they need whenever they need it I think https://t.co/fsNr3PwMJm"
+        }
+      ]
+    },
+    {
+      "id": "2135237964523360562",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135237964523360562",
+      "created_at": "2026-12-22T04:56:16.000Z",
+      "created_at_bj": "2026-12-22 12:56",
+      "views": 12064,
+      "rate_per_hour": 14712,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4239,
+        "checked_at": "2026-12-22T13:05:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 12064,
+        "like_count": 115,
+        "quote_count": 0,
+        "reply_count": 14,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Insane https://t.co/G0Ut8fcrQQ",
+      "text_zh": "Insane https://t.co/G0Ut8fcrQQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135074158677557334",
+          "user": "EpicVogel",
+          "text": "Hobbyist recreation of Malé, Maldives with GPT-Ada in UE 5.9.\n\nBreaking down the environment:\n- 881,842 instanced objects\n-  11,198 buildings\n-   3,670 unique material / shape variants\n-   1,454 unique shapes\n\nAll meshes, textures, and materials for the environment (excluding characters) are code and generated at load time, taking up only 24.36 Mbyte, including the skybox! Bonkers bonkers bonkers.\n\nThe video only covers a small section of Malé, but I also had it model Hulhulé, Hulhumalé, and Funadhoo and those numbers are included above.\n\nI started this project on Friday as a way to experiment with how far I can take the concept of “everything is code” for environment art… turns out very very far with GPT-Ada.\n\nMy mind is blown, and after having had access for a couple of weeks I still have no idea where the boundaries of this model are. Turns out the biggest limit thus far is me not dreaming big enough!\n\nI did run into some limits, but they were my ability to guide the model with sufficient artistic vocabulary. Thankfully I get to work with the best artists in the industry and their feedback was invaluable.\n\nI somehow managed to spend my career avoiding deep knowledge about animation and given that a world looks lifeless without people I used this hobby project to push myself on that axis. It was fun to learn how to use MetaHumans and related tooling to bring the world to life.\n\nEverything being code has been a boon for iteration and GPT-Ada is a BEAST making large scale changes to the entire world, meshes, and materials this way.\n\nThe possibilities are endless.",
+          "text_zh": "Hobbyist recreation of Malé, Maldives with GPT-Ada in UE 5.9.\n\nBreaking down the environment:\n- 881,842 instanced objects\n-  11,198 buildings\n-   3,670 unique material / shape variants\n-   1,454 unique shapes\n\nAll meshes, textures, and materials for the environment (excluding characters) are code and generated at load time, taking up only 24.36 Mbyte, including the skybox! Bonkers bonkers bonkers.\n\nThe video only covers a small section of Malé, but I also had it model Hulhulé, Hulhumalé, and Funadhoo and those numbers are included above.\n\nI started this project on Friday as a way to experiment with how far I can take the concept of “everything is code” for environment art… turns out very very far with GPT-Ada.\n\nMy mind is blown, and after having had access for a couple of weeks I still have no idea where the boundaries of this model are. Turns out the biggest limit thus far is me not dreaming big enough!\n\nI did run into some limits, but they were my ability to guide the model with sufficient artistic vocabulary. Thankfully I get to work with the best artists in the industry and their feedback was invaluable.\n\nI somehow managed to spend my career avoiding deep knowledge about animation and given that a world looks lifeless without people I used this hobby project to push myself on that axis. It was fun to learn how to use MetaHumans and related tooling to bring the world to life.\n\nEverything being code has been a boon for iteration and GPT-Ada is a BEAST making large scale changes to the entire world, meshes, and materials this way.\n\nThe possibilities are endless."
+        }
+      ]
+    },
+    {
+      "id": "2135070592739205348",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135070592739205348",
+      "created_at": "2026-12-21T17:51:11.000Z",
+      "created_at_bj": "2026-12-22 01:51",
+      "views": 17551,
+      "rate_per_hour": 767,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17143,
+        "checked_at": "2026-12-22T13:05:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 17551,
+        "like_count": 23,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "text_zh": "Yep! You can easily import from Flighty to Nomads https://t.co/eJnUw7hVxX https://t.co/kruGb2x6bE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134984330137210947",
+          "user": "burakeregar",
+          "text": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product",
+          "text_zh": "@levelsio @diplo do you support (or planning to) importing flighty data? happy to provide you mine to help with the implementation if you don’t use the product"
+        }
+      ]
+    },
+    {
+      "id": "2135176455193813427",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135176455193813427",
+      "created_at": "2026-12-22T00:51:51.000Z",
+      "created_at_bj": "2026-12-22 08:51",
+      "views": 31101,
+      "rate_per_hour": 3138,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29432,
+        "checked_at": "2026-12-22T13:05:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 174,
+        "impression_count": 31101,
+        "like_count": 524,
+        "quote_count": 13,
+        "reply_count": 58,
+        "retweet_count": 56
+      },
+      "already_pushed": true,
+      "text": "here you go, it's the most important hire in 2027 https://t.co/fJo3TxnnaA",
+      "text_zh": "here you go, it's the most important hire in 2027 https://t.co/fJo3TxnnaA",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135132724583112868",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135132724583112868",
+      "created_at": "2026-12-21T21:58:05.000Z",
+      "created_at_bj": "2026-12-22 05:58",
+      "views": 67986,
+      "rate_per_hour": 4712,
+      "basis": "snapshot",
+      "prev": {
+        "views": 65480,
+        "checked_at": "2026-12-22T13:05:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2216,
+        "impression_count": 67986,
+        "like_count": 1334,
+        "quote_count": 9,
+        "reply_count": 128,
+        "retweet_count": 134
+      },
+      "already_pushed": true,
+      "text": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+      "text_zh": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135124821574889585",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135124821574889585",
+      "created_at": "2026-12-21T21:26:40.000Z",
+      "created_at_bj": "2026-12-22 05:26",
+      "views": 2966,
+      "rate_per_hour": 152,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2885,
+        "checked_at": "2026-12-22T13:05:45+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 2966,
+        "like_count": 97,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "being unserious https://t.co/YiZMZnL2Sz",
+      "text_zh": "being unserious https://t.co/YiZMZnL2Sz",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135246940178940341",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135246940178940341",
+      "created_at": "2026-12-22T05:31:56.000Z",
+      "created_at_bj": "2026-12-22 13:31",
+      "views": 3170,
+      "rate_per_hour": 33200,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3170,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Less than 2 months ago nobody believed me! https://t.co/mmfJ9en5Cs",
+      "text_zh": "Less than 2 months ago nobody believed me! https://t.co/mmfJ9en5Cs",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2109262337500705094",
+          "user": "levelsio",
+          "text": "Software is dead\n\nIt's now the era of personal software and everyone just builds what they need whenever they need it I think https://t.co/fsNr3PwMJm",
+          "text_zh": "Software is dead\n\nIt's now the era of personal software and everyone just builds what they need whenever they need it I think https://t.co/fsNr3PwMJm"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 544,
+    "pushed_after": 545,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-22T05:38:04.926Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
