@@ -1,0 +1,346 @@
+{
+  "run_at": "2026-12-22T19:12:38+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1912",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135295718349000953",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135295718349000953",
+      "created_at": "2026-12-22T08:45:45.000Z",
+      "created_at_bj": "2026-12-22 16:45",
+      "views": 18573,
+      "rate_per_hour": 4716,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15828,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 18573,
+        "like_count": 123,
+        "quote_count": 0,
+        "reply_count": 37,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "I expected this to be Astra 6.3 or Opus 5.6 https://t.co/fTg0WsTaMT",
+      "text_zh": "I expected this to be Astra 6.3 or Opus 5.6 https://t.co/fTg0WsTaMT",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135126214113128606",
+          "user": "Topdob11",
+          "text": "Amsterdam de mooiste🔥🎅 https://t.co/sBKT0MCIBW",
+          "text_zh": "Amsterdam de mooiste🔥🎅 https://t.co/sBKT0MCIBW"
+        }
+      ]
+    },
+    {
+      "id": "2135289962098831438",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135289962098831438",
+      "created_at": "2026-12-22T08:22:53.000Z",
+      "created_at_bj": "2026-12-22 16:22",
+      "views": 13228,
+      "rate_per_hour": 2005,
+      "basis": "snapshot",
+      "prev": {
+        "views": 12061,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": "2135289894759203184",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 13228,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Couples love to go visit @Pontifex and Ko Phi Phi? https://t.co/tb1LWal7Lk",
+      "text_zh": "Couples love to go visit @Pontifex and Ko Phi Phi? https://t.co/tb1LWal7Lk",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135028047783039139",
+          "user": "nomadscom",
+          "text": "💍 The cities with the most coupled-up digital nomads:\n\n1. 🇹🇭 Ko Phi Phi — 57%\n2. 🇻🇦 Vatican City — 59%\n3. 🇦🇹 Salzburg — 60%\n4. 🇩🇪 Frankfurt — 60%\n5. 🇲🇾 Penang — 60%\n6. 🇹🇭 Ko Lanta — 60%\n7. 🇨🇾 Larnaca — 61%\n8. 🇱🇰 Colombo — 61%\n9. 🇳🇴 Oslo — 62%\n10. 🇦🇪 Abu Dhabi — 62%\n\nData from https://t.co/jSVz0TK3bk members:\nhttps://t.co/7isrzLaRFz",
+          "text_zh": "💍 The cities with the most coupled-up digital nomads:\n\n1. 🇹🇭 Ko Phi Phi — 57%\n2. 🇻🇦 Vatican City — 59%\n3. 🇦🇹 Salzburg — 60%\n4. 🇩🇪 Frankfurt — 60%\n5. 🇲🇾 Penang — 60%\n6. 🇹🇭 Ko Lanta — 60%\n7. 🇨🇾 Larnaca — 61%\n8. 🇱🇰 Colombo — 61%\n9. 🇳🇴 Oslo — 62%\n10. 🇦🇪 Abu Dhabi — 62%\n\nData from https://t.co/jSVz0TK3bk members:\nhttps://t.co/7isrzLaRFz"
+        }
+      ]
+    },
+    {
+      "id": "2135255897039610318",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135255897039610318",
+      "created_at": "2026-12-22T06:07:31.000Z",
+      "created_at_bj": "2026-12-22 14:07",
+      "views": 60770,
+      "rate_per_hour": 9143,
+      "basis": "snapshot",
+      "prev": {
+        "views": 55448,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 276,
+        "impression_count": 60770,
+        "like_count": 834,
+        "quote_count": 15,
+        "reply_count": 155,
+        "retweet_count": 42
+      },
+      "already_pushed": true,
+      "text": "Just like in the Industrial Revolution:\n\nEmployment will crash\n\nWhile at the same time the price of products and services will crash\n\nWhich means turbulence and at the same time increased living standards for everyone\n\nI think https://t.co/45I74Atd0d",
+      "text_zh": "Just like in the Industrial Revolution:\n\nEmployment will crash\n\nWhile at the same time the price of products and services will crash\n\nWhich means turbulence and at the same time increased living standards for everyone\n\nI think https://t.co/45I74Atd0d",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135151801456631809",
+          "user": "signulll",
+          "text": "i’m sorry to report that taste matters less than ever before (it took only two years for me to be wrong) & will perhaps be entirely irrelevant to the discussion. the reality is that today’s frontier models already have better taste than the vast majority of ppl & it’s not even close.\n\nthe great irony here is that the world will likely become substantially more tasteful at the very same time that the economic value of possessing taste collapses dramatically. which i guess is the true power of ai in general in almost all dimensions.",
+          "text_zh": "i’m sorry to report that taste matters less than ever before (it took only two years for me to be wrong) & will perhaps be entirely irrelevant to the discussion. the reality is that today’s frontier models already have better taste than the vast majority of ppl & it’s not even close.\n\nthe great irony here is that the world will likely become substantially more tasteful at the very same time that the economic value of possessing taste collapses dramatically. which i guess is the true power of ai in general in almost all dimensions."
+        }
+      ]
+    },
+    {
+      "id": "2135246940178940341",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135246940178940341",
+      "created_at": "2026-12-22T05:31:56.000Z",
+      "created_at_bj": "2026-12-22 13:31",
+      "views": 52710,
+      "rate_per_hour": 6523,
+      "basis": "snapshot",
+      "prev": {
+        "views": 48913,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 111,
+        "impression_count": 52710,
+        "like_count": 530,
+        "quote_count": 12,
+        "reply_count": 118,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "Less than 2 months ago nobody believed me! https://t.co/mmfJ9en5Cs",
+      "text_zh": "Less than 2 months ago nobody believed me! https://t.co/mmfJ9en5Cs",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2109262337500705094",
+          "user": "levelsio",
+          "text": "Software is dead\n\nIt's now the era of personal software and everyone just builds what they need whenever they need it I think https://t.co/fsNr3PwMJm",
+          "text_zh": "软件已死\n\n现在是个人软件的时代，我觉得每个人都会在需要的时候，为自己需要的东西动手去做 https://t.co/fsNr3PwMJm"
+        }
+      ]
+    },
+    {
+      "id": "2135237964523360562",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135237964523360562",
+      "created_at": "2026-12-22T04:56:16.000Z",
+      "created_at_bj": "2026-12-22 12:56",
+      "views": 49255,
+      "rate_per_hour": 5180,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46240,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 191,
+        "impression_count": 49255,
+        "like_count": 588,
+        "quote_count": 0,
+        "reply_count": 30,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "Insane https://t.co/G0Ut8fcrQQ",
+      "text_zh": "Insane https://t.co/G0Ut8fcrQQ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135074158677557334",
+          "user": "EpicVogel",
+          "text": "Hobbyist recreation of Malé, Maldives with GPT-Ada in UE 5.9.\n\nBreaking down the environment:\n- 881,842 instanced objects\n-  11,198 buildings\n-   3,670 unique material / shape variants\n-   1,454 unique shapes\n\nAll meshes, textures, and materials for the environment (excluding characters) are code and generated at load time, taking up only 24.36 Mbyte, including the skybox! Bonkers bonkers bonkers.\n\nThe video only covers a small section of Malé, but I also had it model Hulhulé, Hulhumalé, and Funadhoo and those numbers are included above.\n\nI started this project on Friday as a way to experiment with how far I can take the concept of “everything is code” for environment art… turns out very very far with GPT-Ada.\n\nMy mind is blown, and after having had access for a couple of weeks I still have no idea where the boundaries of this model are. Turns out the biggest limit thus far is me not dreaming big enough!\n\nI did run into some limits, but they were my ability to guide the model with sufficient artistic vocabulary. Thankfully I get to work with the best artists in the industry and their feedback was invaluable.\n\nI somehow managed to spend my career avoiding deep knowledge about animation and given that a world looks lifeless without people I used this hobby project to push myself on that axis. It was fun to learn how to use MetaHumans and related tooling to bring the world to life.\n\nEverything being code has been a boon for iteration and GPT-Ada is a BEAST making large scale changes to the entire world, meshes, and materials this way.\n\nThe possibilities are endless.",
+          "text_zh": "Hobbyist recreation of Malé, Maldives with GPT-Ada in UE 5.9.\n\nBreaking down the environment:\n- 881,842 instanced objects\n-  11,198 buildings\n-   3,670 unique material / shape variants\n-   1,454 unique shapes\n\nAll meshes, textures, and materials for the environment (excluding characters) are code and generated at load time, taking up only 24.36 Mbyte, including the skybox! Bonkers bonkers bonkers.\n\nThe video only covers a small section of Malé, but I also had it model Hulhulé, Hulhumalé, and Funadhoo and those numbers are included above.\n\nI started this project on Friday as a way to experiment with how far I can take the concept of “everything is code” for environment art… turns out very very far with GPT-Ada.\n\nMy mind is blown, and after having had access for a couple of weeks I still have no idea where the boundaries of this model are. Turns out the biggest limit thus far is me not dreaming big enough!\n\nI did run into some limits, but they were my ability to guide the model with sufficient artistic vocabulary. Thankfully I get to work with the best artists in the industry and their feedback was invaluable.\n\nI somehow managed to spend my career avoiding deep knowledge about animation and given that a world looks lifeless without people I used this hobby project to push myself on that axis. It was fun to learn how to use MetaHumans and related tooling to bring the world to life.\n\nEverything being code has been a boon for iteration and GPT-Ada is a BEAST making large scale changes to the entire world, meshes, and materials this way.\n\nThe possibilities are endless."
+        }
+      ]
+    },
+    {
+      "id": "2135282365547348214",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135282365547348214",
+      "created_at": "2026-12-22T07:52:42.000Z",
+      "created_at_bj": "2026-12-22 15:52",
+      "views": 67736,
+      "rate_per_hour": 19171,
+      "basis": "snapshot",
+      "prev": {
+        "views": 56577,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 743,
+        "impression_count": 67736,
+        "like_count": 645,
+        "quote_count": 5,
+        "reply_count": 51,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "&gt; productize this \n&gt; $79 \n&gt; sell as “Christmas gift”\n&gt; run Meta ads \n&gt; 🤑 https://t.co/Myc4gKuD77",
+      "text_zh": "&gt; productize this \n&gt; $79 \n&gt; sell as “Christmas gift”\n&gt; run Meta ads \n&gt; 🤑 https://t.co/Myc4gKuD77",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135126507156906114",
+          "user": "TylerJBeauchamp",
+          "text": "My dad's always been super interested in our family's history, so I used Codex to build a 19-generation family tree, sourced from thousands of documents (some dating back to the 1500s!). Everything's been translated and organized across time and place. It'll be fun exploring this with him over Christmas.\n\nIf you want to try this yourself, just send this video to Codex and ask it to do the same for your family. 🤗",
+          "text_zh": "My dad's always been super interested in our family's history, so I used Codex to build a 19-generation family tree, sourced from thousands of documents (some dating back to the 1500s!). Everything's been translated and organized across time and place. It'll be fun exploring this with him over Christmas.\n\nIf you want to try this yourself, just send this video to Codex and ask it to do the same for your family. 🤗"
+        }
+      ]
+    },
+    {
+      "id": "2135176455193813427",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135176455193813427",
+      "created_at": "2026-12-22T00:51:51.000Z",
+      "created_at_bj": "2026-12-22 08:51",
+      "views": 46541,
+      "rate_per_hour": 2656,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44995,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 262,
+        "impression_count": 46541,
+        "like_count": 802,
+        "quote_count": 26,
+        "reply_count": 80,
+        "retweet_count": 82
+      },
+      "already_pushed": true,
+      "text": "here you go, it's the most important hire in 2027 https://t.co/fJo3TxnnaA",
+      "text_zh": "here you go, it's the most important hire in 2027 https://t.co/fJo3TxnnaA",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135259805732491376",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2135259805732491376",
+      "created_at": "2026-12-22T06:23:03.000Z",
+      "created_at_bj": "2026-12-22 14:23",
+      "views": 72774,
+      "rate_per_hour": 9892,
+      "basis": "snapshot",
+      "prev": {
+        "views": 67016,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 192,
+        "impression_count": 72774,
+        "like_count": 580,
+        "quote_count": 14,
+        "reply_count": 78,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
+      "text_zh": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135151801456631809",
+          "user": "signulll",
+          "text": "i’m sorry to report that taste matters less than ever before (it took only two years for me to be wrong) & will perhaps be entirely irrelevant to the discussion. the reality is that today’s frontier models already have better taste than the vast majority of ppl & it’s not even close.\n\nthe great irony here is that the world will likely become substantially more tasteful at the very same time that the economic value of possessing taste collapses dramatically. which i guess is the true power of ai in general in almost all dimensions.",
+          "text_zh": "i’m sorry to report that taste matters less than ever before (it took only two years for me to be wrong) & will perhaps be entirely irrelevant to the discussion. the reality is that today’s frontier models already have better taste than the vast majority of ppl & it’s not even close.\n\nthe great irony here is that the world will likely become substantially more tasteful at the very same time that the economic value of possessing taste collapses dramatically. which i guess is the true power of ai in general in almost all dimensions."
+        }
+      ]
+    },
+    {
+      "id": "2135323097976775046",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135323097976775046",
+      "created_at": "2026-12-22T10:34:33.000Z",
+      "created_at_bj": "2026-12-22 18:34",
+      "views": 582,
+      "rate_per_hour": 634,
+      "basis": "snapshot",
+      "prev": {
+        "views": 213,
+        "checked_at": "2026-12-22T18:37:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 582,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Turn iconic landmarks into tiny worlds with Nano Banana 3\n\nPrompt: A miniature isometric architectural diorama of [LANDMARK NAME], accurately reflecting its real-world structure and proportions, placed on a small floating base with subtle surrounding buildings and landscape elements inspired by [CITY / COUNTRY]. Realistic materials and natural textures, physically accurate stone, concrete, metal, and glass surfaces. True-to-life color palette based on the actual landmark, muted and realistic tones. Off-white studio background with soft, natural lighting, gentle shadows, and clean composition. High-detail, realistic yet refined 3D render, premium architectural model aesthetic, no people, no text.",
+      "text_zh": "Turn iconic landmarks into tiny worlds with Nano Banana 3\n\nPrompt: A miniature isometric architectural diorama of [LANDMARK NAME], accurately reflecting its real-world structure and proportions, placed on a small floating base with subtle surrounding buildings and landscape elements inspired by [CITY / COUNTRY]. Realistic materials and natural textures, physically accurate stone, concrete, metal, and glass surfaces. True-to-life color palette based on the actual landmark, muted and realistic tones. Off-white studio background with soft, natural lighting, gentle shadows, and clean composition. High-detail, realistic yet refined 3D render, premium architectural model aesthetic, no people, no text.",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 9,
+    "new_hits": 0,
+    "snapshots_before": 9,
+    "snapshots_after": 9,
+    "pushed_before": 550,
+    "pushed_after": 550,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-22T11:13:04.654Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
