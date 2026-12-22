@@ -1,0 +1,375 @@
+{
+  "run_at": "2026-12-23T06:38:02+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0638",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135413620783907292",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135413620783907292",
+      "created_at": "2026-12-22T16:34:15.000Z",
+      "created_at_bj": "2026-12-23 00:34",
+      "views": 34945,
+      "rate_per_hour": 2536,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33617,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 34945,
+        "like_count": 138,
+        "quote_count": 1,
+        "reply_count": 40,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A",
+      "text_zh": "🇹🇭 随机决定开车去清迈的PAO公园，因为Claude说那里有清迈花节\n\n开始很平静，有一些🌷荷兰郁金香和其他🌺花可以看\n\n然后突然出现大量大声的 EDM 狂欢音乐，这很有趣，因为感觉很不对劲 https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134230067379347683",
+          "user": "levelsio",
+          "text": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South https://t.co/vna4Tt8Mqf https://t.co/NucPJhg90Z",
+          "text_zh": "🇨🇳 我从来没有在中国以外的地方见过像泰国这样多的中国电动汽车\n\n它们都是带有圆边的立方体形状，有些非常可爱\n\n就像这个有睫毛🫪\n\n中国电动汽车现已在美国被禁止，但正在完全占领南方汽车市场 https://t.co/vna4Tt8Mqf https://t.co/NucPJhg90Z"
+        }
+      ]
+    },
+    {
+      "id": "2135403585265664427",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135403585265664427",
+      "created_at": "2026-12-22T15:54:23.000Z",
+      "created_at_bj": "2026-12-22 23:54",
+      "views": 33550,
+      "rate_per_hour": 1409,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32812,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 208,
+        "impression_count": 33550,
+        "like_count": 453,
+        "quote_count": 2,
+        "reply_count": 51,
+        "retweet_count": 16
+      },
+      "already_pushed": false,
+      "text": "I agree with this fully yes https://t.co/Ms5oALqfNb",
+      "text_zh": "我完全同意这一点，是的 https://t.co/Ms5oALqfNb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135401758369419701",
+          "user": "",
+          "text": "Attention is the final scarce resource https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO",
+          "text_zh": "注意力是最后的稀缺资源 https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO"
+        }
+      ]
+    },
+    {
+      "id": "2135383248587067510",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135383248587067510",
+      "created_at": "2026-12-22T14:33:34.000Z",
+      "created_at_bj": "2026-12-22 22:33",
+      "views": 161724,
+      "rate_per_hour": 10735,
+      "basis": "snapshot",
+      "prev": {
+        "views": 156102,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1497,
+        "impression_count": 161724,
+        "like_count": 1598,
+        "quote_count": 35,
+        "reply_count": 164,
+        "retweet_count": 121
+      },
+      "already_pushed": true,
+      "text": "More interesting chart is this, indexed to 2027\n\nPrime land and IRL events go up in price\n\nMost things go down in price\n\nAnd yes of course it's conjecture, every single prediction is, we don't know, nobody knows, but this is likely https://t.co/67dSOBoiwD https://t.co/L71ASZxcmW",
+      "text_zh": "更有意思的是这张图，按 2027 年做了指数化\n\n优质地段和线下活动会涨价\n\n大多数东西会降价\n\n当然，这只是推测，每一个预测都是推测，我们不知道，没人知道，但这很可能发生 https://t.co/67dSOBoiwD https://t.co/L71ASZxcmW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135381546328838246",
+          "user": "levelsio",
+          "text": "Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG",
+          "text_zh": "AGI 预期带来的价格下降 https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG"
+        }
+      ]
+    },
+    {
+      "id": "2135381546328838246",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135381546328838246",
+      "created_at": "2026-12-22T14:26:48.000Z",
+      "created_at_bj": "2026-12-22 22:26",
+      "views": 523597,
+      "rate_per_hour": 27682,
+      "basis": "snapshot",
+      "prev": {
+        "views": 509099,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1744,
+        "impression_count": 523597,
+        "like_count": 2798,
+        "quote_count": 80,
+        "reply_count": 256,
+        "retweet_count": 186
+      },
+      "already_pushed": true,
+      "text": "Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG",
+      "text_zh": "AGI 预期带来的价格下降 https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135377637325639902",
+          "user": "",
+          "text": "@Niklas_Sikorra @levelsio The things that stayed below inflation are all examples of atoms that have a lower price because of intelligence (human).\n\nRobotics = leverage https://t.co/jsSuHmA8qD",
+          "text_zh": "@Niklas_Sikorra @levelsio 那些涨幅一直低于通胀的东西，都是因为（人类的）智能而变得更便宜的实体物品的例子。\n\n机器人 = 杠杆 https://t.co/jsSuHmA8qD"
+        }
+      ]
+    },
+    {
+      "id": "2135444856054956417",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135444856054956417",
+      "created_at": "2026-12-22T18:38:22.000Z",
+      "created_at_bj": "2026-12-23 02:38",
+      "views": 36117,
+      "rate_per_hour": 3752,
+      "basis": "snapshot",
+      "prev": {
+        "views": 34152,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 36117,
+        "like_count": 329,
+        "quote_count": 6,
+        "reply_count": 77,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+      "text_zh": "2026 年 Uber 的现状：\n\n- 车里有一股大麻烟灰缸的味道\n- 司机开车时自己刷手机刷到脑子坏掉\n- 然后打电话给别人，说话比乘客还大声\n- 辱骂其他司机\n- 鲁莽驾驶\n\n今天我在巴黎就碰上了这种情况，两位司机的评分分别是 4.5 和 4.9\n\n我等不及 Robotaxi 来接管了。",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135340869092053340",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135340869092053340",
+      "created_at": "2026-12-22T11:45:10.000Z",
+      "created_at_bj": "2026-12-22 19:45",
+      "views": 13797,
+      "rate_per_hour": 430,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13572,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 13797,
+        "like_count": 104,
+        "quote_count": 11,
+        "reply_count": 89,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I just shipped a little Wrapped feature for DataFast users and got curious what my own startup’s Wrapped would look like.\n\nSo... DataFast Wrapped 2026:\n\n- 1,137 customers\n- 15,043 websites\n- 2.38 billion pageviews\n- 15.1 million payments\n- $1,018,518,124 in tracked payments\n\nSome things I found interesting digging into the data:\n\n📱 Mobile accounted for 72% of traffic\n🤖 ChatGPT sent $821K worth of paying customers to DataFast users\n🛒 Black Friday generated 2.9× more money than Cyber Monday\n📈 AI traffic grew 135% while overall traffic grew just 8% across the same websites.\n🕷️ Meta made more verified bot requests than OpenAI, Google, Microsoft and Anthropic combined\n🤖 robots.txt was requested 85× more often than llms.txt\n🇦🇺 Australia ranked 16th for traffic but 2nd for revenue\n💰 $9.99 was paid 119x more often than $10\n🐧 398 pageviews came from Antarctica",
+      "text_zh": "我刚给 DataFast 用户上线了一个小小的 Wrapped 功能，于是好奇我自己这家创业公司的 Wrapped 会是什么样。\n\n所以……DataFast Wrapped 2026：\n\n- 1,137 位客户\n- 15,043 个网站\n- 23.8 亿次页面浏览\n- 1510 万笔支付\n- 追踪到的支付金额 $1,018,518,124\n\n翻数据时我发现一些有意思的点：\n\n📱 移动端占了 72% 的流量\n🤖 ChatGPT 给 DataFast 用户带来了价值 $821K 的付费客户\n🛒 黑色星期五产生的金额是网络星期一的 2.9 倍\n📈 同一批网站上，AI 流量增长了 135%，而整体流量只增长了 8%。\n🕷️ Meta 发出的已验证机器人请求，比 OpenAI、Google、Microsoft 和 Anthropic 加起来还多\n🤖 robots.txt 被请求的次数是 llms.txt 的 85 倍\n🇦🇺 澳大利亚流量排第 16，收入却排第 2\n💰 支付 $9.99 的次数是支付 $10 的 119 倍\n🐧 有 398 次页面浏览来自南极洲",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135460476347924791",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "created_at": "2026-12-22T19:40:27.000Z",
+      "created_at_bj": "2026-12-23 03:40",
+      "views": 47666,
+      "rate_per_hour": 12182,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41286,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 204,
+        "impression_count": 47666,
+        "like_count": 439,
+        "quote_count": 18,
+        "reply_count": 144,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "text_zh": "这件事我想了一阵子了。在团队协作上，我站 mono-dot + agents 这一边。\n\n个人生活里养着 34 个 agent 组成的一支队伍，感觉很怪。难怪它们互相发东西的时候，使用量会暴跌。 https://t.co/B1EiJw6q4A",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135422710687912266",
+          "user": "",
+          "text": "multiple bots was the wrong abstraction\n\nit's a gimmick\n\nit's useful insofar as it helps people understand that they should treat ai more like a teammate than a program\n\nthis is helpful, because it tricks people's brains into asking it for more ambitious tasks\n\nthat being said, https://t.co/3ZydEuoC9M",
+          "text_zh": "多个机器人是错误的抽象\n\n这是一个噱头\n\n它很有用，因为它可以帮助人们理解他们应该将人工智能视为队友而不是程序\n\n这很有帮助，因为它会欺骗人们的大脑，要求它完成更雄心勃勃的任务\n\n话虽这么说，https://t.co/3ZydEuoC9M"
+        }
+      ]
+    },
+    {
+      "id": "2135492631635329424",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135492631635329424",
+      "created_at": "2026-12-22T21:48:13.000Z",
+      "created_at_bj": "2026-12-23 05:48",
+      "views": 596,
+      "rate_per_hour": 407,
+      "basis": "snapshot",
+      "prev": {
+        "views": 383,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 596,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "they're watching https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "text_zh": "他们在看着 https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135124821574889585",
+          "user": "egeberkina",
+          "text": "being unserious https://t.co/YiZMZnL2Sz",
+          "text_zh": "一副不正经的样子 https://t.co/YiZMZnL2Sz"
+        }
+      ]
+    },
+    {
+      "id": "2135389306231615926",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135389306231615926",
+      "created_at": "2026-12-22T14:57:38.000Z",
+      "created_at_bj": "2026-12-22 22:57",
+      "views": 8655,
+      "rate_per_hour": 2877,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7148,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 82,
+        "impression_count": 8655,
+        "like_count": 315,
+        "quote_count": 2,
+        "reply_count": 4,
+        "retweet_count": 30
+      },
+      "already_pushed": false,
+      "text": "The Black Mamba https://t.co/WF1i26gKsQ",
+      "text_zh": "黑曼巴 https://t.co/WF1i26gKsQ",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135460476347924791",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "created_at": "2026-12-22T19:40:27.000Z",
+      "created_at_bj": "2026-12-23 03:40",
+      "views": 47666,
+      "rate_per_hour": 12182,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41286,
+        "checked_at": "2026-12-23T06:06:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 204,
+        "impression_count": 47666,
+        "like_count": 439,
+        "quote_count": 18,
+        "reply_count": 144,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "text_zh": "这件事我想了一阵子了。在团队协作上，我站 mono-dot + agents 这一边。\n\n个人生活里养着 34 个 agent 组成的一支队伍，感觉很怪。难怪它们互相发东西的时候，使用量会暴跌。 https://t.co/B1EiJw6q4A",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135422710687912266",
+          "user": "",
+          "text": "multiple bots was the wrong abstraction\n\nit's a gimmick\n\nit's useful insofar as it helps people understand that they should treat ai more like a teammate than a program\n\nthis is helpful, because it tricks people's brains into asking it for more ambitious tasks\n\nthat being said, https://t.co/3ZydEuoC9M",
+          "text_zh": "多个机器人是错误的抽象\n\n这是一个噱头\n\n它很有用，因为它可以帮助人们理解他们应该将人工智能视为队友而不是程序\n\n这很有帮助，因为它会欺骗人们的大脑，要求它完成更雄心勃勃的任务\n\n话虽这么说，https://t.co/3ZydEuoC9M"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 9,
+    "new_hits": 1,
+    "snapshots_before": 10,
+    "snapshots_after": 9,
+    "pushed_before": 553,
+    "pushed_after": 554,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-22T22:38:08.852Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
