@@ -1,0 +1,555 @@
+{
+  "run_at": "2026-12-23T23:16:47+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2316",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135742208028692682",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135742208028692682",
+      "created_at": "2026-12-23T14:19:57.000Z",
+      "created_at_bj": "2026-12-23 22:19",
+      "views": 25452,
+      "rate_per_hour": 25327,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10218,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 25452,
+        "like_count": 204,
+        "quote_count": 3,
+        "reply_count": 36,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "🏨 Here's a pretty interesting form of hidden enshittification\n\nThis hotel in Thailand opened only a month ago, so very new, and mostly great actualy but I did notice this which I had to record for you\n\nThe bedside table drawer doesn't open. Why? Is it locked? Glued shut? No it's a fake drawer\n\nAt first look you're like okay, shit happens, but no this too is completely on purpose, and thought about by some international hotel design agency to reduce costs and labor to the bare minimum\n\nHotels want to minimize housekeeping work from guests who forget stuff in drawers, which happens a lot. So that makes sense yes\n\nBut then why not just remove the drawer from the bedside table?\n\nBecause having a drawer in the bedside table looks good on hotel photos on booking sites, and not having one results in a tiny % less bookings\n\nSo the optimal answer is a bedside table with a fake drawer you can not actually use, same amount of bookings but less labor costs\n\nBut of course in its heart it's another form of enshittification!",
+      "text_zh": "🏨 这是一种非常有趣的隐藏的 enshitification 形式\n\n泰国的这家酒店才一个月前开业，非常新，实际上大部分都很棒，但我确实注意到了这一点，我必须为您记录下来\n\n床头柜抽屉打不开。为什么？锁了吗？粘住了？不，这是一个假抽屉\n\n乍一看，你会觉得好吧，糟糕的事情发生了，但这也完全是故意的，一些国际酒店设计机构考虑过将成本和劳动力降低到最低限度\n\n酒店希望尽量减少客人将东西忘在抽屉里的情况，这种情况经常发生。所以这是有道理的\n\n但为什么不直接从床头柜上拆下抽屉呢？\n\n因为床头柜上有一个抽屉在预订网站上的酒店照片上看起来不错，而没有抽屉会导致预订量减少一点点\n\n所以最佳答案是床头柜带有一个你实际上无法使用的假抽屉，相同的预订量但更少的人工成本\n\n但当然，其本质是另一种形式的enshittiification！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "1924156939119841768",
+          "user": "levelsio",
+          "text": "Yesterday we went to the pool, there was no staff present, just a girl who was highly uninterested\n\nSo then we wanted to go swim but a family had brought their dog to swim in the pool 😂\n\nSo we spoke to staff, turns out this 5-star hotel has outsourced everything to other companies:\n- the entire pool and spa is ran by a different company\n- the entire cleaning service is ran by a different company\n- the entire in-room dining is ran by a different company\n\nEssentially the hotel itself ONLY runs the front desk and pays the hotel brand for a license, EVERYTHING ELSE is outsourced!\n\nSo there's no way to maintain quality here cause they've outsourced everything to the cheapest bidders\n\nSimilar story to many US airlines, who outsourced all their repairs/mechanics to the cheapest bidders and now have more issues\n\nNow I think we're getting closer to figuring out the source of the collective enshittification, it's managers outsourcing everything to get costs down, but there's no way to maintain quality this way\n\nSame story with car companies. There was this video by the Ford CEO here who said they couldn't make any changes to their car's features because they have 150 suppliers that all do something specific (like the car seat control, the dashboard, the media system, the breaking system). They do almost nothing in-house anymore!\n\nWhich is why you see some brands return to full in-house, like Elon Musk tries to build everything in-house with Tesla, Starlink and SpaceX. Only way to control quality is control the full experience\n\nNow at least we know how to solve the enshittification\n\nVERY interesting",
+          "text_zh": "昨天我们去了游泳池，没有工作人员在场，只有一个非常不感兴趣的女孩\n\n然后我们想去游泳，但是有一家人带着他们的狗去游泳池游泳😂\n\n因此我们与工作人员交谈，结果发现这家五星级酒店已将一切外包给其他公司：\n- 整个泳池和水疗中心由另一家公司运营\n- 整个清洁服务由另一家公司运营\n- 整个客房内用餐由另一家公司运营\n\n本质上，酒店本身只经营前台并向酒店品牌支付许可证费用，其他一切都是外包的！\n\n所以这里没有办法保持质量，因为他们把所有东西都外包给了最便宜的投标人\n\n与许多美国航空公司类似的故事，他们将所有维修/机械工作外包给最便宜的投标人，现在遇到了更多问题\n\n现在我认为我们越来越接近找出集体enshittiification的根源，它是管理者外包一切以降低成本，但没有办法以这种方式保持质量\n\n汽车公司也有同样的情况。福特首席执行官在这里播放了这段视频，他表示他们无法对汽车的功能进行任何更改，因为他们有 150 家供应商，他们都做特定的事情（例如汽车座椅控制、仪表板、媒体系统、制动系统）。他们几乎不再在内部做任何事情了！\n\n这就是为什么你会看到一些品牌完全回归内部，比如埃隆·马斯克（Elon Musk）试图与特斯拉、Starlink 和 SpaceX 一起在内部建造所有产品。控制质量的唯一方法是控制完整的体验\n\n现在至少我们知道如何解决enshitification\n\n很有趣"
+        }
+      ]
+    },
+    {
+      "id": "2135721843055346173",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135721843055346173",
+      "created_at": "2026-12-23T12:59:01.000Z",
+      "created_at_bj": "2026-12-23 20:59",
+      "views": 62619,
+      "rate_per_hour": 30396,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44336,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 552,
+        "impression_count": 62619,
+        "like_count": 503,
+        "quote_count": 8,
+        "reply_count": 27,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "Very accurate article, great read 10/10 https://t.co/H7WeXRYEWM",
+      "text_zh": "非常准确的文章，很棒的阅读 10/10 https://t.co/H7WeXRYEWM",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135453155278406084",
+          "user": "",
+          "text": "A month ago, I stepped foot for the first time in China since November 2019. Last time I came here, it was a 2 days trip in Shanghai. Internet was horrible, Shanghai was still one of the most polluted cities on the planet, a lot of beggars in the streets and outside the city center, the feeling was obnoxious. You could feel the entire city and population was on a transition period.\n\nBut over the last 7 years, everything changed. Most of you have probably seen it on social media, but stepping foot in a Chinese city today feels like entering into a utopian sci-fi movie.\n\nI was thinking about heading to China for a very long time, since 2020. So when I arrived in Hangzhou a few weeks ago, I was extremely excited to discover everything this place has to offer. Not only was I pleasantly surprised, but I realised how far ahead China had become. \n\nTo the point where I don't think any country will be able to compete for the centuries to come. And let me explain why.\n\nI. QUICK HISTORY RECAP\n\nWe tend to forget that for a considerable part of human history, China was the largest and one of the most technologically advanced economies on the planet. Up to 1820, China alone accounted for roughly a third of the world's GDP. \nThen came the Industrial Revolution in Europe, which China largely missed. The Opium Wars, a series of rebellions, the fall of the last Chinese dynasty, the Japanese invasion and a civil war. By 1950, China's share of the world's GDP had fallen to roughly 5%.\nThings didn't exactly get better overnight with Mao taking power in 1949. The Great Leap Forward led to one of the deadliest famines in human history, followed a few years later by a decade of chaos during the Cultural Revolution. But Mao did what very few leaders managed to do: unifying an entire country's population.\nIt wasn't until 1978, two years after Mao's death, that Deng Xiaoping started opening up the Chinese economy to the rest of the world. Private entrepreneurship gradually came back, foreign investments were encouraged and China slowly became the factory of the world.\nOver the following four decades, nearly 800 million Chinese people escaped extreme poverty. \nThat's 2x the entire population of Europe.\nA Chinese person turning 60 today has lived through pretty much the entire transformation of modern China. From the Cultural Revolution to the country I'm currently writing this from.\nAnd for the better part of those last 40 years, we've been asking ourselves how long it would take China to catch up with the West.\nAfter spending a few weeks here, I'm starting to think we're asking the question the wrong way around.\n\nII. THE GAP\nOn what exact date did the United States overtake Great Britain as the world's leading superpower?\nAnd at what point did the average British citizen realise that the centre of the world had shifted to the other side of the Atlantic?\nWe tend to associate the rise and fall of civilisations with very specific dates because it makes history considerably easier to teach. But the fall of the Western Roman Empire was a succession of events that took place over generations.\nI doubt the average Roman citizen woke up one morning with the sudden realisation that he was living through the collapse of one of the greatest civilisations in human history.\nAnd I sometimes wonder how future historians will describe the period we're currently living through.\nWill they consider the early 21st century the beginning of China's ascension to first place, or will they consider that the transition had already taken place while the rest of us were still debating whether it would ever happen?\nBecause if you were to spend a few weeks travelling between the 20 most developed cities in China and their American or European equivalents, I think you'd have a very hard time convincing yourself that China is still playing catch-up.\nAnd please, forget about Shanghai, Beijing and Shenzhen for a second.\nLook at Hangzhou, Chengdu, Chongqing, Wuhan, Suzhou, Nanjing or Qingdao.\nCities that a considerable portion of the Western population would struggle to locate on a map, yet would completely change their perception of what a modern city should look like.\nWhat surprised me the most, however, was the magnitude of the changes that had taken place during my seven years away from China.\nTo give you an idea, when I visited Shanghai in November 2019, China already had the largest high-speed railway network in the world, with approximately 35,000 kilometres of tracks.\nBy the end of 2025, that number had reached 50,400 kilometres. english.www.gov.cn\nFrance, one of the historical pioneers of high-speed rail, has approximately 2,700 kilometres of dedicated high-speed lines. SNCF Réseau\nIn six years, China added the equivalent of more than five entire French high-speed railway networks to an already existing network that was the largest on earth.\nAnd this is where I think most people make a fundamental mistake when comparing China to the West.\nThey compare the two countries at a given moment in time, completely disregarding the speed at which each one is moving.\nI could understand someone visiting China 20 years ago and concluding that it would eventually catch up with the West. I could even understand someone making that argument ten years ago.\nBut visiting China today, the question I keep asking myself is the complete opposite.\nHow long would it take us to catch up with them?\nAnd assuming we somehow managed to mobilise the political will, financial resources and human capital necessary to do so, where exactly would China be by the time we got there?\nHere are a few things I've noticed since arriving in China that make me believe the transition has already taken place.\nIII. THE NEW LAND OF OPPORTUNITIES\nThink about what attracted some of the most talented and ambitious people on earth to the United States throughout the 20th century.\nGreat infrastructure. An enormous domestic market. Access to the latest technologies. High purchasing power. Plenty of room to build. A culture that rewarded ambition, encouraged risk-taking and genuinely believed tomorrow would be better than yesterday.\nSuccess stories everywhere, from people of all ages and backgrounds.\nNow take a look at China in the 21st century.\nA considerable part of that description applies almost word for word to what's happening here today.\nWhat made the American Dream so powerful was the idea that you could arrive in the United States with absolutely nothing, work your ass off and build something that would fundamentally change the trajectory of your entire family within a single generation.\nAnd I think somewhere along the way, America became an increasingly attractive destination for people who had already made it, while becoming a considerably more expensive place for those who were still trying to.\nImagine you're 23 years old, have $30,000 in savings and want to dedicate the next two years of your life to building a company.\nHow much of that money would you have left after spending a year living in San Francisco or New York?\nAnd how much would you have left after spending a year living in Hangzhou?\nEvery dollar you don't spend on rent, transportation, food or basic necessities is an additional dollar you can invest in your business. Every additional month you can afford to live without generating revenue is another opportunity to figure out what you're doing wrong.\nPeople considerably underestimate how much entrepreneurship depends on how long you can afford to fail.\nAnd if you're building a physical product, the advantages of being in China become even more obvious.\nThere's a growing community of foreign entrepreneurs, including Americans from Silicon Valley, travelling to Shenzhen to develop prototypes, meet suppliers and build their companies. Dedicated spaces are even emerging to accommodate foreign robotics and AI hardware founders. reuters.com\nSomething I find particularly interesting about the world we're entering is that you no longer necessarily need to live where your customers live.\nIf you're building a software company, a clothing brand, an e-commerce business or a digital product, you can sell to Americans from virtually anywhere on the planet.\nSo what exactly justifies paying American prices for everything in your personal life?\nOutside of a handful of cities where the concentration of talent, capital and connections still provides an exceptional competitive advantage, I find it increasingly difficult to justify moving to the United States as a young entrepreneur starting from scratch.\nAnd I'm going to say something that will probably upset a considerable number of people.\nSome of the most ruthless capitalists on this planet currently live in a country governed by a Communist Party.\nThere's something incredibly ironic about watching the United States, the historical champion of free-market capitalism, introduce a 100% tariff on Chinese electric vehicles in 2024 to protect its domestic automobile industry. ustr.gov\nI'm perfectly aware of the role government subsidies, industrial policies and restrictions on foreign competition have played in China's development.\nBut I still find it fascinating that after spending decades trying to convince communist countries of the benefits of capitalism, we're now trying to figure out how to prevent some of their companies from outcompeting ours.\nFor most of the 20th century, if you were young, ambitious, willing to take risks and wanted to be surrounded by people building the future, America was the obvious destination.\nFor the first time in a very long time, I think there's a serious alternative.\nIV. THE FUTURE IS ALREADY NORMAL HERE\nA few days ago, I walked into a random shopping mall in Hangzhou and saw children playing football against robots.\nRight next to the lobby of my building, there are people training robots using what looks like a PS5 controller.\nNobody stops to watch. Nobody takes pictures. Nobody seems particularly impressed by any of it.\nExcept me, of course. I'm standing there like a fucking idiot filming everything.\nAnd I think this perfectly illustrates one of the most fascinating aspects of living in China today.\nA considerable amount of what we consider futuristic in the West has already gone through the entire process of being invented, developed, commercialised, introduced to the general population and eventually becoming boring here.\nThere's an enormous difference between watching a video of a humanoid robot on X and having to walk past one every morning on your way to get breakfast.\nBut oddly enough, some of the things I've appreciated the most about living here have very little to do with advanced technology.\nTake the streets, for example.\nA wide sidewalk for pedestrians. A separate lane for bicycles and electric scooters. A road for cars. And an entire metro network running underneath your feet.\nExactly how you would design a city if you were given a blank piece of paper and asked to make transportation as convenient as possible for everyone living in it.\nIn a considerable part of the United States, losing access to your car means potentially losing access to your job, your grocery store, your gym and a significant portion of your social life.\nAnd the privilege of being able to move around comes at a considerable financial cost.\nAn entry-level 2027 Toyota Corolla in the United States costs approximately $24,600 including delivery, before taxes. In China, you can purchase a brand-new two-door Wuling Mini EV for approximately $5,000. Toyota USA Newsroom\nObviously, these are two very different vehicles. But if all you need is something to get you to work, pick up groceries and drive around your neighbourhood, how much more car do you actually need?\nAnd the funniest part is that in a city like Hangzhou, I barely see a reason to own one in the first place.\nThen there's the high-speed railway.\nAs a Frenchman who grew up with the TGV, I wasn't expecting trains to be among the things that impressed me the most about China.\nYou sit down in a first-class seat that feels remarkably close to flying, open your laptop, get a few hours of work done and suddenly find yourself hundreds of kilometres away in an entirely different city.\nFrom Hangzhou, I can get to Shanghai in less than an hour on certain trains. trip.com\nThere are people in Los Angeles who spend more time than that getting to their office every morning.\nThink about how much this changes your relationship with the country you live in.\nA city that would normally require planning an entire weekend around visiting becomes somewhere you can spontaneously decide to have lunch. A business meeting hundreds of kilometres away becomes something you can attend and still be home for dinner.\nThe country effectively becomes smaller, while the number of opportunities available to you becomes considerably larger.\nAnd then there are the little things.\nSomething I've noticed about restaurants in China is that the picture on the menu will often show you a relatively small portion of food, only for the waiter to arrive with three times what you were expecting.\nIn Europe, we seem to have perfected the art of doing the exact opposite.\nI once ordered dumplings expecting five of them based on the picture.\nThey brought me twenty.\nThe entire meal ended up costing $15.\nThere were four of us.\nI could probably spend the next ten pages of this article describing hundreds of these seemingly insignificant differences. And individually, most of them would hardly justify writing an article about the rise of a civilisation.\nBut when almost every interaction you have throughout your day is cheaper, faster or more convenient than what you're accustomed to, you eventually start questioning a lot of the things you've spent your entire life accepting as normal.\nAnd I keep coming back to those children playing football against robots in the shopping mall.\nBecause if you asked me what I saw that afternoon, I'd probably spend the next five minutes telling you about the robot.\nIf you asked one of those kids, he'd probably just tell you the score.\n\nV. MY EXPERIENCE IN THE USA\n\nI lived in Houston, Texas for close to a year and a half. While I was there, I had the chance to visit nearly every main city in 21 different states.\n\nI grew up with the American dream: for a young French guy like me, the US represents success, individual liberties, freedom, the pinnacle of human achievements.\n\nBut over the last decade, this dream started to die. \n\nVI. THE WEST IS LIVING OFF ITS INHERITANCE\n\nWalk through any major city in Western Europe and take a look around you. How much of what you admire was built in the last 30 years?\nWhen you visit a European city, do you visit it for what it is today, or for what it used to be?\nRemove everything built before 1950 in Paris. How many people would still work 100 extra hours at the job they hate to pay for the trip?\nI doubt many would make the trip to see La Défense.\nParis has essentially become an open-air museum. And you could make a similar argument for Rome, Brussels, Madrid, Milan and most major European cities.\nSo where does this sense of superiority Europeans have towards the rest of the world come from? Especially towards countries that are currently building what we're so proud to have inherited?\nWhether it's environmentalism, socialism or even wokism, Western nations somehow convinced themselves that they deserved to have a say in how the rest of the world should develop. Yet the people preaching these ideas inherited their prosperity from generations that operated under very different principles.\nI often wonder how much of Europe we would have been able to build had we imposed on ourselves the same restrictions we now expect developing countries to respect.\nAs a European myself, I've never understood this mentality. And it's a big reason why I left. I came to the realisation that the future would be built elsewhere.\nYou have every right to be proud of what your fathers built, provided you take care of it and leave something even better for your children.\nAnd this is where I believe the West has severely failed.\nWhether you're a 20-year-old in Texas, France or Australia, the prospect of buying a house, starting a family and achieving the same standard of living your parents enjoyed at your age feels increasingly out of reach.\nBut there's another, less obvious problem about living off your inheritance.\nThe more you inherit, the more you have to spend just to stand still.\nEvery road, bridge, railway, tunnel, sewage system and public building constructed over the last century needs to be maintained, repaired and eventually replaced.\nAnd as your infrastructure ages, an increasingly large part of your resources goes towards keeping the country functioning as it already does.\nThink about it from a political perspective.\nA mayor who allows an existing bridge to deteriorate to the point where it has to be closed will have thousands of angry commuters outside his office the following morning. A mayor who postpones the construction of a new bridge by another five years will have those same commuters continue taking the 40-minute detour they've been taking their entire lives.\nOne problem demands immediate attention. The other can always wait.\nAnd this is how you end up spending billions upon billions on infrastructure without fundamentally changing the way people live.\nRenovating a century-old railway line is necessary. But building a new one can completely change the economic geography of a country. Entire cities become more attractive to businesses, previously isolated regions gain access to employment opportunities, and land that was once too far away from economic centres becomes a viable place to live.\nEvery new piece of infrastructure creates opportunities to build something else around it.\nWhat worries me most, however, is how decades of this mentality eventually shape the collective ambition of a population.\nAt some point, a society becomes so obsessed with preserving its past that it loses its excitement for the future.\nAnd there's something deeply ironic about that. Had the generations that built the Paris we admire today been as obsessed with preserving the Paris they inherited, much of what we love about the city wouldn't exist.\nPerhaps the best way I can describe the difference between Europe and China is through a thought that occurred to me shortly after arriving here.\nWhen I walk through Paris, I often find myself wondering what the city looked like 100 years ago.\nWhen I walk through Hangzhou, I find myself wondering what the city will look like 10 years from now.\nVII. THEY KNOW EVERYTHING ABOUT US. WE KNOW NOTHING ABOUT THEM.\nWithout opening Google Maps, how many American cities can you name?\nProbably a few dozen without putting too much thought into it.\nNow, how many Chinese cities can you name?\nDo the same exercise with actors, singers, entrepreneurs, athletes and companies.\nAnd remember that we're talking about a country with more than four times the population of the United States.\nMost of you know who Mark Zuckerberg, Jeff Bezos and Elon Musk are. But how many of you have ever heard of Zhang Yiming?\nSome of you probably spend several hours a day on one of his company's applications, TikTok. ByteDance\nThere's a very good chance you could sit down with a 25-year-old Chinese guy in Shanghai and have a conversation about American movies you both watched growing up, European football, Western luxury brands or American politics.\nHow long do you think the conversation would last if you reversed the roles?\nOne of the most fascinating things about coming to China is discovering the existence of an almost entirely parallel world.\nAn entire internet, entertainment industry, celebrity culture and technological ecosystem that hundreds of millions of people interact with daily, yet remains almost completely unknown to us.\nIn 2025, a Chinese animated movie called Ne Zha 2 became the highest-grossing animated movie in history, generating over $2 billion at the box office. reuters.com\nHow many of you have even seen the trailer?\nWe spend a considerable amount of time discussing what Chinese people aren't allowed to see on the internet. Coming here made me realise how little of theirs we had ever bothered to look at.\nAnd I'm probably one of the best examples of this ignorance.\nI spent two days in Shanghai in 2019 and carried an opinion of an entire country for the following seven years based largely on those 48 hours.\nEven as someone who had been interested in China since 2020, I was completely unprepared for what I discovered when I arrived in Hangzhou.\nNow imagine the consequences of this disconnect on an industrial, economic and geopolitical level.\nFor decades, Chinese entrepreneurs have been studying our companies, our products, our technologies, our business models and our mistakes. Meanwhile, we were still making jokes about the quality of Chinese products.\nWe somehow assumed that if China ever caught up with us, we'd be among the first to know.\nBut a Chinese company can become a multibillion-dollar business, accumulate years of experience and serve hundreds of millions of customers before the average European even hears its name.\nAnd by the time we discover its existence, it's usually because it's coming after our market.\nVIII. THE PRICE OF WINNING\nThere's one question I've been asking myself since I arrived in China.\nWould I still be writing this article if I had to find a job here tomorrow and live off a Chinese salary?\nBecause there's something fundamentally dishonest about moving to a country with a Western income, enjoying its relatively low cost of living and immediately concluding that everyone living there enjoys a superior quality of life.\nWhen I order food and find it ridiculously cheap, I'm mentally converting the price into euros.\nThe guy delivering it to my apartment has a very different relationship with that same amount of money.\nAnd I think anyone genuinely interested in understanding China's success needs to acknowledge the price at which it came.\nImagine spending most of your childhood preparing for an examination that will largely determine which universities you'll have access to, only to graduate and find yourself competing against millions of other young people who went through exactly the same process.\nThe pressure surrounding the Gaokao, China's national university entrance examination, is difficult to comprehend for someone who grew up in France. Caixin Global\nAnd the competition doesn't exactly disappear once you enter the workforce.\nAccording to China's National Bureau of Statistics, employees in Chinese enterprises were working an average of 48.6 hours a week at the end of 2025. stats.gov.cn\nAdd to that the difficulty of purchasing an apartment in cities like Shanghai or Shenzhen, the financial responsibility of taking care of ageing parents and the increasingly expensive prospect of raising children.\nChina recorded 7.92 million births in 2025, against 11.31 million deaths. Its population declined by 3.39 million people in a single year. stats.gov.cn\nThere's also the question of individual freedoms and censorship.\nI just spent an entire section of this article openly criticising the political, economic and ideological direction of the part of the world I come from.\nWould I feel equally comfortable publishing an article this critical of the Chinese Communist Party, in Mandarin, under my own name, on a Chinese social media platform?\nProbably not. Freedom House\nWhich brings me to a question I'm particularly interested in asking young Chinese people during my time here.\nIf you had the financial means, the language skills and the legal right to live anywhere in the world, would you still choose to build your future in China?\nAnd more importantly, why?\nI left France because I believed I could build a better life elsewhere. It would be incredibly hypocritical of me to dismiss the opinion of a young Chinese person who came to the same conclusion about his own country.\nThere's another question that I believe will become increasingly important over the coming decades.\nHow do you convince a generation born into relative prosperity to make the same sacrifices as a generation born into poverty?\nI can understand why someone who grew up without electricity, running water or enough food would be willing to work 70 hours a week to ensure his children never experienced the same conditions.\nBut what exactly are you offering his grandchildren in exchange for those same 70 hours?\nAfter all, if the entire purpose of sacrificing your own quality of life was to give your children a better one, can you really blame them for wanting to enjoy it?\nIX. MADE IN CHINA\nWhen I was growing up, \"Made in China\" was something you said when a product broke five minutes after purchasing it.\nIt was almost universally associated with cheap materials, questionable quality and poorly executed copies of Western products.\nAnd for a very long time, that reputation was justified.\nAlthough, looking back at it, there was something quite funny about the way we attributed credit.\nThe €1,000 iPhone in your pocket was a masterpiece of American engineering. The €3 charging cable that stopped working after two weeks was a perfect example of Chinese manufacturing.\nBoth could have been manufactured in the same country.\nFast forward a few years.\nIn October 2024, Jim Farley, the CEO of Ford, revealed that he had a Xiaomi SU7 flown from Shanghai to Chicago, had been driving it for six months and didn't want to give it up. businessinsider.com\nRead that again.\nThe CEO of one of the most historically significant automobile manufacturers in the world was driving the first car ever produced by a Chinese smartphone company.\nBYD started manufacturing rechargeable batteries in 1995, supplied companies like Motorola and Nokia, and eventually entered the automobile industry in 2003. byd.com\nDJI became the brand you look for when purchasing a drone. Huawei commercialised a smartphone that folds into three. DeepSeek forced the world to reconsider what it takes to develop competitive AI models. Unitree is making humanoid robots increasingly accessible.\nTwo of those companies, DeepSeek and Unitree, are based in the very city I'm currently writing this article from. 华为官网\nWhat exactly did we expect would happen after spending four decades teaching an entire country how to manufacture almost everything we consume?\nSomewhere along the way, we convinced ourselves that the valuable part of creating a product was coming up with the idea, and that manufacturing it was the relatively unimportant part we could outsource to whoever offered the cheapest labour.\nBut how much knowledge do you accumulate after manufacturing several hundred million units of a product?\nYou know which components fail, which materials are unnecessarily expensive, which manufacturing processes could be improved and which suppliers are capable of solving a particular problem.\nEventually, you have a pretty good idea of how to build a better version yourself.\nAnd then there's the geographical advantage.\nImagine you're a 25-year-old entrepreneur trying to build a new piece of consumer electronics in Shenzhen. Within driving distance, you can find component suppliers, engineers, factories, tooling specialists and manufacturers capable of producing your first prototype. wired.com\nIf something goes wrong, you can physically visit the factory, sit down with the engineer responsible for the component and work on a solution that same afternoon.\nNow imagine doing the exact same thing from Paris, with your suppliers located 10,000 kilometres away.\nHow many more versions of your product could you test over the course of a year? How many more mistakes could you afford to make? How much faster could you bring your product to market?\nMultiply that advantage across thousands of companies, over several decades, and you start to understand the magnitude of the industrial advantage China has accumulated.\nWe spent decades outsourcing the manufacturing of our inventions to China. We seem genuinely surprised that we also outsourced a considerable part of the knowledge required to invent the next ones.\nX. CHINA'S BIGGEST COMPETITOR IS CHINA\nWhenever the subject of Chinese electric vehicles comes up in Europe, the conversation usually revolves around how Volkswagen, Renault, BMW or Mercedes are supposed to compete with BYD.\nI'm personally more curious about how the fuck you're supposed to compete with BYD if you're another Chinese car manufacturer.\nImagine spending three years and several hundred million dollars developing an electric vehicle, only for one of your competitors to announce a better-equipped model at a 20% lower price a few weeks before your launch.\nAnd then imagine having another ten competitors capable of doing the exact same thing.\nIn February 2025, BYD announced that it would be introducing advanced driver-assistance features across most of its range, including vehicles costing as little as $9,500. reuters.com\nWhat was previously a premium feature suddenly became something consumers could expect from an entry-level vehicle.\nAccording to research from AlixPartners reported by Reuters, the average age of a Chinese-brand electric or plug-in hybrid model being sold in China in 2025 was 1.6 years, compared with 5.4 years for foreign brands. Some Chinese manufacturers had reduced their development cycles to as little as 18 months. reuters.com\nThink about how quickly your competitive advantage disappears in an environment like this.\nAnd this phenomenon extends well beyond the automobile industry.\nIn 2025, Alibaba, JD.com and Meituan entered such an aggressive competition over instant deliveries that consumers could receive free breakfasts and drinks through promotional offers. reuters.com\nTry explaining to a European restaurant owner that, somewhere in China, three multibillion-dollar companies are fighting over who gets to deliver your breakfast for free.\nThere's actually a Chinese word that describes this phenomenon particularly well.\nNeijuan (内卷), commonly translated as involution. A situation in which everyone is forced to work increasingly hard simply to maintain their relative position.\nIt's an absolute nightmare for a considerable number of entrepreneurs, employees and investors. Margins disappear, companies go bankrupt and enormous amounts of capital are wasted.\nBut think about the type of company that manages to survive ten years in such an environment.\nNow imagine that company entering a foreign market where its competitors have been comfortably operating with considerably higher margins and significantly longer development cycles.\nAnd the competition doesn't stop at companies either.\nShenzhen, Hangzhou, Shanghai, Beijing and Guangzhou are all competing to attract the country's most talented graduates, entrepreneurs, researchers and businesses.\nLocal governments offer housing incentives, research funding, financial support and preferential conditions to convince promising companies and individuals to settle in their cities. pwccn.com\nIf you're a young Chinese engineer with an ambitious project, several cities have a direct economic interest in convincing you to build it there.\nI think we considerably underestimate what happens when hundreds of millions of ambitious people compete within the same domestic market, share a common language, have access to an enormous industrial base and can immediately distribute a successful product to a population of 1.4 billion people.\nFor a long time, we assumed that China's primary economic ambition was to catch up with the United States.\nBut when a Chinese entrepreneur wakes up on a Monday morning, I doubt his biggest concern is what some American CEO is doing in California.\nHe's probably far more worried about what the guy three buildings down the road managed to build over the weekend.\nXII. THE COMPOUNDING EFFECT OF OPTIMISM\nThere's one advantage China has that I find particularly difficult to quantify, yet I believe might be one of its most important.\nWhat does growing up in a country that visibly improves every five years do to your perception of what's possible?\nImagine being born in Hangzhou in 2000.\nWhen you're 12 years old, your city opens its first metro line.\nBy the time you're 22, its urban rail network extends over 500 kilometres. ehangzhou.gov.cn\nEntire neighbourhoods that didn't exist during your childhood are now home to hundreds of thousands of people. Companies founded in your city are competing with some of the most powerful corporations in the world.\nYour grandparents can still remember a time when owning a bicycle was a considerable financial achievement, while you're trying to decide which electric vehicle to purchase.\nHow does witnessing this amount of progress within your own lifetime shape your expectations for the next 30 years?\nNow let me tell you what growing up in France felt like.\nFor as long as I can remember, I've been hearing about how much better things used to be.\nHow much easier it was to purchase a house. How much safer certain neighbourhoods were. How much better the education system was. How much more purchasing power people had. How my generation would probably have to work longer to receive a smaller pension.\nWhether every single one of these statements is factually correct is almost irrelevant to the point I'm trying to make.\nWhat happens to an entire generation that grows up constantly hearing that the best years of its country are behind it?\nAnd more importantly, how does that influence the decisions these people make once they become adults?\nIf you genuinely believe that your city will be twice as prosperous in 20 years, purchasing property there makes sense. Starting a business makes sense. Investing your savings locally makes sense. Building a family there makes sense.\nYou're willing to accept a certain amount of discomfort and financial risk today because you expect to participate in something considerably bigger tomorrow.\nBut if you believe your country is slowly deteriorating, your priorities change.\nYou start thinking about protecting what you already have. Moving your capital elsewhere. Obtaining a second passport. Finding a better country to raise your children in.\nAnd this is where things become particularly interesting.\nOptimism compounds. So does pessimism.\nThe entrepreneur who believes in the future of his city opens a business. That business creates employment, attracts talent, generates tax revenue and gives other entrepreneurs a reason to settle nearby.\nHis initial optimism contributes to creating the very future he was optimistic about.\nThe opposite is equally true.\nEvery talented individual who leaves a country because he no longer believes in its future contributes, in some small way, to making his prediction come true.\nAnd I'm fully aware of the irony of being the person writing this.\nI don't think every Chinese person is optimistic about the future. The economic difficulties, employment pressures and demographic challenges I've mentioned earlier give young Chinese people plenty of legitimate reasons to be concerned.\nBut there's an enormous psychological difference between experiencing a difficult period after witnessing 30 years of extraordinary progress and experiencing another difficult period after spending 30 years hearing about your country's decline.\nI sometimes wonder whether a civilisation can remain dominant once a sufficiently large proportion of its own population stops believing in its future.\nBecause earlier in this article, when I told you that I left Europe because I didn't believe the future would be built there, I deliberately left something out.\nI'm one of the people who could have stayed and built it.",
+          "text_zh": ""
+        }
+      ]
+    },
+    {
+      "id": "2135676731142926577",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135676731142926577",
+      "created_at": "2026-12-23T09:59:46.000Z",
+      "created_at_bj": "2026-12-23 17:59",
+      "views": 76138,
+      "rate_per_hour": 13365,
+      "basis": "snapshot",
+      "prev": {
+        "views": 68099,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 312,
+        "impression_count": 76138,
+        "like_count": 1289,
+        "quote_count": 75,
+        "reply_count": 485,
+        "retweet_count": 55
+      },
+      "already_pushed": true,
+      "text": "I keep seeing everyone now vibecode their own games, which is great\n\nBut also nobody is really playing each other's games, or only for a little bit\n\nIt's a lot like repeatedly sending your own baby's photos in the group chat, everyone does a 👍 out of politeness, but nobody actually cares after awhile\n\nYou only care about your own babies (which makes biological sense)\n\nSame with people's games\n\nWhich is fine but interesting to observe, it just feels like the actual entertainment value is for the person creating the thing, not other people playing it",
+      "text_zh": "我经常看到每个人都对自己的游戏进行 vivicode，这很棒\n\n但也没有人真正在玩彼此的游戏，或者只是玩一点点\n\n就像在群里反复发自己宝宝的照片一样，大家出于礼貌点赞，但过了一会就没人在意了\n\n你只关心自己的孩子（这具有生物学意义）\n\n和人家的游戏一样\n\n这很好，但观察起来很有趣，只是感觉真正的娱乐价值是针对创造该东西的人，而不是其他玩它的人",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2128739070125965727",
+          "user": "levelsio",
+          "text": "Everyone creates but nobody consumes https://t.co/yV7DnpVvuC",
+          "text_zh": "每个人都在创造，却没有人在消费 https://t.co/yV7DnpVvuC"
+        }
+      ]
+    },
+    {
+      "id": "2135670104423809512",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135670104423809512",
+      "created_at": "2026-12-23T09:33:26.000Z",
+      "created_at_bj": "2026-12-23 17:33",
+      "views": 90032,
+      "rate_per_hour": 9623,
+      "basis": "snapshot",
+      "prev": {
+        "views": 84244,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 320,
+        "impression_count": 90032,
+        "like_count": 2302,
+        "quote_count": 25,
+        "reply_count": 216,
+        "retweet_count": 151
+      },
+      "already_pushed": true,
+      "text": "🇪🇺 I was 100% convinced this was a parody\n\nAmsterdam wants to remove trash bins because homeless people repeatedly break them open to get the newly introduced small bottle and can deposit money (statiegeld)\n\nEvery morning the streets of Amsterdam are now littered with trash\n\nIf you bring back a small bottle or can to the supermarket you get €0.15 ($0.16) and for a big bottle €0.20 ($0.21)\n\nThe idea here was to save the environment and reuse/recycle more, the result has been that all public trash bins in Dutch cities are now being broken open every day by homeless drug addicts to find cans and bottles\n\nThey then return them and use the money to buy drugs\n\nNow Amsterdam wants to solve that by removing trash bins altogether\n\nIt's an almost exemplary case of degrowth policies: \n\nYou try save the environment (plastic reuse/recycling)\n-> make your citizen's daily life worse (trash everywhere)\n-> don't to enforce rules and arrest the perpetrators (because they are victims)\n-> so instead you remove the most basic feature of society that was useful for your citizens (trash bins!)\n-> and in turn make your citizen's daily life even worse \n\nThe road to degrowth hell is paved with good intentions",
+      "text_zh": "🇪🇺我100%相信这是一个模仿\n\n阿姆斯特丹想拆除垃圾箱，因为无家可归的人反复打开垃圾箱以获得新推出的小瓶子并可以存钱（statiegeld）\n\n每天早上阿姆斯特丹的街道上都布满了垃圾\n\n如果您带回小瓶或罐头到超市，您将获得 0.15 欧元（0.16 美元），而大瓶则为 0.20 欧元（0.21 美元）\n\n这里的想法是为了拯救环境并更多地重复利用/回收，结果是荷兰城市的所有公共垃圾桶现在每天都被无家可归的吸毒成瘾者打开以寻找罐子和瓶子\n\n然后他们将其归还并用钱购买毒品\n\n现在阿姆斯特丹希望通过完全拆除垃圾箱来解决这个问题\n\n这几乎是去增长政策的典型案例： \n\n您尝试拯救环境（塑料再利用/回收）\n-> 让你的公民的日常生活变得更糟（到处都是垃圾）\n-> 不要执行规则并逮捕肇事者（因为他们是受害者）\n-> 因此，你删除了对你的公民有用的最基本的社会特征（垃圾箱！）\n-> 反过来让你的公民的日常生活变得更糟 \n\n通往去成长地狱的道路是由善意铺成的",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135460048524702177",
+          "user": "",
+          "text": "Minder prullenbakken om het afval op straat te verminderen. Want in Tokyo werkt het ook. https://t.co/m2SrHgRQm4",
+          "text_zh": "减少垃圾桶，以减少街道上的垃圾。因为它在东京也有效。 https://t.co/m2SrHgRQm4"
+        }
+      ]
+    },
+    {
+      "id": "2135659425440616892",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135659425440616892",
+      "created_at": "2026-12-23T08:51:00.000Z",
+      "created_at_bj": "2026-12-23 16:51",
+      "views": 94350,
+      "rate_per_hour": 12608,
+      "basis": "snapshot",
+      "prev": {
+        "views": 86766,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 110,
+        "impression_count": 94350,
+        "like_count": 320,
+        "quote_count": 10,
+        "reply_count": 71,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "📉 Fastest declining digital nomad hotspots in 2026\n\n🇲🇦 Marrakesh -38%\n🇺🇸 Denver -36%\n🇮🇹 Venice -36%\n🇪🇸 Tenerife -35%\n🇶🇦 Doha -28%\n🇯🇵 Kyoto -27%\n🇷🇴 Bucharest -26%\n🇦🇪 Dubai -24%\n🇹🇭 Ko Samui -23%\n🇳🇱 Amsterdam -23%\n\nYearly growth\n\nSource: https://t.co/1z6UN2dycP https://t.co/1J0aLlwlLE",
+      "text_zh": "📉 2026 年下降最快的数字游牧热点\n\n🇲🇦 马拉喀什 -38%\n🇺🇸 丹佛 -36%\n🇮🇹威尼斯-36%\n🇪🇸 特内里费岛 -35%\n🇶🇦 多哈 -28%\n🇯🇵 京都 -27%\n🇷🇴布加勒斯特-26%\n🇦🇪迪拜-24%\n🇹🇭 苏梅岛 -23%\n🇳🇱 阿姆斯特丹 -23%\n\n每年增长\n\n资料来源：https://t.co/1z6UN2dycP https://t.co/1J0aLlwlLE",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135306234345513091",
+          "user": "",
+          "text": "Always take this data with a grain of salt BUT:\n-China is having a moment \n- Da Nang is the fastest growing hub\n- Many Canggu people are moving to Uluwatu\n- Paraguay residency is really driving traffic to the city\n- Brazil is having a growth moment (as predicted). \n\n@levelsio would be cool to see a “fastest dexlining destinations”.",
+          "text_zh": "始终对这些数据持保留态度，但是：\n-中国正处于一个时刻 \n- 岘港是增长最快的中心\n- 许多仓古人正在搬到乌鲁瓦图\n- 巴拉圭居住地确实增加了城市的交通量\n- 巴西正处于增长时刻（正如预测的那样）。 \n\n@levelsio 如果能看到“最快的索引目的地”会很酷。"
+        }
+      ]
+    },
+    {
+      "id": "2135659282960155055",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135659282960155055",
+      "created_at": "2026-12-23T08:50:26.000Z",
+      "created_at_bj": "2026-12-23 16:50",
+      "views": 46886,
+      "rate_per_hour": 4253,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44328,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 79,
+        "impression_count": 46886,
+        "like_count": 476,
+        "quote_count": 4,
+        "reply_count": 47,
+        "retweet_count": 18
+      },
+      "already_pushed": true,
+      "text": "🇨🇳 China is absolutely having its moment right now, probably due to opening up its no visa entry to lost of countries this year\n\n🇪🇺 30-day visa free travel for most EU countries! https://t.co/NsQlLSsf0u",
+      "text_zh": "🇨🇳 中国现在绝对是一个好时机，可能是因为今年向失去的国家开放了免签证入境\n\n🇪🇺 大部分欧盟国家30天免签！ https://t.co/NsQlLSsf0u",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135027791855030362",
+          "user": "",
+          "text": "📈 Fastest growing digital nomad hotspots of 2026:\n\n1. 🇨🇳 Shenzhen, China (+101%)\n2. 🇵🇾 Asuncion, Paraguay (+74%)\n3. 🇨🇳 Shanghai, China (+69%)\n4. 🇻🇳 Da Nang, Vietnam (+69%)\n5. 🇮🇩 Uluwatu, Indonesia (+60%)\n6. 🇨🇳 Beijing, China (+49%)\n7. 🇩🇪 Frankfurt, Germany (+41%)\n8. 🇧🇷 Florianopolis, Brazil (+34%)\n9. 🇻🇳 Hoi An, Vietnam (+33%)\n10. 🇸🇪 Stockholm, Sweden (+32%)\n\nhttps://t.co/4QNeLJo4lC",
+          "text_zh": "📈 2026 年增长最快的数字游牧热点：\n\n1.🇨🇳中国深圳（+101%）\n2. 🇵🇾 巴拉圭亚松森 (+74%)\n3.🇨🇳中国上海（+69%）\n4.🇻🇳越南岘港（+69%）\n5.🇮🇩印度尼西亚乌鲁瓦图（+60%）\n6.🇨🇳中国北京（+49%）\n7.🇩🇪德国法兰克福（+41%）\n8.🇧🇷巴西弗洛里亚诺波利斯（+34%）\n9.🇻🇳越南会安（+33%）\n10.🇸🇪瑞典斯德哥尔摩（+32%）\n\nhttps://t.co/4QNeLJo4lC"
+        }
+      ]
+    },
+    {
+      "id": "2135624468156559813",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135624468156559813",
+      "created_at": "2026-12-23T06:32:05.000Z",
+      "created_at_bj": "2026-12-23 14:32",
+      "views": 73802,
+      "rate_per_hour": 11280,
+      "basis": "snapshot",
+      "prev": {
+        "views": 67017,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 749,
+        "impression_count": 73802,
+        "like_count": 1606,
+        "quote_count": 12,
+        "reply_count": 112,
+        "retweet_count": 67
+      },
+      "already_pushed": true,
+      "text": "Because attention is an AGI-proof currency https://t.co/KuxZrA9dwY",
+      "text_zh": "因为注意力是一种不受 AGI 影响的货币 https://t.co/KuxZrA9dwY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135429215260758389",
+          "user": "",
+          "text": "I don’t understand what could motivate someone like Chamath to do this when he’s already a billionaire https://t.co/qKDu1VI2jy",
+          "text_zh": "我不明白当查马斯已经是亿万富翁时，什么会激励他这样做 https://t.co/qKDu1VI2jy"
+        }
+      ]
+    },
+    {
+      "id": "2135623178307448887",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135623178307448887",
+      "created_at": "2026-12-23T06:26:58.000Z",
+      "created_at_bj": "2026-12-23 14:26",
+      "views": 150554,
+      "rate_per_hour": 8319,
+      "basis": "snapshot",
+      "prev": {
+        "views": 145550,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 65,
+        "impression_count": 150554,
+        "like_count": 893,
+        "quote_count": 0,
+        "reply_count": 23,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "Finally more people see it https://t.co/R1qI4EOea4",
+      "text_zh": "终于有更多人看到了 https://t.co/R1qI4EOea4",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135311873436266679",
+          "user": "",
+          "text": "I went to a €200 a night hotel in Berlin 🇩🇪 for them to tell them that they don’t clean rooms until the second night “for the environment”\n\nI immediately proclaimed to reception “fuck the environment, clean my room!”\n\nAfter a fluster across her face, suddenly my room will be cleaned tomorrow.\n\nRetarded fucking city",
+          "text_zh": "我去了柏林一家200欧元一晚的酒店🇩🇪他们告诉他们他们直到第二天晚上才打扫房间“为了环境”\n\n我立即向接待处宣布“去他妈的环境，打扫我的房间！”\n\n她脸上一阵慌乱后，突然想到明天我的房间就要打扫了。\n\n他妈的弱智城市"
+        }
+      ]
+    },
+    {
+      "id": "2135598609928515655",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135598609928515655",
+      "created_at": "2026-12-23T04:49:20.000Z",
+      "created_at_bj": "2026-12-23 12:49",
+      "views": 6869,
+      "rate_per_hour": 141,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6784,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6869,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Here's why Uber is particularly shit in Europe\n\nTL;DR regulation https://t.co/rUvy2RcIOW",
+      "text_zh": "这就是为什么 Uber 在欧洲特别糟糕\n\nTL；DR 监管 https://t.co/rUvy2RcIOW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135591844306182201",
+          "user": "",
+          "text": "Uber faces much stricter EU regs: professional licenses required (no casual UberPop), higher vehicle standards, and labor rules treating drivers more like employees. This raises costs.\n\nUber then takes up to 40-45% via opaque dynamic commissions in many countries, crushing net pay. Good drivers leave; lower-quality ones stay amid oversupply.\n\nResult: smellier cars, phone use, reckless driving. US model is freer and pays better relative to costs.",
+          "text_zh": "Uber 面临着更加严格的欧盟法规：需要专业执照（没有临时的 UberPop）、更高的车辆标准以及将司机视为雇员的劳动规则。这增加了成本。\n\n然后，Uber 在许多国家通过不透明的动态佣金收取高达 40-45% 的佣金，从而压垮了净薪酬。好司机离开；质量较低的产品仍处于供应过剩状态。\n\n结果：汽车气味更重、使用手机、鲁莽驾驶。美国模式更自由，相对于成本而言，支付的费用也更高。"
+        }
+      ]
+    },
+    {
+      "id": "2135577761045774615",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135577761045774615",
+      "created_at": "2026-12-23T03:26:30.000Z",
+      "created_at_bj": "2026-12-23 11:26",
+      "views": 79089,
+      "rate_per_hour": 6823,
+      "basis": "snapshot",
+      "prev": {
+        "views": 74985,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 51,
+        "impression_count": 79089,
+        "like_count": 487,
+        "quote_count": 12,
+        "reply_count": 74,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "Ubers in Europe are at their absolute and utter end state\n\nI can't wait for them to be replaced by Waymos and Robotaxis ASAP\n\nThere's nothing worthy about this mode of transport for customers nor should there be any sympathy for most of these drivers losing their jobs https://t.co/Cp5MqkSlCx",
+      "text_zh": "欧洲的 Uber 正处于绝对的终结状态\n\n我迫不及待地希望它们尽快被 Waymos 和 Robotaxis 取代\n\n对于顾客来说，这种交通方式没有任何价值，也不应该对大多数失业的司机表示同情 https://t.co/Cp5MqkSlCx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135444856054956417",
+          "user": "",
+          "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+          "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我已经等不及 Robotaxi 接管了。"
+        }
+      ]
+    },
+    {
+      "id": "2135749266563830231",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135749266563830231",
+      "created_at": "2026-12-23T14:48:00.000Z",
+      "created_at_bj": "2026-12-23 22:48",
+      "views": 6075,
+      "rate_per_hour": 12661,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 27,
+        "impression_count": 6075,
+        "like_count": 57,
+        "quote_count": 1,
+        "reply_count": 36,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "https://t.co/rykECs6jl1\n\n\"build Age of Empires but with ants\"\n\nAfter seeing @montakaoh's app, I asked GPT 6.3 Astra to build me an RTS game where ants are the main characters. \n\nIt took 31 minutes to build the game. It's crazy and how easy and cheap it's becoming. https://t.co/NbWyLaTgUs",
+      "text_zh": "https://t.co/rykECs6jl1\n\n“用蚂蚁建造帝国时代”\n\n在看到 @montakaoh 的应用程序后，我要求 GPT 6.3 Astra 为我构建一款以蚂蚁为主角的 RTS 游戏。 \n\n构建游戏花了 31 分钟。这太疯狂了，而且它变得多么容易和便宜。 https://t.co/NbWyLaTgUs",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2135702984365678826",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135702984365678826",
+      "created_at": "2026-12-23T11:44:05.000Z",
+      "created_at_bj": "2026-12-23 19:44",
+      "views": 19284,
+      "rate_per_hour": 3360,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17263,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 88,
+        "impression_count": 19284,
+        "like_count": 187,
+        "quote_count": 1,
+        "reply_count": 86,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "I finally added Replays to https://t.co/clUvlhGKw0 🎥🤳\n\nNow you can watch what people do on your website.\n\nI use rrweb to take a snapshot of the page, then replay clicks, scrolls and page changes like a video.\n\nAvailable on Growth and grandfathered plans. https://t.co/hCD3mAihTX",
+      "text_zh": "我终于将重播添加到了 https://t.co/clUvlhGKw0 🎥🤳\n\n现在您可以查看人们在您的网站上做了什么。\n\n我使用 rrweb 拍摄页面快照，然后像视频一样重播点击、滚动和页面更改。\n\n适用于增长计划和祖父计划。 https://t.co/hCD3mAihTX",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135741839420596348",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135741839420596348",
+      "created_at": "2026-12-23T14:18:29.000Z",
+      "created_at_bj": "2026-12-23 22:18",
+      "views": 22933,
+      "rate_per_hour": 25179,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7788,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 759,
+        "impression_count": 22933,
+        "like_count": 333,
+        "quote_count": 7,
+        "reply_count": 60,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "how to become a marketing engineer in 2027 (aka a marketer with ai agents) https://t.co/KimNqpTkmm",
+      "text_zh": "如何在 2027 年成为一名营销工程师（又名人工智能代理营销人员）https://t.co/KimNqpTkmm",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135750403094618585",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135750403094618585",
+      "created_at": "2026-12-23T14:52:31.000Z",
+      "created_at_bj": "2026-12-23 22:52",
+      "views": 634,
+      "rate_per_hour": 1567,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 634,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "The last civilization https://t.co/Xxn7rreu4E",
+      "text_zh": "最后的文明 https://t.co/Xxn7rreu4E",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135642349787304227",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135642349787304227",
+      "created_at": "2026-12-23T07:43:09.000Z",
+      "created_at_bj": "2026-12-23 15:43",
+      "views": 51529,
+      "rate_per_hour": 4630,
+      "basis": "snapshot",
+      "prev": {
+        "views": 48744,
+        "checked_at": "2026-12-23T22:40:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 497,
+        "impression_count": 51529,
+        "like_count": 2979,
+        "quote_count": 12,
+        "reply_count": 16,
+        "retweet_count": 349
+      },
+      "already_pushed": true,
+      "text": "One last tip of the hat. Ride east, legend 🕊️\n\nClint Eastwood (1930-2026) https://t.co/NIRsZiqWGU",
+      "text_zh": "最后一顶帽子。向东驰骋，传奇🕊️\n\n克林特·伊斯特伍德 (1930-2026) https://t.co/NIRsZiqWGU",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135749266563830231",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135749266563830231",
+      "created_at": "2026-12-23T14:48:00.000Z",
+      "created_at_bj": "2026-12-23 22:48",
+      "views": 6075,
+      "rate_per_hour": 12661,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 27,
+        "impression_count": 6075,
+        "like_count": 57,
+        "quote_count": 1,
+        "reply_count": 36,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "https://t.co/rykECs6jl1\n\n\"build Age of Empires but with ants\"\n\nAfter seeing @montakaoh's app, I asked GPT 6.3 Astra to build me an RTS game where ants are the main characters. \n\nIt took 31 minutes to build the game. It's crazy and how easy and cheap it's becoming. https://t.co/NbWyLaTgUs",
+      "text_zh": "https://t.co/rykECs6jl1\n\n“用蚂蚁建造帝国时代”\n\n在看到 @montakaoh 的应用程序后，我要求 GPT 6.3 Astra 为我构建一款以蚂蚁为主角的 RTS 游戏。 \n\n构建游戏花了 31 分钟。这太疯狂了，而且它变得多么容易和便宜。 https://t.co/NbWyLaTgUs",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 15,
+    "new_hits": 1,
+    "snapshots_before": 13,
+    "snapshots_after": 15,
+    "pushed_before": 568,
+    "pushed_after": 569,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-23T15:16:51.286Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 10,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
