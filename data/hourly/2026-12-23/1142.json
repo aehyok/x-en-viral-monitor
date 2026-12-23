@@ -1,0 +1,341 @@
+{
+  "run_at": "2026-12-23T11:42:50+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1142",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135577761045774615",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135577761045774615",
+      "created_at": "2026-12-23T03:26:30.000Z",
+      "created_at_bj": "2026-12-23 11:26",
+      "views": 4682,
+      "rate_per_hour": 17187,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 4682,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Ubers in Europe are at their absolute and utter end state\n\nI can't wait for them to be replaced by Waymos and Robotaxis ASAP\n\nThere's nothing worthy about this mode of transport for customers nor should there be any sympathy for most of these drivers losing their jobs https://t.co/Cp5MqkSlCx",
+      "text_zh": "欧洲的 Uber 正处于绝对的终结状态\n\n我迫不及待地希望它们尽快被 Waymos 和 Robotaxis 取代\n\n对于顾客来说，这种交通方式没有任何价值，也不应该对大多数失业的司机表示同情 https://t.co/Cp5MqkSlCx",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135444856054956417",
+          "user": "",
+          "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+          "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我已经等不及 Robotaxi 接管了。"
+        }
+      ]
+    },
+    {
+      "id": "2135413620783907292",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135413620783907292",
+      "created_at": "2026-12-22T16:34:15.000Z",
+      "created_at_bj": "2026-12-23 00:34",
+      "views": 52027,
+      "rate_per_hour": 3754,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50213,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 41,
+        "impression_count": 52027,
+        "like_count": 186,
+        "quote_count": 2,
+        "reply_count": 51,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off for walking peacefully through fields of flowers. The Thai didn't look at it as weird though, but all the Westerners I saw were laughing\n\nThen sunset came and we walked to the food market next door which was massive and really nice and loval by the way\n\nThen suddenly symphonic death metal starts playing with water fountains with projections on them and massive fireworks 😂\n\n10/10",
+      "text_zh": "🇹🇭 随机决定开车去清迈的PAO公园，因为Claude说那里有清迈花节\n\n开始很平静，有一些🌷荷兰郁金香和其他🌺花可以看\n\n然后突然传来巨大的EDM锐舞音乐，这太有趣了，因为平静地走过花田感觉很不舒服。虽然泰国人并不觉得奇怪，但我看到的所有西方人都在笑\n\n然后日落来了，我们步行到隔壁的食品市场，那里很大，顺便说一下，真的很好很可爱\n\n然后突然交响死亡金属开始与喷泉一起演奏，喷泉上有投影和巨大的烟花😂\n\n10/10",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134230067379347683",
+          "user": "levelsio",
+          "text": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South East Asia and South America\n\nIn Thailand 90% of EV sales are now Chinese! In Singapore over 50%\n\nYou start seeing them in Europe but still \"only\" 13% of total EV sales but not banned (yet)\n\nThey look and feel much more modern than whatever traditional car manufacturers now make which I think is part of the appeal (the other being they're much cheaper!)",
+          "text_zh": "🇨🇳 我从来没有在中国以外的地方见过像泰国这样多的中国电动汽车\n\n它们都是带有圆边的立方体形状，有些非常可爱\n\n就像这个有睫毛🫪\n\n中国电动汽车现已在美国被禁止，但正在完全占领东南亚和南美的汽车市场\n\n在泰国，90% 的电动汽车销量现在来自中国！新加坡超过50%\n\n你开始在欧洲看到它们，但仍然“仅”占电动汽车总销量的 13%，但尚未被禁止\n\n它们的外观和感觉比传统汽车制造商现在生产的任何产品都现代得多，我认为这是吸引力的一部分（另一个是它们便宜得多！）"
+        }
+      ]
+    },
+    {
+      "id": "2135403585265664427",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135403585265664427",
+      "created_at": "2026-12-22T15:54:23.000Z",
+      "created_at_bj": "2026-12-22 23:54",
+      "views": 38266,
+      "rate_per_hour": 766,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37896,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 244,
+        "impression_count": 38266,
+        "like_count": 529,
+        "quote_count": 3,
+        "reply_count": 54,
+        "retweet_count": 20
+      },
+      "already_pushed": false,
+      "text": "I agree with this fully yes https://t.co/Ms5oALqfNb",
+      "text_zh": "我完全同意这一点，是的 https://t.co/Ms5oALqfNb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135401758369419701",
+          "user": "",
+          "text": "Attention is the final scarce resource https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO",
+          "text_zh": "注意力是最后的稀缺资源 https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO"
+        }
+      ]
+    },
+    {
+      "id": "2135444856054956417",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135444856054956417",
+      "created_at": "2026-12-22T18:38:22.000Z",
+      "created_at_bj": "2026-12-23 02:38",
+      "views": 51746,
+      "rate_per_hour": 8168,
+      "basis": "snapshot",
+      "prev": {
+        "views": 47799,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 46,
+        "impression_count": 51746,
+        "like_count": 471,
+        "quote_count": 8,
+        "reply_count": 102,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t https://t.co/mDAcTaLsVf",
+      "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我不能 https://t.co/mDAcTaLsVf",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2135534517435748627",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135534517435748627",
+      "created_at": "2026-12-23T00:34:39.000Z",
+      "created_at_bj": "2026-12-23 08:34",
+      "views": 14960,
+      "rate_per_hour": 1790,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14095,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 193,
+        "impression_count": 14960,
+        "like_count": 134,
+        "quote_count": 2,
+        "reply_count": 26,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "6 github repos to build better apps https://t.co/1zlhZzsji7 https://t.co/eX1kvfm3b9",
+      "text_zh": "6 个 github 存储库，用于构建更好的应用程序 https://t.co/1zlhZzsji7 https://t.co/eX1kvfm3b9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135132724583112868",
+          "user": "gregisenberg",
+          "text": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+          "text_zh": "关于如何将 github 与 AI 代理结合使用的速成课程（针对非技术人员，尤其是营销人员）\n\n因为 github 不再只是工程师的专利\n\ngithub 是升级代理的地方：https://t.co/MJNeu0D8k1"
+        }
+      ]
+    },
+    {
+      "id": "2135460476347924791",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "created_at": "2026-12-22T19:40:27.000Z",
+      "created_at_bj": "2026-12-23 03:40",
+      "views": 89806,
+      "rate_per_hour": 5033,
+      "basis": "snapshot",
+      "prev": {
+        "views": 87374,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 378,
+        "impression_count": 89806,
+        "like_count": 714,
+        "quote_count": 36,
+        "reply_count": 210,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "text_zh": "这件事我想了一阵子了。在团队协作上，我站 mono-dot + agents 这一边。\n\n个人生活里养着 34 个 agent 组成的一支队伍，感觉很怪。难怪它们互相发东西的时候，使用量会暴跌。 https://t.co/B1EiJw6q4A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135422710687912266",
+          "user": "",
+          "text": "multiple bots was the wrong abstraction\n\nit's a gimmick\n\nit's useful insofar as it helps people understand that they should treat ai more like a teammate than a program\n\nthis is helpful, because it tricks people's brains into asking it for more ambitious tasks\n\nthat being said, multiple bots is a gimmick and will disappear. \n\ni bet that a year from now grok bot will have changed: it will be one main bot + projects",
+          "text_zh": "多个机器人是错误的抽象\n\n这是一个噱头\n\n它很有用，因为它可以帮助人们理解他们应该将人工智能视为队友而不是程序\n\n这很有帮助，因为它会欺骗人们的大脑，要求它完成更雄心勃勃的任务\n\n话虽如此，多个机器人只是一个噱头，将会消失。 \n\n我敢打赌，一年后 grok 机器人将会发生变化：它将是一个主要的机器人 + 项目"
+        }
+      ]
+    },
+    {
+      "id": "2135492631635329424",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135492631635329424",
+      "created_at": "2026-12-22T21:48:13.000Z",
+      "created_at_bj": "2026-12-23 05:48",
+      "views": 1512,
+      "rate_per_hour": 389,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1324,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 1512,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "they're watching https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "text_zh": "他们在看着 https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135124821574889585",
+          "user": "egeberkina",
+          "text": "being unserious https://t.co/YiZMZnL2Sz",
+          "text_zh": "一副不正经的样子 https://t.co/YiZMZnL2Sz"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135577761045774615",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135577761045774615",
+      "created_at": "2026-12-23T03:26:30.000Z",
+      "created_at_bj": "2026-12-23 11:26",
+      "views": 4682,
+      "rate_per_hour": 17187,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 4682,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Ubers in Europe are at their absolute and utter end state\n\nI can't wait for them to be replaced by Waymos and Robotaxis ASAP\n\nThere's nothing worthy about this mode of transport for customers nor should there be any sympathy for most of these drivers losing their jobs https://t.co/Cp5MqkSlCx",
+      "text_zh": "欧洲的 Uber 正处于绝对的终结状态\n\n我迫不及待地希望它们尽快被 Waymos 和 Robotaxis 取代\n\n对于顾客来说，这种交通方式没有任何价值，也不应该对大多数失业的司机表示同情 https://t.co/Cp5MqkSlCx",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135444856054956417",
+          "user": "",
+          "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+          "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我已经等不及 Robotaxi 接管了。"
+        }
+      ]
+    },
+    {
+      "id": "2135444856054956417",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135444856054956417",
+      "created_at": "2026-12-22T18:38:22.000Z",
+      "created_at_bj": "2026-12-23 02:38",
+      "views": 51746,
+      "rate_per_hour": 8168,
+      "basis": "snapshot",
+      "prev": {
+        "views": 47799,
+        "checked_at": "2026-12-23T11:13:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 46,
+        "impression_count": 51746,
+        "like_count": 471,
+        "quote_count": 8,
+        "reply_count": 102,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t https://t.co/mDAcTaLsVf",
+      "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我不能 https://t.co/mDAcTaLsVf",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 7,
+    "new_hits": 2,
+    "snapshots_before": 6,
+    "snapshots_after": 7,
+    "pushed_before": 555,
+    "pushed_after": 557,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-23T03:42:56.941Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
