@@ -1,0 +1,255 @@
+{
+  "run_at": "2026-12-23T15:41:23+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1541",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135624468156559813",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135624468156559813",
+      "created_at": "2026-12-23T06:32:05.000Z",
+      "created_at_bj": "2026-12-23 14:32",
+      "views": 16090,
+      "rate_per_hour": 10687,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11349,
+        "checked_at": "2026-12-23T15:14:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 143,
+        "impression_count": 16090,
+        "like_count": 315,
+        "quote_count": 5,
+        "reply_count": 43,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "Because attention is an AGI-proof currency https://t.co/KuxZrA9dwY",
+      "text_zh": "因为注意力是一种不受 AGI 影响的货币 https://t.co/KuxZrA9dwY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135429215260758389",
+          "user": "",
+          "text": "I don’t understand what could motivate someone like Chamath to do this when he’s already a billionaire https://t.co/qKDu1VI2jy",
+          "text_zh": "我不明白当查马斯已经是亿万富翁时，什么会激励他这样做 https://t.co/qKDu1VI2jy"
+        }
+      ]
+    },
+    {
+      "id": "2135623178307448887",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135623178307448887",
+      "created_at": "2026-12-23T06:26:58.000Z",
+      "created_at_bj": "2026-12-23 14:26",
+      "views": 17610,
+      "rate_per_hour": 18910,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9221,
+        "checked_at": "2026-12-23T15:14:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 17610,
+        "like_count": 88,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Finally more people see it https://t.co/R1qI4EOea4",
+      "text_zh": "终于有更多人看到了 https://t.co/R1qI4EOea4",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135311873436266679",
+          "user": "",
+          "text": "I went to a €200 a night hotel in Berlin 🇩🇪 for them to tell them that they don’t clean rooms until the second night “for the environment”\n\nI immediately proclaimed to reception “fuck the environment, clean my room!”\n\nAfter a fluster across her face, suddenly my room will be cleaned tomorrow.\n\nRetarded fucking city",
+          "text_zh": "我去了柏林一家200欧元一晚的酒店🇩🇪他们告诉他们他们直到第二天晚上才打扫房间“为了环境”\n\n我立即向接待处宣布“去他妈的环境，打扫我的房间！”\n\n她脸上一阵慌乱后，突然想到明天我的房间就要打扫了。\n\n他妈的弱智城市"
+        }
+      ]
+    },
+    {
+      "id": "2135598609928515655",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135598609928515655",
+      "created_at": "2026-12-23T04:49:20.000Z",
+      "created_at_bj": "2026-12-23 12:49",
+      "views": 4311,
+      "rate_per_hour": 692,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4004,
+        "checked_at": "2026-12-23T15:14:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4311,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Here's why Uber is particularly shit in Europe\n\nTL;DR regulation https://t.co/rUvy2RcIOW",
+      "text_zh": "这就是为什么 Uber 在欧洲特别糟糕\n\nTL；DR 监管 https://t.co/rUvy2RcIOW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135591844306182201",
+          "user": "",
+          "text": "Uber faces much stricter EU regs: professional licenses required (no casual UberPop), higher vehicle standards, and labor rules treating drivers more like employees. This raises costs.\n\nUber then takes up to 40-45% via opaque dynamic commissions in many countries, crushing net pay. Good drivers leave; lower-quality ones stay amid oversupply.\n\nResult: smellier cars, phone use, reckless driving. US model is freer and pays better relative to costs.",
+          "text_zh": "Uber 面临着更加严格的欧盟法规：需要专业执照（没有临时的 UberPop）、更高的车辆标准以及将司机视为雇员的劳动规则。这增加了成本。\n\n然后，Uber 在许多国家通过不透明的动态佣金收取高达 40-45% 的佣金，从而压垮了净薪酬。好司机离开；质量较低的产品仍处于供应过剩状态。\n\n结果：汽车气味更重、使用手机、鲁莽驾驶。美国模式更自由，相对于成本而言，支付的费用也更高。"
+        }
+      ]
+    },
+    {
+      "id": "2135577761045774615",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135577761045774615",
+      "created_at": "2026-12-23T03:26:30.000Z",
+      "created_at_bj": "2026-12-23 11:26",
+      "views": 33071,
+      "rate_per_hour": 6918,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30002,
+        "checked_at": "2026-12-23T15:14:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 33071,
+        "like_count": 205,
+        "quote_count": 4,
+        "reply_count": 44,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Ubers in Europe are at their absolute and utter end state\n\nI can't wait for them to be replaced by Waymos and Robotaxis ASAP\n\nThere's nothing worthy about this mode of transport for customers nor should there be any sympathy for most of these drivers losing their jobs https://t.co/Cp5MqkSlCx",
+      "text_zh": "欧洲的 Uber 正处于绝对的终结状态\n\n我迫不及待地希望它们尽快被 Waymos 和 Robotaxis 取代\n\n对于顾客来说，这种交通方式没有任何价值，也不应该对大多数失业的司机表示同情 https://t.co/Cp5MqkSlCx",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135444856054956417",
+          "user": "",
+          "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t wait for Robotaxi to take over.",
+          "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我已经等不及 Robotaxi 接管了。"
+        }
+      ]
+    },
+    {
+      "id": "2135534517435748627",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135534517435748627",
+      "created_at": "2026-12-23T00:34:39.000Z",
+      "created_at_bj": "2026-12-23 08:34",
+      "views": 20252,
+      "rate_per_hour": 1138,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19747,
+        "checked_at": "2026-12-23T15:14:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 306,
+        "impression_count": 20252,
+        "like_count": 225,
+        "quote_count": 4,
+        "reply_count": 37,
+        "retweet_count": 21
+      },
+      "already_pushed": true,
+      "text": "6 github repos to build better apps https://t.co/1zlhZzsji7 https://t.co/eX1kvfm3b9",
+      "text_zh": "6 个 github 存储库，用于构建更好的应用程序 https://t.co/1zlhZzsji7 https://t.co/eX1kvfm3b9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135132724583112868",
+          "user": "gregisenberg",
+          "text": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+          "text_zh": "关于如何将 github 与 AI 代理结合使用的速成课程（针对非技术人员，尤其是营销人员）\n\n因为 github 不再只是工程师的专利\n\ngithub 是升级代理的地方：https://t.co/MJNeu0D8k1"
+        }
+      ]
+    },
+    {
+      "id": "2135492631635329424",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135492631635329424",
+      "created_at": "2026-12-22T21:48:13.000Z",
+      "created_at_bj": "2026-12-23 05:48",
+      "views": 2062,
+      "rate_per_hour": 99,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2018,
+        "checked_at": "2026-12-23T15:14:46+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 2062,
+        "like_count": 44,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "they're watching https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "text_zh": "他们在看着 https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135124821574889585",
+          "user": "egeberkina",
+          "text": "being unserious https://t.co/YiZMZnL2Sz",
+          "text_zh": "一副不正经的样子 https://t.co/YiZMZnL2Sz"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 6,
+    "pushed_before": 559,
+    "pushed_after": 559,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-23T07:41:29.404Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 4,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
