@@ -1,0 +1,276 @@
+{
+  "run_at": "2026-12-23T10:43:19+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1043",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135413620783907292",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135413620783907292",
+      "created_at": "2026-12-22T16:34:15.000Z",
+      "created_at_bj": "2026-12-23 00:34",
+      "views": 47961,
+      "rate_per_hour": 4772,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45366,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 47961,
+        "like_count": 179,
+        "quote_count": 2,
+        "reply_count": 48,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A",
+      "text_zh": "🇹🇭 随机决定开车去清迈的PAO公园，因为Claude说那里有清迈花节\n\n开始很平静，有一些🌷荷兰郁金香和其他🌺花可以看\n\n然后突然出现大量大声的 EDM 狂欢音乐，这很有趣，因为感觉很不对劲 https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2134230067379347683",
+          "user": "levelsio",
+          "text": "🇨🇳 I've never seen so many Chinese EV cars outside of China as in Thailand\n\nThey're all kinda cube shaped with rounded edges and some are really cute\n\nLike this one has eye lashes 🫪\n\nChinese EVs are now banned in the US but are completely taking over the car markets in South https://t.co/vna4Tt8Mqf https://t.co/NucPJhg90Z",
+          "text_zh": "🇨🇳 我从来没有在中国以外的地方见过像泰国这样多的中国电动汽车\n\n它们都是带有圆边的立方体形状，有些非常可爱\n\n就像这个有睫毛🫪\n\n中国电动汽车现已在美国被禁止，但正在完全占领南方汽车市场 https://t.co/vna4Tt8Mqf https://t.co/NucPJhg90Z"
+        }
+      ]
+    },
+    {
+      "id": "2135403585265664427",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135403585265664427",
+      "created_at": "2026-12-22T15:54:23.000Z",
+      "created_at_bj": "2026-12-22 23:54",
+      "views": 37530,
+      "rate_per_hour": 835,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37076,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 240,
+        "impression_count": 37530,
+        "like_count": 517,
+        "quote_count": 3,
+        "reply_count": 54,
+        "retweet_count": 20
+      },
+      "already_pushed": false,
+      "text": "I agree with this fully yes https://t.co/Ms5oALqfNb",
+      "text_zh": "我完全同意这一点，是的 https://t.co/Ms5oALqfNb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135401758369419701",
+          "user": "",
+          "text": "Attention is the final scarce resource https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO",
+          "text_zh": "注意力是最后的稀缺资源 https://t.co/yJKE2n0Axj https://t.co/NI87wpVPtO"
+        }
+      ]
+    },
+    {
+      "id": "2135444856054956417",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135444856054956417",
+      "created_at": "2026-12-22T18:38:22.000Z",
+      "created_at_bj": "2026-12-23 02:38",
+      "views": 46740,
+      "rate_per_hour": 1819,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45751,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 43,
+        "impression_count": 46740,
+        "like_count": 438,
+        "quote_count": 7,
+        "reply_count": 94,
+        "retweet_count": 7
+      },
+      "already_pushed": false,
+      "text": "The state of Uber in 2026:\n\n- car smells like hash tray \n- driver brainrots himself while driving \n- then calls someone and speaks louder than passengers \n- insults other drivers \n- reckless driving \n\nThis happened to me today in Paris with two drivers rated 4.5 and 4.9\n\nI can’t https://t.co/mDAcTaLsVf",
+      "text_zh": "2026 年 Uber 的状况：\n\n- 汽车闻起来像哈希托盘 \n- 司机在开车时脑子坏了 \n- 然后打电话给某人并比乘客大声说话 \n- 侮辱其他司机 \n- 鲁莽驾驶 \n\n今天我在巴黎就遇到了这种情况，两名车手的评分分别为 4.5 和 4.9\n\n我不能 https://t.co/mDAcTaLsVf",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135534517435748627",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135534517435748627",
+      "created_at": "2026-12-23T00:34:39.000Z",
+      "created_at_bj": "2026-12-23 08:34",
+      "views": 13202,
+      "rate_per_hour": 2447,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11871,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 165,
+        "impression_count": 13202,
+        "like_count": 113,
+        "quote_count": 1,
+        "reply_count": 21,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "6 github repos to build better apps https://t.co/1zlhZzsji7 https://t.co/eX1kvfm3b9",
+      "text_zh": "6 个 github 存储库，用于构建更好的应用程序 https://t.co/1zlhZzsji7 https://t.co/eX1kvfm3b9",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135132724583112868",
+          "user": "gregisenberg",
+          "text": "a crash course on how to use github with AI agents (for non-technical people, especially marketers)\n\nbecause github isn't just for engineers anymore\n\ngithub is the place to uplevel your agents: https://t.co/MJNeu0D8k1",
+          "text_zh": "关于如何将 github 与 AI 代理结合使用的速成课程（针对非技术人员，尤其是营销人员）\n\n因为 github 不再只是工程师的专利\n\ngithub 是升级代理的地方：https://t.co/MJNeu0D8k1"
+        }
+      ]
+    },
+    {
+      "id": "2135460476347924791",
+      "user": "steipete",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "created_at": "2026-12-22T19:40:27.000Z",
+      "created_at_bj": "2026-12-23 03:40",
+      "views": 84800,
+      "rate_per_hour": 5566,
+      "basis": "snapshot",
+      "prev": {
+        "views": 81773,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 363,
+        "impression_count": 84800,
+        "like_count": 673,
+        "quote_count": 32,
+        "reply_count": 202,
+        "retweet_count": 16
+      },
+      "already_pushed": true,
+      "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "text_zh": "这件事我想了一阵子了。在团队协作上，我站 mono-dot + agents 这一边。\n\n个人生活里养着 34 个 agent 组成的一支队伍，感觉很怪。难怪它们互相发东西的时候，使用量会暴跌。 https://t.co/B1EiJw6q4A",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135422710687912266",
+          "user": "",
+          "text": "multiple bots was the wrong abstraction\n\nit's a gimmick\n\nit's useful insofar as it helps people understand that they should treat ai more like a teammate than a program\n\nthis is helpful, because it tricks people's brains into asking it for more ambitious tasks\n\nthat being said, multiple bots is a gimmick and will disappear. \n\ni bet that a year from now grok bot will have changed: it will be one main bot + projects",
+          "text_zh": "多个机器人是错误的抽象\n\n这是一个噱头\n\n它很有用，因为它可以帮助人们理解他们应该将人工智能视为队友而不是程序\n\n这很有帮助，因为它会欺骗人们的大脑，要求它完成更雄心勃勃的任务\n\n话虽如此，多个机器人只是一个噱头，将会消失。 \n\n我敢打赌，一年后 grok 机器人将会发生变化：它将是一个主要的机器人 + 项目"
+        }
+      ]
+    },
+    {
+      "id": "2135492631635329424",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135492631635329424",
+      "created_at": "2026-12-22T21:48:13.000Z",
+      "created_at_bj": "2026-12-23 05:48",
+      "views": 1192,
+      "rate_per_hour": 131,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1121,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1192,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "they're watching https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "text_zh": "他们在看着 https://t.co/U58XHY2Q9g https://t.co/nMIlGZqo0Q",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135124821574889585",
+          "user": "egeberkina",
+          "text": "being unserious https://t.co/YiZMZnL2Sz",
+          "text_zh": "一副不正经的样子 https://t.co/YiZMZnL2Sz"
+        }
+      ]
+    },
+    {
+      "id": "2135389306231615926",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2135389306231615926",
+      "created_at": "2026-12-22T14:57:38.000Z",
+      "created_at_bj": "2026-12-22 22:57",
+      "views": 17232,
+      "rate_per_hour": 2214,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16028,
+        "checked_at": "2026-12-23T10:10:42+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 153,
+        "impression_count": 17232,
+        "like_count": 639,
+        "quote_count": 2,
+        "reply_count": 6,
+        "retweet_count": 69
+      },
+      "already_pushed": false,
+      "text": "The Black Mamba https://t.co/WF1i26gKsQ",
+      "text_zh": "黑曼巴 https://t.co/WF1i26gKsQ",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 9,
+    "snapshots_after": 7,
+    "pushed_before": 555,
+    "pushed_after": 555,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-23T02:43:27.272Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 1,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
