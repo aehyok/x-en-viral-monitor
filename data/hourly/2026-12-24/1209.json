@@ -1,0 +1,276 @@
+{
+  "run_at": "2026-12-24T12:09:57+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1209",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135804291025862825",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135804291025862825",
+      "created_at": "2026-12-23T18:26:38.000Z",
+      "created_at_bj": "2026-12-24 02:26",
+      "views": 43533,
+      "rate_per_hour": 1535,
+      "basis": "snapshot",
+      "prev": {
+        "views": 42893,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 43533,
+        "like_count": 339,
+        "quote_count": 5,
+        "reply_count": 96,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "\"Can I kill the four week-old test Chromes? They're using about 3 of this box's 4 cores, which slows my testing and probably your game servers too.\"\n\nUmmmm???",
+      "text_zh": "\"Can I kill the four week-old test Chromes? They're using about 3 of this box's 4 cores, which slows my testing and probably your game servers too.\"\n\n嗯？？？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135828702718222577",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135828702718222577",
+      "created_at": "2026-12-23T20:03:39.000Z",
+      "created_at_bj": "2026-12-24 04:03",
+      "views": 18273,
+      "rate_per_hour": 1134,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17800,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 69,
+        "impression_count": 18273,
+        "like_count": 489,
+        "quote_count": 6,
+        "reply_count": 32,
+        "retweet_count": 18
+      },
+      "already_pushed": false,
+      "text": "Train every day until it takes more willpower to skip a workout than to do one. https://t.co/Oblg4NiPmo",
+      "text_zh": "每天训练，直到跳过一项锻炼比完成一项锻炼需要更多的意志力。 https://t.co/Oblg4NiPmo",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135619914841100782",
+          "user": "",
+          "text": "People who exercise even when they don't feel like it, what's your hack?",
+          "text_zh": "对于那些即使不喜欢也坚持锻炼的人来说，你的秘诀是什么？"
+        }
+      ]
+    },
+    {
+      "id": "2135815091237138591",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135815091237138591",
+      "created_at": "2026-12-23T19:09:33.000Z",
+      "created_at_bj": "2026-12-24 03:09",
+      "views": 19284,
+      "rate_per_hour": 868,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18922,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 52,
+        "impression_count": 19284,
+        "like_count": 55,
+        "quote_count": 0,
+        "reply_count": 29,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "How it started               |         How it's going\n\nI didn't stick to my ambitious &lt;10g sat. fat per day, but I managed to lower my LDL by drinking low fat milk and not eating cheese (very hard as a French person).\n\nLDL and total cholesterol are now in acceptable ranges, https://t.co/uEDTZz7gAE https://t.co/6s4FBBLaSA",
+      "text_zh": "是如何开始的 |         进展如何\n\n我没有坚持我雄心勃勃的<10g sat。每天的脂肪，但我通过喝低脂牛奶和不吃奶酪（作为一个法国人很难）设法降低了我的低密度脂蛋白。\n\nLDL 和总胆固醇现在处于可接受的范围内，https://t.co/uEDTZz7gAE https://t.co/6s4FBBLaSA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2072917009386606669",
+          "user": "marclou",
+          "text": "Fuck.\n\nI did my 6-month blood test, and my LDL reached an all-time high (184 mg/dL 🔴‼️).\n\nI’ve been trying to lower it for over a year, but with all the traveling, my diet keeps changing. I don’t eat fatty meat or other high-saturated-fat foods, but I do drink about 1 liter of https://t.co/PGlKpYQUXs",
+          "text_zh": "他妈的。\n\n我做了 6 个月的血液检查，我的 LDL 达到了历史最高水平（184 mg/dL 🔴‼️）。\n\n一年多以来，我一直在努力降低饮食习惯，但随着旅行的不断进行，我的饮食习惯也在不断变化。我不吃肥肉或其他高饱和脂肪食物，但我喝了大约 1 升 https://t.co/PGlKpYQUXs"
+        }
+      ]
+    },
+    {
+      "id": "2135812404957028843",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135812404957028843",
+      "created_at": "2026-12-23T18:58:53.000Z",
+      "created_at_bj": "2026-12-24 02:58",
+      "views": 56448,
+      "rate_per_hour": 2230,
+      "basis": "snapshot",
+      "prev": {
+        "views": 55518,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 536,
+        "impression_count": 56448,
+        "like_count": 772,
+        "quote_count": 6,
+        "reply_count": 40,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "I also met a guy in Cyprus who has 100K followers in Instagram and does $50K/mo-$100K/mo talking about new AI tools\n\nLift weights, DCA SP500, and very chill guy https://t.co/GpSODybj0a",
+      "text_zh": "我还遇到了一位塞浦路斯人，他在 Instagram 上拥有 10 万粉丝，每月花费 5 万至 10 万美元谈论新的人工智能工具\n\n举重、DCA SP500 和非常冷静的家伙 https://t.co/GpSODybj0a",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135541736801959953",
+          "user": "",
+          "text": "Just spoke to someone with 20k followers on this app\n\nHe makes $15k/mo from X payouts and paid partnerships\n\n$750 a post, nearly every weekday\n\nInsane",
+          "text_zh": "刚刚与此应用上拥有 2 万粉丝的人交谈过\n\n他通过 X 笔支出和付费合作伙伴每月赚取 15,000 美元\n\n几乎每个工作日每篇文章 750 美元\n\n疯狂的"
+        }
+      ]
+    },
+    {
+      "id": "2135772167996629467",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135772167996629467",
+      "created_at": "2026-12-23T16:19:00.000Z",
+      "created_at_bj": "2026-12-24 00:19",
+      "views": 23075,
+      "rate_per_hour": 377,
+      "basis": "snapshot",
+      "prev": {
+        "views": 22918,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 23075,
+        "like_count": 143,
+        "quote_count": 9,
+        "reply_count": 95,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "For years, every launch tweet started with “I made…”\n\nEven when AI took over coding in 2025, I still had to get creative with the prompt.\n\nNow a good idea and a terrible prompt can get me a beautiful app.\n\nI don’t feel like I made the app anymore.\n\nRIP “I made” https://t.co/vs1YnLjaa0",
+      "text_zh": "多年来，每条发布推文都以“我做了……”开头。\n\n即使人工智能在 2025 年接管了编码，我仍然必须根据提示发挥创意。\n\n现在，一个好主意和一个糟糕的提示可以让我得到一个漂亮的应用程序。\n\n我觉得我不再制作这个应用程序了。\n\n安息吧“我创造了”https://t.co/vs1YnLjaa0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135749266563830231",
+          "user": "marclou",
+          "text": "https://t.co/rykECs6jl1\n\n\"build Age of Empires but with ants\"\n\nAfter seeing @montakaoh's app, I asked GPT 6.3 Astra to build me an RTS game where ants are the main characters. \n\nIt took 31 minutes to build the game. It's crazy and how easy and cheap it's becoming. https://t.co/NbWyLaTgUs",
+          "text_zh": "https://t.co/rykECs6jl1\n\n“用蚂蚁建造帝国时代”\n\n在看到 @montakaoh 的应用程序后，我要求 GPT 6.3 Astra 为我构建一款以蚂蚁为主角的 RTS 游戏。 \n\n构建游戏花了 31 分钟。这太疯狂了，而且它变得多么容易和便宜。 https://t.co/NbWyLaTgUs"
+        }
+      ]
+    },
+    {
+      "id": "2135846771968655563",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135846771968655563",
+      "created_at": "2026-12-23T21:15:27.000Z",
+      "created_at_bj": "2026-12-24 05:15",
+      "views": 56587,
+      "rate_per_hour": 6955,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53687,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": "2135846627059331467",
+      "metrics": {
+        "bookmark_count": 1934,
+        "impression_count": 56587,
+        "like_count": 1103,
+        "quote_count": 17,
+        "reply_count": 88,
+        "retweet_count": 92
+      },
+      "already_pushed": true,
+      "text": "Send this to someone who would benefit from becoming extraordinary at AI agents in 2027 (Claude, Grok, Gemini, Codex)\n\nI cover how to get dangerously good at AI agents in 53 minutes (evals, memory, self improvement loops, skills etc) https://t.co/nRMUPrWu0h",
+      "text_zh": "将此信息发送给那些将在 2027 年成为人工智能代理领域的杰出人物并从中受益的人（Claude、Grok、Gemini、Codex）\n\n我介绍了如何在 53 分钟内达到危险的 AI 代理水平（评估、记忆、自我改进循环、技能等）https://t.co/nRMUPrWu0h",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135805213042692227",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135805213042692227",
+      "created_at": "2026-12-23T18:30:18.000Z",
+      "created_at_bj": "2026-12-24 02:30",
+      "views": 31338,
+      "rate_per_hour": 1062,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30895,
+        "checked_at": "2026-12-24T11:44:56+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 172,
+        "impression_count": 31338,
+        "like_count": 309,
+        "quote_count": 8,
+        "reply_count": 85,
+        "retweet_count": 15
+      },
+      "already_pushed": false,
+      "text": "if you’re in software as a service, pivot to security as a service https://t.co/NhlS10ImJD",
+      "text_zh": "如果您使用软件即服务，请转向安全即服务 https://t.co/NhlS10ImJD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135564522803069018",
+          "user": "",
+          "text": "@aplusk Super easy to build an app, increasingly hard to maintain and secure it against daily exploits.\n\nsecurity will be the moat for SaaS",
+          "text_zh": "@aplusk 构建应用程序非常容易，但维护和保护它免受日常攻击却越来越困难。\n\n安全将成为 SaaS 的护城河"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 571,
+    "pushed_after": 571,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-24T04:10:00.462Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 4,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
