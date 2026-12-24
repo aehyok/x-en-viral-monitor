@@ -1,0 +1,69 @@
+{
+  "run_at": "2026-12-24T21:15:08+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2115",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [],
+  "new_hits": [],
+  "counts": {
+    "checked": 0,
+    "new_hits": 0,
+    "snapshots_before": 9,
+    "snapshots_after": 9,
+    "pushed_before": 580,
+    "pushed_after": 580,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-24T13:15:08.136Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [
+      {
+        "user": "levelsio",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-24T13:17:05.375Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2026-12-24T13:17:05.375Z."
+      },
+      {
+        "user": "marclou",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-24T13:16:55.248Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2026-12-24T13:16:55.248Z."
+      },
+      {
+        "user": "gregisenberg",
+        "error": "X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-24T13:15:50.384Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2026-12-24T13:15:50.384Z."
+      },
+      {
+        "user": "steipete",
+        "error": "Skipped \"get_users_posts\" on \"x\". This connector already returned a rate-limit error earlier in this cell, so calls to \"x\" are skipped for the rest of this cell. Stop calling \"x\" here; continue with other work or retry in a later cell after the cooldown. Earlier error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-24T13:17:05.375Z. If WebSearch is available, call it right a"
+      },
+      {
+        "user": "egeberkina",
+        "error": "Skipped \"get_users_posts\" on \"x\". This connector already returned a rate-limit error earlier in this cell, so calls to \"x\" are skipped for the rest of this cell. Stop calling \"x\" here; continue with other work or retry in a later cell after the cooldown. Earlier error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-24T13:17:05.375Z. If WebSearch is available, call it right a"
+      },
+      {
+        "user": "karpathy",
+        "error": "Skipped \"get_users_posts\" on \"x\". This connector already returned a rate-limit error earlier in this cell, so calls to \"x\" are skipped for the rest of this cell. Stop calling \"x\" here; continue with other work or retry in a later cell after the cooldown. Earlier error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-24T13:17:05.375Z. If WebSearch is available, call it right a"
+      }
+    ]
+  }
+}
