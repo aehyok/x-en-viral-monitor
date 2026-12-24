@@ -1,0 +1,356 @@
+{
+  "run_at": "2026-12-24T13:38:43+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1338",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135970729661464789",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970729661464789",
+      "created_at": "2026-12-24T05:28:01.000Z",
+      "created_at_bj": "2026-12-24 13:28",
+      "views": 3624,
+      "rate_per_hour": 20310,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3624,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Bug report for @X team: makes no sense Grok inside X Web has no idea which user it's talking to, seems it should be part of its system prompt? https://t.co/7Uww1HxdQp",
+      "text_zh": "@X 团队的错误报告：毫无意义 X Web 中的 Grok 不知道它正在与哪个用户交谈，似乎它应该是其系统提示的一部分？ https://t.co/7Uww1HxdQp",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2135970269974200713",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970269974200713",
+      "created_at": "2026-12-24T05:26:11.000Z",
+      "created_at_bj": "2026-12-24 13:26",
+      "views": 4881,
+      "rate_per_hour": 23355,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 4881,
+        "like_count": 52,
+        "quote_count": 2,
+        "reply_count": 24,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+      "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135928039590805633",
+          "user": "",
+          "text": "I think I suffer from what I’d call AGI nihilism.\n\nIt’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence.\n\nRecently, I spent three days working on a fairly complex engineering problem, only for a new model to come out and solve it almost effortlessly. I’ve had conversations with friends in mathematics who have spent years of their lives working on problems that a new model solved in minutes.\n\nWhen you’ve built so much of your identity around your intellectual abilities, there’s something profoundly dehumanizing about this experience.\n\nI was wide awake for three hours last night thinking about all the late nights and weekends I’ve spent working. Every hour I spend working on a weekend is an hour I’m not spending with my wife and my daughter. It used to be a trade-off I could rationalize because I felt a sense of achievement. But what if the very thing I’m sacrificing that time for can be done in 60 seconds by a model released three months from now?\n\n2026 was an exhausting year for me. I felt forced to work at machine speed because I was the bottleneck for my agents. I constantly needed to be connected, to approve things, to steer, to provide feedback. My working hours were increasingly dictated by machines that didn’t need to sleep.\n\nAnd now, at the end of 2026, I can see myself being progressively removed from the loop, for better or worse.\n\nIn many workflows, having a human in the loop is becoming a liability rather than an asset. It’s increasingly about defining objectives, establishing verification loops and letting swarms of agents work towards them autonomously. Some days I feel like a human subagent whose primary function is to click approve.\n\nThere is also something genuinely terrifying about interacting with an intelligence that is becoming so capable and so fast that you can no longer comprehend everything it’s doing, let alone compete with it.\n\nI sometimes wonder if this is how other animals experience humans. What does it mean to exist alongside a form of intelligence whose capabilities you cannot fully comprehend and whose decisions you are ultimately at the mercy of?\n\nAfter millennia of human civilization, we are witnessing, within our own lifetime, the emergence of something potentially vastly more intelligent than ourselves. How bizarre is that?\n\nAnd the paradox is that I absolutely love the progress. I’m deeply AGI-pilled. I embrace the acceleration and I’m constantly blown away by what these models can do.\n\nBut when I extrapolate what we’re seeing in software engineering, mathematics and physics to biology, robotics and eventually almost every intellectual and physical endeavor, I find myself staring into a sort of existential black hole.\n\nIf even someone like me, who sees it coming and actively embraces it, finds it emotionally brutal at times, I cannot imagine what it will feel like when this hits like a tsunami for millions of people who haven’t had the luxury of gradually processing it.\n\nI don’t have the answers. But I suspect that navigating this transition will require an extraordinary amount of empathy, honesty and authenticity.\n\nPerhaps part of the answer is to stop deriving our sense of self-worth from what we can accomplish and start finding it in who we are.\n\nA superior intelligence may eventually replicate everything I can do. But it cannot live my life for me!",
+          "text_zh": "我认为我患有所谓的 AGI 虚无主义。\n\n这种越来越普遍的感觉是，你花费时间和精力的大部分事情最终都会被超凡的智慧一次性解决。\n\n最近，我花了三天时间研究一个相当复杂的工程问题，结果一个新模型出来了，几乎毫不费力地解决了它。我曾与数学领域的朋友交谈过，他们花了多年的时间研究新模型在几分钟内就能解决的问题。\n\n当你在很大程度上围绕自己的智力建立自己的身份时，这种经历就会变得非常非人性化。\n\n昨晚我醒了三个小时，想着我工作的所有深夜和周末。我在周末工作的每一个小时都没有和我的妻子和女儿一起度过。这曾经是我可以合理化的一种权衡，因为我感到一种成就感。但是，如果我所牺牲的时间可以通过三个月后发布的模型在 60 秒内完成呢？\n\n2026年对我来说是疲惫的一年。我感到被迫以机器速度工作，因为我是我的客服人员的瓶颈。我不断需要保持联系、批准事情、指导、提供反馈。我的工作时间越来越多地由不需要睡眠的机器决定。\n\n现在，到 2026 年底，我可以看到自己逐渐脱离循环，无论好坏。\n\n在许多工作流程中，让人员参与循环正在成为一种负担，而不是一种资产。它越来越多地涉及定义目标、建立验证循环并让大量代理自主地实现这些目标。有时，我感觉自己就像一个人类子代理，其主要功能是单击“批准”。\n\n与一个变得如此强大和如此快速的智能体互动也确实是一件可怕的事情，以至于你无法再理解它正在做的一切，更不用说与它竞争了。\n\n有时我想知道其他动物是否也是这样对待人类的。与一种你无法完全理解其能力且最终受制于其决定的智能形式并存意味着什么？\n\n人类文明经历了数千年之后，我们在有生之年目睹了一些可能比我们聪明得多的事物的出现。这有多奇怪？\n\n矛盾的是，我绝对喜欢这种进步。我深受 AGI 影响。我拥抱加速，并且不断对这些模型的功能感到震惊。\n\n但当我将我们在软件工程、数学和物理学中看到的东西推断到生物学、机器人技术以及最终几乎所有智力和物理努力时，我发现自己凝视着一种存在主义黑洞。\n\n如果即使是像我这样看到它的到来并积极拥抱它的人，有时也会发现它在情感上是残酷的，我无法想象当这像海啸一样袭来时，对于数百万人来说，他们没有机会逐渐处理它，那会是什么感觉。\n\n我没有答案。但我怀疑，完成这一转变需要非凡的同理心、诚实和真实性。\n\n也许部分答案是停止从我们能够完成的事情中获得自我价值感，而开始在我们是谁中寻找自我价值感。\n\n卓越的智力最终可能会复制我能做的一切。但它不能为我活出我的生活！"
+        }
+      ]
+    },
+    {
+      "id": "2135804291025862825",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135804291025862825",
+      "created_at": "2026-12-23T18:26:38.000Z",
+      "created_at_bj": "2026-12-24 02:26",
+      "views": 46171,
+      "rate_per_hour": 1876,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45386,
+        "checked_at": "2026-12-24T13:13:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 46171,
+        "like_count": 365,
+        "quote_count": 5,
+        "reply_count": 103,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "\"Can I kill the four week-old test Chromes? They're using about 3 of this box's 4 cores, which slows my testing and probably your game servers too.\"\n\nUmmmm???",
+      "text_zh": "\"Can I kill the four week-old test Chromes? They're using about 3 of this box's 4 cores, which slows my testing and probably your game servers too.\"\n\n嗯？？？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135828702718222577",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135828702718222577",
+      "created_at": "2026-12-23T20:03:39.000Z",
+      "created_at_bj": "2026-12-24 04:03",
+      "views": 20458,
+      "rate_per_hour": 1565,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19803,
+        "checked_at": "2026-12-24T13:13:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 83,
+        "impression_count": 20458,
+        "like_count": 584,
+        "quote_count": 6,
+        "reply_count": 36,
+        "retweet_count": 23
+      },
+      "already_pushed": false,
+      "text": "Train every day until it takes more willpower to skip a workout than to do one. https://t.co/Oblg4NiPmo",
+      "text_zh": "每天训练，直到跳过一项锻炼比完成一项锻炼需要更多的意志力。 https://t.co/Oblg4NiPmo",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135619914841100782",
+          "user": "",
+          "text": "People who exercise even when they don't feel like it, what's your hack?",
+          "text_zh": "对于那些即使不喜欢也坚持锻炼的人来说，你的秘诀是什么？"
+        }
+      ]
+    },
+    {
+      "id": "2135815091237138591",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135815091237138591",
+      "created_at": "2026-12-23T19:09:33.000Z",
+      "created_at_bj": "2026-12-24 03:09",
+      "views": 20578,
+      "rate_per_hour": 954,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20179,
+        "checked_at": "2026-12-24T13:13:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 57,
+        "impression_count": 20578,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 29,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "How it started               |         How it's going\n\nI didn't stick to my ambitious &lt;10g sat. fat per day, but I managed to lower my LDL by drinking low fat milk and not eating cheese (very hard as a French person).\n\nLDL and total cholesterol are now in acceptable ranges, https://t.co/uEDTZz7gAE https://t.co/6s4FBBLaSA",
+      "text_zh": "是如何开始的 |         进展如何\n\n我没有坚持我雄心勃勃的<10g sat。每天的脂肪，但我通过喝低脂牛奶和不吃奶酪（作为一个法国人很难）设法降低了我的低密度脂蛋白。\n\nLDL 和总胆固醇现在处于可接受的范围内，https://t.co/uEDTZz7gAE https://t.co/6s4FBBLaSA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2072917009386606669",
+          "user": "marclou",
+          "text": "Fuck.\n\nI did my 6-month blood test, and my LDL reached an all-time high (184 mg/dL 🔴‼️).\n\nI’ve been trying to lower it for over a year, but with all the traveling, my diet keeps changing. I don’t eat fatty meat or other high-saturated-fat foods, but I do drink about 1 liter of https://t.co/PGlKpYQUXs",
+          "text_zh": "他妈的。\n\n我做了 6 个月的血液检查，我的 LDL 达到了历史最高水平（184 mg/dL 🔴‼️）。\n\n一年多以来，我一直在努力降低饮食习惯，但随着旅行的不断进行，我的饮食习惯也在不断变化。我不吃肥肉或其他高饱和脂肪食物，但我喝了大约 1 升 https://t.co/PGlKpYQUXs"
+        }
+      ]
+    },
+    {
+      "id": "2135812404957028843",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135812404957028843",
+      "created_at": "2026-12-23T18:58:53.000Z",
+      "created_at_bj": "2026-12-24 02:58",
+      "views": 60451,
+      "rate_per_hour": 3014,
+      "basis": "snapshot",
+      "prev": {
+        "views": 59190,
+        "checked_at": "2026-12-24T13:13:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 563,
+        "impression_count": 60451,
+        "like_count": 844,
+        "quote_count": 6,
+        "reply_count": 43,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "I also met a guy in Cyprus who has 100K followers in Instagram and does $50K/mo-$100K/mo talking about new AI tools\n\nLift weights, DCA SP500, and very chill guy https://t.co/GpSODybj0a",
+      "text_zh": "我还遇到了一位塞浦路斯人，他在 Instagram 上拥有 10 万粉丝，每月花费 5 万至 10 万美元谈论新的人工智能工具\n\n举重、DCA SP500 和非常冷静的家伙 https://t.co/GpSODybj0a",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135541736801959953",
+          "user": "",
+          "text": "Just spoke to someone with 20k followers on this app\n\nHe makes $15k/mo from X payouts and paid partnerships\n\n$750 a post, nearly every weekday\n\nInsane",
+          "text_zh": "刚刚与此应用上拥有 2 万粉丝的人交谈过\n\n他通过 X 笔支出和付费合作伙伴每月赚取 15,000 美元\n\n几乎每个工作日每篇文章 750 美元\n\n疯狂的"
+        }
+      ]
+    },
+    {
+      "id": "2135846771968655563",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135846771968655563",
+      "created_at": "2026-12-23T21:15:27.000Z",
+      "created_at_bj": "2026-12-24 05:15",
+      "views": 64811,
+      "rate_per_hour": 5401,
+      "basis": "snapshot",
+      "prev": {
+        "views": 62551,
+        "checked_at": "2026-12-24T13:13:37+08:00"
+      },
+      "edit_of": "2135846627059331467",
+      "metrics": {
+        "bookmark_count": 2229,
+        "impression_count": 64811,
+        "like_count": 1268,
+        "quote_count": 17,
+        "reply_count": 94,
+        "retweet_count": 107
+      },
+      "already_pushed": true,
+      "text": "Send this to someone who would benefit from becoming extraordinary at AI agents in 2027 (Claude, Grok, Gemini, Codex)\n\nI cover how to get dangerously good at AI agents in 53 minutes (evals, memory, self improvement loops, skills etc) https://t.co/nRMUPrWu0h",
+      "text_zh": "将此信息发送给那些将在 2027 年成为人工智能代理领域的杰出人物并从中受益的人（Claude、Grok、Gemini、Codex）\n\n我介绍了如何在 53 分钟内达到危险的 AI 代理水平（评估、记忆、自我改进循环、技能等）https://t.co/nRMUPrWu0h",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135805213042692227",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135805213042692227",
+      "created_at": "2026-12-23T18:30:18.000Z",
+      "created_at_bj": "2026-12-24 02:30",
+      "views": 33100,
+      "rate_per_hour": 1142,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32622,
+        "checked_at": "2026-12-24T13:13:37+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 190,
+        "impression_count": 33100,
+        "like_count": 343,
+        "quote_count": 8,
+        "reply_count": 89,
+        "retweet_count": 19
+      },
+      "already_pushed": false,
+      "text": "if you’re in software as a service, pivot to security as a service https://t.co/NhlS10ImJD",
+      "text_zh": "如果您使用软件即服务，请转向安全即服务 https://t.co/NhlS10ImJD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135564522803069018",
+          "user": "",
+          "text": "@aplusk Super easy to build an app, increasingly hard to maintain and secure it against daily exploits.\n\nsecurity will be the moat for SaaS",
+          "text_zh": "@aplusk 构建应用程序非常容易，但维护和保护它免受日常攻击却越来越困难。\n\n安全将成为 SaaS 的护城河"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135970729661464789",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970729661464789",
+      "created_at": "2026-12-24T05:28:01.000Z",
+      "created_at_bj": "2026-12-24 13:28",
+      "views": 3624,
+      "rate_per_hour": 20310,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3624,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Bug report for @X team: makes no sense Grok inside X Web has no idea which user it's talking to, seems it should be part of its system prompt? https://t.co/7Uww1HxdQp",
+      "text_zh": "@X 团队的错误报告：毫无意义 X Web 中的 Grok 不知道它正在与哪个用户交谈，似乎它应该是其系统提示的一部分？ https://t.co/7Uww1HxdQp",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2135970269974200713",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970269974200713",
+      "created_at": "2026-12-24T05:26:11.000Z",
+      "created_at_bj": "2026-12-24 13:26",
+      "views": 4881,
+      "rate_per_hour": 23355,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 4881,
+        "like_count": 52,
+        "quote_count": 2,
+        "reply_count": 24,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+      "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135928039590805633",
+          "user": "",
+          "text": "I think I suffer from what I’d call AGI nihilism.\n\nIt’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence.\n\nRecently, I spent three days working on a fairly complex engineering problem, only for a new model to come out and solve it almost effortlessly. I’ve had conversations with friends in mathematics who have spent years of their lives working on problems that a new model solved in minutes.\n\nWhen you’ve built so much of your identity around your intellectual abilities, there’s something profoundly dehumanizing about this experience.\n\nI was wide awake for three hours last night thinking about all the late nights and weekends I’ve spent working. Every hour I spend working on a weekend is an hour I’m not spending with my wife and my daughter. It used to be a trade-off I could rationalize because I felt a sense of achievement. But what if the very thing I’m sacrificing that time for can be done in 60 seconds by a model released three months from now?\n\n2026 was an exhausting year for me. I felt forced to work at machine speed because I was the bottleneck for my agents. I constantly needed to be connected, to approve things, to steer, to provide feedback. My working hours were increasingly dictated by machines that didn’t need to sleep.\n\nAnd now, at the end of 2026, I can see myself being progressively removed from the loop, for better or worse.\n\nIn many workflows, having a human in the loop is becoming a liability rather than an asset. It’s increasingly about defining objectives, establishing verification loops and letting swarms of agents work towards them autonomously. Some days I feel like a human subagent whose primary function is to click approve.\n\nThere is also something genuinely terrifying about interacting with an intelligence that is becoming so capable and so fast that you can no longer comprehend everything it’s doing, let alone compete with it.\n\nI sometimes wonder if this is how other animals experience humans. What does it mean to exist alongside a form of intelligence whose capabilities you cannot fully comprehend and whose decisions you are ultimately at the mercy of?\n\nAfter millennia of human civilization, we are witnessing, within our own lifetime, the emergence of something potentially vastly more intelligent than ourselves. How bizarre is that?\n\nAnd the paradox is that I absolutely love the progress. I’m deeply AGI-pilled. I embrace the acceleration and I’m constantly blown away by what these models can do.\n\nBut when I extrapolate what we’re seeing in software engineering, mathematics and physics to biology, robotics and eventually almost every intellectual and physical endeavor, I find myself staring into a sort of existential black hole.\n\nIf even someone like me, who sees it coming and actively embraces it, finds it emotionally brutal at times, I cannot imagine what it will feel like when this hits like a tsunami for millions of people who haven’t had the luxury of gradually processing it.\n\nI don’t have the answers. But I suspect that navigating this transition will require an extraordinary amount of empathy, honesty and authenticity.\n\nPerhaps part of the answer is to stop deriving our sense of self-worth from what we can accomplish and start finding it in who we are.\n\nA superior intelligence may eventually replicate everything I can do. But it cannot live my life for me!",
+          "text_zh": "我认为我患有所谓的 AGI 虚无主义。\n\n这种越来越普遍的感觉是，你花费时间和精力的大部分事情最终都会被超凡的智慧一次性解决。\n\n最近，我花了三天时间研究一个相当复杂的工程问题，结果一个新模型出来了，几乎毫不费力地解决了它。我曾与数学领域的朋友交谈过，他们花了多年的时间研究新模型在几分钟内就能解决的问题。\n\n当你在很大程度上围绕自己的智力建立自己的身份时，这种经历就会变得非常非人性化。\n\n昨晚我醒了三个小时，想着我工作的所有深夜和周末。我在周末工作的每一个小时都没有和我的妻子和女儿一起度过。这曾经是我可以合理化的一种权衡，因为我感到一种成就感。但是，如果我所牺牲的时间可以通过三个月后发布的模型在 60 秒内完成呢？\n\n2026年对我来说是疲惫的一年。我感到被迫以机器速度工作，因为我是我的客服人员的瓶颈。我不断需要保持联系、批准事情、指导、提供反馈。我的工作时间越来越多地由不需要睡眠的机器决定。\n\n现在，到 2026 年底，我可以看到自己逐渐脱离循环，无论好坏。\n\n在许多工作流程中，让人员参与循环正在成为一种负担，而不是一种资产。它越来越多地涉及定义目标、建立验证循环并让大量代理自主地实现这些目标。有时，我感觉自己就像一个人类子代理，其主要功能是单击“批准”。\n\n与一个变得如此强大和如此快速的智能体互动也确实是一件可怕的事情，以至于你无法再理解它正在做的一切，更不用说与它竞争了。\n\n有时我想知道其他动物是否也是这样对待人类的。与一种你无法完全理解其能力且最终受制于其决定的智能形式并存意味着什么？\n\n人类文明经历了数千年之后，我们在有生之年目睹了一些可能比我们聪明得多的事物的出现。这有多奇怪？\n\n矛盾的是，我绝对喜欢这种进步。我深受 AGI 影响。我拥抱加速，并且不断对这些模型的功能感到震惊。\n\n但当我将我们在软件工程、数学和物理学中看到的东西推断到生物学、机器人技术以及最终几乎所有智力和物理努力时，我发现自己凝视着一种存在主义黑洞。\n\n如果即使是像我这样看到它的到来并积极拥抱它的人，有时也会发现它在情感上是残酷的，我无法想象当这像海啸一样袭来时，对于数百万人来说，他们没有机会逐渐处理它，那会是什么感觉。\n\n我没有答案。但我怀疑，完成这一转变需要非凡的同理心、诚实和真实性。\n\n也许部分答案是停止从我们能够完成的事情中获得自我价值感，而开始在我们是谁中寻找自我价值感。\n\n卓越的智力最终可能会复制我能做的一切。但它不能为我活出我的生活！"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 8,
+    "new_hits": 2,
+    "snapshots_before": 6,
+    "snapshots_after": 8,
+    "pushed_before": 571,
+    "pushed_after": 573,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-24T05:38:51.980Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 3,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
