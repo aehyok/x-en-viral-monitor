@@ -1,0 +1,341 @@
+{
+  "run_at": "2026-12-24T19:44:23+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1944",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136062597929762876",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136062597929762876",
+      "created_at": "2026-12-24T11:33:04.000Z",
+      "created_at_bj": "2026-12-24 19:33",
+      "views": 5082,
+      "rate_per_hour": 26925,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5082,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "🏝️ Beautiful landing into Phuket\n\n🇹🇭 🙏 kapunakaaaaaaapp https://t.co/StX8W6G2YS https://t.co/yUjKgQpuSq",
+      "text_zh": "🏝️ 美丽降落普吉岛\n\n🇹🇭🙏非常特别的应用程序 https://t.co/StX8W6G2YS https://t.co/yUjKgQpuSq",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135413620783907292",
+          "user": "levelsio",
+          "text": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A",
+          "text_zh": "🇹🇭 随机决定开车去清迈的PAO公园，因为Claude说那里有清迈花节\n\n开始很平静，有一些🌷荷兰郁金香和其他🌺花可以看\n\n然后突然出现大量大声的 EDM 狂欢音乐，这很有趣，因为感觉很不对劲 https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A"
+        }
+      ]
+    },
+    {
+      "id": "2135987042559594719",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135987042559594719",
+      "created_at": "2026-12-24T06:32:50.000Z",
+      "created_at_bj": "2026-12-24 14:32",
+      "views": 22656,
+      "rate_per_hour": 1744,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21745,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 22656,
+        "like_count": 187,
+        "quote_count": 3,
+        "reply_count": 47,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Imagine being Jensen Huang right now, it'd be a lot like being James Watt in 1785 https://t.co/ga5SMPCRJQ https://t.co/Lwkb8N5AwW",
+      "text_zh": "想象一下现在是黄仁勋，就像是 1785 年的詹姆斯·瓦特 https://t.co/ga5SMPCRJQ https://t.co/Lwkb8N5AwW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135975845890339190",
+          "user": "levelsio",
+          "text": "Relatedly we're quite lucky in a way to be able to experience something as big as the Industrial Revolution in our lifetimes\n\nJust as an anthropological observer being born in a time in history where this happens \n\nThe insane mental shift those people went through we too are https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+          "text_zh": "与此相关的是，我们很幸运能够在有生之年经历像工业革命这样重大的事情\n\n正如一位人类学观察者出生在发生这种情况的历史时期 \n\n这些人经历的疯狂的精神转变我们也经历过 https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ"
+        }
+      ]
+    },
+    {
+      "id": "2135975845890339190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135975845890339190",
+      "created_at": "2026-12-24T05:48:20.000Z",
+      "created_at_bj": "2026-12-24 13:48",
+      "views": 42644,
+      "rate_per_hour": 3457,
+      "basis": "snapshot",
+      "prev": {
+        "views": 40838,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 79,
+        "impression_count": 42644,
+        "like_count": 463,
+        "quote_count": 9,
+        "reply_count": 59,
+        "retweet_count": 23
+      },
+      "already_pushed": true,
+      "text": "Relatedly we're quite lucky in a way to be able to experience something as big as the Industrial Revolution in our lifetimes\n\nJust as an anthropological observer being born in a time in history where this happens \n\nThe insane mental shift those people went through we too are https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "text_zh": "与此相关的是，我们很幸运能够在有生之年经历像工业革命这样重大的事情\n\n正如一位人类学观察者出生在发生这种情况的历史时期 \n\n这些人经历的疯狂的精神转变我们也经历过 https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135970269974200713",
+          "user": "levelsio",
+          "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+          "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h"
+        }
+      ]
+    },
+    {
+      "id": "2135973779423859190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973779423859190",
+      "created_at": "2026-12-24T05:40:08.000Z",
+      "created_at_bj": "2026-12-24 13:40",
+      "views": 22151,
+      "rate_per_hour": 1821,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21200,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 22151,
+        "like_count": 140,
+        "quote_count": 0,
+        "reply_count": 42,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "If AI so smart, why not ask AI what's going to happen? https://t.co/bKVwhdNdsz",
+      "text_zh": "如果人工智能如此聪明，为什么不问问人工智能会发生什么？ https://t.co/bKVwhdNdsz",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135767397516628207",
+          "user": "",
+          "text": "blows my mind that there is zero consensus on what AI is going to do to the economy. like AI isn’t that complicated, it’s infinite brains you can throw at anything. complicated to build sure, but I mean, we understand generally what it can do. It’s just albert einstein times a",
+          "text_zh": "令我震惊的是，对于人工智能将对经济产生的影响，人们的共识为零。就像人工智能并没有那么复杂，它是无限的大脑，你可以把它扔给任何东西。构建起来确实很复杂，但我的意思是，我们大致了解它可以做什么。这只是阿尔伯特·爱因斯坦乘以a"
+        }
+      ]
+    },
+    {
+      "id": "2135973484761436600",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973484761436600",
+      "created_at": "2026-12-24T05:38:57.000Z",
+      "created_at_bj": "2026-12-24 13:38",
+      "views": 172921,
+      "rate_per_hour": 20094,
+      "basis": "snapshot",
+      "prev": {
+        "views": 162425,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1343,
+        "impression_count": 172921,
+        "like_count": 1593,
+        "quote_count": 33,
+        "reply_count": 217,
+        "retweet_count": 53
+      },
+      "already_pushed": true,
+      "text": "One of the smartest people on here just sold all his ETFs and bought only AI stocks\n\nMakes total sense and I've been moving more of my investments into AI stocks too, and treasury bonds (via IB01) as a hedge\n\nMy thesis is same as @signulll: AI labs will eat everything\n\nOnly https://t.co/E4pfuuBOnk",
+      "text_zh": "这里最聪明的人之一刚刚卖掉了他所有的 ETF，只买了人工智能股票\n\n完全有道理，我也将更多投资转移到人工智能股票和国债（通过 IB01）作为对冲\n\n我的论文与@signulll相同：人工智能实验室将吃掉一切\n\n仅 https://t.co/E4pfuuBOnk",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135834851169505467",
+          "user": "",
+          "text": "alright i’ve completely undiversified my portfolio.\n\ni see very little point in owning index or mutual funds anymore. ai will produce very extreme power law outcomes, even more than what we have currently in the market. elon said money won’t matter, i suspect that is now more",
+          "text_zh": "好吧，我已经完全取消了我的投资组合的多元化。\n\n我认为持有指数或共同基金已经没有什么意义了。人工智能将产生非常极端的幂律结果，甚至比我们目前市场上的结果还要多。埃隆说钱不重要，我怀疑现在更重要"
+        }
+      ]
+    },
+    {
+      "id": "2135970729661464789",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970729661464789",
+      "created_at": "2026-12-24T05:28:01.000Z",
+      "created_at_bj": "2026-12-24 13:28",
+      "views": 18515,
+      "rate_per_hour": 1606,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17676,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 18515,
+        "like_count": 111,
+        "quote_count": 0,
+        "reply_count": 37,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Bug report for @X team: makes no sense Grok inside X Web has no idea which user it's talking to, seems it should be part of its system prompt? https://t.co/7Uww1HxdQp",
+      "text_zh": "@X 团队的错误报告：毫无意义 X Web 中的 Grok 不知道它正在与哪个用户交谈，似乎它应该是其系统提示的一部分？ https://t.co/7Uww1HxdQp",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135970269974200713",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970269974200713",
+      "created_at": "2026-12-24T05:26:11.000Z",
+      "created_at_bj": "2026-12-24 13:26",
+      "views": 94660,
+      "rate_per_hour": 12539,
+      "basis": "snapshot",
+      "prev": {
+        "views": 88110,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 377,
+        "impression_count": 94660,
+        "like_count": 1072,
+        "quote_count": 12,
+        "reply_count": 139,
+        "retweet_count": 29
+      },
+      "already_pushed": true,
+      "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+      "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135928039590805633",
+          "user": "",
+          "text": "I think I suffer from what I’d call AGI nihilism.\n\nIt’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence.\n\nRecently, I spent three days working on a fairly complex engineering",
+          "text_zh": "我认为我患有所谓的 AGI 虚无主义。\n\n这种越来越普遍的感觉是，你花费时间和精力的大部分事情最终都会被超凡的智慧一次性解决。\n\n最近，我花了三天时间做一个相当复杂的工程"
+        }
+      ]
+    },
+    {
+      "id": "2136049895794438618",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136049895794438618",
+      "created_at": "2026-12-24T10:42:35.000Z",
+      "created_at_bj": "2026-12-24 18:42",
+      "views": 710,
+      "rate_per_hour": 417,
+      "basis": "snapshot",
+      "prev": {
+        "views": 492,
+        "checked_at": "2026-12-24T19:13:03+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 710,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Christmas has a dress code https://t.co/ACJBWLb5Yr",
+      "text_zh": "圣诞节有着装要求 https://t.co/ACJBWLb5Yr",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2136062597929762876",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136062597929762876",
+      "created_at": "2026-12-24T11:33:04.000Z",
+      "created_at_bj": "2026-12-24 19:33",
+      "views": 5082,
+      "rate_per_hour": 26925,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5082,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "🏝️ Beautiful landing into Phuket\n\n🇹🇭 🙏 kapunakaaaaaaapp https://t.co/StX8W6G2YS https://t.co/yUjKgQpuSq",
+      "text_zh": "🏝️ 美丽降落普吉岛\n\n🇹🇭🙏非常特别的应用程序 https://t.co/StX8W6G2YS https://t.co/yUjKgQpuSq",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135413620783907292",
+          "user": "levelsio",
+          "text": "🇹🇭 Literally randomly decided to drive to Chiang Mai's PAO Park because Claude said there was the Chiang Mai Flower Featival\n\nIt started peaceful, some 🌷 Dutch tulips and other 🌺 flowers to see\n\nThen suddenly massive loud EDM rave music, it was so funny because it felt so off https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A",
+          "text_zh": "🇹🇭 随机决定开车去清迈的PAO公园，因为Claude说那里有清迈花节\n\n开始很平静，有一些🌷荷兰郁金香和其他🌺花可以看\n\n然后突然出现大量大声的 EDM 狂欢音乐，这很有趣，因为感觉很不对劲 https://t.co/7GkpzX5jcc https://t.co/wevpx6x07A"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 8,
+    "new_hits": 1,
+    "snapshots_before": 7,
+    "snapshots_after": 8,
+    "pushed_before": 578,
+    "pushed_after": 579,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-24T11:44:29.766Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
