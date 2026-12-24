@@ -1,0 +1,497 @@
+{
+  "run_at": "2026-12-24T14:11:29+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1411",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135975845890339190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135975845890339190",
+      "created_at": "2026-12-24T05:48:20.000Z",
+      "created_at_bj": "2026-12-24 13:48",
+      "views": 7851,
+      "rate_per_hour": 20347,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 7851,
+        "like_count": 105,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "Relatedly we're quite lucky in a way to be able to experience something as big as the Industrial Revolution in our lifetimes\n\nJust as an anthropological observer being born in a time in history where this happens \n\nThe insane mental shift those people went through we too are https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "text_zh": "与此相关的是，我们很幸运能够在有生之年经历像工业革命这样重大的事情\n\n正如一位人类学观察者出生在发生这种情况的历史时期 \n\n这些人经历的疯狂的精神转变我们也经历过 https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135970269974200713",
+          "user": "levelsio",
+          "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+          "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h"
+        }
+      ]
+    },
+    {
+      "id": "2135973779423859190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973779423859190",
+      "created_at": "2026-12-24T05:40:08.000Z",
+      "created_at_bj": "2026-12-24 13:40",
+      "views": 7761,
+      "rate_per_hour": 14853,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 7761,
+        "like_count": 67,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "If AI so smart, why not ask AI what's going to happen? https://t.co/bKVwhdNdsz",
+      "text_zh": "如果人工智能如此聪明，为什么不问问人工智能会发生什么？ https://t.co/bKVwhdNdsz",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135767397516628207",
+          "user": "",
+          "text": "blows my mind that there is zero consensus on what AI is going to do to the economy. like AI isn’t that complicated, it’s infinite brains you can throw at anything. complicated to build sure, but I mean, we understand generally what it can do. It’s just albert einstein times a",
+          "text_zh": "令我震惊的是，对于人工智能将对经济产生的影响，人们的共识为零。就像人工智能并没有那么复杂，它是无限的大脑，你可以把它扔给任何东西。构建起来确实很复杂，但我的意思是，我们大致了解它可以做什么。这只是阿尔伯特·爱因斯坦乘以a"
+        }
+      ]
+    },
+    {
+      "id": "2135973484761436600",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973484761436600",
+      "created_at": "2026-12-24T05:38:57.000Z",
+      "created_at_bj": "2026-12-24 13:38",
+      "views": 13543,
+      "rate_per_hour": 24976,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 95,
+        "impression_count": 13543,
+        "like_count": 127,
+        "quote_count": 4,
+        "reply_count": 38,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "One of the smartest people on here just sold all his ETFs and bought only AI stocks\n\nMakes total sense and I've been moving more of my investments into AI stocks too, and treasury bonds (via IB01) as a hedge\n\nMy thesis is same as @signulll: AI labs will eat everything\n\nOnly https://t.co/E4pfuuBOnk",
+      "text_zh": "这里最聪明的人之一刚刚卖掉了他所有的 ETF，只买了人工智能股票\n\n完全有道理，我也将更多投资转移到人工智能股票和国债（通过 IB01）作为对冲\n\n我的论文与@signulll相同：人工智能实验室将吃掉一切\n\n仅 https://t.co/E4pfuuBOnk",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135834851169505467",
+          "user": "",
+          "text": "alright i’ve completely undiversified my portfolio.\n\ni see very little point in owning index or mutual funds anymore. ai will produce very extreme power law outcomes, even more than what we have currently in the market. elon said money won’t matter, i suspect that is now more",
+          "text_zh": "好吧，我已经完全取消了我的投资组合的多元化。\n\n我认为持有指数或共同基金已经没有什么意义了。人工智能将产生非常极端的幂律结果，甚至比我们目前市场上的结果还要多。埃隆说钱不重要，我怀疑现在更重要"
+        }
+      ]
+    },
+    {
+      "id": "2135970729661464789",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970729661464789",
+      "created_at": "2026-12-24T05:28:01.000Z",
+      "created_at_bj": "2026-12-24 13:28",
+      "views": 6272,
+      "rate_per_hour": 4849,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3624,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6272,
+        "like_count": 29,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Bug report for @X team: makes no sense Grok inside X Web has no idea which user it's talking to, seems it should be part of its system prompt? https://t.co/7Uww1HxdQp",
+      "text_zh": "@X 团队的错误报告：毫无意义 X Web 中的 Grok 不知道它正在与哪个用户交谈，似乎它应该是其系统提示的一部分？ https://t.co/7Uww1HxdQp",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135970269974200713",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970269974200713",
+      "created_at": "2026-12-24T05:26:11.000Z",
+      "created_at_bj": "2026-12-24 13:26",
+      "views": 16308,
+      "rate_per_hour": 20923,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4881,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 55,
+        "impression_count": 16308,
+        "like_count": 179,
+        "quote_count": 3,
+        "reply_count": 51,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+      "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135928039590805633",
+          "user": "",
+          "text": "I think I suffer from what I’d call AGI nihilism.\n\nIt’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence.\n\nRecently, I spent three days working on a fairly complex engineering",
+          "text_zh": "我认为我患有所谓的 AGI 虚无主义。\n\n这种越来越普遍的感觉是，你花费时间和精力的大部分事情最终都会被超凡的智慧一次性解决。\n\n最近，我花了三天时间做一个相当复杂的工程"
+        }
+      ]
+    },
+    {
+      "id": "2135804291025862825",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135804291025862825",
+      "created_at": "2026-12-23T18:26:38.000Z",
+      "created_at_bj": "2026-12-24 02:26",
+      "views": 47047,
+      "rate_per_hour": 1604,
+      "basis": "snapshot",
+      "prev": {
+        "views": 46171,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 47047,
+        "like_count": 372,
+        "quote_count": 5,
+        "reply_count": 105,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "\"Can I kill the four week-old test Chromes? They're using about 3 of this box's 4 cores, which slows my testing and probably your game servers too.\"\n\nUmmmm???",
+      "text_zh": "\"Can I kill the four week-old test Chromes? They're using about 3 of this box's 4 cores, which slows my testing and probably your game servers too.\"\n\n嗯？？？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135828702718222577",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135828702718222577",
+      "created_at": "2026-12-23T20:03:39.000Z",
+      "created_at_bj": "2026-12-24 04:03",
+      "views": 21191,
+      "rate_per_hour": 1342,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20458,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 86,
+        "impression_count": 21191,
+        "like_count": 618,
+        "quote_count": 6,
+        "reply_count": 39,
+        "retweet_count": 24
+      },
+      "already_pushed": false,
+      "text": "Train every day until it takes more willpower to skip a workout than to do one. https://t.co/Oblg4NiPmo",
+      "text_zh": "每天训练，直到跳过一项锻炼比完成一项锻炼需要更多的意志力。 https://t.co/Oblg4NiPmo",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135619914841100782",
+          "user": "",
+          "text": "People who exercise even when they don't feel like it, what's your hack?",
+          "text_zh": "对于那些即使不喜欢也坚持锻炼的人来说，你的秘诀是什么？"
+        }
+      ]
+    },
+    {
+      "id": "2135815091237138591",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135815091237138591",
+      "created_at": "2026-12-23T19:09:33.000Z",
+      "created_at_bj": "2026-12-24 03:09",
+      "views": 21123,
+      "rate_per_hour": 998,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20578,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 57,
+        "impression_count": 21123,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 30,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "How it started               |         How it's going\n\nI didn't stick to my ambitious <10g sat. fat per day, but I managed to lower my LDL by drinking low fat milk and not eating cheese (very hard as a French person).\n\nLDL and total cholesterol are now in acceptable ranges, although a bit high, so I'll do  another test in 6 months.\n\nMeanwhile my T hits all-time high! 5.32ng/mL. It used to be much lower, but even then, I felt good in my body.",
+      "text_zh": "是如何开始的 |         进展如何\n\n我没有坚持我雄心勃勃的<10g sat。每天的脂肪，但我通过喝低脂牛奶和不吃奶酪（作为一个法国人很难）设法降低了我的低密度脂蛋白。\n\n低密度脂蛋白和总胆固醇现在在可接受的范围内，虽然有点高，所以我将在 6 个月后再做一次测试。\n\n与此同时，我的 T 值创历史新高！ 5.32纳克/毫升。以前要低得多，但即便如此，我的身体感觉很好。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2072917009386606669",
+          "user": "marclou",
+          "text": "Fuck.\n\nI did my 6-month blood test, and my LDL reached an all-time high (184 mg/dL 🔴‼️).\n\nI’ve been trying to lower it for over a year, but with all the traveling, my diet keeps changing. I don’t eat fatty meat or other high-saturated-fat foods, but I do drink about 1 liter of whole milk every day.\n\nI love my morning lattes, but I also don’t love increasing my long-term cardiovascular risk.\n\nSo I’m going all in: <10g of saturated fat per day.\n\nNo more whole milk.\nNo more @bryan_johnson protein bars (3g saturated fat for only 9g protein).\nMore fibers and 5g of psyllium husk a day.\n\nI’ll retest in 8 weeks.\n\nThe good news: every other biomarker looked great, and my testosterone improved.",
+          "text_zh": "他妈的。\n\n我做了 6 个月的血液检查，我的 LDL 达到了历史最高水平（184 mg/dL 🔴‼️）。\n\n一年多以来，我一直在努力降低饮食习惯，但随着旅行的不断进行，我的饮食习惯也在不断变化。我不吃肥肉或其他高饱和脂肪食物，但我每天喝大约1升全脂牛奶。\n\n我喜欢早上喝拿铁，但我也不喜欢增加我的长期心血管风险。\n\n所以我全力以赴：每天摄入 <10 克饱和脂肪。\n\n不再有全脂牛奶。\n不再有 @bryan_johnson 蛋白质棒（3 克饱和脂肪仅含 9 克蛋白质）。\n更多纤维和每天 5 克车前子壳。\n\n我将在 8 周后重新测试。\n\n好消息：其他所有生物标志物看起来都很棒，而且我的睾丸激素也有所改善。"
+        }
+      ]
+    },
+    {
+      "id": "2135812404957028843",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2135812404957028843",
+      "created_at": "2026-12-23T18:58:53.000Z",
+      "created_at_bj": "2026-12-24 02:58",
+      "views": 62192,
+      "rate_per_hour": 3188,
+      "basis": "snapshot",
+      "prev": {
+        "views": 60451,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 584,
+        "impression_count": 62192,
+        "like_count": 875,
+        "quote_count": 6,
+        "reply_count": 44,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "I also met a guy in Cyprus who has 100K followers in Instagram and does $50K/mo-$100K/mo talking about new AI tools\n\nLift weights, DCA SP500, and very chill guy https://t.co/GpSODybj0a",
+      "text_zh": "我还遇到了一位塞浦路斯人，他在 Instagram 上拥有 10 万粉丝，每月花费 5 万至 10 万美元谈论新的人工智能工具\n\n举重、DCA SP500 和非常冷静的家伙 https://t.co/GpSODybj0a",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135541736801959953",
+          "user": "",
+          "text": "Just spoke to someone with 20k followers on this app\n\nHe makes $15k/mo from X payouts and paid partnerships\n\n$750 a post, nearly every weekday\n\nInsane",
+          "text_zh": "刚刚与此应用上拥有 2 万粉丝的人交谈过\n\n他通过 X 笔支出和付费合作伙伴每月赚取 15,000 美元\n\n几乎每个工作日每篇文章 750 美元\n\n疯狂的"
+        }
+      ]
+    },
+    {
+      "id": "2135846771968655563",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135846771968655563",
+      "created_at": "2026-12-23T21:15:27.000Z",
+      "created_at_bj": "2026-12-24 05:15",
+      "views": 67683,
+      "rate_per_hour": 5259,
+      "basis": "snapshot",
+      "prev": {
+        "views": 64811,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": "2135846627059331467",
+      "metrics": {
+        "bookmark_count": 2328,
+        "impression_count": 67683,
+        "like_count": 1321,
+        "quote_count": 17,
+        "reply_count": 95,
+        "retweet_count": 117
+      },
+      "already_pushed": true,
+      "text": "Send this to someone who would benefit from becoming extraordinary at AI agents in 2027 (Claude, Grok, Gemini, Codex)\n\nI cover how to get dangerously good at AI agents in 53 minutes (evals, memory, self improvement loops, skills etc) https://t.co/nRMUPrWu0h",
+      "text_zh": "将此信息发送给那些将在 2027 年成为人工智能代理领域的杰出人物并从中受益的人（Claude、Grok、Gemini、Codex）\n\n我介绍了如何在 53 分钟内达到危险的 AI 代理水平（评估、记忆、自我改进循环、技能等）https://t.co/nRMUPrWu0h",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135805213042692227",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2135805213042692227",
+      "created_at": "2026-12-23T18:30:18.000Z",
+      "created_at_bj": "2026-12-24 02:30",
+      "views": 33788,
+      "rate_per_hour": 1260,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33100,
+        "checked_at": "2026-12-24T13:38:43+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 202,
+        "impression_count": 33788,
+        "like_count": 359,
+        "quote_count": 8,
+        "reply_count": 89,
+        "retweet_count": 20
+      },
+      "already_pushed": false,
+      "text": "if you’re in software as a service, pivot to security as a service https://t.co/NhlS10ImJD",
+      "text_zh": "如果您使用软件即服务，请转向安全即服务 https://t.co/NhlS10ImJD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135564522803069018",
+          "user": "",
+          "text": "@aplusk Super easy to build an app, increasingly hard to maintain and secure it against daily exploits.\n\nsecurity will be the moat for SaaS",
+          "text_zh": "@aplusk 构建应用程序非常容易，但维护和保护它免受日常攻击却越来越困难。\n\n安全将成为 SaaS 的护城河"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2135975845890339190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135975845890339190",
+      "created_at": "2026-12-24T05:48:20.000Z",
+      "created_at_bj": "2026-12-24 13:48",
+      "views": 7851,
+      "rate_per_hour": 20347,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 7851,
+        "like_count": 105,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "Relatedly we're quite lucky in a way to be able to experience something as big as the Industrial Revolution in our lifetimes\n\nJust as an anthropological observer being born in a time in history where this happens \n\nThe insane mental shift those people went through we too are https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "text_zh": "与此相关的是，我们很幸运能够在有生之年经历像工业革命这样重大的事情\n\n正如一位人类学观察者出生在发生这种情况的历史时期 \n\n这些人经历的疯狂的精神转变我们也经历过 https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135970269974200713",
+          "user": "levelsio",
+          "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+          "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h"
+        }
+      ]
+    },
+    {
+      "id": "2135973779423859190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973779423859190",
+      "created_at": "2026-12-24T05:40:08.000Z",
+      "created_at_bj": "2026-12-24 13:40",
+      "views": 7761,
+      "rate_per_hour": 14853,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 7761,
+        "like_count": 67,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "If AI so smart, why not ask AI what's going to happen? https://t.co/bKVwhdNdsz",
+      "text_zh": "如果人工智能如此聪明，为什么不问问人工智能会发生什么？ https://t.co/bKVwhdNdsz",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135767397516628207",
+          "user": "",
+          "text": "blows my mind that there is zero consensus on what AI is going to do to the economy. like AI isn’t that complicated, it’s infinite brains you can throw at anything. complicated to build sure, but I mean, we understand generally what it can do. It’s just albert einstein times a",
+          "text_zh": "令我震惊的是，对于人工智能将对经济产生的影响，人们的共识为零。就像人工智能并没有那么复杂，它是无限的大脑，你可以把它扔给任何东西。构建起来确实很复杂，但我的意思是，我们大致了解它可以做什么。这只是阿尔伯特·爱因斯坦乘以a"
+        }
+      ]
+    },
+    {
+      "id": "2135973484761436600",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973484761436600",
+      "created_at": "2026-12-24T05:38:57.000Z",
+      "created_at_bj": "2026-12-24 13:38",
+      "views": 13543,
+      "rate_per_hour": 24976,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 95,
+        "impression_count": 13543,
+        "like_count": 127,
+        "quote_count": 4,
+        "reply_count": 38,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "One of the smartest people on here just sold all his ETFs and bought only AI stocks\n\nMakes total sense and I've been moving more of my investments into AI stocks too, and treasury bonds (via IB01) as a hedge\n\nMy thesis is same as @signulll: AI labs will eat everything\n\nOnly https://t.co/E4pfuuBOnk",
+      "text_zh": "这里最聪明的人之一刚刚卖掉了他所有的 ETF，只买了人工智能股票\n\n完全有道理，我也将更多投资转移到人工智能股票和国债（通过 IB01）作为对冲\n\n我的论文与@signulll相同：人工智能实验室将吃掉一切\n\n仅 https://t.co/E4pfuuBOnk",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2135834851169505467",
+          "user": "",
+          "text": "alright i’ve completely undiversified my portfolio.\n\ni see very little point in owning index or mutual funds anymore. ai will produce very extreme power law outcomes, even more than what we have currently in the market. elon said money won’t matter, i suspect that is now more",
+          "text_zh": "好吧，我已经完全取消了我的投资组合的多元化。\n\n我认为持有指数或共同基金已经没有什么意义了。人工智能将产生非常极端的幂律结果，甚至比我们目前市场上的结果还要多。埃隆说钱不重要，我怀疑现在更重要"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 11,
+    "new_hits": 3,
+    "snapshots_before": 8,
+    "snapshots_after": 11,
+    "pushed_before": 573,
+    "pushed_after": 576,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-24T06:11:32.630Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 6,
+      "marclou": 3,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
