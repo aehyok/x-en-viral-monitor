@@ -1,0 +1,276 @@
+{
+  "run_at": "2026-12-24T19:13:03+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1913",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2135987042559594719",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135987042559594719",
+      "created_at": "2026-12-24T06:32:50.000Z",
+      "created_at_bj": "2026-12-24 14:32",
+      "views": 21745,
+      "rate_per_hour": 1843,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20863,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 21745,
+        "like_count": 181,
+        "quote_count": 3,
+        "reply_count": 46,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Imagine being Jensen Huang right now, it'd be a lot like being James Watt in 1785 https://t.co/ga5SMPCRJQ https://t.co/Lwkb8N5AwW",
+      "text_zh": "想象一下现在是黄仁勋，就像是 1785 年的詹姆斯·瓦特 https://t.co/ga5SMPCRJQ https://t.co/Lwkb8N5AwW",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135975845890339190",
+          "user": "levelsio",
+          "text": "Relatedly we're quite lucky in a way to be able to experience something as big as the Industrial Revolution in our lifetimes\n\nJust as an anthropological observer being born in a time in history where this happens \n\nThe insane mental shift those people went through we too are https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+          "text_zh": "与此相关的是，我们很幸运能够在有生之年经历像工业革命这样重大的事情\n\n正如一位人类学观察者出生在发生这种情况的历史时期 \n\n这些人经历的疯狂的精神转变我们也经历过 https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ"
+        }
+      ]
+    },
+    {
+      "id": "2135975845890339190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135975845890339190",
+      "created_at": "2026-12-24T05:48:20.000Z",
+      "created_at_bj": "2026-12-24 13:48",
+      "views": 40838,
+      "rate_per_hour": 3715,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39060,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 77,
+        "impression_count": 40838,
+        "like_count": 442,
+        "quote_count": 7,
+        "reply_count": 57,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "Relatedly we're quite lucky in a way to be able to experience something as big as the Industrial Revolution in our lifetimes\n\nJust as an anthropological observer being born in a time in history where this happens \n\nThe insane mental shift those people went through we too are https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "text_zh": "与此相关的是，我们很幸运能够在有生之年经历像工业革命这样重大的事情\n\n正如一位人类学观察者出生在发生这种情况的历史时期 \n\n这些人经历的疯狂的精神转变我们也经历过 https://t.co/x5j8TOakOl https://t.co/0hQbqKLUmZ",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135970269974200713",
+          "user": "levelsio",
+          "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+          "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h"
+        }
+      ]
+    },
+    {
+      "id": "2135973779423859190",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973779423859190",
+      "created_at": "2026-12-24T05:40:08.000Z",
+      "created_at_bj": "2026-12-24 13:40",
+      "views": 21200,
+      "rate_per_hour": 1724,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20375,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 21200,
+        "like_count": 137,
+        "quote_count": 0,
+        "reply_count": 42,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "If AI so smart, why not ask AI what's going to happen? https://t.co/bKVwhdNdsz",
+      "text_zh": "如果人工智能如此聪明，为什么不问问人工智能会发生什么？ https://t.co/bKVwhdNdsz",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135767397516628207",
+          "user": "",
+          "text": "blows my mind that there is zero consensus on what AI is going to do to the economy. like AI isn’t that complicated, it’s infinite brains you can throw at anything. complicated to build sure, but I mean, we understand generally what it can do. It’s just albert einstein times a",
+          "text_zh": "令我震惊的是，对于人工智能将对经济产生的影响，人们的共识为零。就像人工智能并没有那么复杂，它是无限的大脑，你可以把它扔给任何东西。构建起来确实很复杂，但我的意思是，我们大致了解它可以做什么。这只是阿尔伯特·爱因斯坦乘以a"
+        }
+      ]
+    },
+    {
+      "id": "2135973484761436600",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135973484761436600",
+      "created_at": "2026-12-24T05:38:57.000Z",
+      "created_at_bj": "2026-12-24 13:38",
+      "views": 162425,
+      "rate_per_hour": 20391,
+      "basis": "snapshot",
+      "prev": {
+        "views": 152666,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1267,
+        "impression_count": 162425,
+        "like_count": 1524,
+        "quote_count": 31,
+        "reply_count": 207,
+        "retweet_count": 51
+      },
+      "already_pushed": true,
+      "text": "One of the smartest people on here just sold all his ETFs and bought only AI stocks\n\nMakes total sense and I've been moving more of my investments into AI stocks too, and treasury bonds (via IB01) as a hedge\n\nMy thesis is same as @signulll: AI labs will eat everything\n\nOnly https://t.co/E4pfuuBOnk",
+      "text_zh": "这里最聪明的人之一刚刚卖掉了他所有的 ETF，只买了人工智能股票\n\n完全有道理，我也将更多投资转移到人工智能股票和国债（通过 IB01）作为对冲\n\n我的论文与@signulll相同：人工智能实验室将吃掉一切\n\n仅 https://t.co/E4pfuuBOnk",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135834851169505467",
+          "user": "",
+          "text": "alright i’ve completely undiversified my portfolio.\n\ni see very little point in owning index or mutual funds anymore. ai will produce very extreme power law outcomes, even more than what we have currently in the market. elon said money won’t matter, i suspect that is now more",
+          "text_zh": "好吧，我已经完全取消了我的投资组合的多元化。\n\n我认为持有指数或共同基金已经没有什么意义了。人工智能将产生非常极端的幂律结果，甚至比我们目前市场上的结果还要多。埃隆说钱不重要，我怀疑现在更重要"
+        }
+      ]
+    },
+    {
+      "id": "2135970729661464789",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970729661464789",
+      "created_at": "2026-12-24T05:28:01.000Z",
+      "created_at_bj": "2026-12-24 13:28",
+      "views": 17676,
+      "rate_per_hour": 1565,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16927,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 17676,
+        "like_count": 105,
+        "quote_count": 0,
+        "reply_count": 35,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Bug report for @X team: makes no sense Grok inside X Web has no idea which user it's talking to, seems it should be part of its system prompt? https://t.co/7Uww1HxdQp",
+      "text_zh": "@X 团队的错误报告：毫无意义 X Web 中的 Grok 不知道它正在与哪个用户交谈，似乎它应该是其系统提示的一部分？ https://t.co/7Uww1HxdQp",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2135970269974200713",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2135970269974200713",
+      "created_at": "2026-12-24T05:26:11.000Z",
+      "created_at_bj": "2026-12-24 13:26",
+      "views": 88110,
+      "rate_per_hour": 11310,
+      "basis": "snapshot",
+      "prev": {
+        "views": 82697,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 345,
+        "impression_count": 88110,
+        "like_count": 1006,
+        "quote_count": 11,
+        "reply_count": 133,
+        "retweet_count": 27
+      },
+      "already_pushed": true,
+      "text": "I feel the same, it's bittersweet even if you're pro-AGI\n\nFor our own sanity we have to find a way for humans to have meaning in different ways that AGI will never be able to give\n\nLike humanity, authenticity, love and just having fun and playing https://t.co/u4lmhJGO2h",
+      "text_zh": "我也有同样的感觉，即使你是 AGI 拥护者，这也是苦乐参半\n\n为了我们自己的理智，我们必须找到一种方式，让人类以不同的方式获得意义，这是 AGI 永远无法提供的\n\n喜欢人性、真实性、爱以及享受乐趣和玩耍 https://t.co/u4lmhJGO2h",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2135928039590805633",
+          "user": "",
+          "text": "I think I suffer from what I’d call AGI nihilism.\n\nIt’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence.\n\nRecently, I spent three days working on a fairly complex engineering",
+          "text_zh": "我认为我患有所谓的 AGI 虚无主义。\n\n这种越来越普遍的感觉是，你花费时间和精力的大部分事情最终都会被超凡的智慧一次性解决。\n\n最近，我花了三天时间做一个相当复杂的工程"
+        }
+      ]
+    },
+    {
+      "id": "2136049895794438618",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136049895794438618",
+      "created_at": "2026-12-24T10:42:35.000Z",
+      "created_at_bj": "2026-12-24 18:42",
+      "views": 492,
+      "rate_per_hour": 654,
+      "basis": "snapshot",
+      "prev": {
+        "views": 179,
+        "checked_at": "2026-12-24T18:44:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 492,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Christmas has a dress code https://t.co/ACJBWLb5Yr",
+      "text_zh": "圣诞节有着装要求 https://t.co/ACJBWLb5Yr",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 7,
+    "new_hits": 0,
+    "snapshots_before": 7,
+    "snapshots_after": 7,
+    "pushed_before": 578,
+    "pushed_after": 578,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-24T11:13:12.953Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 6,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
