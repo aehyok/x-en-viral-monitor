@@ -1,0 +1,129 @@
+{
+  "run_at": "2026-12-25T21:35:54+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2135",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136426995223580856",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2136426995223580856",
+      "created_at": "2026-12-25T11:41:03.000Z",
+      "created_at_bj": "2026-12-25 19:41",
+      "views": 16086,
+      "rate_per_hour": 6171,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13798,
+        "checked_at": "2026-12-25T21:13:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 41,
+        "impression_count": 16086,
+        "like_count": 163,
+        "quote_count": 7,
+        "reply_count": 79,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "Is the SaaSpocalypse real?\n\nI looked at 9,700+ startups on TrustMRR. They made $341M in the last 12 months, verified by Stripe and other payment providers.\n\n🔻 Monthly churn, same 352 startups:\n\n- Dec 2025: 10.6%\n- Dec 2026: 10.5%\n\n🌱 Startups growing 3 months after joining (2,187 startups):\n\n- Joined Nov–Feb: 37%\n- Joined Mar–Jul: 39%\n\n(data mostly medium-small SaaS, AI tools and mobile apps)",
+      "text_zh": "SaaS 末日是真的吗？\n\n我在 TrustMRR 上查看了 9,700 多家初创公司。经过 Stripe 和其他支付提供商的验证，他们在过去 12 个月内赚取了 3.41 亿美元。\n\n🔻 每月流失率，相同 352 家初创公司：\n\n- 2025 年 12 月：10.6%\n- 2026 年 12 月：10.5%\n\n🌱 加入后 3 个月内成长的初创公司（2,187 家初创公司）：\n\n- 11 月至 2 月加入：37%\n- 3 月至 7 月加入：39%\n\n（数据主要为中小型SaaS、AI工具和移动应用）",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136423367834001887",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136423367834001887",
+      "created_at": "2026-12-25T11:26:38.000Z",
+      "created_at_bj": "2026-12-25 19:26",
+      "views": 1296,
+      "rate_per_hour": 329,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1174,
+        "checked_at": "2026-12-25T21:13:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 1296,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Titi https://t.co/W94L9gcLhI",
+      "text_zh": "直到https://t.co/W94L9gcLhI",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136368021761335379",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136368021761335379",
+      "created_at": "2026-12-25T07:46:42.000Z",
+      "created_at_bj": "2026-12-25 15:46",
+      "views": 1572,
+      "rate_per_hour": 148,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1517,
+        "checked_at": "2026-12-25T21:13:40+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1572,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "no real fruit was harmed in the making of this\n\nfight scenes were always the worst part of making AI videos for me, no two shots ever matched. \n\nSeedance 2.6 is so much better at this. I tried with Kling 4.5 Preview too and it wasn't close\n\n#DreaminaAI #Seedance #DreaminaPartner\n\nhttps://t.co/4LEfUBWosg",
+      "text_zh": "制作过程中没有真正的水果受到伤害\n\n对我来说，制作人工智能视频时打斗场景一直是最糟糕的部分，没有两个镜头是匹配的。 \n\nSeedance 2.6 在这方面做得更好。我也尝试过 Kling 4.5 Preview，但效果并不理想\n\n#DreaminaAI #Seedance #DreaminaPartner\n\nhttps://t.co/4LEfUBWosg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 582,
+    "pushed_after": 582,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-25T13:36:00.272Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
