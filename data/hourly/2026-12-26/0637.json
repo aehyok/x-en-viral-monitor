@@ -1,0 +1,185 @@
+{
+  "run_at": "2026-12-26T06:37:49+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0637",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136523615885459942",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2136523615885459942",
+      "created_at": "2026-12-25T18:04:59.000Z",
+      "created_at_bj": "2026-12-26 02:04",
+      "views": 14466,
+      "rate_per_hour": 1196,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13976,
+        "checked_at": "2026-12-26T06:13:14+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 14466,
+        "like_count": 173,
+        "quote_count": 2,
+        "reply_count": 44,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Merry Christmas X 🎁🎅🎄 https://t.co/0quApj9A2M",
+      "text_zh": "圣诞快乐 X 🎁🎅🎄 https://t.co/0quApj9A2M",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136426995223580856",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2136426995223580856",
+      "created_at": "2026-12-25T11:41:03.000Z",
+      "created_at_bj": "2026-12-25 19:41",
+      "views": 51577,
+      "rate_per_hour": 2042,
+      "basis": "snapshot",
+      "prev": {
+        "views": 50740,
+        "checked_at": "2026-12-26T06:13:14+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 140,
+        "impression_count": 51577,
+        "like_count": 374,
+        "quote_count": 24,
+        "reply_count": 184,
+        "retweet_count": 19
+      },
+      "already_pushed": true,
+      "text": "Is the SaaSpocalypse real?\n\nI looked at 9,700+ startups on TrustMRR. They made $341M in the last 12 months, verified by Stripe and other payment providers.\n\n🔻 Monthly churn, same 352 startups:\n\n- Dec 2025: 10.6%\n- Dec 2026: 10.5%\n\n🌱 Startups growing 3 months after joining (2,187 startups):\n\n- Joined Nov–Feb: 37%\n- Joined Mar–Jul: 39%\n\n(data mostly medium-small SaaS, AI tools and mobile apps)",
+      "text_zh": "SaaS 末日是真的吗？\n\n我在 TrustMRR 上查看了 9,700 多家初创公司。经过 Stripe 和其他支付提供商的验证，他们在过去 12 个月内赚取了 3.41 亿美元。\n\n🔻 每月流失率，相同 352 家初创公司：\n\n- 2025 年 12 月：10.6%\n- 2026 年 12 月：10.5%\n\n🌱 加入后 3 个月内成长的初创公司（2,187 家初创公司）：\n\n- 11 月至 2 月加入：37%\n- 3 月至 7 月加入：39%\n\n（数据主要为中小型SaaS、AI工具和移动应用）",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136465370194031005",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2136465370194031005",
+      "created_at": "2026-12-25T14:13:32.000Z",
+      "created_at_bj": "2026-12-25 22:13",
+      "views": 138958,
+      "rate_per_hour": 9030,
+      "basis": "snapshot",
+      "prev": {
+        "views": 135257,
+        "checked_at": "2026-12-26T06:13:14+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3685,
+        "impression_count": 138958,
+        "like_count": 2221,
+        "quote_count": 59,
+        "reply_count": 322,
+        "retweet_count": 146
+      },
+      "already_pushed": true,
+      "text": "how one person runs a company of ai agent departments in 2027 https://t.co/QqlUr5Dctq",
+      "text_zh": "2027 年，一个人如何经营一家由人工智能代理部门组成的公司 https://t.co/QqlUr5Dctq",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136528331487191111",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136528331487191111",
+      "created_at": "2026-12-25T18:23:43.000Z",
+      "created_at_bj": "2026-12-26 02:23",
+      "views": 8440,
+      "rate_per_hour": 1264,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7922,
+        "checked_at": "2026-12-26T06:13:14+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 71,
+        "impression_count": 8440,
+        "like_count": 328,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 34
+      },
+      "already_pushed": false,
+      "text": "Marvel: Christmas Edition https://t.co/2z6uueQYHl",
+      "text_zh": "漫威：圣诞版 https://t.co/2z6uueQYHl",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136423367834001887",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136423367834001887",
+      "created_at": "2026-12-25T11:26:38.000Z",
+      "created_at_bj": "2026-12-25 19:26",
+      "views": 31102,
+      "rate_per_hour": 2120,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30233,
+        "checked_at": "2026-12-26T06:13:14+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 249,
+        "impression_count": 31102,
+        "like_count": 1119,
+        "quote_count": 2,
+        "reply_count": 6,
+        "retweet_count": 106
+      },
+      "already_pushed": true,
+      "text": "Titi https://t.co/W94L9gcLhI",
+      "text_zh": "直到https://t.co/W94L9gcLhI",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 584,
+    "pushed_after": 584,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-25T22:37:55.423Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 2,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
