@@ -1,0 +1,73 @@
+{
+  "run_at": "2026-12-25T17:13:04+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1713",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136368021761335379",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136368021761335379",
+      "created_at": "2026-12-25T07:46:42.000Z",
+      "created_at_bj": "2026-12-25 15:46",
+      "views": 838,
+      "rate_per_hour": 250,
+      "basis": "snapshot",
+      "prev": {
+        "views": 712,
+        "checked_at": "2026-12-25T16:42:51+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 838,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "no real fruit was harmed in the making of this\n\nfight scenes were always the worst part of making AI videos for me, no two shots ever matched. \n\nSeedance 2.6 is so much better at this. I tried with Kling 4.5 Preview too and it wasn't close\n\n#DreaminaAI #Seedance #DreaminaPartner\n\nhttps://t.co/4LEfUBWosg",
+      "text_zh": "制作过程中没有真正的水果受到伤害\n\n对我来说，制作人工智能视频时打斗场景一直是最糟糕的部分，没有两个镜头是匹配的。 \n\nSeedance 2.6 在这方面做得更好。我也尝试过 Kling 4.5 Preview，但效果并不理想\n\n#DreaminaAI #Seedance #DreaminaPartner\n\nhttps://t.co/4LEfUBWosg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 1,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 1,
+    "pushed_before": 581,
+    "pushed_after": 581,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-25T09:13:06.997Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
