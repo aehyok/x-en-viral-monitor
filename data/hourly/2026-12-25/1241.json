@@ -1,0 +1,136 @@
+{
+  "run_at": "2026-12-25T12:41:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1241",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136204093592920465",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2136204093592920465",
+      "created_at": "2026-12-24T20:55:19.000Z",
+      "created_at_bj": "2026-12-25 04:55",
+      "views": 52143,
+      "rate_per_hour": 6367,
+      "basis": "snapshot",
+      "prev": {
+        "views": 48471,
+        "checked_at": "2026-12-25T12:06:34+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1664,
+        "impression_count": 52143,
+        "like_count": 992,
+        "quote_count": 27,
+        "reply_count": 152,
+        "retweet_count": 111
+      },
+      "already_pushed": true,
+      "text": "how to reverse engineer anything with AI agents:\n\neverything that CAN be reverse engineered WILL be reverse engineered.\n\nREA is the obvious example, but the bigger thing is that the cost of understanding how anything works is going to ~zero, so that covers apps, onboarding flows, pricing pages, ad creative, viral formats and entire content strategies. \n\nif you can see it, an agent can take it apart and tell you why it works.\n\nwhich means a lot of what we called \"product\" was really just information asymmetry. closed source was a bet that nobody would bother to look inside, and that bet is now losing in basically every category at once.\n\nso the value moves to whatever can't be seen from the outside. that's distribution, trust, infosec/security, licenses, data nobody else has and an audience that likes/trusts you.",
+      "text_zh": "如何使用人工智能代理进行逆向工程：\n\n一切可以逆向工程的东西都将被逆向工程。\n\nREA 是一个明显的例子，但更重要的是，了解任何事物如何运作的成本将降至零，因此涵盖应用程序、引导流程、定价页面、广告创意、病毒式格式和整个内容策略。 \n\n如果您能看到它，代理可以将其拆开并告诉您其工作原理。\n\n这意味着很多我们所说的“产品”实际上只是信息不对称。闭源是一个没有人会费心去了解内部的赌注，而这个赌注现在基本上在每个类别中都失败了。\n\n所以价值会转移到从外部看不到的地方。这就是分发、信任、信息安全/安全、许可证、其他人没有的数据以及喜欢/信任你的受众。",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136206081651310742",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136206081651310742",
+      "created_at": "2026-12-24T21:03:13.000Z",
+      "created_at_bj": "2026-12-25 05:03",
+      "views": 788,
+      "rate_per_hour": 42,
+      "basis": "snapshot",
+      "prev": {
+        "views": 764,
+        "checked_at": "2026-12-25T12:06:34+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 788,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Ended up making a game out of this 👇\nhttps://t.co/OFp1AjhPlw",
+      "text_zh": "最后用这个制作了一个游戏👇\nhttps://t.co/OFp1AjhPlw",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136198992879124885",
+          "user": "egeberkina",
+          "text": "Just watched Dune so I made a game with Devin where you fight giant sandworms on a motorcycle.\n\nIt's called DUST.\n\nPlay it solo or with friends, right in your browser 👇 https://t.co/jGquTdKC4S",
+          "text_zh": "刚刚看了《沙丘》，所以我和德文做了一个游戏，你可以在摩托车上与巨型沙虫战斗。\n\n它被称为灰尘。\n\n直接在浏览器中单独或与朋友一起玩👇 https://t.co/jGquTdKC4S"
+        }
+      ]
+    },
+    {
+      "id": "2136198992879124885",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136198992879124885",
+      "created_at": "2026-12-24T20:35:03.000Z",
+      "created_at_bj": "2026-12-25 04:35",
+      "views": 2944,
+      "rate_per_hour": 123,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2873,
+        "checked_at": "2026-12-25T12:06:34+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 2944,
+        "like_count": 17,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Just watched Dune so I made a game with Devin where you fight giant sandworms on a motorcycle.\n\nIt's called DUST.\n\nPlay it solo or with friends, right in your browser 👇 https://t.co/jGquTdKC4S",
+      "text_zh": "刚刚看了《沙丘》，所以我和德文做了一个游戏，你可以在摩托车上与巨型沙虫战斗。\n\n它被称为灰尘。\n\n直接在浏览器中单独或与朋友一起玩👇 https://t.co/jGquTdKC4S",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 581,
+    "pushed_after": 581,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-25T04:41:16.219Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
