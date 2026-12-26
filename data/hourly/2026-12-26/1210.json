@@ -1,0 +1,101 @@
+{
+  "run_at": "2026-12-26T12:10:40+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1210",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136523615885459942",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2136523615885459942",
+      "created_at": "2026-12-25T18:04:59.000Z",
+      "created_at_bj": "2026-12-26 02:04",
+      "views": 17991,
+      "rate_per_hour": 572,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17702,
+        "checked_at": "2026-12-26T11:40:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 17991,
+        "like_count": 203,
+        "quote_count": 3,
+        "reply_count": 48,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Merry Christmas X 🎁🎅🎄 https://t.co/0quApj9A2M",
+      "text_zh": "圣诞快乐 X 🎁🎅🎄 https://t.co/0quApj9A2M",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136528331487191111",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136528331487191111",
+      "created_at": "2026-12-25T18:23:43.000Z",
+      "created_at_bj": "2026-12-26 02:23",
+      "views": 15246,
+      "rate_per_hour": 995,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14743,
+        "checked_at": "2026-12-26T11:40:21+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 143,
+        "impression_count": 15246,
+        "like_count": 673,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 78
+      },
+      "already_pushed": false,
+      "text": "Marvel: Christmas Edition https://t.co/2z6uueQYHl",
+      "text_zh": "漫威：圣诞版 https://t.co/2z6uueQYHl",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 2,
+    "new_hits": 0,
+    "snapshots_before": 2,
+    "snapshots_after": 2,
+    "pushed_before": 584,
+    "pushed_after": 584,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-26T04:10:42.225Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
