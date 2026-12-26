@@ -1,0 +1,129 @@
+{
+  "run_at": "2026-12-26T09:38:11+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0938",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136523615885459942",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2136523615885459942",
+      "created_at": "2026-12-25T18:04:59.000Z",
+      "created_at_bj": "2026-12-26 02:04",
+      "views": 16790,
+      "rate_per_hour": 515,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16509,
+        "checked_at": "2026-12-26T09:05:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 16790,
+        "like_count": 194,
+        "quote_count": 3,
+        "reply_count": 46,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Merry Christmas X 🎁🎅🎄 https://t.co/0quApj9A2M",
+      "text_zh": "圣诞快乐 X 🎁🎅🎄 https://t.co/0quApj9A2M",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136465370194031005",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2136465370194031005",
+      "created_at": "2026-12-25T14:13:32.000Z",
+      "created_at_bj": "2026-12-25 22:13",
+      "views": 164067,
+      "rate_per_hour": 10166,
+      "basis": "snapshot",
+      "prev": {
+        "views": 158524,
+        "checked_at": "2026-12-26T09:05:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4256,
+        "impression_count": 164067,
+        "like_count": 2495,
+        "quote_count": 70,
+        "reply_count": 348,
+        "retweet_count": 157
+      },
+      "already_pushed": true,
+      "text": "how one person runs a company of ai agent departments in 2027 https://t.co/QqlUr5Dctq",
+      "text_zh": "2027 年，一个人如何经营一家由人工智能代理部门组成的公司 https://t.co/QqlUr5Dctq",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136528331487191111",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136528331487191111",
+      "created_at": "2026-12-25T18:23:43.000Z",
+      "created_at_bj": "2026-12-26 02:23",
+      "views": 12824,
+      "rate_per_hour": 1608,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11947,
+        "checked_at": "2026-12-26T09:05:29+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 123,
+        "impression_count": 12824,
+        "like_count": 548,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 63
+      },
+      "already_pushed": false,
+      "text": "Marvel: Christmas Edition https://t.co/2z6uueQYHl",
+      "text_zh": "漫威：圣诞版 https://t.co/2z6uueQYHl",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 584,
+    "pushed_after": 584,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-26T01:38:18.213Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
