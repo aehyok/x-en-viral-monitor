@@ -1,0 +1,483 @@
+{
+  "run_at": "2026-12-28T06:09:18+08:00",
+  "baseline": true,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "0609",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137252744088195318",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137252744088195318",
+      "created_at": "2026-12-27T18:22:17.000Z",
+      "created_at_bj": "2026-12-28 02:22",
+      "views": 33139,
+      "rate_per_hour": 8758,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 193,
+        "impression_count": 33139,
+        "like_count": 240,
+        "quote_count": 3,
+        "reply_count": 72,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "Not because he's my friend but objectively I think this one of the best vibecoded games I've played up to now\n\nhttps://t.co/S2PGLT7xrB\n\nVery realistic scenery, realistic drone radio video effects etc, great sounds and good controls\n\nEspecially Amsterdam Centraal Station, it's where I walked like every day when I went to university!",
+      "text_zh": "不是因为他是我的朋友，而是客观地我认为这是我迄今为止玩过的最好的振动编码游戏之一\n\nhttps://t.co/S2PGLT7xrB\n\n非常逼真的风景，逼真的无人机无线电视频效果等，美妙的声音和良好的控制\n\n尤其是阿姆斯特丹中央车站，那是我上大学时每天都走路的地方！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137204191105777756",
+          "user": "rameerez",
+          "text": "I made this in 3 days with Astra 6.3\n\nIt's a fully playable drone racing game + realistic FPV simulator\n\nI just wanted to see if all these 3D games being made were Astra were real. They are https://t.co/fPDndsQ07O",
+          "text_zh": "我用 Astra 6.3 在 3 天内完成了这个\n\n这是一款完全可玩的无人机赛车游戏+逼真的FPV模拟器\n\n我只是想看看所有正在制作的 Astra 3D 游戏是否都是真实的。他们是 https://t.co/fPDndsQ07O"
+        }
+      ]
+    },
+    {
+      "id": "2137226070156070928",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137226070156070928",
+      "created_at": "2026-12-27T16:36:17.000Z",
+      "created_at_bj": "2026-12-28 00:36",
+      "views": 52376,
+      "rate_per_hour": 9436,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 78,
+        "impression_count": 52376,
+        "like_count": 1298,
+        "quote_count": 26,
+        "reply_count": 100,
+        "retweet_count": 44
+      },
+      "already_pushed": false,
+      "text": "https://t.co/aPSRF3BmED",
+      "text_zh": "https://t.co/aPSRF3BmED",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137219750921163261",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137219750921163261",
+      "created_at": "2026-12-27T16:11:10.000Z",
+      "created_at_bj": "2026-12-28 00:11",
+      "views": 26814,
+      "rate_per_hour": 4492,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 44,
+        "impression_count": 26814,
+        "like_count": 110,
+        "quote_count": 0,
+        "reply_count": 47,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "100% https://t.co/1QNsIUznGt",
+      "text_zh": "100% https://t.co/1QNsIUznGt",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137215964789780518",
+          "user": "javilopen",
+          "text": "Tell me how many tokens you have and I'll tell you how useful you are.\n\nThe best perk a company can offer you right now isn't a huge salary or equity. It's unlimited compute and early access to unreleased frontier models: stuff like OpenAI's Voyager program or GPT-Ada.\n\nHonestly, top builders are going to value that more than cash. Because when everyone can build the same things with public models, the only real edge left is\n\n1) being able to burn 1,000x more tokens than anyone else can afford\n2) working with models the rest of the world won't see for months!!\n\nStatus and compensation are shifting fast. Soon it won't be about how much money you make, but how much frontier intelligence you're allowed to run, and that's so crazy!",
+          "text_zh": "告诉我你有多少代币，我就会告诉你你有多有用。\n\n公司现在可以为您提供的最好福利并不是巨额薪水或股权。它是无限的计算和对未发布的前沿模型的早期访问：像 OpenAI 的 Voyager 程序或 GPT-Ada 之类的东西。\n\n老实说，顶级建筑商会比现金更看重这一点。因为当每个人都可以使用公共模型构建相同的东西时，剩下的唯一真正的优势是\n\n1) 能够燃烧比其他人能承受的多 1,000 倍的代币\n2）与世界其他地方几个月都见不到的模特一起工作！\n\n地位和报酬正在快速变化。很快，问题就不再是你赚了多少钱，而是你被允许运行多少前沿情报，这太疯狂了！"
+        }
+      ]
+    },
+    {
+      "id": "2137132292254359629",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137132292254359629",
+      "created_at": "2026-12-27T10:23:39.000Z",
+      "created_at_bj": "2026-12-27 18:23",
+      "views": 52790,
+      "rate_per_hour": 2581,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35991,
+        "checked_at": "2026-12-27T23:38:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 169,
+        "impression_count": 52790,
+        "like_count": 273,
+        "quote_count": 6,
+        "reply_count": 88,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "I have been doing this poll on https://t.co/HGCLKS5BD6 now 4000+ times asking which of 2 places they visited they like more to get an S-Tier type data set\n\nBelow is the results, best first:\n\n🟥 S-Tier:\n\n🇯🇵 Kyoto\n🇵🇹 Ericeira\n🇬🇧 Edinburgh\n🇨🇦 Vancouver\n🇯🇵 Tokyo\n🇿🇦 Cape Town\n🇵🇹 Madeira\n🇪🇸 Barcelona\n🇰🇷 Seoul\n🇹🇭 Chiang Mai\n\nAnd worst:\n\n🟦 D-Tier:\n\n🇷🇺 Moscow\n🇮🇩 Uluwatu\n🇧🇷 São Paulo\n🇬🇪 Batumi\n🇦🇱 Tirana\n🇨🇦 Toronto\n🇳🇵 Kathmandu\n🇦🇿 Baku\n🇨🇱 Santiago\n🇨🇳 Beijing\n🇲🇪 Kotor\n🇲🇦 Marrakesh\n🇷🇸 Belgrade\n🇷🇴 Bucharest\n🇹🇷 Antalya",
+      "text_zh": "我已经在 https://t.co/HGCLKS5BD6 上进行了 4000 多次民意调查，询问他们访问的两个地方中的哪一个更喜欢获取 S 层类型数据集\n\n下面是结果，最好的第一个：\n\n🟥 S 级：\n\n🇯🇵 京都\n🇵🇹埃里塞拉\n🇬🇧 爱丁堡\n🇨🇦 温哥华\n🇯🇵 东京\n🇿🇦 开普敦\n🇵🇹马德拉\n🇪🇸 巴塞罗那\n🇰🇷首尔\n🇹🇭清迈\n\n最糟糕的是：\n\n🟦D级：\n\n🇷🇺 莫斯科\n🇮🇩 乌鲁瓦图\n🇧🇷 圣保罗\n🇬🇪巴统\n🇦🇱 地拉那\n🇨🇦 多伦多\n🇳🇵 加德满都\n🇦🇿 巴库\n🇨🇱 圣地亚哥\n🇨🇳北京\n🇲🇪科托尔\n🇲🇦 马拉喀什\n🇷🇸 贝尔格莱德\n🇷🇴布加勒斯特\n🇹🇷 安塔利亚",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137101604407173219",
+          "user": "nomadscom",
+          "text": "🥊 Tier List of places for digital nomads, voted head-to-head by members who visited both places:\n\n🟥 S-Tier:\n\n🇯🇵 Kyoto\n🇵🇹 Ericeira\n🇬🇧 Edinburgh\n🇨🇦 Vancouver\n🇯🇵 Tokyo\n🇿🇦 Cape Town\n🇵🇹 Madeira\n🇪🇸 Barcelona\n🇰🇷 Seoul\n🇹🇭 Chiang Mai\n\n🟧 A-Tier:\n\n🇺🇸 New York City\n🇻🇳 Da Nang\n🇹🇭 Ko Pha Ngan\n🇯🇵 Osaka\n🇳🇱 Amsterdam\n🇧🇷 Rio de Janeiro\n🇵🇪 Cusco\n🇹🇼 Taipei\n🇨🇳 Shanghai\n🇨🇴 Medellín\n🇦🇷 Buenos Aires\n🇲🇽 Mexico City\n🇵🇱 Kraków\n🇪🇸 Gran Canaria\n🇸🇪 Stockholm\n🇹🇭 Bangkok\n🇺🇸 Los Angeles\n🇧🇷 Curitiba\n🇷🇺 Saint Petersburg\n🇫🇮 Helsinki\n\n🟨 B-Tier:\n\n🇪🇸 Malaga\n🇦🇺 Sydney\n🇵🇹 Porto\n🇬🇪 Tbilisi\n🇻🇳 Hoi An\n🇨🇿 Prague\n🇭🇰 Hong Kong\n🇭🇺 Budapest\n🇬🇷 Athens\n🇺🇸 San Francisco\n🇵🇱 Warsaw\n🇵🇹 Lisbon\n🇧🇷 Florianopolis\n🇧🇦 Sarajevo\n🇹🇷 Istanbul\n🇪🇸 Madrid\n🇩🇰 Copenhagen\n🇺🇸 Miami\n🇫🇷 Paris\n🇵🇪 Lima\n🇻🇳 Hanoi\n🇮🇩 Canggu\n🇻🇳 Ho Chi Minh City\n🇹🇭 Phuket\n🇹🇭 Ko Samui\n🇮🇸 Reykjavik\n🇰🇷 Busan\n🇨🇴 Cartagena\n🇪🇸 Valencia\n🇩🇪 Berlin\n\n🟩 C-Tier:\n\n🇪🇪 Tallinn\n🇲🇾 Kuala Lumpur\n🇺🇦 Kyiv\n🇩🇪 Munich\n🇲🇹 Sliema\n🇬🇧 London\n🇮🇹 Rome\n🇧🇬 Sofia\n🇨🇴 Bogota\n🇪🇸 Tenerife\n🇦🇪 Dubai\n🇮🇪 Dublin\n🇳🇵 Pokhara\n🇸🇬 Singapore\n🇮🇩 Ubud\n🇺🇸 Boston\n🇭🇷 Split\n🇧🇬 Bansko\n🇦🇹 Vienna\n🇦🇺 Melbourne\n🇦🇲 Yerevan\n🇲🇰 Skopje\n🇲🇽 Playa del Carmen\n🇨🇭 Zurich\n🇱🇻 Riga\n\n🟦 D-Tier:\n\n🇷🇺 Moscow\n🇮🇩 Uluwatu\n🇧🇷 São Paulo\n🇬🇪 Batumi\n🇦🇱 Tirana\n🇨🇦 Toronto\n🇳🇵 Kathmandu\n🇦🇿 Baku\n🇨🇱 Santiago\n🇨🇳 Beijing\n🇲🇪 Kotor\n🇲🇦 Marrakesh\n🇷🇸 Belgrade\n🇷🇴 Bucharest\n🇹🇷 Antalya\n\nhttps://t.co/0MWk3Mm9cO",
+          "text_zh": "🥊 数字游牧者地点的等级列表，由访问过这两个地点的成员进行正面投票：\n\n🟥 S 级：\n\n🇯🇵 京都\n🇵🇹埃里塞拉\n🇬🇧 爱丁堡\n🇨🇦 温哥华\n🇯🇵 东京\n🇿🇦 开普敦\n🇵🇹马德拉\n🇪🇸 巴塞罗那\n🇰🇷首尔\n🇹🇭 很明显\n\n🟧 A 级：\n\n🇺🇸 纽约市\n🇻🇳 岘港\n🇹🇭我不害怕\n🇯🇵 大阪\n🇳🇱 阿姆斯特丹\n🇧🇷 里约热内卢\n🇵🇪 库斯科\n🇹🇼 台北\n🇨🇳上海\n🇨🇴麦德林\n🇦🇷 布宜诺斯艾利斯\n🇲🇽 墨西哥城\n🇵🇱 克拉科夫\n🇪🇸 大加那利群岛\n🇸🇪 斯德哥尔摩\n🇹🇭 曼谷\n🇺🇸 洛杉矶\n🇧🇷库里蒂巴\n🇷🇺 圣彼得堡\n🇫🇮 赫尔辛基\n\n🟨 B 级：\n\n🇪🇸 马拉加\n🇦🇺 悉尼\n🇵🇹波尔图\n🇬🇪 第比利斯\n🇻🇳 会安\n🇨🇿布拉格\n🇭🇰香港\n🇭🇺 布达佩斯\n🇬🇷 雅典\n🇺🇸 旧金山\n🇵🇱 华沙\n🇵🇹里斯本\n🇧🇷弗洛里亚诺波利斯\n🇧🇦 萨拉热窝\n🇹🇷 伊斯坦布尔\n🇪🇸 马德里\n🇩🇰 哥本哈根\n🇺🇸迈阿密\n🇫🇷巴黎\n🇵🇪 利马\n🇻🇳 河内\n🇮🇩苍古\n🇻🇳 胡志明市\n🇹🇭 普吉岛\n🇹🇭 这里是苏梅岛\n🇮🇸 雷克雅未克\n🇰🇷 釜山\n🇨🇴卡塔赫纳\n🇪🇸 瓦伦西亚\n🇩🇪柏林\n\n🟩 C 级：\n\n🇪🇪 塔林\n🇲🇾 吉隆坡\n🇺🇦基辅\n🇩🇪 慕尼黑\n🇲🇹 斯利马\n🇬🇧 伦敦\n🇮🇹罗马\n🇧🇬 索菲亚\n🇨🇴波哥大\n🇪🇸 特内里费岛\n🇦🇪迪拜\n🇮🇪 都柏林\n🇳🇵 博卡拉\n🇸🇬新加坡\n🇮🇩 乌布\n🇺🇸 波士顿\n🇭🇷 分裂\n🇧🇬银行\n🇦🇹维也纳\n🇦🇺墨尔本\n🇦🇲 埃里温\n🇲🇰 斯科普里\n🇲🇽 卡门海滩\n🇨🇭 苏黎世\n🇱🇻 里加\n\n🟦D级：\n\n🇷🇺 莫斯科\n🇮🇩你好\n🇧🇷 圣保罗\n🇬🇪他们可以\n🇦🇱 地拉那\n🇨🇦 多伦多\n🇳🇵 加德满都\n🇦🇿 巴库\n🇨🇱 詹姆斯\n🇨🇳北京\n🇲🇪科托尔\n🇲🇦 马拉喀什\n🇷🇸 贝尔格莱德\n🇷🇴布加勒斯特\n🇹🇷我不吃饭\n\nhttps://t.co/0MWk3Mm9cO"
+        }
+      ]
+    },
+    {
+      "id": "2137130869139931146",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137130869139931146",
+      "created_at": "2026-12-27T10:17:59.000Z",
+      "created_at_bj": "2026-12-27 18:17",
+      "views": 211540,
+      "rate_per_hour": 13860,
+      "basis": "snapshot",
+      "prev": {
+        "views": 121327,
+        "checked_at": "2026-12-27T23:38:47+08:00"
+      },
+      "edit_of": "2137130508035441002",
+      "metrics": {
+        "bookmark_count": 1733,
+        "impression_count": 211540,
+        "like_count": 2494,
+        "quote_count": 163,
+        "reply_count": 595,
+        "retweet_count": 155
+      },
+      "already_pushed": true,
+      "text": "People are still stuck in the old type of thinking where software should be A) made by one person (or a team of people), and then B) used by many other people (aka customers/user)\n\nBut where we're going software is now becoming fully ephemeral (aka fleeting, or lasting for a very short time)\n\nAnd instantly generated (now in hours, next year in minutes, then seconds and miliseconds)\n\nAnd used by whoever asked for it (like fully personal software)\n\nMeaning software will be kinda like talking, you say something, and it immediately just \"exists\", it's hard to wrap your head around that\n\nEven harder if you think that AI agents will just 24/7 continuously generate new software to make your life easier/better pre-emptively\n\n\"Everyone is building something and no one is using anything\"\n\nThat's logical because the only thing used in the end will be the AI, because why would you use anything else?\n\nThere are a few exceptions here where you have something AI doesn't have yet:\n- network effects\n- distribution\n- capital",
+      "text_zh": "人们仍然停留在旧的思维方式中，即软件应该 A）由一个人（或一组人）制作，然后 B）由许多其他人（也称为客户/用户）使用\n\n但我们现在的发展方向，软件正在变得完全短暂（也称为转瞬即逝，或持续很短的时间）\n\n并且立即生成（现在以小时为单位，明年以分钟为单位，然后以秒和毫秒为单位）\n\n并由任何需要它的人使用（就像完全个人的软件）\n\n这意味着软件有点像说话，你说了什么，它立即“存在”，你很难理解这一点\n\n如果您认为人工智能代理会 24/7 不断生成新软件来先发制人地让您的生活更轻松/更好，那就更难了\n\n“每个人都在建造一些东西，但没有人在使用任何东西”\n\n这是合乎逻辑的，因为最终使用的唯一东西将是人工智能，因为为什么你会使用其他东西呢？\n\n这里有一些例外，你拥有人工智能还没有的东西：\n- 网络效应\n- 分布\n- 资本",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137036084207145398",
+          "user": "daniel_nguyenx",
+          "text": "“Everyone is building something and no one is using anything”\n\nSadly, this is the state of indie software in 2027. https://t.co/CMnhyGnUyC",
+          "text_zh": "“每个人都在建造一些东西，但没有人在使用任何东西”\n\n可悲的是，这就是 2027 年独立软件的现状。 https://t.co/CMnhyGnUyC"
+        }
+      ]
+    },
+    {
+      "id": "2137238615600062487",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137238615600062487",
+      "created_at": "2026-12-27T17:26:08.000Z",
+      "created_at_bj": "2026-12-28 01:26",
+      "views": 12917,
+      "rate_per_hour": 2737,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 12917,
+        "like_count": 64,
+        "quote_count": 3,
+        "reply_count": 29,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Median annual revenue (not ARR) growth:\n\n🟢 Under $1k +17.1%\n🔴 $1k–$10k −5.6%\n🟢 $10k–$30k +0.1%\n🟢 $30k+ +2.5%\nOverall +2.4%\n\n297 grew. 274 shrank. 1 was flat.\n\nDec ’24–Nov ’25 → Dec ’25–Nov ’26\n\nn = 572 TrustMRR startups https://t.co/dO2C22H0jk https://t.co/oS6Wr7fSJD",
+      "text_zh": "年收入中位数（非 ARR）增长：\n\n🟢 低于 1000 美元 +17.1%\n🔴 1000 美元–10000 美元 −5.6%\n🟢 1 万美元–3 万美元 +0.1%\n🟢 3 万美元+ +2.5%\n总体+2.4%\n\n297 成长。 274 缩小了。 1 是平的。\n\n24 年 12 月 – 25 年 11 月 → 25 年 12 月 – 26 年 11 月\n\nn = 572 家 TrustMRR 初创公司 https://t.co/dO2C22H0jk https://t.co/oS6Wr7fSJD",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136685827774423443",
+          "user": "levelsio",
+          "text": "@marclou Can you ask your clanker to recreate this chart https://t.co/bgaaCUMSgg",
+          "text_zh": "@marclou 你能要求你的 clanker 重新创建这个图表吗 https://t.co/bgaaCUMSgg"
+        }
+      ]
+    },
+    {
+      "id": "2137231977665503591",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137231977665503591",
+      "created_at": "2026-12-27T16:59:45.000Z",
+      "created_at_bj": "2026-12-28 00:59",
+      "views": 14204,
+      "rate_per_hour": 2753,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 14204,
+        "like_count": 84,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "I turned this into a LEGO theme 🧱 for my portfolio website https://t.co/6IV0ocg4oJ ✨ https://t.co/Fp4HwsYPVA https://t.co/b36ThK2auO",
+      "text_zh": "我把它变成了我的投资组合网站的乐高主题🧱 https://t.co/6IV0ocg4oJ ✨ https://t.co/Fp4HwsYPVA https://t.co/b36ThK2auO",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137111778983121230",
+          "user": "marclou",
+          "text": "This is my favorite LEGO 🤩 https://t.co/3ih4tyV8S5",
+          "text_zh": "这是我最喜欢的乐高🤩 https://t.co/3ih4tyV8S5"
+        }
+      ]
+    },
+    {
+      "id": "2137146612572905742",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137146612572905742",
+      "created_at": "2026-12-27T11:20:33.000Z",
+      "created_at_bj": "2026-12-27 19:20",
+      "views": 43327,
+      "rate_per_hour": 2281,
+      "basis": "snapshot",
+      "prev": {
+        "views": 28480,
+        "checked_at": "2026-12-27T23:38:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 395,
+        "impression_count": 43327,
+        "like_count": 1422,
+        "quote_count": 16,
+        "reply_count": 76,
+        "retweet_count": 57
+      },
+      "already_pushed": true,
+      "text": "- sleeping at the same time everyday \n- 1hr workout daily \n- no processed food \n- no alcohol \n- a big bright smile in the mirror \n- introspection to build healthy relationships \n\nTotal: $0 https://t.co/aU4gNSDYwX",
+      "text_zh": "- 每天在同一时间睡觉 \n- 每天锻炼 1 小时 \n- 不含加工食品 \n- 不含酒精 \n- 镜子里灿烂的笑容 \n- 反思以建立健康的关系 \n\n总计：0 美元 https://t.co/aU4gNSDYwX",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136850235167212012",
+          "user": "NoLimitGains",
+          "text": "Tell me something that made your quality of life skyrocket for less than $1000",
+          "text_zh": "告诉我一些不到 1000 美元就能让你的生活质量飞速提升的事情"
+        }
+      ]
+    },
+    {
+      "id": "2137251720828784924",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137251720828784924",
+      "created_at": "2026-12-27T18:18:13.000Z",
+      "created_at_bj": "2026-12-28 02:18",
+      "views": 22906,
+      "rate_per_hour": 5947,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 180,
+        "impression_count": 22906,
+        "like_count": 163,
+        "quote_count": 2,
+        "reply_count": 32,
+        "retweet_count": 13
+      },
+      "already_pushed": false,
+      "text": "5 things work making with claude 3d builds https://t.co/Quwa9maPsv https://t.co/EtzYHqC9Jd",
+      "text_zh": "使用 claude 3d 构建进行 5 件事 https://t.co/Quwa9maPsv https://t.co/EtzYHqC9Jd",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137236965057830913",
+          "user": "gregisenberg",
+          "text": "i think claude 3d builds is probably going to create 1000+ millionaires (part of the claude opus 5.6 launch)\n\nhow i'd think about building physical products businesses with AI: https://t.co/JK9hhXEfzH",
+          "text_zh": "我认为 claude 3d builds 可能会创造 1000 多个百万富翁（claude opus 5.6 发布的一部分）\n\n我如何考虑用人工智能建立实体产品业务：https://t.co/JK9hhXEfzH"
+        }
+      ]
+    },
+    {
+      "id": "2137236965057830913",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137236965057830913",
+      "created_at": "2026-12-27T17:19:35.000Z",
+      "created_at_bj": "2026-12-28 01:19",
+      "views": 123764,
+      "rate_per_hour": 25630,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2346,
+        "impression_count": 123764,
+        "like_count": 1420,
+        "quote_count": 26,
+        "reply_count": 135,
+        "retweet_count": 96
+      },
+      "already_pushed": false,
+      "text": "i think claude 3d builds is probably going to create 1000+ millionaires (part of the claude opus 5.6 launch)\n\nhow i'd think about building physical products businesses with AI: https://t.co/JK9hhXEfzH",
+      "text_zh": "我认为 claude 3d builds 可能会创造 1000 多个百万富翁（claude opus 5.6 发布的一部分）\n\n我如何考虑用人工智能建立实体产品业务：https://t.co/JK9hhXEfzH",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137196360676069418",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137196360676069418",
+      "created_at": "2026-12-27T14:38:14.000Z",
+      "created_at_bj": "2026-12-27 22:38",
+      "views": 84603,
+      "rate_per_hour": 8943,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26392,
+        "checked_at": "2026-12-27T23:38:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 2297,
+        "impression_count": 84603,
+        "like_count": 1295,
+        "quote_count": 26,
+        "reply_count": 198,
+        "retweet_count": 75
+      },
+      "already_pushed": true,
+      "text": "how i build ai agent factories (content, software, ads, ideas, research, sales, support, etc): https://t.co/s1hd4BSYso",
+      "text_zh": "我如何建立人工智能代理工厂（内容、软件、广告、想法​​、研究、销售、支持等）：https://t.co/s1hd4BSYso",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137255922238198001",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2137255922238198001",
+      "created_at": "2026-12-27T18:34:54.000Z",
+      "created_at_bj": "2026-12-28 02:34",
+      "views": 12494,
+      "rate_per_hour": 3496,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 83,
+        "impression_count": 12494,
+        "like_count": 455,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 36
+      },
+      "already_pushed": false,
+      "text": "Harry Potter: A new chapter https://t.co/UpBFUlOZYQ",
+      "text_zh": "哈利·波特：新篇章 https://t.co/UpBFUlOZYQ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137207020491313494",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2137207020491313494",
+      "created_at": "2026-12-27T15:20:35.000Z",
+      "created_at_bj": "2026-12-27 23:20",
+      "views": 2803,
+      "rate_per_hour": 328,
+      "basis": "snapshot",
+      "prev": {
+        "views": 670,
+        "checked_at": "2026-12-27T23:38:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 2803,
+        "like_count": 66,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "I dreamt this once https://t.co/VHe8zlUQJT https://t.co/fhyTmNGZ3v",
+      "text_zh": "我曾经梦见过一次 https://t.co/VHe8zlUQJT https://t.co/fhyTmNGZ3v",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137144391009493473",
+          "user": "egeberkina",
+          "text": "Imagine growing up here https://t.co/aNJny3BiIl https://t.co/aMibpkdsCb",
+          "text_zh": "想象一下在这里长大 https://t.co/aNJny3BiIl https://t.co/aMibpkdsCb"
+        }
+      ]
+    },
+    {
+      "id": "2137144391009493473",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2137144391009493473",
+      "created_at": "2026-12-27T11:11:43.000Z",
+      "created_at_bj": "2026-12-27 19:11",
+      "views": 27863,
+      "rate_per_hour": 3144,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7402,
+        "checked_at": "2026-12-27T23:38:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 121,
+        "impression_count": 27863,
+        "like_count": 325,
+        "quote_count": 2,
+        "reply_count": 6,
+        "retweet_count": 27
+      },
+      "already_pushed": false,
+      "text": "Imagine growing up here https://t.co/aNJny3BiIl https://t.co/aMibpkdsCb",
+      "text_zh": "想象一下在这里长大 https://t.co/aNJny3BiIl https://t.co/aMibpkdsCb",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136918480259604759",
+          "user": "egeberkina",
+          "text": "Posthuman https://t.co/ZAzvn7ALUZ",
+          "text_zh": "后人类 https://t.co/ZAzvn7ALUZ"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 14,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 14,
+    "pushed_before": 614,
+    "pushed_after": 614,
+    "left_window": 2
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-27T22:09:22.574Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 5,
+      "marclou": 3,
+      "gregisenberg": 3,
+      "steipete": 0,
+      "egeberkina": 3,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
