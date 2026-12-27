@@ -1,0 +1,131 @@
+{
+  "run_at": "2026-12-27T17:06:50+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1706",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137105490697937363",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137105490697937363",
+      "created_at": "2026-12-27T08:37:09.000Z",
+      "created_at_bj": "2026-12-27 16:37",
+      "views": 10543,
+      "rate_per_hour": 17565,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2606,
+        "checked_at": "2026-12-27T16:39:44+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 10543,
+        "like_count": 47,
+        "quote_count": 0,
+        "reply_count": 21,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "$400/night is the sweet spot\n\nAbove it gets worse! https://t.co/pBCBwXHUdc",
+      "text_zh": "400 美元/晚是最佳选择\n\n上面就更严重了！ https://t.co/pBCBwXHUdc",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137017324632986072",
+          "user": "ann_nnng",
+          "text": "this is the breakfast spread the 5-star ski resort in China served us for $400 a night\n\nlobsters, oysters, lamb chops, steak, turkey... you name it\n\nstaff were friendly and attentive the whole time, and room had the best view of the ski slopes https://t.co/PzZtJ32BGJ",
+          "text_zh": "这是中国五星级滑雪场为我们提供的早餐，每晚 400 美元\n\n龙虾、牡蛎、羊排、牛排、火鸡……应有尽有\n\n工作人员一直都很友好和细心，房间里可以看到滑雪场的最佳景观 https://t.co/PzZtJ32BGJ"
+        }
+      ]
+    },
+    {
+      "id": "2137111778983121230",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137111778983121230",
+      "created_at": "2026-12-27T09:02:08.000Z",
+      "created_at_bj": "2026-12-27 17:02",
+      "views": 1664,
+      "rate_per_hour": 21189,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1664,
+        "like_count": 10,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "This is my favorite LEGO 🤩 https://t.co/3ih4tyV8S5",
+      "text_zh": "这是我最喜欢的乐高🤩 https://t.co/3ih4tyV8S5",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2137111778983121230",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137111778983121230",
+      "created_at": "2026-12-27T09:02:08.000Z",
+      "created_at_bj": "2026-12-27 17:02",
+      "views": 1664,
+      "rate_per_hour": 21189,
+      "basis": "first_seen",
+      "prev": null,
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1664,
+        "like_count": 10,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "This is my favorite LEGO 🤩 https://t.co/3ih4tyV8S5",
+      "text_zh": "这是我最喜欢的乐高🤩 https://t.co/3ih4tyV8S5",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 2,
+    "new_hits": 1,
+    "snapshots_before": 1,
+    "snapshots_after": 2,
+    "pushed_before": 609,
+    "pushed_after": 610,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-27T09:06:57.298Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
