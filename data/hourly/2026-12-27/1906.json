@@ -1,0 +1,178 @@
+{
+  "run_at": "2026-12-27T19:06:00+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1906",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137132292254359629",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137132292254359629",
+      "created_at": "2026-12-27T10:23:39.000Z",
+      "created_at_bj": "2026-12-27 18:23",
+      "views": 9660,
+      "rate_per_hour": 9062,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5761,
+        "checked_at": "2026-12-27T18:40:12+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 9660,
+        "like_count": 34,
+        "quote_count": 1,
+        "reply_count": 27,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "I have been doing this poll on https://t.co/HGCLKS5BD6 now 4000+ times asking which of 2 places they visited they like more to get an S-Tier type data set\n\nBelow is the results, best first:\n\n🟥 S-Tier:\n\n🇯🇵 Kyoto\n🇵🇹 Ericeira\n🇬🇧 Edinburgh\n🇨🇦 Vancouver\n🇯🇵 Tokyo\n🇿🇦 Cape Town\n🇵🇹 Madeira\n🇪🇸 Barcelona\n🇰🇷 Seoul\n🇹🇭 Chiang Mai\n\nAnd worst:\n\n🟦 D-Tier:\n\n🇷🇺 Moscow\n🇮🇩 Uluwatu\n🇧🇷 São Paulo\n🇬🇪 Batumi\n🇦🇱 Tirana\n🇨🇦 Toronto\n🇳🇵 Kathmandu\n🇦🇿 Baku\n🇨🇱 Santiago\n🇨🇳 Beijing\n🇲🇪 Kotor\n🇲🇦 Marrakesh\n🇷🇸 Belgrade\n🇷🇴 Bucharest\n🇹🇷 Antalya",
+      "text_zh": "我已经在 https://t.co/HGCLKS5BD6 上进行了 4000 多次民意调查，询问他们访问的两个地方中的哪一个更喜欢获取 S 层类型数据集\n\n下面是结果，最好的第一个：\n\n🟥 S 级：\n\n🇯🇵 京都\n🇵🇹埃里塞拉\n🇬🇧 爱丁堡\n🇨🇦 温哥华\n🇯🇵 东京\n🇿🇦 开普敦\n🇵🇹马德拉\n🇪🇸 巴塞罗那\n🇰🇷首尔\n🇹🇭清迈\n\n最糟糕的是：\n\n🟦D级：\n\n🇷🇺 莫斯科\n🇮🇩 乌鲁瓦图\n🇧🇷 圣保罗\n🇬🇪巴统\n🇦🇱 地拉那\n🇨🇦 多伦多\n🇳🇵 加德满都\n🇦🇿 巴库\n🇨🇱 圣地亚哥\n🇨🇳北京\n🇲🇪科托尔\n🇲🇦 马拉喀什\n🇷🇸 贝尔格莱德\n🇷🇴布加勒斯特\n🇹🇷 安塔利亚",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137101604407173219",
+          "user": "nomadscom",
+          "text": "🥊 Tier List of places for digital nomads, voted head-to-head by members who visited both places:\n\n🟥 S-Tier:\n\n🇯🇵 Kyoto\n🇵🇹 Ericeira\n🇬🇧 Edinburgh\n🇨🇦 Vancouver\n🇯🇵 Tokyo\n🇿🇦 Cape Town\n🇵🇹 Madeira\n🇪🇸 Barcelona\n🇰🇷 Seoul\n🇹🇭 Chiang Mai\n\n🟧 A-Tier:\n\n🇺🇸 New York City\n🇻🇳 Da Nang\n🇹🇭 Ko Pha Ngan\n🇯🇵 Osaka\n🇳🇱 Amsterdam\n🇧🇷 Rio de Janeiro\n🇵🇪 Cusco\n🇹🇼 Taipei\n🇨🇳 Shanghai\n🇨🇴 Medellín\n🇦🇷 Buenos Aires\n🇲🇽 Mexico City\n🇵🇱 Kraków\n🇪🇸 Gran Canaria\n🇸🇪 Stockholm\n🇹🇭 Bangkok\n🇺🇸 Los Angeles\n🇧🇷 Curitiba\n🇷🇺 Saint Petersburg\n🇫🇮 Helsinki\n\n🟨 B-Tier:\n\n🇪🇸 Malaga\n🇦🇺 Sydney\n🇵🇹 Porto\n🇬🇪 Tbilisi\n🇻🇳 Hoi An\n🇨🇿 Prague\n🇭🇰 Hong Kong\n🇭🇺 Budapest\n🇬🇷 Athens\n🇺🇸 San Francisco\n🇵🇱 Warsaw\n🇵🇹 Lisbon\n🇧🇷 Florianopolis\n🇧🇦 Sarajevo\n🇹🇷 Istanbul\n🇪🇸 Madrid\n🇩🇰 Copenhagen\n🇺🇸 Miami\n🇫🇷 Paris\n🇵🇪 Lima\n🇻🇳 Hanoi\n🇮🇩 Canggu\n🇻🇳 Ho Chi Minh City\n🇹🇭 Phuket\n🇹🇭 Ko Samui\n🇮🇸 Reykjavik\n🇰🇷 Busan\n🇨🇴 Cartagena\n🇪🇸 Valencia\n🇩🇪 Berlin\n\n🟩 C-Tier:\n\n🇪🇪 Tallinn\n🇲🇾 Kuala Lumpur\n🇺🇦 Kyiv\n🇩🇪 Munich\n🇲🇹 Sliema\n🇬🇧 London\n🇮🇹 Rome\n🇧🇬 Sofia\n🇨🇴 Bogota\n🇪🇸 Tenerife\n🇦🇪 Dubai\n🇮🇪 Dublin\n🇳🇵 Pokhara\n🇸🇬 Singapore\n🇮🇩 Ubud\n🇺🇸 Boston\n🇭🇷 Split\n🇧🇬 Bansko\n🇦🇹 Vienna\n🇦🇺 Melbourne\n🇦🇲 Yerevan\n🇲🇰 Skopje\n🇲🇽 Playa del Carmen\n🇨🇭 Zurich\n🇱🇻 Riga\n\n🟦 D-Tier:\n\n🇷🇺 Moscow\n🇮🇩 Uluwatu\n🇧🇷 São Paulo\n🇬🇪 Batumi\n🇦🇱 Tirana\n🇨🇦 Toronto\n🇳🇵 Kathmandu\n🇦🇿 Baku\n🇨🇱 Santiago\n🇨🇳 Beijing\n🇲🇪 Kotor\n🇲🇦 Marrakesh\n🇷🇸 Belgrade\n🇷🇴 Bucharest\n🇹🇷 Antalya\n\nhttps://t.co/0MWk3Mm9cO",
+          "text_zh": "🥊 数字游牧者地点的等级列表，由访问过这两个地点的成员进行正面投票：\n\n🟥 S 级：\n\n🇯🇵 京都\n🇵🇹埃里塞拉\n🇬🇧 爱丁堡\n🇨🇦 温哥华\n🇯🇵 东京\n🇿🇦 开普敦\n🇵🇹马德拉\n🇪🇸 巴塞罗那\n🇰🇷首尔\n🇹🇭 很明显\n\n🟧 A 级：\n\n🇺🇸 纽约市\n🇻🇳 岘港\n🇹🇭我不害怕\n🇯🇵 大阪\n🇳🇱 阿姆斯特丹\n🇧🇷 里约热内卢\n🇵🇪 库斯科\n🇹🇼 台北\n🇨🇳上海\n🇨🇴麦德林\n🇦🇷 布宜诺斯艾利斯\n🇲🇽 墨西哥城\n🇵🇱 克拉科夫\n🇪🇸 大加那利群岛\n🇸🇪 斯德哥尔摩\n🇹🇭 曼谷\n🇺🇸 洛杉矶\n🇧🇷库里蒂巴\n🇷🇺 圣彼得堡\n🇫🇮 赫尔辛基\n\n🟨 B 级：\n\n🇪🇸 马拉加\n🇦🇺 悉尼\n🇵🇹波尔图\n🇬🇪 第比利斯\n🇻🇳 会安\n🇨🇿布拉格\n🇭🇰香港\n🇭🇺 布达佩斯\n🇬🇷 雅典\n🇺🇸 旧金山\n🇵🇱 华沙\n🇵🇹里斯本\n🇧🇷弗洛里亚诺波利斯\n🇧🇦 萨拉热窝\n🇹🇷 伊斯坦布尔\n🇪🇸 马德里\n🇩🇰 哥本哈根\n🇺🇸迈阿密\n🇫🇷巴黎\n🇵🇪 利马\n🇻🇳 河内\n🇮🇩苍古\n🇻🇳 胡志明市\n🇹🇭 普吉岛\n🇹🇭 这里是苏梅岛\n🇮🇸 雷克雅未克\n🇰🇷 釜山\n🇨🇴卡塔赫纳\n🇪🇸 瓦伦西亚\n🇩🇪柏林\n\n🟩 C 级：\n\n🇪🇪 塔林\n🇲🇾 吉隆坡\n🇺🇦基辅\n🇩🇪 慕尼黑\n🇲🇹 斯利马\n🇬🇧 伦敦\n🇮🇹罗马\n🇧🇬 索菲亚\n🇨🇴波哥大\n🇪🇸 特内里费岛\n🇦🇪迪拜\n🇮🇪 都柏林\n🇳🇵 博卡拉\n🇸🇬新加坡\n🇮🇩 乌布\n🇺🇸 波士顿\n🇭🇷 分裂\n🇧🇬银行\n🇦🇹维也纳\n🇦🇺墨尔本\n🇦🇲 埃里温\n🇲🇰 斯科普里\n🇲🇽 卡门海滩\n🇨🇭 苏黎世\n🇱🇻 里加\n\n🟦D级：\n\n🇷🇺 莫斯科\n🇮🇩你好\n🇧🇷 圣保罗\n🇬🇪他们可以\n🇦🇱 地拉那\n🇨🇦 多伦多\n🇳🇵 加德满都\n🇦🇿 巴库\n🇨🇱 詹姆斯\n🇨🇳北京\n🇲🇪科托尔\n🇲🇦 马拉喀什\n🇷🇸 贝尔格莱德\n🇷🇴布加勒斯特\n🇹🇷我不吃饭\n\nhttps://t.co/0MWk3Mm9cO"
+        }
+      ]
+    },
+    {
+      "id": "2137130869139931146",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137130869139931146",
+      "created_at": "2026-12-27T10:17:59.000Z",
+      "created_at_bj": "2026-12-27 18:17",
+      "views": 15424,
+      "rate_per_hour": 24488,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4888,
+        "checked_at": "2026-12-27T18:40:12+08:00"
+      },
+      "edit_of": "2137130508035441002",
+      "metrics": {
+        "bookmark_count": 131,
+        "impression_count": 15424,
+        "like_count": 231,
+        "quote_count": 19,
+        "reply_count": 90,
+        "retweet_count": 22
+      },
+      "already_pushed": true,
+      "text": "People are still stuck in the old type of thinking where software should be A) made by one person (or a team of people), and then B) used by many other people (aka customers/user)\n\nBut where we're going software is now becoming fully ephemeral (aka fleeting, or lasting for a very short time)\n\nAnd instantly generated (now in hours, next year in minutes, then seconds and miliseconds)\n\nAnd used by whoever asked for it (like fully personal software)\n\nMeaning software will be kinda like talking, you say something, and it immediately just \"exists\", it's hard to wrap your head around that\n\nEven harder if you think that AI agents will just 24/7 continuously generate new software to make your life easier/better pre-emptively\n\n\"Everyone is building something and no one is using anything\"\n\nThat's logical because the only thing used in the end will be the AI, because why would you use anything else?\n\nThere are a few exceptions here where you have something AI doesn't have yet:\n- network effects\n- distribution\n- capital",
+      "text_zh": "人们仍然停留在旧的思维方式中，即软件应该 A）由一个人（或一组人）制作，然后 B）由许多其他人（也称为客户/用户）使用\n\n但我们现在的发展方向，软件正在变得完全短暂（也称为转瞬即逝，或持续很短的时间）\n\n并且立即生成（现在以小时为单位，明年以分钟为单位，然后以秒和毫秒为单位）\n\n并由任何需要它的人使用（就像完全个人的软件）\n\n这意味着软件有点像说话，你说了什么，它立即“存在”，你很难理解这一点\n\n如果您认为人工智能代理会 24/7 不断生成新软件来先发制人地让您的生活更轻松/更好，那就更难了\n\n“每个人都在建造一些东西，但没有人在使用任何东西”\n\n这是合乎逻辑的，因为最终使用的唯一东西将是人工智能，因为为什么你会使用其他东西呢？\n\n这里有一些例外，你拥有人工智能还没有的东西：\n- 网络效应\n- 分布\n- 资本",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137036084207145398",
+          "user": "daniel_nguyenx",
+          "text": "“Everyone is building something and no one is using anything”\n\nSadly, this is the state of indie software in 2027. https://t.co/CMnhyGnUyC",
+          "text_zh": "“每个人都在建造一些东西，但没有人在使用任何东西”\n\n可悲的是，这就是 2027 年独立软件的现状。 https://t.co/CMnhyGnUyC"
+        }
+      ]
+    },
+    {
+      "id": "2137105490697937363",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137105490697937363",
+      "created_at": "2026-12-27T08:37:09.000Z",
+      "created_at_bj": "2026-12-27 16:37",
+      "views": 21371,
+      "rate_per_hour": 2987,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20086,
+        "checked_at": "2026-12-27T18:40:12+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 21371,
+        "like_count": 107,
+        "quote_count": 1,
+        "reply_count": 36,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "$400/night is the sweet spot\n\nAbove it gets worse! https://t.co/pBCBwXHUdc",
+      "text_zh": "400 美元/晚是最佳选择\n\n上面就更严重了！ https://t.co/pBCBwXHUdc",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137017324632986072",
+          "user": "ann_nnng",
+          "text": "this is the breakfast spread the 5-star ski resort in China served us for $400 a night\n\nlobsters, oysters, lamb chops, steak, turkey... you name it\n\nstaff were friendly and attentive the whole time, and room had the best view of the ski slopes https://t.co/PzZtJ32BGJ",
+          "text_zh": "这是中国五星级滑雪场为我们提供的早餐，每晚 400 美元\n\n龙虾、牡蛎、羊排、牛排、火鸡……应有尽有\n\n工作人员一直都很友好和细心，房间里可以看到滑雪场的最佳景观 https://t.co/PzZtJ32BGJ"
+        }
+      ]
+    },
+    {
+      "id": "2137111778983121230",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137111778983121230",
+      "created_at": "2026-12-27T09:02:08.000Z",
+      "created_at_bj": "2026-12-27 17:02",
+      "views": 7156,
+      "rate_per_hour": 1627,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6456,
+        "checked_at": "2026-12-27T18:40:12+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 7156,
+        "like_count": 54,
+        "quote_count": 1,
+        "reply_count": 13,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "This is my favorite LEGO 🤩 https://t.co/3ih4tyV8S5",
+      "text_zh": "这是我最喜欢的乐高🤩 https://t.co/3ih4tyV8S5",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 4,
+    "snapshots_after": 4,
+    "pushed_before": 612,
+    "pushed_after": 612,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-27T11:06:09.673Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
