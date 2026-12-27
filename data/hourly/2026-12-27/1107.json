@@ -1,0 +1,311 @@
+{
+  "run_at": "2026-12-27T11:07:36+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1107",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136905280894185643",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136905280894185643",
+      "created_at": "2026-12-26T19:21:35.000Z",
+      "created_at_bj": "2026-12-27 03:21",
+      "views": 21209,
+      "rate_per_hour": 885,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20828,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 21209,
+        "like_count": 36,
+        "quote_count": 1,
+        "reply_count": 24,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "🧍Added ragdoll phyics!! @ https://t.co/dtJMEt5njn https://t.co/OyOfsbRlG2 https://t.co/qSShIJym7V",
+      "text_zh": "🧍添加了布娃娃物理！！ @ https://t.co/dtJMEt5njn https://t.co/OyOfsbRlG2 https://t.co/qSShIJym7V",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136891322493776084",
+          "user": "levelsio",
+          "text": "Finally got @buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU",
+          "text_zh": "终于得到了@buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU"
+        }
+      ]
+    },
+    {
+      "id": "2136891322493776084",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136891322493776084",
+      "created_at": "2026-12-26T18:26:07.000Z",
+      "created_at_bj": "2026-12-27 02:26",
+      "views": 30157,
+      "rate_per_hour": 1131,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29670,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 30157,
+        "like_count": 21,
+        "quote_count": 1,
+        "reply_count": 7,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Finally got @buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU",
+      "text_zh": "终于得到了@buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136856156303917226",
+          "user": "levelsio",
+          "text": "Added skifree.exe to https://t.co/dtJMEt5njn but with a machine gun\n\n⛷️💨🌲🌲🐾👹💨\n\nEven has the yeti! https://t.co/08nidcTzi7 https://t.co/bSGZs9JNpm",
+          "text_zh": "将skifree.exe添加到https://t.co/dtJMEt5njn，但使用机枪\n\n⛷️💨🌲🌲🐾👹💨\n\n甚至还有雪人！ https://t.co/08nidcTzi7 https://t.co/bSGZs9JNpm"
+        }
+      ]
+    },
+    {
+      "id": "2136884325358686636",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136884325358686636",
+      "created_at": "2026-12-26T17:58:19.000Z",
+      "created_at_bj": "2026-12-27 01:58",
+      "views": 45582,
+      "rate_per_hour": 2499,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44506,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 102,
+        "impression_count": 45582,
+        "like_count": 409,
+        "quote_count": 14,
+        "reply_count": 128,
+        "retweet_count": 8
+      },
+      "already_pushed": false,
+      "text": "I think 50% of people don't get it\n\nWhen you spend months of something it's super fun and you learn a lot\n\nWhen you spend $1000 \"make this thing\" there is little to no differentiation with the other guy except that you spent $1000\n\nThis is token economics https://t.co/0Vsz0LlWPH",
+      "text_zh": "我认为50%的人不明白\n\n当你花几个月的时间做某事时，它会非常有趣并且你会学到很多东西\n\n当你花 1000 美元“做这个东西”时，除了你花了 1000 美元之外，与其他人几乎没有什么区别\n\n这是代币经济学 https://t.co/0Vsz0LlWPH",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136882837534249024",
+          "user": "kendalldevdiary",
+          "text": "@levelsio @albn To me that is a weird take as the time you'd spend on that is far more valuable than $1k, just because you didn't actually pay yourself anything does not mean it had no value.",
+          "text_zh": "@levelsio @albn 对我来说这是一个奇怪的想法，因为你花在这上面的时间比 1000 美元更有价值，仅仅因为你实际上没有给自己支付任何东西并不意味着它没有价值。"
+        }
+      ]
+    },
+    {
+      "id": "2136859872591569346",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136859872591569346",
+      "created_at": "2026-12-26T16:21:09.000Z",
+      "created_at_bj": "2026-12-27 00:21",
+      "views": 36158,
+      "rate_per_hour": 1484,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35519,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 80,
+        "impression_count": 36158,
+        "like_count": 405,
+        "quote_count": 5,
+        "reply_count": 43,
+        "retweet_count": 4
+      },
+      "already_pushed": false,
+      "text": "> the baseline position of trying to remove as many middlemen as possible would result in millions of families, parents, being put out of work.\n\nIt's always been like that through out history:\n\nIn 1498, Vasco de Gama sailed around Africa directly to India to skip the Arab middlemen to buy spices from\n\nHe got it directly for 25x cheaper!",
+      "text_zh": "> 试图消除尽可能多的中间商的基线立场将导致数百万家庭、父母失业。\n\n历史上一直都是这样：\n\n1498年，瓦斯科·达·伽马绕非洲航行，绕过阿拉伯中间商直接到达印度购买香料\n\n他直接以便宜25倍的价格买到了它！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136859116677034250",
+          "user": "sinai_andres",
+          "text": "Pieter, I agree with the economic perspective, but the baseline position of trying to remove as many middlemen as possible would result in millions of families, parents, being put out of work.  You have to also consider the fact that we live in a society, where having middlemen supports the fabric of society. It’s not just a point of excess waste to be removed from the equation. Obviously middlemen should never gouge their customers. But trying to remove all middlemen is going to break a system that works fairly well.",
+          "text_zh": "彼得，我同意经济观点，但试图消除尽可能多的中间商的基线立场将导致数百万家庭、父母失业。  您还必须考虑这样一个事实：我们生活在一个由中间人支撑社会结构的社会中。这不仅仅是需要从方程式中消除的多余浪费。显然，中间商永远不应该欺骗他们的客户。但试图消除所有中间商将会破坏一个运行良好的系统。"
+        }
+      ]
+    },
+    {
+      "id": "2136856156303917226",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136856156303917226",
+      "created_at": "2026-12-26T16:06:23.000Z",
+      "created_at_bj": "2026-12-27 00:06",
+      "views": 35422,
+      "rate_per_hour": 862,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35051,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 35422,
+        "like_count": 68,
+        "quote_count": 1,
+        "reply_count": 33,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Added skifree.exe to https://t.co/dtJMEt5njn but with a machine gun\n\n⛷️💨🌲🌲🐾👹💨\n\nEven has the yeti! https://t.co/08nidcTzi7 https://t.co/bSGZs9JNpm",
+      "text_zh": "将skifree.exe添加到https://t.co/dtJMEt5njn，但使用机枪\n\n⛷️💨🌲🌲🐾👹💨\n\n甚至还有雪人！ https://t.co/08nidcTzi7 https://t.co/bSGZs9JNpm",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136749025026326593",
+          "user": "levelsio",
+          "text": "It's almost 2 years since the plane game\n\nAnd AI has progressed so much, so I asked Astra 6.3 to update it and make it photorealistic and also flight dynamics realistic:\n\n✈️ https://t.co/UVJczDtWZ5 2.0 🆕 🎉\n\nI spent about 12 hours on this tweaking it until I liked it\n\nIt's fully compatible with the original game in multiplayer which is still live, it just looks much better!\n\nEssentially this was my original idea of what I wanted to make, a realistic flight simulator that loads fast with a Cessna that has a machine gun and nitro strapped on to its wings 😍\n\nI tried to make it a bit Bodycam-style FOV\n\nYou can also do lots of other AI psychosis things like ski down the mountain (also original idea I had back then but couldn't make it work), and drive and shoot as a ground-to-air tank! And lots of other things like parachuting out\n\nIt's cool to see the changes in AI ability over 2 years with the game in the QT below and the game now!",
+          "text_zh": "飞机游戏已经快2年了\n\nAI 已经进步了很多，所以我要求 Astra 6.3 对其进行更新，使其变得逼真，飞行动力学也变得逼真：\n\n✈️ https://t.co/UVJczDtWZ5 2.0 🆕 🎉\n\n我花了大约 12 个小时进行调整，直到我喜欢它为止\n\n它与仍在运行的多人游戏中的原始游戏完全兼容，它看起来好多了！\n\n本质上，这是我最初想要制作的想法，一个现实的飞行模拟器，可以快速加载塞斯纳飞机，机枪上绑有机枪，机翼上绑有氮气😍\n\n我试着让它有点像 Bodycam 风格的 FOV\n\n你还可以做很多其他人工智能精神病的事情，比如滑雪下山（也是我当时的原始想法，但无法实现），以及作为地对空坦克驾驶和射击！还有很多其他的事情，比如跳伞\n\n通过下面 QT 中的游戏和现在的游戏，可以看到 2 年来 AI 能力的变化，真是太酷了！"
+        }
+      ]
+    },
+    {
+      "id": "2136854202232312271",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136854202232312271",
+      "created_at": "2026-12-26T15:58:37.000Z",
+      "created_at_bj": "2026-12-26 23:58",
+      "views": 88373,
+      "rate_per_hour": 2683,
+      "basis": "snapshot",
+      "prev": {
+        "views": 87218,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 59,
+        "impression_count": 88373,
+        "like_count": 549,
+        "quote_count": 9,
+        "reply_count": 58,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Ah yes Trustpilot https://t.co/qjpEScN2LP https://t.co/nc5iDvO8My",
+      "text_zh": "啊是的 Trustpilot https://t.co/qjpEScN2LP https://t.co/nc5iDvO8My",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136844438395634089",
+          "user": "CrookedDe_light",
+          "text": "@levelsio So you want quality products not crap, yet your stuff you offer is basically crap. \n\nHow Ironic that what you bitch about is the same shit you pull on others. https://t.co/DBI5V1Nrrn https://t.co/IxSzSJw41B",
+          "text_zh": "@levelsio 所以你想要优质的产品而不是垃圾，但你提供的东西基本上是垃圾。 \n\n多么讽刺啊，你抱怨的事情和你对别人说的事情是一样的。 https://t.co/DBI5V1Nrrn https://t.co/IxSzSJw41B"
+        }
+      ]
+    },
+    {
+      "id": "2136843330562707460",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136843330562707460",
+      "created_at": "2026-12-26T15:15:25.000Z",
+      "created_at_bj": "2026-12-26 23:15",
+      "views": 77473,
+      "rate_per_hour": 1833,
+      "basis": "snapshot",
+      "prev": {
+        "views": 76684,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 51,
+        "impression_count": 77473,
+        "like_count": 198,
+        "quote_count": 1,
+        "reply_count": 58,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Anyone coming from Europe to Bangkok and want to bring some Brazil coffee beans and Brazil 0.2mg melatonin for us?",
+      "text_zh": "有人从欧洲来曼谷想带一些巴西咖啡豆和巴西0.2毫克褪黑素给我们吗？",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2136918480259604759",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136918480259604759",
+      "created_at": "2026-12-26T20:14:02.000Z",
+      "created_at_bj": "2026-12-27 04:14",
+      "views": 4976,
+      "rate_per_hour": 451,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4782,
+        "checked_at": "2026-12-27T10:41:47+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 30,
+        "impression_count": 4976,
+        "like_count": 115,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Posthuman https://t.co/ZAzvn7ALUZ",
+      "text_zh": "后人类 https://t.co/ZAzvn7ALUZ",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 8,
+    "new_hits": 0,
+    "snapshots_before": 8,
+    "snapshots_after": 8,
+    "pushed_before": 608,
+    "pushed_after": 608,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-27T03:07:40.218Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 7,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
