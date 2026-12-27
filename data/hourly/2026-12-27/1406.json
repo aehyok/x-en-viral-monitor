@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-27T14:06:44+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1406",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2136905280894185643",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136905280894185643",
+      "created_at": "2026-12-26T19:21:35.000Z",
+      "created_at_bj": "2026-12-27 03:21",
+      "views": 23633,
+      "rate_per_hour": 625,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23387,
+        "checked_at": "2026-12-27T13:43:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 23633,
+        "like_count": 44,
+        "quote_count": 1,
+        "reply_count": 26,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "🧍Added ragdoll phyics!! @ https://t.co/dtJMEt5njn https://t.co/OyOfsbRlG2 https://t.co/qSShIJym7V",
+      "text_zh": "🧍添加了布娃娃物理！！ @ https://t.co/dtJMEt5njn https://t.co/OyOfsbRlG2 https://t.co/qSShIJym7V",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136891322493776084",
+          "user": "levelsio",
+          "text": "Finally got @buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU",
+          "text_zh": "终于得到了@buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU"
+        }
+      ]
+    },
+    {
+      "id": "2136891322493776084",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2136891322493776084",
+      "created_at": "2026-12-26T18:26:07.000Z",
+      "created_at_bj": "2026-12-27 02:26",
+      "views": 33209,
+      "rate_per_hour": 823,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32885,
+        "checked_at": "2026-12-27T13:43:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 33209,
+        "like_count": 25,
+        "quote_count": 1,
+        "reply_count": 9,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "Finally got @buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU",
+      "text_zh": "终于得到了@buk57 @ https://t.co/dtJMEt5njn 😂 https://t.co/ynw3MYY8ui https://t.co/5TdmLQ0PnU",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136856156303917226",
+          "user": "levelsio",
+          "text": "Added skifree.exe to https://t.co/dtJMEt5njn but with a machine gun\n\n⛷️💨🌲🌲🐾👹💨\n\nEven has the yeti! https://t.co/08nidcTzi7 https://t.co/bSGZs9JNpm",
+          "text_zh": "将skifree.exe添加到https://t.co/dtJMEt5njn，但使用机枪\n\n⛷️💨🌲🌲🐾👹💨\n\n甚至还有雪人！ https://t.co/08nidcTzi7 https://t.co/bSGZs9JNpm"
+        }
+      ]
+    },
+    {
+      "id": "2136918480259604759",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2136918480259604759",
+      "created_at": "2026-12-26T20:14:02.000Z",
+      "created_at_bj": "2026-12-27 04:14",
+      "views": 6693,
+      "rate_per_hour": 825,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6368,
+        "checked_at": "2026-12-27T13:43:06+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 6693,
+        "like_count": 168,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "Posthuman https://t.co/ZAzvn7ALUZ",
+      "text_zh": "后人类 https://t.co/ZAzvn7ALUZ",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 4,
+    "snapshots_after": 3,
+    "pushed_before": 608,
+    "pushed_after": 608,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-27T06:06:50.802Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
