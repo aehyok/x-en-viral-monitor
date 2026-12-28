@@ -1,0 +1,241 @@
+{
+  "run_at": "2026-12-28T17:07:14+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1707",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137468610347925958",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137468610347925958",
+      "created_at": "2026-12-28T08:40:03.000Z",
+      "created_at_bj": "2026-12-28 16:40",
+      "views": 8131,
+      "rate_per_hour": 13256,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2989,
+        "checked_at": "2026-12-28T16:43:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 8131,
+        "like_count": 21,
+        "quote_count": 1,
+        "reply_count": 19,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Suitcases are so terribly injury prone I think\n\nThere's no way to pick up a suitcase in a symmetrical ergonomic way\n\nIt's always assymetrical load (one hand holding top, one holding side) and very probably to give you a back injury\n\nI wonder if you can design one where you can lift it symmetrically\n\nThere's many times you have to lift it:\n- onto airport luggage band on check in\n- into taxis because many EU drivers won't do that for you anymore (due to labor regulation or lazy yes!)\n- up and down stairs etc",
+      "text_zh": "我认为手提箱非常容易受伤\n\n没有办法以对称的人体工学方式拿起行李箱\n\n它总是不对称的负载（一只手握住顶部，一只手握住侧面），很可能会让您背部受伤\n\n我想知道你是否可以设计一个可以对称举起的东西\n\n很多时候你必须举起它：\n- 办理登机手续时放在机场行李带上\n- 乘坐出租车，因为许多欧盟司机不再为您这样做（由于劳动法规或懒惰，是的！）\n- 上下楼梯等",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137464661729583611",
+          "user": "josefandre_",
+          "text": "@levelsio lower back pain is terrible. got an injury from being a bit careless carrying large suitcases in China and still healing. will be doing tons of strengthening exercises specifically for this to avoid similar next time",
+          "text_zh": "@levelsio 腰痛太可怕了。在中国搬运大行李箱时不小心受伤，目前仍在康复中。将专门为此做大量的强化练习，以避免下次出现类似情况"
+        }
+      ]
+    },
+    {
+      "id": "2137464778532536661",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137464778532536661",
+      "created_at": "2026-12-28T08:24:50.000Z",
+      "created_at_bj": "2026-12-28 16:24",
+      "views": 10038,
+      "rate_per_hour": 7288,
+      "basis": "snapshot",
+      "prev": {
+        "views": 7211,
+        "checked_at": "2026-12-28T16:43:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 10038,
+        "like_count": 24,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "💯 https://t.co/foILvzYHfl",
+      "text_zh": "💯 https://t.co/foILvzYHfl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137437531675504989",
+          "user": "va1ag",
+          "text": "In Suzhou there were many silk shops with ultra high quality clothing.\n\nWesterners need to update their views on China.\n\nThey need to understand they have mastered textiles, ceramics, arts over thousands of years, far superior to anything the West can produce.\n\nAlso very often those same Westerners who complain about knockoffs can only afford those.\n\nChina can satisfy you at each level of wants and needs.",
+          "text_zh": "苏州有许多丝绸店，出售品质极高的服装。\n\n西方人需要更新对中国的看法。\n\n他们需要明白，数千年来他们已经掌握了纺织、陶瓷和艺术，远远优于西方所能生产的任何东西。\n\n而且很多时候，那些抱怨仿冒品的西方人也只能买得起这些。\n\n中国可以满足您各个层面的需求。"
+        }
+      ]
+    },
+    {
+      "id": "2137462321341485564",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137462321341485564",
+      "created_at": "2026-12-28T08:15:04.000Z",
+      "created_at_bj": "2026-12-28 16:15",
+      "views": 15040,
+      "rate_per_hour": 16798,
+      "basis": "snapshot",
+      "prev": {
+        "views": 8524,
+        "checked_at": "2026-12-28T16:43:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 15040,
+        "like_count": 61,
+        "quote_count": 0,
+        "reply_count": 30,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "It's now been 7 weeks since my lower back injury from barbell row with too heavy weights and probably bad form \n\nIt's been my first ever real injury actually\n\nAll I've done is taken lots of rest, continue to eat high protein so muscle tear could restore and regrow\n\nI didn't stop using my lower back though, but very slow continuing of movement with my new PT (my previous one quit) and exercise but without weights or very low\n\nNow I'd say it feels 95% healed, no pain at all anymore, great! 😊",
+      "text_zh": "距离我的下背部因杠铃划船而受伤已经 7 周了，原因是重量太重，而且可能状态不佳 \n\n实际上这是我第一次真正受伤\n\n我所做的就是多休息，继续吃高蛋白，这样肌肉撕裂就能恢复和再生\n\n不过，我并没有停止使用我的下背部，但我的新 PT（我之前的 PT 已退出）和锻炼的速度非常缓慢，但没有举重或非常低\n\n现在我想说感觉已经痊愈了95%，不再有任何疼痛了，太棒了！ 😊",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2130305854050349109",
+          "user": "levelsio",
+          "text": "🇹🇭 Today I went to @BangkokHospital for a check up because I did a heavy barbell row 4 weeks and had some lower back pain, it's slowly going away but longer than I ever had, so I was bit worried\n\nYesterday evening I made an appointment for today. The Bangkok Hospital site is great and has a calendar, and you just book with whatever doctor you like and can see live in their calendar and book an available slot, so good!\n\nIf you don't know which doctor you need, it just recommends you one for your issue\n\nNo GP bullshit, just straight to a specialist\n\nSo today we went:\n\n13:49 - I walk to the specific building, and the specific department (for me the Spine Center), I show my passport and wait a bit\n\n13:53 - About 4 minutes later, a friendly nurse says hello, checks my name, and then checks my blood pressure, weight and height (like normal) and records it, this takes 1 minute\n\n13:55 - Then I'm walked into the doctor's office (we had an appointment at 14:00 so we're early) I sit, tell my problem, the Thai doctor speaks good English, investigates, and then recommends an X-ray\n\nI expect it to be an hour or so wait or maybe next day we come back for X-ray? Maybe next week?\n\n14:18 - I leave the office, the nurse is there immediately again, she tells me to follow her to the radiology area (very near)\n\n14:20 - There another nurse tells me to put some hospital pants and robe on, so I do, and I enter the X-ray room immediately, they position me and take 2 pics, one front, one side, done! This takes 2 minutes\n\n14:22 - I leave, change clothes back, nurse is there again to lead me back to the doctor, and we wait 15 minutes, I guess the doctor is interpreting the results or maybe he has another patients, but not so bad!\n\n14:37 - The nurse comes back, and leads us back to the doctor and the doctor tells us what he thinks, he says it's all fine, just some muscle overload, so maybe lift a bit less heavy but with more reps, the consult takes 12 minutes\n\n14:49 - The nurse waits for us and leads us out and tells us where to go to pay, so we walk there\n\n15:03 - We pay by card, super fast and get an invoice emailed\n\nThe whole thing took 1 hour and 11 minutes from start to finish! Barely any waiting\n\nIt cost $135 for everything: a consult and X-rays",
+          "text_zh": "🇹🇭今天我去@BangkokHospital检查，因为我做了4个星期的重杠铃划船，腰部有些疼痛，慢慢消失，但比我以前的时间更长，所以我有点担心\n\n昨天晚上我预约了今天的时间。曼谷医院的网站很棒，有日历，您只需向您喜欢的任何医生预约，就可以在他们的日历中实时查看并预订可用的空位，太棒了！\n\n如果您不知道需要哪位医生，它只会为您推荐一位适合您问题的医生\n\n没有 GP 的废话，直接找专家\n\n所以今天我们去了：\n\n13:49 - 我步行到特定的大楼和特定的部门（对我来说是脊柱中心），我出示护照并稍等一下\n\n13:53 - 大约 4 分钟后，一位友好的护士打招呼，检查我的名字，然后检查我的血压、体重和身高（像平常一样）并记录下来，这需要 1 分钟\n\n13:55 - 然后我走进医生的办公室（我们在 14:00 预约了，所以我们来得早）我坐下来，告诉我的问题，泰国医生英语说得很好，进行了检查，然后建议进行 X 光检查\n\n我预计要等一个小时左右，或者也许第二天我们回来拍 X 光片？也许下周？\n\n14:18 - 我离开办公室，护士立即又出现，她让我跟着她去放射科区域（非常近）\n\n14:20 - 另一位护士告诉我穿上医院的裤子和长袍，我就这么做了，然后我立即进入X光室，他们给我定位并拍了两张照片，一张正面，一张侧面，完成了！这需要 2 分钟\n\n14:22 - 我离开，换回衣服，护士又在那里带我回到医生那里，我们等了15分钟，我猜医生正在解释结果，或者也许他还有另一个病人，但没那么糟糕！\n\n14:37 - 护士回来，带我们回到医生那里，医生告诉我们他的想法，他说一切都很好，只是肌肉有些超负荷，所以也许可以减轻一点重量，但重复次数更多，咨询需要 12 分钟\n\n14:49 - 护士等我们并带我们出去并告诉我们去哪里付款，所以我们步行前往\n\n15:03 - 我们通过卡付款，速度超快，并通过电子邮件收到发票\n\n整个事情从开始到结束花了1小时11分钟！几乎没有任何等待\n\n一切费用为 135 美元：咨询和 X 光检查"
+        }
+      ]
+    },
+    {
+      "id": "2137442534658089356",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137442534658089356",
+      "created_at": "2026-12-28T06:56:26.000Z",
+      "created_at_bj": "2026-12-28 14:56",
+      "views": 12907,
+      "rate_per_hour": 3501,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11549,
+        "checked_at": "2026-12-28T16:43:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 12907,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 36,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "I really really miss tabs in the new Termius iOS version\n\nDrag to right and then sidebar is laggy and slow\n\nAny way to get tabs back? 🥹🥹🥹🥹 https://t.co/yrCknLJgWC",
+      "text_zh": "我真的很怀念新版 Termius iOS 版本中的选项卡\n\n向右拖动，然后侧边栏变得滞后且缓慢\n\n有什么办法可以恢复标签吗？ 🥹🥹🥹🥹 https://t.co/yrCknLJgWC",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137426912049852442",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137426912049852442",
+      "created_at": "2026-12-28T05:54:21.000Z",
+      "created_at_bj": "2026-12-28 13:54",
+      "views": 67232,
+      "rate_per_hour": 17762,
+      "basis": "snapshot",
+      "prev": {
+        "views": 60342,
+        "checked_at": "2026-12-28T16:43:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 419,
+        "impression_count": 67232,
+        "like_count": 464,
+        "quote_count": 15,
+        "reply_count": 114,
+        "retweet_count": 20
+      },
+      "already_pushed": true,
+      "text": "I realize @luke10ferrari and @fedesimio are just running Bending Spoons like solo indie hackers would\n\nLess people removes bureaucracy and makes them much faster at fixing bugs and adding new features, in addition to increasing profit margins to extremely high levels\n\nElon did same with X, firing about 80% of its employees\n\nThere's always pressure to hire people to grow when actually it just makes many companies slower and less agile\n\nAnd also AI helps there a lot\n\nSo I'm kinda starting to understand the Bending Spoons thesis, it actually fits great in a post-AGI time because they explicitly buy products that already have moats like distribution and network effects\n\nAnd then just run them lean and agile\n\nThat's much easier than trying to build new products now in a market that's flooded with AI generated apps where it's harder than ever to get traction!",
+      "text_zh": "我意识到 @luke10ferrari 和 @fedesimio 只是像独立独立黑客一样运行 Bending Spoons\n\n更少的人员消除了官僚作风，使他们能够更快地修复错误和添加新功能，此外还将利润率提高到极高的水平\n\nElon 对 X 采取了同样的做法，解雇了约 80% 的员工\n\n雇佣员工来实现增长总是有压力，但实际上这只会让许多公司变得更慢、更不敏捷\n\n人工智能也有很大帮助\n\n所以我有点开始理解弯曲勺子的论文，它实际上非常适合后通用人工智能时代，因为他们明确购买已经拥有分销和网络效应等护城河的产品\n\n然后精益、敏捷地运行它们\n\n这比现在在充斥着人工智能生成的应用程序的市场上尝试构建新产品要容易得多，而在这个市场上，获得吸引力比以往任何时候都更加困难！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137292392508395536",
+          "user": "0xpainy",
+          "text": "This is f*cking insane. Luca Ferrari, the founder who bought Evernote, Vimeo and Meetup, just told David Senra how many people it takes to run Evernote now:\n\n\"It was roughly 350 team members. A year and a half after the acquisition closed, we were more around 50 to 60\n\nToday we run it with about 20 people. It moves at least three times as fast, and it's because the team is a lot smaller\"\n\nIn 15 minutes, he explains why a design now takes his teams 1% of the time it used to, why everyone in the company has an AI double in Slack with the same access they have, and why 800,000 people applied for fewer than 300 jobs\n\n350 People → 60 People → AI Doubles In Slack → 20 People → 3x Faster\n\nThose 20 people look after more than $100 million a year. The woman who runs Evernote saw a bug, tagged her AI double and had a fix ready in about 3 minutes. Between humans, he says, that takes weeks, or maybe forever\n\nEvery company that thinks its team is too small should hear this answer\n\nPlay the first 25 seconds at your next planning meeting and see who goes quiet\n\nThen read how to check the fix your agent wrote in 3 minutes before it reaches real users: Verification Engineering ↓",
+          "text_zh": "这太他妈疯狂了。收购了 Evernote、Vimeo 和 Meetup 的创始人卢卡·法拉利 (Luca Ferrari) 刚刚告诉 David Senra 现在需要多少人来运营 Evernote：\n\n“大约有 350 名团队成员。收购完成一年半后，我们的团队成员数量约为 50 至 60 名\n\n今天我们有大约 20 个人来管理它。它的移动速度至少是原来的三倍，这是因为团队规模小得多”\n\n在 15 分钟内，他解释了为什么现在的设计只需要团队 1% 的时间、为什么公司中的每个人都在 Slack 中拥有一个具有相同访问权限的 AI 替身，以及为什么 80 万人申请了不到 300 个职位\n\n350 人 → 60 人 → AI 在 Slack 中加倍 → 20 人 → 速度提高 3 倍\n\n这 20 个人每年管理的资金超过 1 亿美元。运行 Evernote 的女士发现了一个错误，给她的 AI 替身添加了标签，并在大约 3 分钟内准备好修复。他说，在人类之间，这需要几周甚至永远的时间\n\n每个认为自己团队太小的公司都应该听到这个答案\n\n在下次计划会议上播放前 25 秒，看看谁安静下来\n\n然后阅读如何在到达真实用户之前检查您的代理在 3 分钟内编写的修复程序：验证工程 ↓"
+        }
+      ]
+    },
+    {
+      "id": "2137422060796403767",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137422060796403767",
+      "created_at": "2026-12-28T05:35:05.000Z",
+      "created_at_bj": "2026-12-28 13:35",
+      "views": 19950,
+      "rate_per_hour": 2645,
+      "basis": "snapshot",
+      "prev": {
+        "views": 18924,
+        "checked_at": "2026-12-28T16:43:58+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 81,
+        "impression_count": 19950,
+        "like_count": 322,
+        "quote_count": 8,
+        "reply_count": 75,
+        "retweet_count": 17
+      },
+      "already_pushed": true,
+      "text": "Open models are our only option for true freedom\n\nhttps://t.co/kYxb1QWUzV",
+      "text_zh": "开放模式是我们获得真正自由的唯一选择\n\nhttps://t.co/kYxb1QWUzV",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 622,
+    "pushed_after": 622,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-28T09:07:17.227Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 6,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
