@@ -1,0 +1,241 @@
+{
+  "run_at": "2026-12-29T11:05:18+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1105",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137600897450410106",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137600897450410106",
+      "created_at": "2026-12-28T17:25:43.000Z",
+      "created_at_bj": "2026-12-29 01:25",
+      "views": 42224,
+      "rate_per_hour": 1556,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41680,
+        "checked_at": "2026-12-29T10:44:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 100,
+        "impression_count": 42224,
+        "like_count": 448,
+        "quote_count": 3,
+        "reply_count": 86,
+        "retweet_count": 12
+      },
+      "already_pushed": false,
+      "text": "Very good comparison actually https://t.co/5a79tbc1bP",
+      "text_zh": "实际上非常好的比较 https://t.co/5a79tbc1bP",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137243357285953656",
+          "user": "jdborges",
+          "text": "@joaopedro @levelsio A I.A. está para o software assim como as mídias sociais estavam para os blogs: quando todo mundo publica, quanto vale afinal?",
+          "text_zh": "@joaopedro @levelsio 人工智能社交媒体之于软件就像社交媒体之于博客：当每个人都发布内容时，它到底值多少钱？"
+        }
+      ]
+    },
+    {
+      "id": "2137592742251278674",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2137592742251278674",
+      "created_at": "2026-12-28T16:53:18.000Z",
+      "created_at_bj": "2026-12-29 00:53",
+      "views": 13824,
+      "rate_per_hour": 438,
+      "basis": "snapshot",
+      "prev": {
+        "views": 13671,
+        "checked_at": "2026-12-29T10:44:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 13824,
+        "like_count": 55,
+        "quote_count": 0,
+        "reply_count": 22,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Done ✅ https://t.co/6LaPSTjACv https://t.co/avMpc7f4nv",
+      "text_zh": "完成 ✅ https://t.co/6LaPSTjACv https://t.co/avMpc7f4nv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137575371335942325",
+          "user": "chrissyinspace",
+          "text": "hey @marclou please allow us to collect first names on mailcheap hosted pages, I want all of my contacts to have first names https://t.co/MM7lW299Z3",
+          "text_zh": "嘿@marclou，请允许我们在 mailcheap 托管页面上收集名字，我希望我所有的联系人都有名字 https://t.co/MM7lW299Z3"
+        }
+      ]
+    },
+    {
+      "id": "2137705438259085554",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137705438259085554",
+      "created_at": "2026-12-29T00:21:07.000Z",
+      "created_at_bj": "2026-12-29 08:21",
+      "views": 34295,
+      "rate_per_hour": 9426,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31000,
+        "checked_at": "2026-12-29T10:44:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1089,
+        "impression_count": 34295,
+        "like_count": 610,
+        "quote_count": 13,
+        "reply_count": 81,
+        "retweet_count": 38
+      },
+      "already_pushed": true,
+      "text": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free https://t.co/zKsZseL91S",
+      "text_zh": "如何成为顶级 1% 营销工程师（使用人工智能代理 + 开源来发展您的业务）\n\n2小时速成课程\n\n这里是免费的 https://t.co/zKsZseL91S",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137640902613225526",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137640902613225526",
+      "created_at": "2026-12-28T20:04:41.000Z",
+      "created_at_bj": "2026-12-29 04:04",
+      "views": 34497,
+      "rate_per_hour": 1513,
+      "basis": "snapshot",
+      "prev": {
+        "views": 33968,
+        "checked_at": "2026-12-29T10:44:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 722,
+        "impression_count": 34497,
+        "like_count": 490,
+        "quote_count": 2,
+        "reply_count": 38,
+        "retweet_count": 35
+      },
+      "already_pushed": false,
+      "text": "https://t.co/ejQQVUcUaC https://t.co/oUYdIS8DlF",
+      "text_zh": "https://t.co/ejQQVUcUaC https://t.co/oUYdIS8DlF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136834481025925190",
+          "user": "gregisenberg",
+          "text": "how i build extraordinary ai agents in about 30 minutes: https://t.co/yO47d0jx2K",
+          "text_zh": "我如何在大约 30 分钟内构建非凡的人工智能代理：https://t.co/yO47d0jx2K"
+        }
+      ]
+    },
+    {
+      "id": "2137588813199183984",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2137588813199183984",
+      "created_at": "2026-12-28T16:37:42.000Z",
+      "created_at_bj": "2026-12-29 00:37",
+      "views": 2480,
+      "rate_per_hour": 66,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2457,
+        "checked_at": "2026-12-29T10:44:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 2480,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "So I added a new mode to DUST where you can actually ride the sandworms lol\n\nFor anyone curious about how I made the game, I started out generating images in Midjourney to get a feel for what I wanted the world to look like. Once I had the images of the riders, bikes, sandworms and other props, I turned them into 3D assets using Tripo H3.5 on fal\n\nI gave everything to Devin and from there it was just a lot of back and forth, playing the game, tweaking things and adding new ideas along the way\n\nStill pretty wild to me that this all started with a few images\n\nYou can play it here 👇",
+      "text_zh": "所以我在 DUST 中添加了一个新模式，你可以在其中实际骑乘沙虫，哈哈\n\n对于任何对我如何制作游戏感到好奇的人，我开始在 Midjourney 中生成图像，以感受我想要的世界是什么样子。一旦我获得了骑手、自行车、沙虫和其他道具的图像，我就使用 Tripo H3.5 在 fal 上将它们转换为 3D 资产。\n\n我把一切都交给了德文，从那里开始，我就进行了很多来回，玩游戏，调整东西，一路上添加新的想法\n\n我仍然很疯狂，这一切都是从几张图片开始的\n\n可以在这里玩👇",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136198992879124885",
+          "user": "egeberkina",
+          "text": "Just watched Dune so I made a game with Devin where you fight giant sandworms on a motorcycle.\n\nIt's called DUST.\n\nPlay it solo or with friends, right in your browser 👇 https://t.co/jGquTdKC4S",
+          "text_zh": "刚刚看了《沙丘》，所以我和德文做了一个游戏，你可以在摩托车上与巨型沙虫战斗。\n\n它被称为灰尘。\n\n直接在浏览器中单独或与朋友一起玩👇 https://t.co/jGquTdKC4S"
+        }
+      ]
+    },
+    {
+      "id": "2137569914378449020",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2137569914378449020",
+      "created_at": "2026-12-28T15:22:36.000Z",
+      "created_at_bj": "2026-12-28 23:22",
+      "views": 3922,
+      "rate_per_hour": 97,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3888,
+        "checked_at": "2026-12-29T10:44:20+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 3922,
+        "like_count": 98,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Wall Street went bananas https://t.co/oCs269yUEu",
+      "text_zh": "华尔街发疯了 https://t.co/oCs269yUEu",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 625,
+    "pushed_after": 625,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-29T03:05:20.774Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
