@@ -1,0 +1,171 @@
+{
+  "run_at": "2026-12-29T13:40:30+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1340",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137765288414241133",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137765288414241133",
+      "created_at": "2026-12-29T04:18:57.000Z",
+      "created_at_bj": "2026-12-29 12:18",
+      "views": 24629,
+      "rate_per_hour": 17022,
+      "basis": "snapshot",
+      "prev": {
+        "views": 16950,
+        "checked_at": "2026-12-29T13:13:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 87,
+        "impression_count": 24629,
+        "like_count": 340,
+        "quote_count": 9,
+        "reply_count": 60,
+        "retweet_count": 7
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Being back in Thailand after 4 years, it has only gotten better than before\n\n5-10min deliveries of everything and anything, instant mechanics coming to your house to fix things, premium coffee where you can pick your exact beans (mine from Brazil), healthy high protein high veg international food, everything over either Grab or chat apps, no bs calling phones on hold or hung up\n\nThen you have state of the art cardio and weightlifitng gyms, blood work and longevity clinics\n\nAll for a mix of locals and internationals\n\nMedical care is still great, both private if you can afford it, and public too with waiting lists of literally hours instead of months (!)\n\nI would have expected things to gotten progressively worse because of enshittification like we see all over West and Southern Europe and it just isn't\n\nAlso the politics of both locals and foreigners here is just common sense, there's no degrowth socialist agenda permeating through everyone you meet like in Europe, nobody is looking for handouts, people like hard work, make money, take care of their families and have fun. People who do crime are not victims like in Western Europe, they get deported or locked up (as they should!)\n\nAlmost everything is even better and more modern than ever\n\nThailand is close to China and Dubai levels of modernity and instant service, especially Bangkok but actually most of the cities now are\n\nNo place is perfect of course, and I'd say traffic is still the biggest issue in places like Bangkok. Staying 50 meters from a BTS public transport helps, you walk out of your aparment, into BTS or into a mall. Chiang Mai and Phuket traffic is a bit better. There is work on switching cars and motorbikes to EVs which will make roads more clean and calm\n\nI had forgotten how much nicer life becomes if there's actually instant services available to you 24/7 and you can pay your hard earned money people to work, I missed it\n\nSouth East Asia is doing great and racing ahead of Europe in daily life (even if it's not immediately visible in GDP and stock markets yet, as Asia is notorious for economic activity that's not recorded or paid tax over!)\n\nWhich also is the point, less regulation and less handouts helps small and medium business to flourish here, everyone is hustling to make cool businesses!\n\n💪",
+      "text_zh": "🇹🇭时隔4年回到泰国，只比以前更好了\n\n5-10 分钟内送达所有物品，即时机械师上门修理东西，优质咖啡，您可以挑选适合您的咖啡豆（我产自巴西），健康的高蛋白高蔬菜国际食品，一切都通过 Grab 或聊天应用程序完成，无需等待或挂断电话\n\n然后您将拥有最先进的有氧运动和举重健身房、血液检查和长寿诊所\n\n一切都是为了当地人和国际人士的混合\n\n医疗保健仍然很棒，如果你能负担得起的话，可以选择私人医疗，也可以选择公共医疗，等待时间实际上是几个小时而不是几个月（！）\n\n我本以为事情会变得越来越糟，因为像我们在西欧和南欧看到的那样，事实并非如此\n\n此外，这里的当地人和外国人的政治都只是常识，没有像在欧洲那样渗透到你遇到的每个人身上，没有人在寻求施舍，人们喜欢努力工作，赚钱，照顾家人和享受乐趣。犯罪的人不像西欧那样是受害者，他们会被驱逐出境或被关起来（他们应该这样做！）\n\n几乎一切都比以往任何时候都更好、更现代\n\n泰国的现代化水平和即时服务接近中国和迪拜，尤其是曼谷，但实际上现在大多数城市都\n\n当然，没有一个地方是完美的，我想说交通仍然是像曼谷这样的地方最大的问题。距离 BTS 公共交通站点 50 米，您可以走出公寓，进入 BTS 或商场。清迈和普吉岛的交通好一点。正在开展将汽车和摩托车改为电动汽车的工作，这将使道路更加清洁和平静\n\n我已经忘记了，如果真的有 24/7 的即时服务，并且您可以支付辛苦赚来的钱给人们工作，生活会变得多么美好，我错过了\n\n东南亚表现出色，在日常生活中领先于欧洲（尽管这一点在国内生产总值和股票市场上还没有立即显现出来，因为亚洲因未记录或未纳税的经济活动而臭名昭著！）\n\n这也是重点，更少的监管和更少的施舍有助于中小企业在这里蓬勃发展，每个人都在忙着做很酷的生意！\n\n💪",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137750967798129092",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137750967798129092",
+      "created_at": "2026-12-29T03:22:02.000Z",
+      "created_at_bj": "2026-12-29 11:22",
+      "views": 16536,
+      "rate_per_hour": 3312,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15042,
+        "checked_at": "2026-12-29T13:13:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 27,
+        "impression_count": 16536,
+        "like_count": 119,
+        "quote_count": 1,
+        "reply_count": 32,
+        "retweet_count": 4
+      },
+      "already_pushed": true,
+      "text": "Trend spotted: some tradwife/tradlife people are now accelerating into futurists due to AGI https://t.co/FGCrHEa3Iv",
+      "text_zh": "趋势发现：由于 AGI，一些 tradwife/tradlife 人现在正在加速成为未来主义者 https://t.co/FGCrHEa3Iv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137329643489255933",
+          "user": "shagbark_hick",
+          "text": "I'm actually just entering a period of intense anti-sentimentalism.\n\nI'm so utterly tired of the saccharine, parochial romanticism of the \"embittered retrograde\" camp of doomers and trads.\n\nWhere once I valorized some kind of gay old drama of corn-toothed Americana, what with porch-sitting yokels and pipe-smoking characters of yore being all homesteady, I have come to accept that this kind of \"eternal rearguard\" position -- e.g. mourning some long-dead idea of who we ar -- is only a spiritual hazard. What's gone is gone.\n\nThe moralizing, smarmy, finger-wagging discourses on whatever \"based and trad\" talking point goes round each week seems spiritually damaging, stupid, a spectacular waste.\n\nGive me the faceless neon of Las Vegas, the shimmering freeways of LA, the humid vigor of the Texas Triangle. I want to see the future, I want to taste optimism, I want to stop fighting against the richest and most magnificent civilization in human history and observe it, enjoy it, participate in it and its strange and beautiful machinery.\n\nHiding out in the woods and playing Little House on the Prairie with my wife decked out in schoolmarm gear seems so retarded I can't even keep the act up anymore, it's just not for me. I'd rather face forward, \"float like a butterfly, sting like a bee,\" etc.\n\nLord, take me to Las Vegas, I'm so over the tradlarp.",
+          "text_zh": "事实上，我刚刚进入一个强烈的反感伤主义时期。\n\n我完全厌倦了“痛苦的逆行”阵营的悲惨而狭隘的浪漫主义。\n\n我曾经评价过某种美国式的同性恋老戏，坐在门廊上的乡巴佬和昔日抽着烟斗的人物都是宅基地，我已经开始接受这种“永恒的后卫”位置——例如，哀悼一些早已消亡的关于我们是谁的观念——只是一种精神上的危险。消失的东西就消失了。\n\n每周都会出现的关于任何“基础和传统”话题的说教、阿谀奉承、指手画脚的言论似乎对精神造成损害，愚蠢，是一种巨大的浪费。\n\n给我拉斯维加斯不知名的霓虹灯，洛杉矶闪闪发光的高速公路，德克萨斯三角潮湿的活力。我想看到未来，我想尝尝乐观的滋味，我想停止与人类历史上最丰富、最壮丽的文明作斗争，并观察它、享受它、参与它及其奇怪而美丽的机器。\n\n躲在树林里，和穿着女教师装备的妻子一起玩《草原上的小屋》，看起来太迟钝了，我什至无法再继续表演了，这不适合我。我宁愿面朝前方，“像蝴蝶一样漂浮，像蜜蜂一样刺痛”等等。\n\n主啊，带我去拉斯维加斯吧，我已经厌倦了传统。"
+        }
+      ]
+    },
+    {
+      "id": "2137705438259085554",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137705438259085554",
+      "created_at": "2026-12-29T00:21:07.000Z",
+      "created_at_bj": "2026-12-29 08:21",
+      "views": 57220,
+      "rate_per_hour": 7559,
+      "basis": "snapshot",
+      "prev": {
+        "views": 53810,
+        "checked_at": "2026-12-29T13:13:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 1893,
+        "impression_count": 57220,
+        "like_count": 1025,
+        "quote_count": 17,
+        "reply_count": 106,
+        "retweet_count": 73
+      },
+      "already_pushed": true,
+      "text": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free https://t.co/zKsZseL91S",
+      "text_zh": "如何成为顶级 1% 营销工程师（使用人工智能代理 + 开源来发展您的业务）\n\n2小时速成课程\n\n这里是免费的 https://t.co/zKsZseL91S",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137640902613225526",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2137640902613225526",
+      "created_at": "2026-12-28T20:04:41.000Z",
+      "created_at_bj": "2026-12-29 04:04",
+      "views": 37834,
+      "rate_per_hour": 1175,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37304,
+        "checked_at": "2026-12-29T13:13:26+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 812,
+        "impression_count": 37834,
+        "like_count": 560,
+        "quote_count": 3,
+        "reply_count": 40,
+        "retweet_count": 38
+      },
+      "already_pushed": false,
+      "text": "https://t.co/ejQQVUcUaC https://t.co/oUYdIS8DlF",
+      "text_zh": "https://t.co/ejQQVUcUaC https://t.co/oUYdIS8DlF",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2136834481025925190",
+          "user": "gregisenberg",
+          "text": "how i build extraordinary ai agents in about 30 minutes: https://t.co/yO47d0jx2K",
+          "text_zh": "我如何在大约 30 分钟内构建非凡的人工智能代理：https://t.co/yO47d0jx2K"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 627,
+    "pushed_after": 627,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-29T05:40:38.411Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
