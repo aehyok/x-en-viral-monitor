@@ -1,0 +1,148 @@
+{
+  "run_at": "2026-12-30T18:09:39+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1809",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138175242778316943",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138175242778316943",
+      "created_at": "2026-12-30T07:27:57.000Z",
+      "created_at_bj": "2026-12-30 15:27",
+      "views": 34804,
+      "rate_per_hour": 8868,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31053,
+        "checked_at": "2026-12-30T17:44:17+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 34,
+        "impression_count": 34804,
+        "like_count": 192,
+        "quote_count": 6,
+        "reply_count": 57,
+        "retweet_count": 6
+      },
+      "already_pushed": true,
+      "text": "It's crazy to think 10 years ago the Canggu Shortcut, as it's called was just a little path with rice fields on either side\n\nWith me and my friends on 125cc rented Honda Click motorbikes driving around\n\nI don't know a single place that changed so fast as Canggu in Bali\n\nBali is the other extreme of regulation where if you have no regulation at all (or at least nobody following it) you get a shitshow a place that's overbuilt and overcrowded\n\nYou have to strike some balance of allowing new business and new buildings while maintaining a functional place\n\nMaybe they'll manage to update the infrastructure so it actually turns into a functional big city in the future!",
+      "text_zh": "十年前，坎古捷径只是一条两边都是稻田的小路，想想真是太疯狂了\n\n我和我的朋友们骑着租来的 125cc 本田 Click 摩托车四处行驶\n\n我不知道有哪个地方像巴厘岛的仓古那样变化如此之快\n\n巴厘岛是监管的另一个极端，如果你根本没有监管（或者至少没有人遵守），你就会得到一个过度建设和过度拥挤的地方\n\n您必须在允许新业务和新建筑同时保持功能性场所之间取得某种平衡\n\n也许他们会设法更新基础设施，使其在未来真正变成一座功能齐全的大城市！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137933038608916552",
+          "text": "Dan gua salah satu orang yng memenuhi tempat itu, mana hujan lgi https://t.co/0OpcEGPOsC https://t.co/WhWHrhlQEq",
+          "text_zh": "我是填满这个地方的人之一，哪里还下雨了 https://t.co/0OpcEGPOsC https://t.co/WhWHrhlQEq",
+          "user": "ehiyasorry"
+        }
+      ]
+    },
+    {
+      "id": "2138151589672362133",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138151589672362133",
+      "created_at": "2026-12-30T05:53:58.000Z",
+      "created_at_bj": "2026-12-30 13:53",
+      "views": 29309,
+      "rate_per_hour": 4726,
+      "basis": "snapshot",
+      "prev": {
+        "views": 27310,
+        "checked_at": "2026-12-30T17:44:17+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 53,
+        "impression_count": 29309,
+        "like_count": 275,
+        "quote_count": 2,
+        "reply_count": 57,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "Crazy chart! https://t.co/ZvytUMLKVL https://t.co/ZHFNqaT17Y",
+      "text_zh": "疯狂的图表！ https://t.co/ZvytUMLKVL https://t.co/ZHFNqaT17Y",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137975958774981045",
+          "text": "i for one will miss the good old days of linkedin when every single word of that incoherent self congratulatory garbage came straight from the heart.  💔 https://t.co/vlV98INxPo",
+          "text_zh": "我会怀念 LinkedIn 的美好时光，当时那种语无伦次的自我祝贺垃圾的每一个字都是直接发自内心的。  💔 https://t.co/vlV98INxPo",
+          "user": "signulll"
+        }
+      ]
+    },
+    {
+      "id": "2138068963082780816",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138068963082780816",
+      "created_at": "2026-12-30T00:25:38.000Z",
+      "created_at_bj": "2026-12-30 08:25",
+      "views": 27162,
+      "rate_per_hour": 976,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26749,
+        "checked_at": "2026-12-30T17:44:17+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 296,
+        "impression_count": 27162,
+        "like_count": 280,
+        "quote_count": 18,
+        "reply_count": 131,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "the most in demand job right now is the cracked marketer aka the marketing engineer aka as the marketer who knows how to use ai agents https://t.co/68Tydohd7D https://t.co/xIQAsQuKCv",
+      "text_zh": "现在最需要的工作是出色的营销人员，又名营销工程师，又名知道如何使用人工智能代理的营销人员 https://t.co/68Tydohd7D https://t.co/xIQAsQuKCv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137705438259085554",
+          "text": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free https://t.co/zKsZseL91S",
+          "text_zh": "如何成为顶级 1% 营销工程师（使用人工智能代理 + 开源来发展您的业务）\n\n2小时速成课程\n\n这里是免费的 https://t.co/zKsZseL91S",
+          "user": "gregisenberg"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 3,
+    "new_hits": 0,
+    "snapshots_before": 3,
+    "snapshots_after": 3,
+    "pushed_before": 638,
+    "pushed_after": 638,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-30T10:09:41.858Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
