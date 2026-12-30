@@ -1,0 +1,213 @@
+{
+  "run_at": "2026-12-30T12:08:10+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1208",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2137972777579954477",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137972777579954477",
+      "created_at": "2026-12-29T18:03:26.000Z",
+      "created_at_bj": "2026-12-30 02:03",
+      "views": 29420,
+      "rate_per_hour": 849,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29068,
+        "checked_at": "2026-12-30T11:43:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 29420,
+        "like_count": 108,
+        "quote_count": 3,
+        "reply_count": 48,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Grok confirms sports shoes are terrible for your feet! https://t.co/9r8x697Tmm",
+      "text_zh": "Grok 证实运动鞋对你的脚很糟糕！ https://t.co/9r8x697Tmm",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137972121821155556",
+          "user": "grok",
+          "text": "Yes, evidence links narrower standard toe boxes to poorer outcomes. Observational studies show higher hallux valgus risk (ORs ~2–2.7) from narrow/very narrow boxes worn in the 20s–30s. They also associate with foot pain, toe deformities, corns/calluses, and reduced plantar blood flow via hallux adduction. Running-shoe biomechanics studies find tighter boxes increase toe deformation and impact forces. Wider boxes allowing natural splay reduce these effects, though overall running injury data remains mixed.",
+          "text_zh": "是的，有证据表明较窄的标准脚趾盒与较差的结果有关。观察性研究表明，20 岁至 30 岁佩戴窄/非常窄的盒子会导致拇外翻风险较高（OR ~2-2.7）。它们还与足部疼痛、脚趾畸形、鸡眼/老茧以及通过拇内收减少足底血流量有关。跑鞋生物力学研究发现，更紧的鞋盒会增加脚趾变形和冲击力。尽管整体跑步伤害数据仍然好坏参半，但允许自然张开的更宽的盒子减少了这些影响。"
+        }
+      ]
+    },
+    {
+      "id": "2137959744191213757",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2137959744191213757",
+      "created_at": "2026-12-29T17:11:39.000Z",
+      "created_at_bj": "2026-12-30 01:11",
+      "views": 45200,
+      "rate_per_hour": 1267,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44675,
+        "checked_at": "2026-12-30T11:43:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 143,
+        "impression_count": 45200,
+        "like_count": 499,
+        "quote_count": 7,
+        "reply_count": 143,
+        "retweet_count": 19
+      },
+      "already_pushed": false,
+      "text": "Very good point \n\nBecause people with no passion will jump from project to project not finishing anything, maybe... https://t.co/pWhhjTtusl",
+      "text_zh": "非常好的一点 \n\n因为没有激情的人会从一个项目跳到另一个项目而没有完成任何事情，也许...... https://t.co/pWhhjTtusl",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137955794679447970",
+          "user": "philipreichen",
+          "text": "@levelsio I think the pre-AI advice, which sucked, of \"follow your passion\" is now in a post-AI era one of the best strategies because it's hard to compete with someone who does something because they like doing it. They'll keep doing it forever even if it never has a return",
+          "text_zh": "@levelsio，我认为前人工智能时代的“追随你的激情”的建议很糟糕，但现在却是后人工智能时代最好的策略之一，因为很难与那些因为喜欢做某事而做某事的人竞争。即使没有回报，他们也会永远这样做"
+        }
+      ]
+    },
+    {
+      "id": "2138068963082780816",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138068963082780816",
+      "created_at": "2026-12-30T00:25:38.000Z",
+      "created_at_bj": "2026-12-30 08:25",
+      "views": 18866,
+      "rate_per_hour": 2278,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17922,
+        "checked_at": "2026-12-30T11:43:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 218,
+        "impression_count": 18866,
+        "like_count": 199,
+        "quote_count": 6,
+        "reply_count": 81,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "the most in demand job right now is the cracked marketer aka the marketing engineer aka as the marketer who knows how to use ai agents https://t.co/68Tydohd7D https://t.co/xIQAsQuKCv",
+      "text_zh": "现在最需要的工作是出色的营销人员，又名营销工程师，又名知道如何使用人工智能代理的营销人员 https://t.co/68Tydohd7D https://t.co/xIQAsQuKCv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137705438259085554",
+          "user": "gregisenberg",
+          "text": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free https://t.co/zKsZseL91S",
+          "text_zh": "如何成为顶级 1% 营销工程师（使用人工智能代理 + 开源来发展您的业务）\n\n2小时速成课程\n\n这里是免费的 https://t.co/zKsZseL91S"
+        }
+      ]
+    },
+    {
+      "id": "2138012850572714487",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138012850572714487",
+      "created_at": "2026-12-29T20:42:40.000Z",
+      "created_at_bj": "2026-12-30 04:42",
+      "views": 1641,
+      "rate_per_hour": 188,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1563,
+        "checked_at": "2026-12-30T11:43:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1641,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "someone let colored pencils loose on a fashion shoot\n\nthe rule was simple: keep everything photoreal, then draw one big thing in every shot. here's how i did it:\n\n→ generated nine scenes in @AdobeFirefly Boards with Nano Banana 3 and stuck to purple and blue so they'd all feel like one campaign\n\n→ put all nine on one artboard and used that as my start frame\n\n→ gave it to Kling 4.5 Preview and that's where it got fun\n\n→ generated the soundtrack in Firefly too. asked for dreamy, luxurious synthwave and got four tracks to pick from\n\ngo draw on something: https://t.co/kPOc6Bc7pv\n\n@AdobeLive \n#AdobeFireflyAmbassadors #HowToAdobeFirefly #Ad",
+      "text_zh": "有人在时装拍摄中松开了彩色铅笔\n\n规则很简单：保持一切真实，然后在每个镜头中画一个大东西。我是这样做的：\n\n→ 使用 Nano Banana 3 在 @AdobeFirefly Boards 中生成了 9 个场景，并坚持紫色和蓝色，这样它们都感觉像是一场战役\n\n→ 将所有九个画板放在一个画板上，并将其用作我的起始框架\n\n→ 将其交给 Kling 4.5 Preview，这就是它的乐趣所在\n\n→ 也在 Firefly 中生成了配乐。要求梦幻般的、豪华的合成波并有四首曲目可供选择\n\n去画一些东西：https://t.co/kPOc6Bc7pv\n\n@AdobeLive \n#AdobeFireflyAmbassadors #HowToAdobeFirefly #Ad",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2137958060002021439",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2137958060002021439",
+      "created_at": "2026-12-29T17:04:57.000Z",
+      "created_at_bj": "2026-12-30 01:04",
+      "views": 4049,
+      "rate_per_hour": 210,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3962,
+        "checked_at": "2026-12-30T11:43:19+08:00"
+      },
+      "edit_of": null,
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 4049,
+        "like_count": 139,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "You're a wizard, Harry https://t.co/aUvfN8W9AU https://t.co/P0XyrPwDx8",
+      "text_zh": "你是一个巫师，哈利 https://t.co/aUvfN8W9AU https://t.co/P0XyrPwDx8",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137255922238198001",
+          "user": "egeberkina",
+          "text": "Harry Potter: A new chapter https://t.co/UpBFUlOZYQ",
+          "text_zh": "哈利·波特：新篇章 https://t.co/UpBFUlOZYQ"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 5,
+    "pushed_before": 636,
+    "pushed_after": 636,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "get_users_posts",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-30T04:08:12.900Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 2,
+      "marclou": 0,
+      "gregisenberg": 1,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": []
+  }
+}
