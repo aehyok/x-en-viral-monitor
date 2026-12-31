@@ -1,0 +1,542 @@
+{
+  "run_at": "2026-12-31T21:09:05+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2109",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138574480247333106",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138574480247333106",
+      "created_at": "2026-12-31T09:54:23.000Z",
+      "created_at_bj": "2026-12-31 17:54",
+      "views": 22511,
+      "rate_per_hour": 3129,
+      "basis": "snapshot",
+      "prev": {
+        "views": 21250,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 53,
+        "impression_count": 22511,
+        "like_count": 318,
+        "quote_count": 4,
+        "reply_count": 44,
+        "retweet_count": 24
+      },
+      "already_pushed": true,
+      "text": "This also might explain why 80% of top EU companies in 2026 were founded before 1950\n\nActually the median year top EU companies were founded is 1913\n\nBecause back then you were left with 92% of your money!\n\nIf you remove rewards for entrepreneurs to start business and improve society, they'll stop doing that or like now simply move elsewhere",
+      "text_zh": "这也可以解释为什么 2026 年 80% 的欧盟顶级公司都是在 1950 年之前成立的\n\n事实上，欧盟顶级公司成立的中位年份是 1913 年\n\n因为那时你剩下92%的钱！\n\n如果你取消对企业家创业和改善社会的奖励，他们就会停止这样做，或者像现在一样干脆搬到其他地方",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138573544032493640",
+          "text": "🇫🇷 Are France's extremely high taxes new?\n\nKind of yes, and it's never been this bad in terms of how little money you're left with if you build a company and then sell it\n\nEver, in its history! https://t.co/bwo7dP4tkP https://t.co/WKwOsd1R0h",
+          "text_zh": "🇫🇷法国极高的税收是新的吗？\n\n是的，如果你建立一家公司然后卖掉它，你所剩的钱就这么少了，从来没有这么糟糕过\n\n历史上曾经有过！ https://t.co/bwo7dP4tkP https://t.co/WKwOsd1R0h",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138573544032493640",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138573544032493640",
+      "created_at": "2026-12-31T09:50:40.000Z",
+      "created_at_bj": "2026-12-31 17:50",
+      "views": 34617,
+      "rate_per_hour": 5588,
+      "basis": "snapshot",
+      "prev": {
+        "views": 32365,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 53,
+        "impression_count": 34617,
+        "like_count": 209,
+        "quote_count": 5,
+        "reply_count": 25,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "🇫🇷 Are France's extremely high taxes new?\n\nKind of yes, and it's never been this bad in terms of how little money you're left with if you build a company and then sell it\n\nEver, in its history! https://t.co/bwo7dP4tkP https://t.co/WKwOsd1R0h",
+      "text_zh": "🇫🇷法国极高的税收是新的吗？\n\n是的，如果你建立一家公司然后卖掉它，你所剩的钱就这么少了，从来没有这么糟糕过\n\n历史上曾经有过！ https://t.co/bwo7dP4tkP https://t.co/WKwOsd1R0h",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138566007178551674",
+          "text": "Let's take a theoretical example:\n\nYou build a company that makes $5M/year profit for 5 years then you sell it for $25M\n\nThat's $50M you made before tax\n\nIn France you keep 54% (if you're lucky)\n\nIn Cyprus you keep 92%\n\nIn Dubai you keep 96%\n\nEven in Texas, you keep 75%! https://t.co/3Vn4PawmEn https://t.co/3Zg64wRiX1",
+          "text_zh": "让我们举一个理论上的例子：\n\n您建立了一家公司，每年盈利 500 万美元，持续 5 年，然后以 2500 万美元的价格出售\n\n这就是您的税前收入 5000 万美元\n\n在法国你可以保留 54%（如果你幸运的话）\n\n在塞浦路斯你保留92%\n\n在迪拜你保留96%\n\n即使在德克萨斯州，您也能保留 75%！ https://t.co/3Vn4PawmEn https://t.co/3Zg64wRiX1",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138566007178551674",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138566007178551674",
+      "created_at": "2026-12-31T09:20:43.000Z",
+      "created_at_bj": "2026-12-31 17:20",
+      "views": 49287,
+      "rate_per_hour": 10938,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44879,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 92,
+        "impression_count": 49287,
+        "like_count": 356,
+        "quote_count": 7,
+        "reply_count": 81,
+        "retweet_count": 11
+      },
+      "already_pushed": true,
+      "text": "Let's take a theoretical example:\n\nYou build a company that makes $5M/year profit for 5 years then you sell it for $25M\n\nThat's $50M you made before tax\n\nIn France you keep 54% (if you're lucky)\n\nIn Cyprus you keep 92%\n\nIn Dubai you keep 96%\n\nEven in Texas, you keep 75%! https://t.co/3Vn4PawmEn https://t.co/3Zg64wRiX1",
+      "text_zh": "让我们举一个理论上的例子：\n\n您建立了一家公司，每年盈利 500 万美元，持续 5 年，然后以 2500 万美元的价格出售\n\n这就是您的税前收入 5000 万美元\n\n在法国你可以保留 54%（如果你幸运的话）\n\n在塞浦路斯你保留92%\n\n在迪拜你保留96%\n\n即使在德克萨斯州，您也能保留 75%！ https://t.co/3Vn4PawmEn https://t.co/3Zg64wRiX1",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138521957599457758",
+          "text": "It's interesting I have quite some French friends who are founders of companies, some quite big, and on paper very rich!\n\nThey work almost every day, have no free time, are unable to take money out of their company because they'll get taxed so much: 31% to 38% on money they take out of the company (dividends), which is already after paying ~25% corporate tax on it, so effectively 50% to 60% in tax. Paying yourself a salary would be even higher, effectively 55% to 70% in tax and social contributions!\n\nSo they prefer just not spending it!\n\nThen when they sell their company, they usually use a construction to keep the money from the sale inside a holding company (paying only 3% on the sale I believe), which is relatively low tax, but again every time they take it out, they're taxed so high that they prefer not spending it\n\nThen there's the consideration of leaving France altogether, but because France has an exit tax on unrealized gains, that's very difficult. There's a way to escape that though: they'll first have to move to somewhere else in the EU without an exit tax, then stay there for 5 years and then leave the EU (and hope that other EU country hasn't added an exit tax in the mean time!)\n\nObviously there's lots of exceptional French talent and one of the most promising places for startups in Europe, but French people do not get rewarded for building a successful startup in France like they do in other places in the world\n\nMost of the rewards go to the French government not you!\n\nNo wonder @marclou moved to Cyprus",
+          "text_zh": "有趣的是，我有不少法国朋友都是公司的创始人，有些规模很大，而且纸面上非常富有！\n\n他们几乎每天都工作，没有空闲时间，无法从公司取出资金，因为他们会被征税太多：从公司取出的钱（股息）要缴纳 31% 到 38% 的税，这已经是在缴纳了约 25% 的公司税之后，所以实际上是 50% 到 60% 的税。给自己支付的工资会更高，实际上是 55% 到 70% 的税收和社会缴款！\n\n所以他们宁愿不花钱！\n\n然后，当他们出售公司时，他们通常会使用一种结构将出售所得的资金保留在控股公司内部（我相信只支付出售额的3％），这是相对较低的税收，但每次他们拿出来时，他们的税收都很高，以至于他们宁愿不花它\n\n然后就是考虑完全离开法国，但因为法国对未实现的收益征收退出税，所以这是非常困难的。不过，有一种方法可以避免这种情况：他们首先必须搬到欧盟其他地方，而无需缴纳退出税，然后在那里呆上 5 年，然后离开欧盟（并希望其他欧盟国家同时没有增加退出税！）\n\n显然，法国有很多杰出的人才，也是欧洲最有希望创业的地方之一，但法国人并没有像在世界其他地方那样因为在法国建立成功的初创公司而获得奖励\n\n大部分奖励都归法国政府而不是您！\n\n难怪@marclou 搬到了塞浦路斯",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138565942670151784",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138565942670151784",
+      "created_at": "2026-12-31T09:20:28.000Z",
+      "created_at_bj": "2026-12-31 17:20",
+      "views": 4445,
+      "rate_per_hour": 372,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4295,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4445,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "Let's take a theoretical example:\n\nYou build a company that makes $5M/year profit for 5 years then you sell it for $25M\n\nThat's $50M you made before tax\n\nIn France you keep 54% (if you're lucky)\n\nIn Cyprus you keep 92%\n\nIn Dubai you keep 96% https://t.co/Rp7NLU7kUW https://t.co/3Zg64wRiX1",
+      "text_zh": "让我们举一个理论上的例子：\n\n您建立了一家公司，每年盈利 500 万美元，持续 5 年，然后以 2500 万美元的价格出售\n\n这就是您的税前收入 5000 万美元\n\n在法国你可以保留 54%（如果你幸运的话）\n\n在塞浦路斯你保留92%\n\n在迪拜，您保留 96% https://t.co/Rp7NLU7kUW https://t.co/3Zg64wRiX1",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138521957599457758",
+          "text": "It's interesting I have quite some French friends who are founders of companies, some quite big, and on paper very rich!\n\nThey work almost every day, have no free time, are unable to take money out of their company because they'll get taxed so much: 31% to 38% on money they take out of the company (dividends), which is already after paying ~25% corporate tax on it, so effectively 50% to 60% in tax. Paying yourself a salary would be even higher, effectively 55% to 70% in tax and social contributions!\n\nSo they prefer just not spending it!\n\nThen when they sell their company, they usually use a construction to keep the money from the sale inside a holding company (paying only 3% on the sale I believe), which is relatively low tax, but again every time they take it out, they're taxed so high that they prefer not spending it\n\nThen there's the consideration of leaving France altogether, but because France has an exit tax on unrealized gains, that's very difficult. There's a way to escape that though: they'll first have to move to somewhere else in the EU without an exit tax, then stay there for 5 years and then leave the EU (and hope that other EU country hasn't added an exit tax in the mean time!)\n\nObviously there's lots of exceptional French talent and one of the most promising places for startups in Europe, but French people do not get rewarded for building a successful startup in France like they do in other places in the world\n\nMost of the rewards go to the French government not you!\n\nNo wonder @marclou moved to Cyprus",
+          "text_zh": "有趣的是，我有不少法国朋友都是公司的创始人，有些规模很大，而且纸面上非常富有！\n\n他们几乎每天都工作，没有空闲时间，无法从公司取出资金，因为他们会被征税太多：从公司取出的钱（股息）要缴纳 31% 到 38% 的税，这已经是在缴纳了约 25% 的公司税之后，所以实际上是 50% 到 60% 的税。给自己支付的工资会更高，实际上是 55% 到 70% 的税收和社会缴款！\n\n所以他们宁愿不花钱！\n\n然后，当他们出售公司时，他们通常会使用一种结构将出售所得的资金保留在控股公司内部（我相信只支付出售额的3％），这是相对较低的税收，但每次他们拿出来时，他们的税收都很高，以至于他们宁愿不花它\n\n然后就是考虑完全离开法国，但因为法国对未实现的收益征收退出税，所以这是非常困难的。不过，有一种方法可以避免这种情况：他们首先必须搬到欧盟其他地方，而无需缴纳退出税，然后在那里呆上 5 年，然后离开欧盟（并希望其他欧盟国家同时没有增加退出税！）\n\n显然，法国有很多杰出的人才，也是欧洲最有希望创业的地方之一，但法国人并没有像在世界其他地方那样因为在法国建立成功的初创公司而获得奖励\n\n大部分奖励都归法国政府而不是您！\n\n难怪@marclou 搬到了塞浦路斯",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138559761025245236",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138559761025245236",
+      "created_at": "2026-12-31T08:55:54.000Z",
+      "created_at_bj": "2026-12-31 16:55",
+      "views": 33430,
+      "rate_per_hour": 5682,
+      "basis": "snapshot",
+      "prev": {
+        "views": 31140,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 33430,
+        "like_count": 210,
+        "quote_count": 0,
+        "reply_count": 50,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Happy new year 😊 🙏 \n\nHere's my iced americano delivered with beautiful giant ice cubes on Grab in Thailand https://t.co/61Ngilp7Ve https://t.co/CNuPn6mFiY",
+      "text_zh": "新年快乐😊🙏 \n\n这是我在泰国 Grab 上送来的冰美式咖啡，里面有漂亮的巨型冰块 https://t.co/61Ngilp7Ve https://t.co/CNuPn6mFiY",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2137906895260455315",
+          "text": "Phuket feels like a Russian enclave\n\nThere's Russian signs, shops and restaurants everywhere\n\nAnd also Russians everywhere you look! https://t.co/CV0kBNuNNY https://t.co/jrF5h2F0Vr",
+          "text_zh": "普吉岛感觉就像俄罗斯飞地\n\n到处都是俄罗斯标志、商店和餐馆\n\n还有随处可见的俄罗斯人！ https://t.co/CV0kBNuNNY https://t.co/jrF5h2F0Vr",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138521957599457758",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138521957599457758",
+      "created_at": "2026-12-31T06:25:41.000Z",
+      "created_at_bj": "2026-12-31 14:25",
+      "views": 133495,
+      "rate_per_hour": 19343,
+      "basis": "snapshot",
+      "prev": {
+        "views": 125700,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 674,
+        "impression_count": 133495,
+        "like_count": 1864,
+        "quote_count": 28,
+        "reply_count": 152,
+        "retweet_count": 130
+      },
+      "already_pushed": true,
+      "text": "It's interesting I have quite some French friends who are founders of companies, some quite big, and on paper very rich!\n\nThey work almost every day, have no free time, are unable to take money out of their company because they'll get taxed so much: 31% to 38% on money they take out of the company (dividends), which is already after paying ~25% corporate tax on it, so effectively 50% to 60% in tax. Paying yourself a salary would be even higher, effectively 55% to 70% in tax and social contributions!\n\nSo they prefer just not spending it!\n\nThen when they sell their company, they usually use a construction to keep the money from the sale inside a holding company (paying only 3% on the sale I believe), which is relatively low tax, but again every time they take it out, they're taxed so high that they prefer not spending it\n\nThen there's the consideration of leaving France altogether, but because France has an exit tax on unrealized gains, that's very difficult. There's a way to escape that though: they'll first have to move to somewhere else in the EU without an exit tax, then stay there for 5 years and then leave the EU (and hope that other EU country hasn't added an exit tax in the mean time!)\n\nObviously there's lots of exceptional French talent and one of the most promising places for startups in Europe, but French people do not get rewarded for building a successful startup in France like they do in other places in the world\n\nMost of the rewards go to the French government not you!\n\nNo wonder @marclou moved to Cyprus",
+      "text_zh": "有趣的是，我有不少法国朋友都是公司的创始人，有些规模很大，而且纸面上非常富有！\n\n他们几乎每天都工作，没有空闲时间，无法从公司取出资金，因为他们会被征税太多：从公司取出的钱（股息）要缴纳 31% 到 38% 的税，这已经是在缴纳了约 25% 的公司税之后，所以实际上是 50% 到 60% 的税。给自己支付的工资会更高，实际上是 55% 到 70% 的税收和社会缴款！\n\n所以他们宁愿不花钱！\n\n然后，当他们出售公司时，他们通常会使用一种结构将出售所得的资金保留在控股公司内部（我相信只支付出售额的3％），这是相对较低的税收，但每次他们拿出来时，他们的税收都很高，以至于他们宁愿不花它\n\n然后就是考虑完全离开法国，但因为法国对未实现的收益征收退出税，所以这是非常困难的。不过，有一种方法可以避免这种情况：他们首先必须搬到欧盟其他地方，而无需缴纳退出税，然后在那里呆上 5 年，然后离开欧盟（并希望其他欧盟国家同时没有增加退出税！）\n\n显然，法国有很多杰出的人才，也是欧洲最有希望创业的地方之一，但法国人并没有像在世界其他地方那样因为在法国建立成功的初创公司而获得奖励\n\n大部分奖励都归法国政府而不是您！\n\n难怪@marclou 搬到了塞浦路斯",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138364749436064095",
+          "text": "Imagine looking at this chart and thinking, 'Let's move to France'. https://t.co/5vGoczpnxi",
+          "text_zh": "想象一下，看着这张图表并思考，“让我们搬到法国吧”。 https://t.co/5vGoczpnxi",
+          "user": "NapierHolland"
+        }
+      ]
+    },
+    {
+      "id": "2138521660416196961",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138521660416196961",
+      "created_at": "2026-12-31T06:24:30.000Z",
+      "created_at_bj": "2026-12-31 14:24",
+      "views": 3966,
+      "rate_per_hour": 159,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3902,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3966,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "It's interesting I have quite some French friends who are founders of companies, some quite big, and on paper very rich!\n\nThey work almost every day, have no free time, are unable to take money out of their company because they'll get taxed so much: 31% to 38% on money they take out of the company (dividends), which is already after paying ~25% corporate tax on it, so effectively 50% to 60% in tax. Paying yourself a salary would be even higher, effectively 55% to 70% in tax and social contributions!\n\nSo they prefer just not spending it!\n\nThen when they sell their company, they usually use a construction to keep the money from the sale inside a holding company (paying only 3% on the sale I believe), which is relatively low tax, but again every time they take it out, they're taxed so high that they prefer not spending it\n\nThen there's the consideration of leaving France altogether, but because France has an exit tax on unrealized gains, that's very difficult. There's a way to escape that though: they'll first have to move to somewhere else in the EU without an exit tax, then stay there for 5 years and then leave the EU (and hope that other EU country hasn't added an exit tax in the mean time!)\n\nObviously there's lots of exceptional French talent and one of the most promising places for startups in Europe, but French people do not get rewarded for building a successful startup in France like they do in other places in the world\n\nMuch of the rewards go to the French government to pay for pensioners!\n\nNo wonder @marclou moved to Cyprus",
+      "text_zh": "有趣的是，我有不少法国朋友都是公司的创始人，有些规模很大，而且纸面上非常富有！\n\n他们几乎每天都工作，没有空闲时间，无法从公司取出资金，因为他们会被征税太多：从公司取出的钱（股息）要缴纳 31% 到 38% 的税，这已经是在缴纳了约 25% 的公司税之后，所以实际上是 50% 到 60% 的税。给自己支付的工资会更高，实际上是 55% 到 70% 的税收和社会缴款！\n\n所以他们宁愿不花钱！\n\n然后，当他们出售公司时，他们通常会使用一种结构将出售所得的资金保留在控股公司内部（我相信只支付出售额的3％），这是相对较低的税收，但每次他们拿出来时，他们的税收都很高，以至于他们宁愿不花它\n\n然后就是考虑完全离开法国，但因为法国对未实现的收益征收退出税，所以这是非常困难的。不过，有一种方法可以避免这种情况：他们首先必须搬到欧盟其他地方，而无需缴纳退出税，然后在那里呆上 5 年，然后离开欧盟（并希望其他欧盟国家同时没有增加退出税！）\n\n显然，法国有很多杰出的人才，也是欧洲最有希望创业的地方之一，但法国人并没有像在世界其他地方那样因为在法国建立成功的初创公司而获得奖励\n\n大部分奖励都归法国政府用于支付养老金领取者！\n\n难怪@marclou 搬到了塞浦路斯",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138364749436064095",
+          "text": "Imagine looking at this chart and thinking, 'Let's move to France'. https://t.co/5vGoczpnxi",
+          "text_zh": "想象一下，看着这张图表并思考，“让我们搬到法国吧”。 https://t.co/5vGoczpnxi",
+          "user": "NapierHolland"
+        }
+      ]
+    },
+    {
+      "id": "2138515467975508004",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138515467975508004",
+      "created_at": "2026-12-31T05:59:53.000Z",
+      "created_at_bj": "2026-12-31 13:59",
+      "views": 16158,
+      "rate_per_hour": 1370,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15606,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 16158,
+        "like_count": 73,
+        "quote_count": 1,
+        "reply_count": 22,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "True but the difference is nobody wants to signal they're an idiot getting ripped off\n\nThere has to be some credibility that what you bought is \"worth it\" https://t.co/6ImWpZLEsA",
+      "text_zh": "确实如此，但区别在于没有人愿意表明自己是个白痴，被敲诈了\n\n必须有一定的可信度，证明您购买的东西“值得” https://t.co/6ImWpZLEsA",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138509996598170058",
+          "text": "@levelsio Honestly I'm less sure they leave forever. A lot of buyers weren't paying for the leather anyway, they were paying for everyone else to know it cost 2,300 euros.\n\nI think after a certain level of quality, it becomes social signaling",
+          "text_zh": "@levelsio 老实说，我不太确定他们会永远离开。无论如何，很多买家并没有为皮革付钱，他们是在为其他人付钱，因为他们知道它的价格为 2,300 欧元。\n\n我认为在达到一定的质量水平之后，它就变成了社交信号",
+          "user": "ChrisTranGG"
+        }
+      ]
+    },
+    {
+      "id": "2138515032896070051",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138515032896070051",
+      "created_at": "2026-12-31T05:58:10.000Z",
+      "created_at_bj": "2026-12-31 13:58",
+      "views": 11776,
+      "rate_per_hour": 241,
+      "basis": "snapshot",
+      "prev": {
+        "views": 11679,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 11776,
+        "like_count": 91,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 8
+      },
+      "already_pushed": true,
+      "text": "It's interesting I have quite some French friends who are founders of companies, some quite big, and on paper very rich!\n\nThey work almost every day, have no free time, are unable to take money out of their company because they'll get taxed so much: 31% to 38% on money they take out of the company (dividends), which is already after paying ~25% corporate tax on it so effectively ~50% in tax, paying yourself salary would be even higher effectively ~60% in tax!\n\nSo they prefer just not spending it!\n\nThen when they sell their company, they usually use a construction to keep the money from the sale inside a holding company (paying only 3% on the sale I believe), which is relatively low tax, but again every time they take it out, they're taxed so high that they prefer not spending it\n\nThen there's the consideration of leaving France altogether, but because France has an exit tax on unrealized gains, that's very difficult. There's a way to escape that though: they'll first have to move to somewhere else in the EU without an exit tax, then stay there for 5 years and then leave the EU (and hope that other EU country hasn't added an exit tax in the mean time!)\n\nObviously there's lots of exceptional French talent and one of the most promising places for startups in Europe, but French people do not get rewarded for building a successful startup in France like they do in other places in the world\n\nMuch of the rewards go to the French government to pay for pensioners!\n\nNo wonder @marclou moved to Cyprus",
+      "text_zh": "有趣的是，我有不少法国朋友都是公司的创始人，有些规模很大，而且纸面上非常富有！\n\n他们几乎每天都工作，没有空闲时间，无法从公司取出钱，因为他们会被征税太多：从公司取出的钱（股息）要缴纳31％至38％的税，这已经是在缴纳了约25％的公司税之后，所以实际上是〜50％的税，支付自己的工资会更高，实际上〜60％的税！\n\n所以他们宁愿不花钱！\n\n然后，当他们出售公司时，他们通常会使用一种结构将出售所得的资金保留在控股公司内部（我相信只支付出售额的3％），这是相对较低的税收，但每次他们拿出来时，他们的税收都很高，以至于他们宁愿不花它\n\n然后就是考虑完全离开法国，但因为法国对未实现的收益征收退出税，所以这是非常困难的。不过，有一种方法可以避免这种情况：他们首先必须搬到欧盟其他地方，而无需缴纳退出税，然后在那里呆上 5 年，然后离开欧盟（并希望其他欧盟国家同时没有增加退出税！）\n\n显然，法国有很多杰出的人才，也是欧洲最有希望创业的地方之一，但法国人并没有像在世界其他地方那样因为在法国建立成功的初创公司而获得奖励\n\n大部分奖励都归法国政府用于支付养老金领取者！\n\n难怪@marclou 搬到了塞浦路斯",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138364749436064095",
+          "text": "Imagine looking at this chart and thinking, 'Let's move to France'. https://t.co/5vGoczpnxi",
+          "text_zh": "想象一下，看着这张图表并思考，“让我们搬到法国吧”。 https://t.co/5vGoczpnxi",
+          "user": "NapierHolland"
+        }
+      ]
+    },
+    {
+      "id": "2138505541286584657",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138505541286584657",
+      "created_at": "2026-12-31T05:20:27.000Z",
+      "created_at_bj": "2026-12-31 13:20",
+      "views": 66903,
+      "rate_per_hour": 7963,
+      "basis": "snapshot",
+      "prev": {
+        "views": 63694,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 237,
+        "impression_count": 66903,
+        "like_count": 756,
+        "quote_count": 8,
+        "reply_count": 94,
+        "retweet_count": 41
+      },
+      "already_pushed": true,
+      "text": "The bottom is falling out of the luxury goods market\n\nThe market is finally realizing the far majority is now cheaply made goods sold at 20x markup (95% profit)\n\nIt wasn't always like that but to push for increase in stock prices luxury companies have continously cut costs and increased prices\n\nBut at some point customers realize they're being ripped off, they leave forever\n\nWhere to?\n\nWell there is a real opportunity for actually high quality artisanal luxury goods with fair prices, it can be expensive but it should actually be worth it!\n\nIt's funny that luxury goods was the last market (well and ASML) that Europe was still leading in and they now managed to mess that up too",
+      "text_zh": "奢侈品市场正在跌入谷底\n\n市场终于意识到现在绝大多数商品都是廉价制造的，加价 20 倍（利润 95%）\n\n情况并非总是如此，但为了推动股价上涨，奢侈品公司不断削减成本并提高价格\n\n但在某些时候，顾客意识到他们被敲诈了，他们就永远离开了\n\n去哪儿？\n\n嗯，这是一个真正的机会，可以以合理的价格买到真正高品质的手工奢侈品，它可能很贵，但实际上应该是值得的！\n\n有趣的是，奢侈品是欧洲仍然领先的最后一个市场（以及 ASML），而他们现在也设法把这个市场搞砸了",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138196156609929491",
+          "text": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "text_zh": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "user": "ZhouTalks"
+        }
+      ]
+    },
+    {
+      "id": "2138505421136543788",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138505421136543788",
+      "created_at": "2026-12-31T05:19:58.000Z",
+      "created_at_bj": "2026-12-31 13:19",
+      "views": 5418,
+      "rate_per_hour": 216,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5331,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5418,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "The bottom is falling out of the luxury goods market\n\nThe market is finally realizing the far majority is now cheaply made goods sold at 20x markup (95% profit)\n\nIt wasn't always like that but to push for increase in stock prices luxury companies have continously cut costs and increased prices\n\nBut when customers realizes they're being ripped off, they leave forever\n\nWhere to?\n\nWell there is a real opportunity for actually high quality artisanal luxury goods with fair prices, it can be expensive but it should actually be worth it!\n\nIt's funny that luxury goods was the last market (well and ASML) that Europe was still leading in and they now managed to mess that up too",
+      "text_zh": "奢侈品市场正在跌入谷底\n\n市场终于意识到现在绝大多数商品都是廉价制造的，加价 20 倍（利润 95%）\n\n情况并非总是如此，但为了推动股价上涨，奢侈品公司不断削减成本并提高价格\n\n但当顾客意识到自己被欺骗时，他们就会永远离开\n\n去哪儿？\n\n嗯，这是一个真正的机会，可以以合理的价格买到真正高品质的手工奢侈品，它可能很贵，但实际上应该是值得的！\n\n有趣的是，奢侈品是欧洲仍然领先的最后一个市场（以及 ASML），而他们现在也设法把这个市场搞砸了",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138196156609929491",
+          "text": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "text_zh": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "user": "ZhouTalks"
+        }
+      ]
+    },
+    {
+      "id": "2138502574563004781",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138502574563004781",
+      "created_at": "2026-12-31T05:08:39.000Z",
+      "created_at_bj": "2026-12-31 13:08",
+      "views": 30947,
+      "rate_per_hour": 1945,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30163,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 30947,
+        "like_count": 347,
+        "quote_count": 3,
+        "reply_count": 58,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Asmongold doing an AI game jam!!! https://t.co/RTZrNEQiYL",
+      "text_zh": "Asmongold 正在举办一场 AI 游戏即兴表演！！！ https://t.co/RTZrNEQiYL",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138406492332024258",
+          "text": "Think you can make a better game than Concord?\n\nTHEN DO IT\n\nJoin the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!!\n\nOver $100,000 in prizes\n\nALL DEVS, ALL TEAM SIZES, ALL TOOLS, EVERYONE IS INVITED\n\nLink to join in reply below",
+          "text_zh": "您认为您可以制作比 Concord 更好的游戏吗？\n\n然后做\n\n参加 1 月 1 日至 1 月 28 日的 Asmongold Initiative Game Jam！\n\n超过 100,000 美元的奖品\n\n所有开发人员、所有团队规模、所有工具，所有人都被邀请\n\n加入回复链接如下",
+          "user": "Asmongold"
+        }
+      ]
+    },
+    {
+      "id": "2138582435856318853",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138582435856318853",
+      "created_at": "2026-12-31T10:26:00.000Z",
+      "created_at_bj": "2026-12-31 18:26",
+      "views": 43039,
+      "rate_per_hour": 13462,
+      "basis": "snapshot",
+      "prev": {
+        "views": 37614,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 194,
+        "impression_count": 43039,
+        "like_count": 678,
+        "quote_count": 21,
+        "reply_count": 165,
+        "retweet_count": 12
+      },
+      "already_pushed": true,
+      "text": "I’m worried about 2027.\n\nWhat got me here is being replaced by AI in real time. My skills and discipline are worth less and less when anything digital is just a prompt away.\n\nI don’t have the answers yet. And of course, my brain hates the uncertainty.\n\nSo I’m doing two things to prepare for the transition.\n\n1. I’m working on https://t.co/MZc8tGa5LQ, my startup marketplace. I think it’s the only digital asset I own that you can’t prompt into existence.\n\n2. I’m starting over. Like I did in 2021. Broadening my horizons, following my curiosity, and trying brand new things.\n\nAfter 10 years as an entrepreneur, I’m ready to dive into the unknown.\n\nIt’s scary, but I’m excited to be a beginner again.",
+      "text_zh": "我很担心2027年。\n\n让我来到这里的是被人工智能实时取代。当任何数字化的东西都唾手可得时，我的技能和纪律的价值就越来越小。\n\n我还没有答案。当然，我的大脑讨厌这种不确定性。\n\n所以我正在做两件事来为过渡做准备。\n\n1. 我正在开发 https://t.co/MZc8tGa5LQ，这是我的创业市场。我认为这是我拥有的唯一一种你无法促使其存在的数字资产。\n\n2.我要重新开始。就像我在 2021 年所做的那样。拓宽视野，追随好奇心，尝试全新的事物。\n\n作为一名企业家 10 年后，我已经准备好进入未知领域。\n\n这很可怕，但我很高兴再次成为初学者。",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138239366292201547",
+          "text": "2026 as a solo entrepreneur\n\n💰 Made $1.2M with my 43 startups\n📈 Made $102K in the stock market\n🧑‍💻 Grew my SaaS DataFast to $30K MRR\n🤝 Helped 254 founders get acquired on TrustMRR\n🐥 Reached 435K followers on 𝕏\n⛔️ 0 meetings\n📚 Wrote my first book (17,000 downloads)\n✈️ Traveled to 10 countries\n🇨🇾 Found my new home in Cyprus\n🏋️ Exercised for 337 days (426 hours)\n🌙 Slept 8h09 per night\n💦 Increased my VO₂ max from 57.4 to 61.9\n💪 Sold ads on my body for $112K\n🏃 Finished 5 HYROX races\n🦵 Squatted 125kg for 5 reps\n💪 Benched press 105kg for 5 reps\n❤️ Celebrated 10 years with my wife\n\nLast year I wished for peace of mind, discipline and more startups.\n\nI got all 3.\n\nSame again in 2027 please 🙏\n\nHappy New Year ✨",
+          "text_zh": "2026年作为个体企业家\n\n💰 通过我的 43 家初创公司赚了 120 万美元\n📈 在股市赚了 102,000 美元\n🧑‍💻 将我的 SaaS DataFast 增长至 3 万美元 MRR\n🤝 帮助 254 名创始人在 TrustMRR 上被收购\n🐥 𝕏 上的关注者达到 43.5 万\n⛔️ 0 次会议\n📚 写了我的第一本书（17,000 次下载）\n✈️ 去过10个国家\n🇨🇾 在塞浦路斯找到了我的新家\n🏋️锻炼了337天（426小时）\n🌙每晚睡8点09分\n💦 将我的最大摄氧量从 57.4 增加到 61.9\n💪 以 11.2 万美元的价格出售我身上的广告\n🏃 完成 5 场 HYROX 比赛\n🦵 深蹲 125 公斤 5 次\n💪 卧推 105 公斤，重复 5 次\n❤️ 与妻子庆祝结婚十周年\n\n去年，我希望内心平静，遵守纪律，并希望有更多的创业公司。\n\n3个我都拿到了\n\n2027 年请再次同样🙏\n\n新年快乐✨",
+          "user": "marclou"
+        }
+      ]
+    },
+    {
+      "id": "2138560583897166167",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138560583897166167",
+      "created_at": "2026-12-31T08:59:10.000Z",
+      "created_at_bj": "2026-12-31 16:59",
+      "views": 14752,
+      "rate_per_hour": 1784,
+      "basis": "snapshot",
+      "prev": {
+        "views": 14033,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 14752,
+        "like_count": 140,
+        "quote_count": 0,
+        "reply_count": 39,
+        "retweet_count": 2
+      },
+      "already_pushed": true,
+      "text": "Ending 2026 with a new PR:\n\n5x 110kg after 3 sets at 105kg 🤗\n\nI’m going to add a second lift session per week from January.\n\nI started lifting last year and I didn’t want to go too intense because I’d get hurt. Now lifting feels more natural I can slowly increase intensity and https://t.co/jSZq55wGcZ",
+      "text_zh": "以新 PR 结束 2026 年：\n\n105公斤 3组后 5x 110公斤 🤗\n\n我将从一月份开始每周增加第二次举重训练。\n\n我去年开始举重，我不想太激烈，因为我会受伤。现在举重感觉更自然，我可以慢慢增加强度，https://t.co/jSZq55wGcZ",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138615025757757492",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138615025757757492",
+      "created_at": "2026-12-31T12:35:30.000Z",
+      "created_at_bj": "2026-12-31 20:35",
+      "views": 722,
+      "rate_per_hour": 903,
+      "basis": "snapshot",
+      "prev": {
+        "views": 358,
+        "checked_at": "2026-12-31T20:44:55+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 722,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "See you in 2027 https://t.co/ukXnceXPSb",
+      "text_zh": "2027 年见 https://t.co/ukXnceXPSb",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 15,
+    "new_hits": 0,
+    "snapshots_before": 15,
+    "snapshots_after": 15,
+    "pushed_before": 656,
+    "pushed_after": 656,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-31T13:09:19.818Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 12,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
