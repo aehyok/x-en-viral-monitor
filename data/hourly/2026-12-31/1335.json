@@ -1,0 +1,381 @@
+{
+  "run_at": "2026-12-31T13:35:31+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1335",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138505541286584657",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138505541286584657",
+      "created_at": "2026-12-31T05:20:27.000Z",
+      "created_at_bj": "2026-12-31 13:20",
+      "views": 2651,
+      "rate_per_hour": 10556,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 2651,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "The bottom is falling out of the luxury goods market\n\nThe market is finally realizing the far majority is now cheaply made goods sold at 20x markup (95% profit)\n\nIt wasn't always like that but to push for increase in stock prices luxury companies have continously cut costs and https://t.co/1whVO55gvl",
+      "text_zh": "奢侈品市场正在跌入谷底\n\n市场终于意识到现在绝大多数商品都是廉价制造的，加价 20 倍（利润 95%）\n\n情况并非总是如此，但为了推动股价上涨，奢侈品公司不断削减成本，https://t.co/1whVO55gvl",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2138196156609929491",
+          "text": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "text_zh": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "user": "ZhouTalks"
+        }
+      ]
+    },
+    {
+      "id": "2138505421136543788",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138505421136543788",
+      "created_at": "2026-12-31T05:19:58.000Z",
+      "created_at_bj": "2026-12-31 13:19",
+      "views": 2732,
+      "rate_per_hour": 10540,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2732,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "The bottom is falling out of the luxury goods market\n\nThe market is finally realizing the far majority is now cheaply made goods sold at 20x markup (95% profit)\n\nIt wasn't always like that but to push for increase in stock prices luxury companies have continously cut costs and https://t.co/1whVO55gvl",
+      "text_zh": "奢侈品市场正在跌入谷底\n\n市场终于意识到现在绝大多数商品都是廉价制造的，加价 20 倍（利润 95%）\n\n情况并非总是如此，但为了推动股价上涨，奢侈品公司不断削减成本，https://t.co/1whVO55gvl",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2138196156609929491",
+          "text": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "text_zh": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "user": "ZhouTalks"
+        }
+      ]
+    },
+    {
+      "id": "2138502574563004781",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138502574563004781",
+      "created_at": "2026-12-31T05:08:39.000Z",
+      "created_at_bj": "2026-12-31 13:08",
+      "views": 7255,
+      "rate_per_hour": 12174,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2412,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 7255,
+        "like_count": 95,
+        "quote_count": 1,
+        "reply_count": 17,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Asmongold doing an AI game jam!!! https://t.co/RTZrNEQiYL",
+      "text_zh": "Asmongold 正在举办一场 AI 游戏即兴表演！！！ https://t.co/RTZrNEQiYL",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138406492332024258",
+          "text": "Think you can make a better game than Concord?\n\nTHEN DO IT\n\nJoin the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!!\n\nOver $100,000 in prizes\n\nALL DEVS, ALL TEAM SIZES, ALL TOOLS, EVERYONE IS INVITED\n\nLink to join in reply below",
+          "text_zh": "您认为您可以制作比 Concord 更好的游戏吗？\n\n然后做\n\n参加 1 月 1 日至 1 月 28 日的 Asmongold Initiative Game Jam！\n\n超过 100,000 美元的奖品\n\n所有开发人员、所有团队规模、所有工具，所有人都被邀请\n\n加入回复链接如下",
+          "user": "Asmongold"
+        }
+      ]
+    },
+    {
+      "id": "2138358663077060847",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138358663077060847",
+      "created_at": "2026-12-30T19:36:48.000Z",
+      "created_at_bj": "2026-12-31 03:36",
+      "views": 20000,
+      "rate_per_hour": 1003,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19601,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 89,
+        "impression_count": 20000,
+        "like_count": 124,
+        "quote_count": 7,
+        "reply_count": 58,
+        "retweet_count": 5
+      },
+      "already_pushed": false,
+      "text": "The $150,000 Hackathon winners are in! 🏴‍☠️\n\nCongrats to all 12 of you. You guys made $394,238 in profit in 30 days, BEFORE the prize money 🤯\n\nI went through the businesses that made the most money to understand how they did it. A few things stood out:\n\n1/ 🎄 Seasonality\n\n4 of the top 30 sold personalized Christmas gifts.\n\nThe winner @joshiii999 made $190K in profit selling Christmas movies with Meta ads. The median time between clicking his ad and paying was 14 minutes.\n\n2/ 💰 Helping businesses get more customers\n\n@indexsy made $23K helping agencies find local businesses without a website and pitch them one.\n\n@neil_kvsocial made $4.9K helping agencies find businesses with worse Google reviews than their competitors.\n\n3/ 🛠️ Selling digital assets\n\n@ErnestoSOFTWARE made $44K selling reaction videos.\n\n@adrianabelarde made $6K selling animated icons. He got 95 customers in 11 days just by posting what he built on X.\n\nCongrats to everyone who participated. You guys generated almost $1M in revenue in just 30 days 🤯\n\nA big thank you to my friend @jackfriks for running this hackathon with me, and of course to @higgsfield_ai for giving us $150,000 and letting us do whatever we wanted with it! ❤️",
+      "text_zh": "150,000 美元的黑客马拉松获奖者已出炉！ 🏴‍☠️\n\n恭喜你们 12 个人。你们在 30 天内赚取了 394,238 美元（在奖金之前）🤯\n\n我浏览了赚最多钱的企业，了解他们是如何做到的。有几件事很突出：\n\n1/ 🎄 季节性\n\n前 30 名中有 4 家销售个性化圣诞礼物。\n\n获胜者@joshiii999 通过销售带有元广告的圣诞电影获得了 19 万美元的利润。点击他的广告和付款之间的平均时间为 14 分钟。\n\n2/ 💰 帮助企业获得更多客户\n\n@indexsy 帮助代理机构找到没有网站的本地企业并向他们推销网站，赚了 23,000 美元。\n\n@neil_kvsocial 帮助代理机构找到 Google 评价比竞争对手差的企业，赚了 4900 美元。\n\n3/ 🛠️ 出售数字资产\n\n@ErnestoSOFTWARE 销售反应视频赚了 4.4 万美元。\n\n@adrianabelarde 销售动画图标赚了 6000 美元。仅通过发布他在 X 上构建的内容，他就在 11 天内获得了 95 个客户。\n\n祝贺所有参与的人。你们在短短 30 天内就创造了近 100 万美元的收入🤯\n\n非常感谢我的朋友 @jackfriks 与我一起举办这次黑客马拉松，当然还要感谢 @higgsfield_ai 给我们 150,000 美元并让我们用它做任何我们想做的事情！ ❤️",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138310532474024196",
+          "text": "the results are in for the 30 day hackathon\n\n$150,000 in cash prizes. 12 winners. \n\nthe winners were ranked by 30 day PROFIT with their brand new business, and the top 12 made $394,238 total combined profit 🤯  here are \n\n1. @joshiii999: $190,517\n2. @ErnestoSOFTWARE: $44,394\n3. @odd_breaker: $40,247\n4. RS: $31,506\n5. @indexsy: $23,065\n6. @keywordian: $19,977\n7. Akkram Bederi (Cozy Brew Café): $15,180\n8. dr. Gergely Fabian (Álomtükör): $11,646\n9. @adrianabelarde: $6,069\n10. @neil_kvsocial: $4,862\n11. @drmoradelgado: $3,861\n12. Naston (Genjak): $2,915\n\nthank you everyone who participated, even if you didnt win here there is still SO MANY people who made profitable businesses in record time and still won in their own path of building something to boost their life even without a prize\n\nalso thanks to @higgsfield for making this possible and @marclou for letting me run it with him :)",
+          "text_zh": "为期 30 天的黑客马拉松的结果已公布\n\n150,000 美元现金奖励。 12 名获奖者。 \n\n获奖者根据其全新业务的 30 天利润进行排名，前 12 名的综合利润总额为 394,238 美元🤯 这里是 \n\n1.@joshiiii999：190,517 美元\n2.@ErnestoSOFTWARE：44,394 美元\n3.@odd_breaker：40,247 美元\n4.RS：31,506美元\n5.@indexsy：23,065 美元\n6.@keywordian：19,977 美元\n7. Akkram Bederi（Cozy Brew Café）：15,180 美元\n8. 博士。 Gergely Fabian（Álomtükör）：11,646 美元\n9.@adrianabelarde：6,069 美元\n10.@neil_kvsocial：4,862 美元\n11.@drmoradelgado：3,861 美元\n12.纳斯顿（Genjak）：2,915美元\n\n感谢所有参与的人，即使你们没有在这里获胜，仍然有很多人在创纪录的时间内创造了盈利的业务，并且即使没有奖品，仍然在自己的道路上赢得了胜利，建立了一些东西来改善他们的生活\n\n还要感谢@higgsfield 让这一切成为可能，以及@marclou 让我和他一起运行:)",
+          "user": "jackfriks"
+        }
+      ]
+    },
+    {
+      "id": "2138420837397188893",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138420837397188893",
+      "created_at": "2026-12-30T23:43:52.000Z",
+      "created_at_bj": "2026-12-31 07:43",
+      "views": 46772,
+      "rate_per_hour": 4414,
+      "basis": "snapshot",
+      "prev": {
+        "views": 45016,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 910,
+        "impression_count": 46772,
+        "like_count": 614,
+        "quote_count": 20,
+        "reply_count": 140,
+        "retweet_count": 63
+      },
+      "already_pushed": true,
+      "text": "the 4 best ai businesses i'd start in 2027, ranked by how hard they are to start:\n\n1. mobile apps (easiest, so you have to be A+)\n2. physical products made with ai\n3. fine tuning models\n4. proprietary data in tiny niches (hardest, pays the most)\n\nhow to think about each one: https://t.co/2jJC2hcpLT",
+      "text_zh": "我将在 2027 年创办的 4 家最佳人工智能企业，按启动难度排名：\n\n1.移动应用程序（最简单，所以你必须是A+）\n2.人工智能制作的实体产品\n3. 模型微调\n4. 微小领域的专有数据（最难，报酬最高）\n\n如何思考每一个：https://t.co/2jJC2hcpLT",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138353421724041677",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138353421724041677",
+      "created_at": "2026-12-30T19:15:59.000Z",
+      "created_at_bj": "2026-12-31 03:15",
+      "views": 53106,
+      "rate_per_hour": 2295,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52193,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 1621,
+        "impression_count": 53106,
+        "like_count": 918,
+        "quote_count": 45,
+        "reply_count": 203,
+        "retweet_count": 89
+      },
+      "already_pushed": false,
+      "text": "ai agent security 101\n\nhow i'd set my ai agents up so it can't wreck my files, my accounts, my emails or my money: https://t.co/PNHSDJfZN9",
+      "text_zh": "人工智能特工安全101\n\n我如何设置我的人工智能代理，这样它就不会破坏我的文件、我的帐户、我的电子邮件或我的钱：https://t.co/PNHSDJfZN9",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138353112431964284",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138353112431964284",
+      "created_at": "2026-12-30T19:14:45.000Z",
+      "created_at_bj": "2026-12-31 03:14",
+      "views": 6949,
+      "rate_per_hour": 98,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6910,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 6949,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "ai agent security 101\n\nhow i'd set one up so it can't wreck my files, my accounts, my emails or my money: https://t.co/R95fJfRgS2",
+      "text_zh": "人工智能特工安全101\n\n我如何设置它，这样它就不会破坏我的文件、我的帐户、我的电子邮件或我的钱：https://t.co/R95fJfRgS2",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138370682535006502",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138370682535006502",
+      "created_at": "2026-12-30T20:24:34.000Z",
+      "created_at_bj": "2026-12-31 04:24",
+      "views": 1940,
+      "rate_per_hour": 151,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1880,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1940,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "Went from blasting Gasolina in 2004 to designing Daddy Yankee's album visuals\n\nDef one of my favorite projects this year. Huge thanks to Gizem for the opportunity!! https://t.co/atIuQsb5rB",
+      "text_zh": "从 2004 年炮轰加索里纳到设计洋基老爹的专辑视觉效果\n\n这是我今年最喜欢的项目之一。非常感谢 Gizem 提供的机会！ https://t.co/atIuQsb5rB",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138361228976373813",
+          "text": "Working with Daddy Yankee on the visuals for his album La Postal was one of my favorite projects of the year.\n\nFrom the album cover and tracklist to the artworks and videos, we tried to reflect the spirit of the album. @egeberkina and I had so much fun bringing it all to life. Hope you like it!",
+          "text_zh": "与洋基老爹一起为他的专辑《La Postal》制作视觉效果是我今年最喜欢的项目之一。\n\n从专辑封面和曲目列表到艺术作品和视频，我们试图体现专辑的精神。 @egeberkina 和我很高兴将这一切变为现实。希望你喜欢它！",
+          "user": "gizakdag"
+        }
+      ]
+    },
+    {
+      "id": "2138350696818696553",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138350696818696553",
+      "created_at": "2026-12-30T19:05:09.000Z",
+      "created_at_bj": "2026-12-31 03:05",
+      "views": 21647,
+      "rate_per_hour": 1770,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20943,
+        "checked_at": "2026-12-31T13:11:39+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 158,
+        "impression_count": 21647,
+        "like_count": 691,
+        "quote_count": 5,
+        "reply_count": 6,
+        "retweet_count": 67
+      },
+      "already_pushed": false,
+      "text": "The King of Clay https://t.co/XaFkWDZce4",
+      "text_zh": "红土之王 https://t.co/XaFkWDZce4",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2138505541286584657",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138505541286584657",
+      "created_at": "2026-12-31T05:20:27.000Z",
+      "created_at_bj": "2026-12-31 13:20",
+      "views": 2651,
+      "rate_per_hour": 10556,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 2651,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "The bottom is falling out of the luxury goods market\n\nThe market is finally realizing the far majority is now cheaply made goods sold at 20x markup (95% profit)\n\nIt wasn't always like that but to push for increase in stock prices luxury companies have continously cut costs and https://t.co/1whVO55gvl",
+      "text_zh": "奢侈品市场正在跌入谷底\n\n市场终于意识到现在绝大多数商品都是廉价制造的，加价 20 倍（利润 95%）\n\n情况并非总是如此，但为了推动股价上涨，奢侈品公司不断削减成本，https://t.co/1whVO55gvl",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2138196156609929491",
+          "text": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "text_zh": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "user": "ZhouTalks"
+        }
+      ]
+    },
+    {
+      "id": "2138505421136543788",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138505421136543788",
+      "created_at": "2026-12-31T05:19:58.000Z",
+      "created_at_bj": "2026-12-31 13:19",
+      "views": 2732,
+      "rate_per_hour": 10540,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2732,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "The bottom is falling out of the luxury goods market\n\nThe market is finally realizing the far majority is now cheaply made goods sold at 20x markup (95% profit)\n\nIt wasn't always like that but to push for increase in stock prices luxury companies have continously cut costs and https://t.co/1whVO55gvl",
+      "text_zh": "奢侈品市场正在跌入谷底\n\n市场终于意识到现在绝大多数商品都是廉价制造的，加价 20 倍（利润 95%）\n\n情况并非总是如此，但为了推动股价上涨，奢侈品公司不断削减成本，https://t.co/1whVO55gvl",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2138196156609929491",
+          "text": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "text_zh": "买过 Gucci Marmont 的人天塌了——你的包不是被你用坏的，是 Gucci 现任 CEO 亲口招了：当年为了刷利润，硬把皮料成本砍半，“欺骗了消费者”。\n\n同场佛罗伦萨内部会议的另一段 31 秒猛料，同样被前高管捅了出来。\n\n这次开麦的是 Gucci CEO Francesca Bellettini——当年一手把 YSL 做成开云印钞机的奢侈品圈顶级操盘手。\n\n她拿曾经的街包之王 Marmont 算了笔账，数据看得人血压拉满：\n• 最初上市：卖 1700 多欧，皮料单价 80 欧/平方英尺；\n• 接手时：涨价到 2300 欧，皮料单价反手砍到 40 欧/平方英尺（注：指每平方英尺皮革成本，非整包成本）。\n\n售价猛涨三成多，皮料单价直接腰斩。\n\n她当着佛罗伦萨总部员工的面把行业底裤扒了个干净：为了刷高利润、为了被写进哈佛商学院研究案例，连产品质量都敢往死里降，最后甩出一句大实话——“所以我们欺骗了消费者”。\n\n连着上一条开云 CEO 的“挤奶论”一起看，这剧才叫完整：\n\n对年花 10 万欧的顶级富豪，骂他们是“病态疯子”，当奶牛往死里榨；\n\n对咬牙买入门爆款的中产，玩“涨价 + 皮料腰斩”，一刀切到底。\n\n富豪当牛挤，中产当猪杀。奢侈品这几年卖不动，真别怪大环境，是自己把体面作没了。\n\n最新进展：12 月 24 日，意大利消费者协会（Codacons）已正式向反垄断机构递交调查申请（目前尚非监管定论）。\n\n这下进哈佛商学院案例库是稳了，只不过题材从“增长教科书”改成了“自毁招牌实录”。\n\n📹from：Carmine Rotondaro",
+          "user": "ZhouTalks"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 9,
+    "new_hits": 2,
+    "snapshots_before": 7,
+    "snapshots_after": 9,
+    "pushed_before": 643,
+    "pushed_after": 645,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2026-12-31T05:35:33.689Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 1,
+      "gregisenberg": 3,
+      "steipete": 0,
+      "egeberkina": 2,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
