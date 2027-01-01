@@ -1,0 +1,80 @@
+{
+  "run_at": "2027-01-01T17:11:01+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1711",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138917602856686026",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138917602856686026",
+      "created_at": "2027-01-01T08:37:50.000Z",
+      "created_at_bj": "2027-01-01 16:37",
+      "views": 10738,
+      "rate_per_hour": 16699,
+      "basis": "snapshot",
+      "prev": {
+        "views": 1713,
+        "checked_at": "2027-01-01T16:38:36+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 10738,
+        "like_count": 203,
+        "quote_count": 3,
+        "reply_count": 33,
+        "retweet_count": 9
+      },
+      "already_pushed": true,
+      "text": "Grok is now the #1 frontier model in real world benchmarks!\n\nGo @spacexai 🚀🚀🚀 https://t.co/aaHf0ggjw6",
+      "text_zh": "Grok 现在是现实世界基准测试中排名第一的前沿模型！\n\n去@spacexai 🚀🚀🚀 https://t.co/aaHf0ggjw6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138737888007487986",
+          "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9",
+          "text_zh": "Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。\n\n这使得 SpaceX 跻身超级智能公司前三名。 https://t.co/bLqXJYMtf9",
+          "user": "SpaceXSI"
+        }
+      ]
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 1,
+    "new_hits": 0,
+    "snapshots_before": 1,
+    "snapshots_after": 1,
+    "pushed_before": 660,
+    "pushed_after": 660,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-01T09:11:03.739Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 0,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
