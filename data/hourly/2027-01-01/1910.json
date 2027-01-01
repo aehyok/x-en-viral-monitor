@@ -1,0 +1,177 @@
+{
+  "run_at": "2027-01-01T19:10:38+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1910",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138917602856686026",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138917602856686026",
+      "created_at": "2027-01-01T08:37:50.000Z",
+      "created_at_bj": "2027-01-01 16:37",
+      "views": 23484,
+      "rate_per_hour": 5057,
+      "basis": "snapshot",
+      "prev": {
+        "views": 20902,
+        "checked_at": "2027-01-01T18:40:00+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 23484,
+        "like_count": 484,
+        "quote_count": 8,
+        "reply_count": 89,
+        "retweet_count": 15
+      },
+      "already_pushed": true,
+      "text": "Grok is now the #1 frontier model in real world benchmarks!\n\nGo @spacexai 🚀🚀🚀 https://t.co/aaHf0ggjw6",
+      "text_zh": "Grok 现在是现实世界基准测试中排名第一的前沿模型！\n\n去@spacexai 🚀🚀🚀 https://t.co/aaHf0ggjw6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138737888007487986",
+          "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9",
+          "text_zh": "Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。\n\n这使得 SpaceX 跻身超级智能公司前三名。 https://t.co/bLqXJYMtf9",
+          "user": "SpaceXSI"
+        }
+      ]
+    },
+    {
+      "id": "2138953185628753958",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138953185628753958",
+      "created_at": "2027-01-01T10:59:13.000Z",
+      "created_at_bj": "2027-01-01 18:59",
+      "views": 3003,
+      "rate_per_hour": 15782,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3003,
+        "like_count": 57,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Happy new year 🎈\n\nI’m taking the day off to think about what to focus on in 2027.\n\nThere are 3 main axes:\n\n1. Work: how to build something useful in the age of AGI\n2. Relationship: stay close to my family, friends and wife, nurture the relationship \n3. Health: improve my bio https://t.co/2wgSP4XUUm",
+      "text_zh": "新年快乐🎈\n\n我要请一天假来思考 2027 年要关注什么。\n\n有3个主轴：\n\n1. 工作：如何在 AGI 时代构建有用的东西\n2. 关系：与家人、朋友和妻子保持密切关系，培养关系 \n3. 健康：改善我的个人简介 https://t.co/2wgSP4XUUm",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2138951618116640982",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138951618116640982",
+      "created_at": "2027-01-01T10:53:00.000Z",
+      "created_at_bj": "2027-01-01 18:53",
+      "views": 5222,
+      "rate_per_hour": 17768,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 5222,
+        "like_count": 78,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "My 2026 wrapped 🎬\n\n💰 $1.3M from 18 startups\n🛠️ 5 new projects\n☠️ AI killed 2 of my apps\n📈 What I invested in\n📖 My first book\n🌍 Meetups in 7 cities\n🇨🇾 Moving from Bali to Cyprus\n🏃 Fitness journey progress\n❤️ 10 years with my wife\n🔜 My plans for 2027 https://t.co/wakguZ8v5I",
+      "text_zh": "我的2026年结束了🎬\n\n💰 来自 18 家初创公司的 130 万美元\n🛠️ 5个新项目\n☠️ AI 杀死了我的 2 个应用程序\n📈 我投资了什么\n📖 我的第一本书\n🌍 7 个城市的聚会\n🇨🇾 从巴厘岛搬到塞浦路斯\n🏃 健身之旅进展\n❤️ 与妻子的十年\n🔜 我的 2027 年计划 https://t.co/wakguZ8v5I",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2138953185628753958",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138953185628753958",
+      "created_at": "2027-01-01T10:59:13.000Z",
+      "created_at_bj": "2027-01-01 18:59",
+      "views": 3003,
+      "rate_per_hour": 15782,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3003,
+        "like_count": 57,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "Happy new year 🎈\n\nI’m taking the day off to think about what to focus on in 2027.\n\nThere are 3 main axes:\n\n1. Work: how to build something useful in the age of AGI\n2. Relationship: stay close to my family, friends and wife, nurture the relationship \n3. Health: improve my bio https://t.co/2wgSP4XUUm",
+      "text_zh": "新年快乐🎈\n\n我要请一天假来思考 2027 年要关注什么。\n\n有3个主轴：\n\n1. 工作：如何在 AGI 时代构建有用的东西\n2. 关系：与家人、朋友和妻子保持密切关系，培养关系 \n3. 健康：改善我的个人简介 https://t.co/2wgSP4XUUm",
+      "hit": true,
+      "quoted": []
+    },
+    {
+      "id": "2138951618116640982",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138951618116640982",
+      "created_at": "2027-01-01T10:53:00.000Z",
+      "created_at_bj": "2027-01-01 18:53",
+      "views": 5222,
+      "rate_per_hour": 17768,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 5222,
+        "like_count": 78,
+        "quote_count": 0,
+        "reply_count": 17,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "My 2026 wrapped 🎬\n\n💰 $1.3M from 18 startups\n🛠️ 5 new projects\n☠️ AI killed 2 of my apps\n📈 What I invested in\n📖 My first book\n🌍 Meetups in 7 cities\n🇨🇾 Moving from Bali to Cyprus\n🏃 Fitness journey progress\n❤️ 10 years with my wife\n🔜 My plans for 2027 https://t.co/wakguZ8v5I",
+      "text_zh": "我的2026年结束了🎬\n\n💰 来自 18 家初创公司的 130 万美元\n🛠️ 5个新项目\n☠️ AI 杀死了我的 2 个应用程序\n📈 我投资了什么\n📖 我的第一本书\n🌍 7 个城市的聚会\n🇨🇾 从巴厘岛搬到塞浦路斯\n🏃 健身之旅进展\n❤️ 与妻子的十年\n🔜 我的 2027 年计划 https://t.co/wakguZ8v5I",
+      "hit": true,
+      "quoted": []
+    }
+  ],
+  "counts": {
+    "checked": 3,
+    "new_hits": 2,
+    "snapshots_before": 1,
+    "snapshots_after": 3,
+    "pushed_before": 660,
+    "pushed_after": 662,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-01T11:10:45.517Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 2,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
