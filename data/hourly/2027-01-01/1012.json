@@ -1,0 +1,215 @@
+{
+  "run_at": "2027-01-01T10:12:52+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1012",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138644244227322270",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138644244227322270",
+      "created_at": "2026-12-31T14:31:36.000Z",
+      "created_at_bj": "2026-12-31 22:31",
+      "views": 30175,
+      "rate_per_hour": 1055,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29677,
+        "checked_at": "2027-01-01T09:44:34+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 45,
+        "impression_count": 30175,
+        "like_count": 253,
+        "quote_count": 17,
+        "reply_count": 83,
+        "retweet_count": 3
+      },
+      "already_pushed": true,
+      "text": "I made $78,422 in December 2026\n\n⭐️ TrustMRR — $43,125\n📈 DataFast — $23,288\n📧 MailCheap — $5,305\n🐥 X — $3,573\n🏴‍☠️ Ship or Die — $1,123\n⚡️ ShipFast — $598\n🧑‍💻 CodeFast — $468\n🍜 Indie Page — $425\n🛡️ ByeDispute — $152\n🕵️‍♂️ Stalkr — $116\n🎞️ YouTube — $87\n🦐 SuperShrimp — $63\n🌱 HabitsGarden — $50\n🧬 BioAge ��� $49\n\nTrustMRR made more than my other 13 income sources combined.\n\nMailCheap made almost 5x as much as ShipFast and CodeFast combined. I used to be the ShipFast guy 🥲\n\nI did 3 HYROX races in Paris in 4 days.\n\nFinished my first sub-hour race in 59:16. Three days later, I finished the Pro race in 1:00:01. 1 freaking second 😂\n\nHappy New Year and all the best for 2027!",
+      "text_zh": "我在 2026 年 12 月赚了 78,422 美元\n\n⭐️ TrustMRR — $43,125\n📈 DataFast — $23,288\n📧 MailCheap — $5,305\n🐥 X — $3,573\n🏴‍☠️ 要么发货，要么死亡 — $1,123\n⚡️ ShipFast — 598 美元\n🧑‍💻 CodeFast — 468 美元\n🍜 独立页面 — 425 美元\n🛡️ ByeDispute — 152 美元\n🕵️‍♂️ Stalkr — 116 美元\n🎞️ YouTube — 87 美元\n🦐 超级虾 — 63 美元\n🌱 习惯花园 — 50 美元\n🧬 BioAge 🧬 49 美元\n\nTrustMRR 的收入超过了我其他 13 个收入来源的总和。\n\nMailCheap 的收入几乎是 ShipFast 和 CodeFast 总和的 5 倍。我曾经是 ShipFast 的人🥲\n\n我在巴黎 4 天内参加了 3 场 HYROX 比赛。\n\n我的第一次亚小时比赛以 59 分 16 秒的成绩完成。三天后，我以 1:00:01 完成了职业赛。惊心动魄的1秒😂\n\n新年快乐，2027 年一切顺利！",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138721438525751578",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138721438525751578",
+      "created_at": "2026-12-31T19:38:21.000Z",
+      "created_at_bj": "2027-01-01 03:38",
+      "views": 55434,
+      "rate_per_hour": 5629,
+      "basis": "snapshot",
+      "prev": {
+        "views": 52778,
+        "checked_at": "2027-01-01T09:44:34+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 1848,
+        "impression_count": 55434,
+        "like_count": 1010,
+        "quote_count": 15,
+        "reply_count": 119,
+        "retweet_count": 87
+      },
+      "already_pushed": true,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/OHCYjct5vN",
+      "text_zh": "2027 年如何利用人工智能代理建立 1 人业务 https://t.co/OHCYjct5vN",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138720465023803631",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138720465023803631",
+      "created_at": "2026-12-31T19:34:29.000Z",
+      "created_at_bj": "2027-01-01 03:34",
+      "views": 5990,
+      "rate_per_hour": 127,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5930,
+        "checked_at": "2027-01-01T09:44:34+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 5990,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/tcdHrhyj0q",
+      "text_zh": "如何在 2027 年利用人工智能代理建立 1 人业务 https://t.co/tcdHrhyj0q",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138718252775686380",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138718252775686380",
+      "created_at": "2026-12-31T19:25:41.000Z",
+      "created_at_bj": "2027-01-01 03:25",
+      "views": 9764,
+      "rate_per_hour": 176,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9681,
+        "checked_at": "2027-01-01T09:44:34+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 115,
+        "impression_count": 9764,
+        "like_count": 61,
+        "quote_count": 3,
+        "reply_count": 5,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/V0yucY3qYa",
+      "text_zh": "2027 年如何与人工智能代理建立 1 人业务 https://t.co/V0yucY3qYa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138698859706515649",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138698859706515649",
+      "created_at": "2026-12-31T18:08:37.000Z",
+      "created_at_bj": "2027-01-01 02:08",
+      "views": 30068,
+      "rate_per_hour": 1422,
+      "basis": "snapshot",
+      "prev": {
+        "views": 29397,
+        "checked_at": "2027-01-01T09:44:34+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 491,
+        "impression_count": 30068,
+        "like_count": 307,
+        "quote_count": 1,
+        "reply_count": 36,
+        "retweet_count": 23
+      },
+      "already_pushed": false,
+      "text": "$1m in 12 months\n\ndata collecting business: https://t.co/cwyArVjkf4 https://t.co/xOd7E1WiMv",
+      "text_zh": "12 个月内 100 万美元\n\n数据采集业务：https://t.co/cwyArVjkf4 https://t.co/xOd7E1WiMv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138420837397188893",
+          "text": "the 4 best ai businesses i'd start in 2027, ranked by how hard they are to start:\n\n1. mobile apps (easiest, so you have to be A+)\n2. physical products made with ai\n3. fine tuning models\n4. proprietary data in tiny niches (hardest, pays the most)\n\nhow to think about each one: https://t.co/2jJC2hcpLT",
+          "text_zh": "我将在 2027 年创办的 4 家最佳人工智能企业，按启动难度排名：\n\n1.移动应用程序（最简单，所以你必须是A+）\n2.人工智能制作的实体产品\n3. 模型微调\n4. 微小领域的专有数据（最难，报酬最高）\n\n如何思考每一个：https://t.co/2jJC2hcpLT",
+          "user": "gregisenberg"
+        }
+      ]
+    },
+    {
+      "id": "2138729278082798018",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138729278082798018",
+      "created_at": "2026-12-31T20:09:30.000Z",
+      "created_at_bj": "2027-01-01 04:09",
+      "views": 3214,
+      "rate_per_hour": 507,
+      "basis": "snapshot",
+      "prev": {
+        "views": 2975,
+        "checked_at": "2027-01-01T09:44:34+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 3214,
+        "like_count": 129,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "I am Loki of Asgard and I am burdened with glorious purpose https://t.co/J3BYiML5Mg",
+      "text_zh": "我是阿斯加德的洛基，我肩负着光荣的使命 https://t.co/J3BYiML5Mg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 659,
+    "pushed_after": 659,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-01T02:13:06.524Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 1,
+      "gregisenberg": 4,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
