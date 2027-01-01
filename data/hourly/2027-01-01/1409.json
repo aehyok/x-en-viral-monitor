@@ -1,0 +1,154 @@
+{
+  "run_at": "2027-01-01T14:09:12+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1409",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138721438525751578",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138721438525751578",
+      "created_at": "2026-12-31T19:38:21.000Z",
+      "created_at_bj": "2027-01-01 03:38",
+      "views": 73953,
+      "rate_per_hour": 5685,
+      "basis": "snapshot",
+      "prev": {
+        "views": 70957,
+        "checked_at": "2027-01-01T13:37:35+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 2387,
+        "impression_count": 73953,
+        "like_count": 1325,
+        "quote_count": 25,
+        "reply_count": 144,
+        "retweet_count": 125
+      },
+      "already_pushed": true,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/OHCYjct5vN",
+      "text_zh": "2027 年如何利用人工智能代理建立 1 人业务 https://t.co/OHCYjct5vN",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138720465023803631",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138720465023803631",
+      "created_at": "2026-12-31T19:34:29.000Z",
+      "created_at_bj": "2027-01-01 03:34",
+      "views": 6429,
+      "rate_per_hour": 99,
+      "basis": "snapshot",
+      "prev": {
+        "views": 6377,
+        "checked_at": "2027-01-01T13:37:35+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 6429,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/tcdHrhyj0q",
+      "text_zh": "如何在 2027 年利用人工智能代理建立 1 人业务 https://t.co/tcdHrhyj0q",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138718252775686380",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138718252775686380",
+      "created_at": "2026-12-31T19:25:41.000Z",
+      "created_at_bj": "2027-01-01 03:25",
+      "views": 10344,
+      "rate_per_hour": 118,
+      "basis": "snapshot",
+      "prev": {
+        "views": 10282,
+        "checked_at": "2027-01-01T13:37:35+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 114,
+        "impression_count": 10344,
+        "like_count": 61,
+        "quote_count": 3,
+        "reply_count": 5,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/V0yucY3qYa",
+      "text_zh": "2027 年如何与人工智能代理建立 1 人业务 https://t.co/V0yucY3qYa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138729278082798018",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138729278082798018",
+      "created_at": "2026-12-31T20:09:30.000Z",
+      "created_at_bj": "2027-01-01 04:09",
+      "views": 4234,
+      "rate_per_hour": 213,
+      "basis": "snapshot",
+      "prev": {
+        "views": 4122,
+        "checked_at": "2027-01-01T13:37:35+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 39,
+        "impression_count": 4234,
+        "like_count": 171,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 9
+      },
+      "already_pushed": false,
+      "text": "I am Loki of Asgard and I am burdened with glorious purpose https://t.co/J3BYiML5Mg",
+      "text_zh": "我是阿斯加德的洛基，我肩负着光荣的使命 https://t.co/J3BYiML5Mg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 4,
+    "new_hits": 0,
+    "snapshots_before": 5,
+    "snapshots_after": 4,
+    "pushed_before": 659,
+    "pushed_after": 659,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-01T06:09:14.745Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 3,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
