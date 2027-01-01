@@ -1,0 +1,265 @@
+{
+  "run_at": "2027-01-01T23:19:31+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "2319",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138994417285398541",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138994417285398541",
+      "created_at": "2027-01-01T13:43:04.000Z",
+      "created_at_bj": "2027-01-01 21:43",
+      "views": 29748,
+      "rate_per_hour": 9508,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23571,
+        "checked_at": "2027-01-01T22:40:33+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 55,
+        "impression_count": 29748,
+        "like_count": 130,
+        "quote_count": 4,
+        "reply_count": 47,
+        "retweet_count": 0
+      },
+      "already_pushed": true,
+      "text": "🇹🇭 Phuket's Rawai area looks a lot like Bali's Canggu to me\n\nNot the most pretty of areas but there is something to the private villa lifestyle where you have all the services you need around you\n\nInstant food and coffee delivery like most of Asia, and international schools, top tier private hopsitals, and a huge labor force that's eager to work\n\nMeaning mechanics, plumbers, or anything you need instantly shows up\n\nNo waiting lists to get a doctor or dentist appointment, walk into any barber or hair salon to get a hair cut without waiting weeks for an appointment\n\nAnd living near the ocean\n\nThat's the selling point of Phuket I think!",
+      "text_zh": "🇹🇭 普吉岛的拉威地区对我来说看起来很像巴厘岛的仓古\n\n不是最漂亮的地区，但私人别墅的生活方式有一些东西，你周围有你需要的所有服务\n\n像亚洲大部分地区一样提供速食和咖啡配送，还有国际学校、顶级私立医院以及渴望工作的庞大劳动力\n\n这意味着机械师、水管工或任何您需要的东西都会立即出现\n\n无需等待医生或牙医预约，走进任何理发店或美发沙龙剪发，无需等待数周的预约\n\n而且住在海边\n\n我想这就是普吉岛的卖点！",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138263111329013907",
+          "text": "The first time I think I've seen the result of something my apps created in real life!\n\nThis is a car park fully designed with my app 🏡 https://t.co/1oqUgfD6CZ\n\nThe input was a photo literally this without the car park, then they designed it with lots of different tries and styles, liked one result and sent it off to be built\n\nAnd here it is!\n\nFrom AI to IRL! 😊",
+          "text_zh": "我认为我第一次看到我的应用程序在现实生活中创建的结果！\n\n这是一个完全用我的应用程序设计的停车场🏡 https://t.co/1oqUgfD6CZ\n\n输入的内容是一张没有停车场的照片，然后他们通过许多不同的尝试和风格来设计它，喜欢一个结果并将其发送出去进行构建\n\n就在这里！\n\n从人工智能到现实生活！ 😊",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138987704654450961",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138987704654450961",
+      "created_at": "2027-01-01T13:16:23.000Z",
+      "created_at_bj": "2027-01-01 21:16",
+      "views": 55182,
+      "rate_per_hour": 20473,
+      "basis": "snapshot",
+      "prev": {
+        "views": 41882,
+        "checked_at": "2027-01-01T22:40:33+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 153,
+        "impression_count": 55182,
+        "like_count": 823,
+        "quote_count": 13,
+        "reply_count": 89,
+        "retweet_count": 37
+      },
+      "already_pushed": true,
+      "text": "Soon they won't let you exit Europe without paying up https://t.co/tOoveKyYHd https://t.co/3Zg64wRiX1",
+      "text_zh": "很快他们将不会让你在不付款的情况下离开欧洲 https://t.co/tOoveKyYHd https://t.co/3Zg64wRiX1",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138521957599457758",
+          "text": "It's interesting I have quite some French friends who are founders of companies, some quite big, and on paper very rich!\n\nThey work almost every day, have no free time, are unable to take money out of their company because they'll get taxed so much: 31% to 38% on money they take out of the company (dividends), which is already after paying ~25% corporate tax on it, so effectively 50% to 60% in tax. Paying yourself a salary would be even higher, effectively 55% to 70% in tax and social contributions!\n\nSo they prefer just not spending it!\n\nThen when they sell their company, they usually use a construction to keep the money from the sale inside a holding company (paying only 3% on the sale I believe), which is relatively low tax, but again every time they take it out, they're taxed so high that they prefer not spending it\n\nThen there's the consideration of leaving France altogether, but because France has an exit tax on unrealized gains, that's very difficult. There's a way to escape that though: they'll first have to move to somewhere else in the EU without an exit tax, then stay there for 5 years and then leave the EU (and hope that other EU country hasn't added an exit tax in the mean time!)\n\nObviously there's lots of exceptional French talent and one of the most promising places for startups in Europe, but French people do not get rewarded for building a successful startup in France like they do in other places in the world\n\nMost of the rewards go to the French government not you!\n\nNo wonder @marclou moved to Cyprus",
+          "text_zh": "有趣的是，我有不少法国朋友都是公司的创始人，有些规模很大，而且纸面上非常富有！\n\n他们几乎每天都工作，没有空闲时间，无法从公司取出资金，因为他们会被征税太多：从公司取出的钱（股息）要缴纳 31% 到 38% 的税，这已经是在缴纳了约 25% 的公司税之后，所以实际上是 50% 到 60% 的税。给自己支付的工资会更高，实际上是 55% 到 70% 的税收和社会缴款！\n\n所以他们宁愿不花钱！\n\n然后，当他们出售公司时，他们通常会使用一种结构将出售所得的资金保留在控股公司内部（我相信只支付出售额的3％），这是相对较低的税收，但每次他们拿出来时，他们的税收都很高，以至于他们宁愿不花它\n\n然后就是考虑完全离开法国，但因为法国对未实现的收益征收退出税，所以这是非常困难的。不过，有一种方法可以避免这种情况：他们首先必须搬到欧盟其他地方，而无需缴纳退出税，然后在那里呆上 5 年，然后离开欧盟（并希望其他欧盟国家同时没有增加退出税！）\n\n显然，法国有很多杰出的人才，也是欧洲最有希望创业的地方之一，但法国人并没有像在世界其他地方那样因为在法国建立成功的初创公司而获得奖励\n\n大部分奖励都归法国政府而不是您！\n\n难怪@marclou 搬到了塞浦路斯",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2138917602856686026",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2138917602856686026",
+      "created_at": "2027-01-01T08:37:50.000Z",
+      "created_at_bj": "2027-01-01 16:37",
+      "views": 37549,
+      "rate_per_hour": 2926,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35648,
+        "checked_at": "2027-01-01T22:40:33+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 45,
+        "impression_count": 37549,
+        "like_count": 876,
+        "quote_count": 13,
+        "reply_count": 153,
+        "retweet_count": 25
+      },
+      "already_pushed": true,
+      "text": "Grok is now the #1 frontier model in real world benchmarks!\n\nGo @spacexai 🚀🚀🚀 https://t.co/aaHf0ggjw6",
+      "text_zh": "Grok 现在是现实世界基准测试中排名第一的前沿模型！\n\n去@spacexai 🚀🚀🚀 https://t.co/aaHf0ggjw6",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138737888007487986",
+          "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9",
+          "text_zh": "Grok 5 在现实世界的 SpaceX 和 Tesla 工程基准测试中超过了所有其他前沿模型，并且得分为 60，是人工分析中最强的模型之一。\n\n这使得 SpaceX 跻身超级智能公司前三名。 https://t.co/bLqXJYMtf9",
+          "user": "SpaceXSI"
+        }
+      ]
+    },
+    {
+      "id": "2139013602413584881",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2139013602413584881",
+      "created_at": "2027-01-01T14:59:18.000Z",
+      "created_at_bj": "2027-01-01 22:59",
+      "views": 4676,
+      "rate_per_hour": 13870,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 4676,
+        "like_count": 29,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "It's so good to see Max taking off because he's absolutely rocking it.\n\nI've watched him build physical products in public in 2025. Now his livestreams are getting so good, he's getting early access to new models like Grok 5.\n\nHe's found the perfect match between what interests https://t.co/n8mOwpts7Z",
+      "text_zh": "很高兴看到马克斯起飞，因为他绝对在摇滚。\n\n我在 2025 年目睹了他在公开场合制造实体产品。现在他的直播变得如此出色，他可以尽早接触到 Grok 5 等新模型。\n\n他找到了兴趣之间的完美匹配 https://t.co/n8mOwpts7Z",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2138792593429340672",
+          "text": "I had over 2,000 concurrent live viewers during my last model release stream\n\nover 300k views on my youtube video recap. \n\nno grok 5 early access... \n\n@elonmusk you have to hook me up here\n\nIM SITTING HERE READY TO GO MAN. https://t.co/bTQMghNe2Z https://t.co/WBAEhsowb4",
+          "text_zh": "在上一次模型发布直播期间，我有超过 2,000 名同时在线观看者\n\n我的 YouTube 视频回顾超过 30 万次观看。 \n\n没有 Grok 5 抢先体验... \n\n@elonmusk 你必须把我挂在这里\n\n我坐在这里准备出发了，伙计。 https://t.co/bTQMghNe2Z https://t.co/WBAEhsowb4",
+          "user": "_MaxBlade"
+        }
+      ]
+    },
+    {
+      "id": "2138953185628753958",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138953185628753958",
+      "created_at": "2027-01-01T10:59:13.000Z",
+      "created_at_bj": "2027-01-01 18:59",
+      "views": 19015,
+      "rate_per_hour": 2358,
+      "basis": "snapshot",
+      "prev": {
+        "views": 17483,
+        "checked_at": "2027-01-01T22:40:33+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 51,
+        "impression_count": 19015,
+        "like_count": 389,
+        "quote_count": 3,
+        "reply_count": 75,
+        "retweet_count": 5
+      },
+      "already_pushed": true,
+      "text": "Happy new year 🎈\n\nI’m taking the day off to think about what to focus on in 2027.\n\nThere are 3 main axes:\n\n1. Work: how to build something useful in the age of AGI\n2. Relationship: stay close to my family, friends and wife, nurture the relationship \n3. Health: improve my bio markers, lifts and runs, without getting injured.\n\nMay all your wildest dreams come true in 2027.",
+      "text_zh": "新年快乐🎈\n\n我要请一天假来思考 2027 年要关注什么。\n\n有3个主轴：\n\n1. 工作：如何在 AGI 时代构建有用的东西\n2. 关系：与家人、朋友和妻子保持密切关系，培养关系 \n3. 健康：改善我的生物标记、举重和跑步，并且不受伤。\n\n愿您所有最疯狂的梦想在 2027 年都能实现。",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138951618116640982",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2138951618116640982",
+      "created_at": "2027-01-01T10:53:00.000Z",
+      "created_at_bj": "2027-01-01 18:53",
+      "views": 21024,
+      "rate_per_hour": 2261,
+      "basis": "snapshot",
+      "prev": {
+        "views": 19555,
+        "checked_at": "2027-01-01T22:40:33+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 120,
+        "impression_count": 21024,
+        "like_count": 364,
+        "quote_count": 11,
+        "reply_count": 88,
+        "retweet_count": 10
+      },
+      "already_pushed": true,
+      "text": "My 2026 wrapped 🎬\n\n💰 $1.3M from 18 startups\n🛠️ 5 new projects\n☠️ AI killed 2 of my apps\n📈 What I invested in\n📖 My first book\n🌍 Meetups in 7 cities\n🇨🇾 Moving from Bali to Cyprus\n🏃 Fitness journey progress\n❤️ 10 years with my wife\n🔜 My plans for 2027 https://t.co/wakguZ8v5I",
+      "text_zh": "我的2026年结束了🎬\n\n💰 来自 18 家初创公司的 130 万美元\n🛠️ 5个新项目\n☠️ AI 杀死了我的 2 个应用程序\n📈 我投资了什么\n📖 我的第一本书\n🌍 7 个城市的聚会\n🇨🇾 从巴厘岛搬到塞浦路斯\n🏃 健身之旅进展\n❤️ 与妻子的十年\n🔜 我的 2027 年计划 https://t.co/wakguZ8v5I",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2139013602413584881",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2139013602413584881",
+      "created_at": "2027-01-01T14:59:18.000Z",
+      "created_at_bj": "2027-01-01 22:59",
+      "views": 4676,
+      "rate_per_hour": 13870,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 4676,
+        "like_count": 29,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 2
+      },
+      "already_pushed": false,
+      "text": "It's so good to see Max taking off because he's absolutely rocking it.\n\nI've watched him build physical products in public in 2025. Now his livestreams are getting so good, he's getting early access to new models like Grok 5.\n\nHe's found the perfect match between what interests https://t.co/n8mOwpts7Z",
+      "text_zh": "很高兴看到马克斯起飞，因为他绝对在摇滚。\n\n我在 2025 年目睹了他在公开场合制造实体产品。现在他的直播变得如此出色，他可以尽早接触到 Grok 5 等新模型。\n\n他找到了兴趣之间的完美匹配 https://t.co/n8mOwpts7Z",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2138792593429340672",
+          "text": "I had over 2,000 concurrent live viewers during my last model release stream\n\nover 300k views on my youtube video recap. \n\nno grok 5 early access... \n\n@elonmusk you have to hook me up here\n\nIM SITTING HERE READY TO GO MAN. https://t.co/bTQMghNe2Z https://t.co/WBAEhsowb4",
+          "text_zh": "在上一次模型发布直播期间，我有超过 2,000 名同时在线观看者\n\n我的 YouTube 视频回顾超过 30 万次观看。 \n\n没有 Grok 5 抢先体验... \n\n@elonmusk 你必须把我挂在这里\n\n我坐在这里准备出发了，伙计。 https://t.co/bTQMghNe2Z https://t.co/WBAEhsowb4",
+          "user": "_MaxBlade"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 6,
+    "new_hits": 1,
+    "snapshots_before": 5,
+    "snapshots_after": 6,
+    "pushed_before": 664,
+    "pushed_after": 665,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-01T15:19:44.118Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 3,
+      "marclou": 3,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
