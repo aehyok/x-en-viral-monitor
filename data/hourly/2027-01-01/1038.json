@@ -1,0 +1,188 @@
+{
+  "run_at": "2027-01-01T10:38:04+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1038",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2138721438525751578",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138721438525751578",
+      "created_at": "2026-12-31T19:38:21.000Z",
+      "created_at_bj": "2027-01-01 03:38",
+      "views": 57422,
+      "rate_per_hour": 4733,
+      "basis": "snapshot",
+      "prev": {
+        "views": 55434,
+        "checked_at": "2027-01-01T10:12:52+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 1918,
+        "impression_count": 57422,
+        "like_count": 1047,
+        "quote_count": 16,
+        "reply_count": 122,
+        "retweet_count": 92
+      },
+      "already_pushed": true,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/OHCYjct5vN",
+      "text_zh": "2027 年如何利用人工智能代理建立 1 人业务 https://t.co/OHCYjct5vN",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138720465023803631",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138720465023803631",
+      "created_at": "2026-12-31T19:34:29.000Z",
+      "created_at_bj": "2027-01-01 03:34",
+      "views": 6054,
+      "rate_per_hour": 152,
+      "basis": "snapshot",
+      "prev": {
+        "views": 5990,
+        "checked_at": "2027-01-01T10:12:52+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 6054,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "already_pushed": false,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/tcdHrhyj0q",
+      "text_zh": "如何在 2027 年利用人工智能代理建立 1 人业务 https://t.co/tcdHrhyj0q",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138718252775686380",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138718252775686380",
+      "created_at": "2026-12-31T19:25:41.000Z",
+      "created_at_bj": "2027-01-01 03:25",
+      "views": 9844,
+      "rate_per_hour": 190,
+      "basis": "snapshot",
+      "prev": {
+        "views": 9764,
+        "checked_at": "2027-01-01T10:12:52+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 115,
+        "impression_count": 9844,
+        "like_count": 61,
+        "quote_count": 3,
+        "reply_count": 5,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "how to build a 1 person business with ai agents in 2027 https://t.co/V0yucY3qYa",
+      "text_zh": "2027 年如何与人工智能代理建立 1 人业务 https://t.co/V0yucY3qYa",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2138698859706515649",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2138698859706515649",
+      "created_at": "2026-12-31T18:08:37.000Z",
+      "created_at_bj": "2027-01-01 02:08",
+      "views": 30538,
+      "rate_per_hour": 1119,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30068,
+        "checked_at": "2027-01-01T10:12:52+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 497,
+        "impression_count": 30538,
+        "like_count": 316,
+        "quote_count": 1,
+        "reply_count": 36,
+        "retweet_count": 23
+      },
+      "already_pushed": false,
+      "text": "$1m in 12 months\n\ndata collecting business: https://t.co/cwyArVjkf4 https://t.co/xOd7E1WiMv",
+      "text_zh": "12 个月内 100 万美元\n\n数据采集业务：https://t.co/cwyArVjkf4 https://t.co/xOd7E1WiMv",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138420837397188893",
+          "text": "the 4 best ai businesses i'd start in 2027, ranked by how hard they are to start:\n\n1. mobile apps (easiest, so you have to be A+)\n2. physical products made with ai\n3. fine tuning models\n4. proprietary data in tiny niches (hardest, pays the most)\n\nhow to think about each one: https://t.co/2jJC2hcpLT",
+          "text_zh": "我将在 2027 年创办的 4 家最佳人工智能企业，按启动难度排名：\n\n1.移动应用程序（最简单，所以你必须是A+）\n2.人工智能制作的实体产品\n3. 模型微调\n4. 微小领域的专有数据（最难，报酬最高）\n\n如何思考每一个：https://t.co/2jJC2hcpLT",
+          "user": "gregisenberg"
+        }
+      ]
+    },
+    {
+      "id": "2138729278082798018",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2138729278082798018",
+      "created_at": "2026-12-31T20:09:30.000Z",
+      "created_at_bj": "2027-01-01 04:09",
+      "views": 3376,
+      "rate_per_hour": 386,
+      "basis": "snapshot",
+      "prev": {
+        "views": 3214,
+        "checked_at": "2027-01-01T10:12:52+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 3376,
+        "like_count": 135,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 6
+      },
+      "already_pushed": false,
+      "text": "I am Loki of Asgard and I am burdened with glorious purpose https://t.co/J3BYiML5Mg",
+      "text_zh": "我是阿斯加德的洛基，我肩负着光荣的使命 https://t.co/J3BYiML5Mg",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 5,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 5,
+    "pushed_before": 659,
+    "pushed_after": 659,
+    "left_window": 1
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-01T02:38:08.835Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 4,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
