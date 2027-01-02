@@ -1,0 +1,107 @@
+{
+  "run_at": "2027-01-02T14:38:41+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1438",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2139098160651972820",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2139098160651972820",
+      "created_at": "2027-01-01T20:35:18.000Z",
+      "created_at_bj": "2027-01-02 04:35",
+      "views": 36676,
+      "rate_per_hour": 2286,
+      "basis": "snapshot",
+      "prev": {
+        "views": 35446,
+        "checked_at": "2027-01-02T14:06:24+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 141,
+        "impression_count": 36676,
+        "like_count": 172,
+        "quote_count": 15,
+        "reply_count": 141,
+        "retweet_count": 14
+      },
+      "already_pushed": true,
+      "text": "will people stop paying for mobile apps now that ai can build one in a few prompts?\n\ni don't think so, at least in the short to mid term. people will pay for trust and convenience.\n\nlong term... we'll see!\n\nfor now, there's still an absurd amount of opportunity in mobile. https://t.co/LXm3gml72m https://t.co/xOd7E1WQC3",
+      "text_zh": "既然人工智能可以在几个提示中构建一个移动应用程序，人们会停止为移动应用程序付费吗？\n\n我不这么认为，至少在中短期内是这样。人们会为信任和便利付出代价。\n\n从长远来看……我们拭目以待！\n\n目前，移动领域仍然存在大量的机会。 https://t.co/LXm3gml72m https://t.co/xOd7E1WQC3",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138420837397188893",
+          "text": "the 4 best ai businesses i'd start in 2027, ranked by how hard they are to start:\n\n1. mobile apps (easiest, so you have to be A+)\n2. physical products made with ai\n3. fine tuning models\n4. proprietary data in tiny niches (hardest, pays the most)\n\nhow to think about each one: https://t.co/2jJC2hcpLT",
+          "text_zh": "我将在 2027 年创办的 4 家最佳人工智能企业，按启动难度排名：\n\n1.移动应用程序（最简单，所以你必须是A+）\n2.人工智能制作的实体产品\n3. 模型微调\n4. 微小领域的专有数据（最难，报酬最高）\n\n如何思考每一个：https://t.co/2jJC2hcpLT",
+          "user": "gregisenberg"
+        }
+      ]
+    },
+    {
+      "id": "2139081262040260828",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2139081262040260828",
+      "created_at": "2027-01-01T19:28:09.000Z",
+      "created_at_bj": "2027-01-02 03:28",
+      "views": 45702,
+      "rate_per_hour": 1561,
+      "basis": "snapshot",
+      "prev": {
+        "views": 44862,
+        "checked_at": "2027-01-02T14:06:24+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 1054,
+        "impression_count": 45702,
+        "like_count": 711,
+        "quote_count": 11,
+        "reply_count": 109,
+        "retweet_count": 39
+      },
+      "already_pushed": false,
+      "text": "grok 5 is here and it's extremely good\n\nhow to run a 1 person business with grok 5 (and grok bot): https://t.co/T4PD9fjEpT",
+      "text_zh": "grok 5 来了，非常好\n\n如何使用 grok 5（和 grok 机器人）经营 1 人业务：https://t.co/T4PD9fjEpT",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 2,
+    "new_hits": 0,
+    "snapshots_before": 2,
+    "snapshots_after": 2,
+    "pushed_before": 666,
+    "pushed_after": 666,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-02T06:38:41.747Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 0,
+      "marclou": 0,
+      "gregisenberg": 2,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
