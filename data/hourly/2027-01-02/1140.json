@@ -1,0 +1,222 @@
+{
+  "run_at": "2027-01-02T11:40:08+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1140",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2139026099766215044",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2139026099766215044",
+      "created_at": "2027-01-01T15:48:58.000Z",
+      "created_at_bj": "2027-01-01 23:48",
+      "views": 64814,
+      "rate_per_hour": 929,
+      "basis": "snapshot",
+      "prev": {
+        "views": 64424,
+        "checked_at": "2027-01-02T11:14:56+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 96,
+        "impression_count": 64814,
+        "like_count": 294,
+        "quote_count": 4,
+        "reply_count": 59,
+        "retweet_count": 11
+      },
+      "already_pushed": false,
+      "text": "And forecast next 15 years https://t.co/3yHt3ScKlH https://t.co/uHVWKLYUC0",
+      "text_zh": "并预测未来 15 年 https://t.co/3yHt3ScKlH https://t.co/uHVWKLYUC0",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138987704654450961",
+          "text": "Soon they won't let you exit Europe without paying up https://t.co/tOoveKyYHd https://t.co/3Zg64wRiX1",
+          "text_zh": "很快他们将不会让你在不付款的情况下离开欧洲 https://t.co/tOoveKyYHd https://t.co/3Zg64wRiX1",
+          "user": "levelsio"
+        }
+      ]
+    },
+    {
+      "id": "2139044866260934982",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2139044866260934982",
+      "created_at": "2027-01-01T17:03:32.000Z",
+      "created_at_bj": "2027-01-02 01:03",
+      "views": 30816,
+      "rate_per_hour": 671,
+      "basis": "snapshot",
+      "prev": {
+        "views": 30534,
+        "checked_at": "2027-01-02T11:14:56+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 30816,
+        "like_count": 219,
+        "quote_count": 1,
+        "reply_count": 17,
+        "retweet_count": 3
+      },
+      "already_pushed": false,
+      "text": "Un follow et un DM de @Xavier75 c'etait pas sur ma carte de bingo\n\nAu plaisir pour un 1v1 de pompes devant le Lidl rue Sainte https://t.co/dzlKZns7Yy",
+      "text_zh": "来自 @Xavier75 的关注和私信不在我的宾果卡上\n\n期待 Lidl rue Sainte 前的 1v1 俯卧撑 https://t.co/dzlKZns7Yy",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2139098160651972820",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2139098160651972820",
+      "created_at": "2027-01-01T20:35:18.000Z",
+      "created_at_bj": "2027-01-02 04:35",
+      "views": 27807,
+      "rate_per_hour": 3605,
+      "basis": "snapshot",
+      "prev": {
+        "views": 26293,
+        "checked_at": "2027-01-02T11:14:56+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 123,
+        "impression_count": 27807,
+        "like_count": 159,
+        "quote_count": 14,
+        "reply_count": 128,
+        "retweet_count": 13
+      },
+      "already_pushed": true,
+      "text": "will people stop paying for mobile apps now that ai can build one in a few prompts?\n\ni don't think so, at least in the short to mid term. people will pay for trust and convenience.\n\nlong term... we'll see!\n\nfor now, there's still an absurd amount of opportunity in mobile. https://t.co/LXm3gml72m https://t.co/xOd7E1WQC3",
+      "text_zh": "既然人工智能可以在几个提示中构建一个移动应用程序，人们会停止为移动应用程序付费吗？\n\n我不这么认为，至少在中短期内是这样。人们会为信任和便利付出代价。\n\n从长远来看……我们拭目以待！\n\n目前，移动领域仍然存在大量的机会。 https://t.co/LXm3gml72m https://t.co/xOd7E1WQC3",
+      "hit": false,
+      "quoted": [
+        {
+          "id": "2138420837397188893",
+          "text": "the 4 best ai businesses i'd start in 2027, ranked by how hard they are to start:\n\n1. mobile apps (easiest, so you have to be A+)\n2. physical products made with ai\n3. fine tuning models\n4. proprietary data in tiny niches (hardest, pays the most)\n\nhow to think about each one: https://t.co/2jJC2hcpLT",
+          "text_zh": "我将在 2027 年创办的 4 家最佳人工智能企业，按启动难度排名：\n\n1.移动应用程序（最简单，所以你必须是A+）\n2.人工智能制作的实体产品\n3. 模型微调\n4. 微小领域的专有数据（最难，报酬最高）\n\n如何思考每一个：https://t.co/2jJC2hcpLT",
+          "user": "gregisenberg"
+        }
+      ]
+    },
+    {
+      "id": "2139081262040260828",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2139081262040260828",
+      "created_at": "2027-01-01T19:28:09.000Z",
+      "created_at_bj": "2027-01-02 03:28",
+      "views": 40437,
+      "rate_per_hour": 2274,
+      "basis": "snapshot",
+      "prev": {
+        "views": 39482,
+        "checked_at": "2027-01-02T11:14:56+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 931,
+        "impression_count": 40437,
+        "like_count": 623,
+        "quote_count": 9,
+        "reply_count": 104,
+        "retweet_count": 37
+      },
+      "already_pushed": false,
+      "text": "grok 5 is here and it's extremely good\n\nhow to run a 1 person business with grok 5 (and grok bot): https://t.co/T4PD9fjEpT",
+      "text_zh": "grok 5 来了，非常好\n\n如何使用 grok 5（和 grok 机器人）经营 1 人业务：https://t.co/T4PD9fjEpT",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2139025558944231577",
+      "user": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2139025558944231577",
+      "created_at": "2027-01-01T15:46:49.000Z",
+      "created_at_bj": "2027-01-01 23:46",
+      "views": 61439,
+      "rate_per_hour": 2164,
+      "basis": "snapshot",
+      "prev": {
+        "views": 60530,
+        "checked_at": "2027-01-02T11:14:56+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 1690,
+        "impression_count": 61439,
+        "like_count": 935,
+        "quote_count": 21,
+        "reply_count": 155,
+        "retweet_count": 70
+      },
+      "already_pushed": false,
+      "text": "how to set up ai agent factories (content, software, sales, support, etc): https://t.co/S5ytGGGwEN",
+      "text_zh": "如何设立人工智能代理工厂（内容、软件、销售、支持等）：https://t.co/S5ytGGGwEN",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2139040006463471709",
+      "user": "egeberkina",
+      "url": "https://x.com/egeberkina/status/2139040006463471709",
+      "created_at": "2027-01-01T16:44:13.000Z",
+      "created_at_bj": "2027-01-02 00:44",
+      "views": 24120,
+      "rate_per_hour": 995,
+      "basis": "snapshot",
+      "prev": {
+        "views": 23702,
+        "checked_at": "2027-01-02T11:14:56+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 100,
+        "impression_count": 24120,
+        "like_count": 434,
+        "quote_count": 1,
+        "reply_count": 7,
+        "retweet_count": 16
+      },
+      "already_pushed": false,
+      "text": "Green state of mind https://t.co/4LjLn6VN04",
+      "text_zh": "绿色心态 https://t.co/4LjLn6VN04",
+      "hit": false,
+      "quoted": []
+    }
+  ],
+  "new_hits": [],
+  "counts": {
+    "checked": 6,
+    "new_hits": 0,
+    "snapshots_before": 6,
+    "snapshots_after": 6,
+    "pushed_before": 666,
+    "pushed_after": 666,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-02T03:40:08.371Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 3,
+      "steipete": 0,
+      "egeberkina": 1,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
