@@ -1,0 +1,136 @@
+{
+  "run_at": "2027-01-02T18:11:54+08:00",
+  "baseline": false,
+  "threshold_per_hour": 5000,
+  "lookback_hours": 12,
+  "schedule_slot": "1811",
+  "accounts": {
+    "levelsio": "1577241403",
+    "marclou": "2311987360",
+    "gregisenberg": "14642331",
+    "steipete": "25401953",
+    "egeberkina": "1790083138959400961",
+    "karpathy": "33836629"
+  },
+  "posts": [
+    {
+      "id": "2139284413250941066",
+      "user": "levelsio",
+      "url": "https://x.com/levelsio/status/2139284413250941066",
+      "created_at": "2027-01-02T08:55:24.000Z",
+      "created_at_bj": "2027-01-02 16:55",
+      "views": 28215,
+      "rate_per_hour": 22290,
+      "basis": "snapshot",
+      "prev": {
+        "views": 15008,
+        "checked_at": "2027-01-02T17:36:22+08:00"
+      },
+      "metrics": {
+        "bookmark_count": 23,
+        "impression_count": 28215,
+        "like_count": 110,
+        "quote_count": 4,
+        "reply_count": 70,
+        "retweet_count": 1
+      },
+      "already_pushed": true,
+      "text": "Anyone know why IBKR doesn't let me trade with new deposits for so long?\n\nLike a day hold I get but this is like over a week, bit crazy no?\n\nAnd I don't want a margin account no https://t.co/1AB4jyarHb",
+      "text_zh": "有人知道为什么 IBKR 这么长时间不让我用新存款进行交易吗？\n\n就像我坚持一天一样，但这就像一个多星期，有点疯狂不是吗？\n\n我不想要保证金账户 https://t.co/1AB4jyarHb",
+      "hit": false,
+      "quoted": []
+    },
+    {
+      "id": "2139296842382811323",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2139296842382811323",
+      "created_at": "2027-01-02T09:44:48.000Z",
+      "created_at_bj": "2027-01-02 17:44",
+      "views": 5199,
+      "rate_per_hour": 11504,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 5199,
+        "like_count": 50,
+        "quote_count": 0,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "There will be a huuuge market for creators showing new model capabilities.\n\nTop ones will make millions.\n\nI think the two most important things are:\n\n1. Personality: I want to watch someone who makes me feel something. Laughing is provably the best emotion\n\n2. Creativity: Models https://t.co/U1EVu8RkgS",
+      "text_zh": "对于展示新模型能力的创作者来说，将会有一个巨大的市场。\n\n顶尖的将赚取数百万美元。\n\n我认为最重要的两件事是：\n\n1.个性：我想看一个让我有感觉的人。事实证明，笑是最好的情感\n\n2. 创造力：模型 https://t.co/U1EVu8RkgS",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2139032396557115703",
+          "text": "Grok 5 built this entire game in a couple hours. \n\nlive on stream. \n\nzero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards. \n\ni have no words 🤯 https://t.co/30d4uu1Jfz",
+          "text_zh": "Grok 5 在几个小时内构建了整个游戏。 \n\n直播。 \n\n零游戏引擎，在浏览器中，聊天中的人在独立显卡上获得超过 300 fps。 \n\n我无话可说🤯 https://t.co/30d4uu1Jfz",
+          "user": "_MaxBlade"
+        }
+      ]
+    }
+  ],
+  "new_hits": [
+    {
+      "id": "2139296842382811323",
+      "user": "marclou",
+      "url": "https://x.com/marclou/status/2139296842382811323",
+      "created_at": "2027-01-02T09:44:48.000Z",
+      "created_at_bj": "2027-01-02 17:44",
+      "views": 5199,
+      "rate_per_hour": 11504,
+      "basis": "first_seen",
+      "prev": null,
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 5199,
+        "like_count": 50,
+        "quote_count": 0,
+        "reply_count": 33,
+        "retweet_count": 0
+      },
+      "already_pushed": false,
+      "text": "There will be a huuuge market for creators showing new model capabilities.\n\nTop ones will make millions.\n\nI think the two most important things are:\n\n1. Personality: I want to watch someone who makes me feel something. Laughing is provably the best emotion\n\n2. Creativity: Models https://t.co/U1EVu8RkgS",
+      "text_zh": "对于展示新模型能力的创作者来说，将会有一个巨大的市场。\n\n顶尖的将赚取数百万美元。\n\n我认为最重要的两件事是：\n\n1.个性：我想看一个让我有感觉的人。事实证明，笑是最好的情感\n\n2. 创造力：模型 https://t.co/U1EVu8RkgS",
+      "hit": true,
+      "quoted": [
+        {
+          "id": "2139032396557115703",
+          "text": "Grok 5 built this entire game in a couple hours. \n\nlive on stream. \n\nzero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards. \n\ni have no words 🤯 https://t.co/30d4uu1Jfz",
+          "text_zh": "Grok 5 在几个小时内构建了整个游戏。 \n\n直播。 \n\n零游戏引擎，在浏览器中，聊天中的人在独立显卡上获得超过 300 fps。 \n\n我无话可说🤯 https://t.co/30d4uu1Jfz",
+          "user": "_MaxBlade"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 2,
+    "new_hits": 1,
+    "snapshots_before": 1,
+    "snapshots_after": 2,
+    "pushed_before": 667,
+    "pushed_after": 668,
+    "left_window": 0
+  },
+  "fetch": {
+    "tool": "search_posts_all",
+    "exclude": [
+      "replies",
+      "retweets"
+    ],
+    "sampled_at": "2027-01-02T10:11:55.266Z",
+    "max_results_capped_at": 25,
+    "per_account": {
+      "levelsio": 1,
+      "marclou": 1,
+      "gregisenberg": 0,
+      "steipete": 0,
+      "egeberkina": 0,
+      "karpathy": 0
+    },
+    "errors": [],
+    "warnings": []
+  }
+}
